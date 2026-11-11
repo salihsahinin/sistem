@@ -1,8 +1,9 @@
 // metin.ts: modelin okuduğu metinler; oda_oku özeti, işçi emri derleyici, araç özeti, prompt bölümü.
 // Saf fonksiyonlar; motor ($) almaz, dosya yazmaz.
 import type { Oda, OdaGorev, OdaHareket, OdaAltOda, OdaAltOdaMetin } from '../../types'
-import { kosan, sinifi } from './durum'
+import { kosan, kuyrukSayisi, bekleyenOneri, sinifi } from './durum'
 import { kisa, saat } from './ortak'
+import { ajanBul, calisanAdi, calisanRengi, calisanTuru, kisaEtiket, turSozcugu } from './ajanlar'
 
 /** tool.call girdisinden tek satırlık Türkçe özet. */
 export function aracOzeti(e: Record<string, unknown>): string {
@@ -19,10 +20,106 @@ export function aracOzeti(e: Record<string, unknown>): string {
   return ilk ? `${ad}: ${ilk[1] as string}` : ad
 }
 
-/** Görev satırının etiketi: [#N · başlık · sınıf] (A7). */
+/** Görev satırının etiketi: #N · işçi·sonnet · başlık (v0.9: tür önce; A7). */
 export function gorevEtiketi(g: OdaGorev | undefined, n = 24): string {
   if (!g) return ''
-  return `#${g.id} · ${kisa(g.baslik, n)} · ${sinifi(g)}`
+  return `#${g.id} · ${kisaEtiket(g)} · ${kisa(g.baslik, n)}`
+}
+
+// ---------- pano satır modeli (v0.9; pano ve oda_oku aynı modeli kullanır) ----------
+
+export type PanoSatirTur = 'işçi' | 'ajan' | 'karakter' | 'alt-oda'
+
+/** Tablonun bir satırı: satır başına bir çalışan; alt-oda başlığı ve altındaki çalışanlar girintili. */
+export type PanoSatiri = {
+  anahtar: string
+  girinti: 0 | 1
+  tur: PanoSatirTur
+  ad: string
+  model: string
+  durum: string
+  gorev: string
+  sonuc: string
+  gorevId?: number
+  agentId?: string
+  renk?: string
+}
+
+const DURUM_SOZCUGU: Record<string, string> = { bekliyor: 'kuyrukta', kosuyor: 'koşuyor', bitti: 'bitti', hata: 'hata' }
+
+/** Metnin ilk cümlesi: ilk dolu satır (Markdown işaretleri atılır), ilk cümle sonuna kadar, en çok n karakter. */
+export function tekCumle(metin: string | undefined, n = 120): string {
+  if (!metin) return ''
+  const satir =
+    metin
+      .replace(/\r/g, '')
+      .split('\n')
+      .map(s => s.replace(/^\s*(#+|[-*>]|\d+\.)\s+/, '').replace(/[*`]/g, '').trim())
+      .find(s => s !== '' && !/^\|?[\s:|-]+\|?$/.test(s)) ?? ''
+  const cumle = satir.split(/(?<=[.!?])\s/)[0] ?? satir
+  return kisa(cumle, n)
+}
+
+function calisanSatiri(g: OdaGorev, girinti: 0 | 1, gorevAdi: string): PanoSatiri {
+  const k = g.ajan ? ajanBul(g.ajan) : undefined
+  const model = g.ajan && !g.modelAcik && g.durum === 'bekliyor' ? (k?.model ?? 'ajan tanımı') : g.model
+  return {
+    anahtar: 'g' + g.id,
+    girinti,
+    tur: turSozcugu(calisanTuru(g)) as PanoSatirTur,
+    ad: calisanAdi(g),
+    model,
+    durum: DURUM_SOZCUGU[g.durum] ?? g.durum,
+    gorev: gorevAdi,
+    sonuc: g.durum === 'bekliyor' ? '' : tekCumle(g.sonuc),
+    gorevId: g.id,
+    ...(g.agentId ? { agentId: g.agentId } : {}),
+    ...(calisanRengi(g) ? { renk: calisanRengi(g) } : {}),
+  }
+}
+
+function altOdaDurumu(a: OdaAltOda): string {
+  return a.durum === 'tur' ? `tur ${a.aktifTur}/${a.turSayisi}` : a.durum === 'sonKonum' ? 'son konum' : a.durum
+}
+
+/** Odanın tablo satırları: görev sırasıyla; alt-oda ilk görevinin yerinde başlık satırı + girintili çalışanları. */
+export function panoSatirlari(oda: Oda): PanoSatiri[] {
+  const satirlar: PanoSatiri[] = []
+  const islenen = new Set<number>()
+  for (const g of oda.gorevler) {
+    if (!g.altOda) {
+      satirlar.push(calisanSatiri(g, 0, `#${g.id} ${g.baslik}`))
+      continue
+    }
+    const aid = g.altOda.id
+    if (islenen.has(aid)) continue
+    islenen.add(aid)
+    const a = oda.altOdalar?.find(x => x.id === aid)
+    satirlar.push({ anahtar: 'a' + aid, girinti: 0, tur: 'alt-oda', ad: `alt-oda #${aid}`, model: '', durum: a ? altOdaDurumu(a) : '?', gorev: a?.baslik ?? '', sonuc: tekCumle(a?.hakemRaporu) })
+    for (const c of oda.gorevler.filter(x => x.altOda?.id === aid)) {
+      const asama = c.altOda!.asama === 'tur' ? `tur ${c.altOda!.tur ?? 1}` : c.altOda!.asama === 'sonKonum' ? 'son konum' : 'hakem'
+      satirlar.push(calisanSatiri(c, 1, `#${c.id} ${asama}`))
+    }
+  }
+  return satirlar
+}
+
+/** Üst özet satırı: oda adı · koşan/sınır · kuyruk · bekleyen öneri. */
+export function ozetSatiri(oda: Oda): string {
+  return `${oda.baslik} · koşan ${kosan(oda)}/${oda.maksParalel} · kuyruk ${kuyrukSayisi(oda)} · bekleyen öneri ${bekleyenOneri(oda)}`
+}
+
+const hucre = (s: string) => s.replace(/\|/g, '\\|').replace(/\s+/g, ' ').trim()
+
+/** oda_oku tablosu: panodaki tabloyla aynı sütunlar. */
+export function tabloMetni(oda: Oda): string {
+  const satirlar = ['| tür | ad | model | durum | görev | sonuç |', '|---|---|---|---|---|---|']
+  for (const r of panoSatirlari(oda)) {
+    const on = r.girinti ? '↳ ' : ''
+    satirlar.push(`| ${on}${r.tur} | ${hucre(r.ad)} | ${hucre(r.model)} | ${r.durum} | ${hucre(r.gorev)} | ${hucre(r.sonuc)} |`)
+  }
+  if (!oda.gorevler.length) satirlar.push('| (çalışan yok) | | | | | |')
+  return satirlar.join('\n')
 }
 
 /** K52: tek görevin final raporu, kesilmeden (oda_oku gorevId=N). */
@@ -35,8 +132,14 @@ export function gorevRaporu(oda: Oda, gorevId: number): string {
   return `${bas}${kutuk}\n\n${g.sonuc}`
 }
 
-export function odaMetni(oda: Oda, son = 12, hareketler: OdaHareket[] = []): string {
-  const satirlar: string[] = [`# Oda: ${oda.baslik} (${oda.id}) · açılış ${oda.acilis} · paralel ${kosan(oda)}/${oda.maksParalel}`]
+/** oda_oku: özet satırı + tablo + öneriler; ayrinti true ise görev ayrıntısı, oturumlar, alt-odalar ve son turlar. */
+export function odaMetni(oda: Oda, son = 12, hareketler: OdaHareket[] = [], ayrinti = false): string {
+  const bekleyenler = oda.oneriler.filter(o => o.durum === 'bekliyor')
+  const ust = [`# Oda: ${ozetSatiri(oda)}`, '', tabloMetni(oda), '', `## Öneriler (bekleyen ${bekleyenler.length})`]
+  for (const o of bekleyenler) ust.push(`- Ö${o.id} ${o.kim}: ${kisa(o.metin, 200)} · gerekçe: ${kisa(o.gerekce, 120)}`)
+  if (!bekleyenler.length) ust.push('(yok)')
+  if (!ayrinti) return [...ust, '', `(ayrıntı: oda_oku ayrinti=true · tam rapor: oda_oku gorevId=N)`].join('\n')
+  const satirlar: string[] = [...ust, '', `# Ayrıntı (${oda.id} · açılış ${oda.acilis})`]
   satirlar.push('## Görevler')
   if (oda.gorevler.length === 0) satirlar.push('(yok)')
   for (const g of oda.gorevler) {
@@ -62,8 +165,7 @@ export function odaMetni(oda: Oda, son = 12, hareketler: OdaHareket[] = []): str
       if (a.kutukNot) satirlar.push('  kütük: ' + a.kutukNot)
     }
   }
-  const bekleyen = oda.oneriler.filter(o => o.durum === 'bekliyor')
-  satirlar.push(`## Öneriler (bekleyen ${bekleyen.length})`)
+  satirlar.push('## Öneri geçmişi (son 10)')
   for (const o of oda.oneriler.slice(-10)) satirlar.push(`- Ö${o.id} [${o.durum}] ${o.kim}: ${kisa(o.metin, 200)} · gerekçe: ${kisa(o.gerekce, 120)}${o.not ? ' · not: ' + o.not : ''}`)
   satirlar.push(`## Son ${son} tur`)
   for (const t of oda.turlar.slice(-son)) satirlar.push(`- ${saat(t.ts)} ${t.kim} [${t.tur}]${t.gorevId ? ' #' + t.gorevId : ''}: ${kisa(t.metin, 300)}`)

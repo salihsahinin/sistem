@@ -22,7 +22,7 @@ export type OdaGorev = {
   emir: string
   zorluk: OdaZorluk
   model: string
-  /** v0.4: .claude/agents/<ad>.md ajan tipi; verilirse subagentType olur, plan bağlamı emre eklenmez. */
+  /** v0.9: oda ajan kaydındaki rol ya da karakter adı (hooks/src/ajanlar.ts); yoksa tek görevlik işçi. */
   ajan?: string
   /** v0.4: model alanı açıkça verildi mi (ajan tanımının modelini ezmek için). */
   modelAcik?: boolean
@@ -168,6 +168,8 @@ export type OdaPano = {
   ofset: Record<OdaListe, number | null>
   /** Tam metni açılmış satırların anahtarı (ts + kim). */
   genis: string[]
+  /** v0.9: "ayrıntı" açık mı (sohbet, canlı akış, olaylar, görev ayrıntısı, oturumlar); varsayılan kapalı. */
+  ayrinti?: boolean
 }
 
 declare module 'claude-code' {

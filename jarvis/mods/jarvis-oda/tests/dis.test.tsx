@@ -52,7 +52,7 @@ test('C1: dış oturum katılır, rapor dosyadan odaya düşer; @hedefli mesaj g
   expect(dosyalar.get(`${DEPO}/ortak/oda/${aktif.odaId}/gelen-claude-mods.jsonl`)).toMatch(/Ders 3 bitti/)
 
   await saat.advance(3100)
-  const oku = await $.tool.call({ tool: 'mcp__jarvis-oda__oda_oku' })
+  const oku = await $.tool.call({ tool: 'mcp__jarvis-oda__oda_oku', ayrinti: true })
   expect(String(oku.result)).toMatch(/◆ oturum claude-mods \[katıldı\]/)
   expect(String(oku.result)).toMatch(/oturum claude-mods \[rapor\]: Ders 3 bitti/)
 
@@ -65,12 +65,13 @@ test('C1: dış oturum katılır, rapor dosyadan odaya düşer; @hedefli mesaj g
   expect(JSON.stringify(oturum.appended())).toMatch(/\[oda\] jarvis: teşekkürler, ders 4/)
 
   const ui = await $.ui.mount({ ...PANE, props: PROPS })
+  await ui.press({ key: 'ayrinti' })
   expect(await ui.find({ type: 'Text', text: 'oturum claude-mods' })).toBeDefined()
   expect(await ui.find({ type: 'Text', text: /◆ oturum claude-mods/ })).toBeDefined()
   await ui.unmount()
 
   await $.tool.call({ tool: 'mcp__jarvis-oda__oda_katil', ayril: true })
   await saat.advance(3100)
-  const son = await $.tool.call({ tool: 'mcp__jarvis-oda__oda_oku' })
+  const son = await $.tool.call({ tool: 'mcp__jarvis-oda__oda_oku', ayrinti: true })
   expect(String(son.result)).toMatch(/oturum claude-mods \[ayrıldı\]/)
 })

@@ -1,4 +1,4 @@
-// jarvis-oda v0.8 (alt-oda, Karar 130 B9); v0.6: oda modu (Salih 2026-10-27, Karar 126; v0.5 2026-11-03 tanrısal bakış + iş nodu sınıfı).
+// jarvis-oda v0.9 (kod tabanlı ajan kaydı + sade pano, Salih 2026-11-11); v0.8 (alt-oda, Karar 130 B9); v0.6: oda modu (Salih 2026-10-27, Karar 126; v0.5 2026-11-03 tanrısal bakış + iş nodu sınıfı).
 // Bu dosya yalnız kayıt yapar; mantık hooks/src/ altında: durum (veri) · araclar (yazan taraf) · metin (model metni) · pano (çizim) · ortak.
 // Sürüm tarihçesi README.md'de; v0.5: işçiye tıkla → işçi transkripti, kaydırılabilir sohbet/akış, katlanır bölümler,
 // [#N · başlık · sınıf] etiketleri, iş nodu sınıfı (izole/planli/dosyali/rol) + bütçe + kapsam kapısı, kütük/graf köprüsü.
@@ -26,6 +26,8 @@ import {
 } from './src/araclar'
 import { ALT_ODA_ARACI, altOdaAc, altOdaGorevBitti } from './src/altoda'
 import { gelenleriIsle, gidenleriOku, odayaKatil, disMesaj, aktifIsaretle } from './src/dis'
+import { ajanlariKaydet, mdUret } from './src/ajanlar'
+import { depoBul } from './src/araclar'
 
 export const register: Register = (on, options) => {
   const o = (options ?? {}) as { otoUyandir?: boolean; maksParalel?: number; durumKaydi?: boolean; alan?: string }
@@ -38,6 +40,10 @@ export const register: Register = (on, options) => {
 
   on('session.start', async ($, e, next) => {
     await $.command.register({ name: 'oda', description: 'Oda panosunu açar (Jarvis planlar, işçiler uygular, ortak sohbet).' })
+    await $.command.register({ name: 'oda-ajan-uret', description: 'Oda ajan kaydından jarvis/.claude/agents/<ad>.md dosyalarını üretir (md çıktıdır, kaynak değil).' })
+    // v0.9: rol ve karakterler ajan kaydından motora programatik tanım olarak kurulur (jarvis-oda:<ad>).
+    const kurulum = await ajanlariKaydet($, await depoBul($)).catch(err => 'ajan kaydı kurulamadı: ' + String(err))
+    $.ui.log('oda ' + kurulum)
     for (const a of ARACLAR) await $.tool.register(a)
     await $.tool.register(ALT_ODA_ARACI)
     const oda = await odaYukle($)
@@ -87,6 +93,11 @@ export const register: Register = (on, options) => {
     await bosalt()
   })
 
+  // v0.9: koddan kurulan tipler (jarvis-oda:<ad>) modelin ajan listesinde görünmez; ana oturum aynı ajanları üretilmiş md adıyla görür.
+  on('agent.offer', async ($, e, next) => (e.agent.startsWith('jarvis-oda:') ? { isOffered: false } : next(e)))
+
+  on('command.run', { command: 'oda-ajan-uret' }, async $ => ({ text: await mdUret($, await depoBul($)) }))
+
   on('prompt.compose', async ($, e, next) => {
     const r = await next(e)
     return { sections: [...r.sections, { id: 'jarvis-oda', text: PROMPT_BOLUMU, scope: 'session' as const }] }
@@ -107,8 +118,8 @@ export const register: Register = (on, options) => {
   })
   on('tool.call', { tool: 'mcp__jarvis-oda__oda_gorev_ver' }, async ($, e) => ({ result: await gorevVer($, e as Parameters<typeof gorevVer>[1], ayar) }))
   on('tool.call', { tool: 'mcp__jarvis-oda__oda_oku' }, async ($, e) => {
-    const k = e as { son?: number; gorevId?: number; altOdaId?: number }
-    return { result: await odaOku($, Number(k.son ?? 12), await hareketleriOku($), k.gorevId === undefined ? undefined : Number(k.gorevId), k.altOdaId === undefined ? undefined : Number(k.altOdaId)) }
+    const k = e as { son?: number; gorevId?: number; altOdaId?: number; ayrinti?: boolean }
+    return { result: await odaOku($, Number(k.son ?? 12), await hareketleriOku($), k.gorevId === undefined ? undefined : Number(k.gorevId), k.altOdaId === undefined ? undefined : Number(k.altOdaId), k.ayrinti === true) }
   })
   on('tool.call', { tool: 'mcp__jarvis-oda__oda_altoda_ac' }, async ($, e) => ({ result: await altOdaAc($, e as unknown as Record<string, unknown>, ayar) }))
   on('tool.call', { tool: 'mcp__jarvis-oda__oda_oneri_karar' }, async ($, e) => {

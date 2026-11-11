@@ -1,11 +1,14 @@
-// pano.tsx: oda panosunun çizimi; bölümler (görevler · öneriler · sohbet · canlı akış · olaylar).
+// pano.tsx: oda panosunun çizimi (v0.9 sade): üstte tek satır özet, altında satır başına bir çalışan tablosu
+// (tür · ad · model · durum · görev · tek cümle sonuç; alt-odalar girintili), sonra bekleyen öneriler.
+// Sohbet, canlı akış, olaylar, görev ayrıntısı ve oturumlar "ayrıntı" düğmesinin arkasındadır.
 // Durumu okur, yazmaz: her düğme araclar.ts eylemini çağırır.
 import type { EngineInterface, RenderElement } from 'claude-code'
 
 import type { Oda, OdaGorev, OdaHareket, OdaListe, OdaBolum, OdaPano, OdaTur, AjanDurum } from '../../types'
-import { odaGoruntu, ajanlariOku, hareketleriOku, panoOku, PENCERE_BOY, kosan, kuyrukSayisi, sinifi, satirAnahtari } from './durum'
-import { gorevEtiketi } from './metin'
-import { kisa, saat, isciRengi, pencere } from './ortak'
+import { odaGoruntu, ajanlariOku, hareketleriOku, panoOku, PENCERE_BOY, sinifi, satirAnahtari } from './durum'
+import { gorevEtiketi, panoSatirlari, ozetSatiri, type PanoSatiri } from './metin'
+import { kisa, saat, pencere } from './ortak'
+import { calisanRengi } from './ajanlar'
 import {
   sohbetGonder,
   sinirAyarla,
@@ -16,6 +19,7 @@ import {
   isciyiIzle,
   anaSohbeteDon,
   grafdaGoster,
+  ayrintiAcKapa,
 } from './araclar'
 
 // Motorun eleman tablosu; masaüstü tablosu en geniş olanıdır, diğer yüzeyler alt kümesi.
@@ -33,7 +37,7 @@ type Baglam = {
 const DURUM_IMI: Record<string, string> = { kosuyor: '●', bitti: '✓', hata: '✗', bekliyor: '○' }
 const DURUM_RENGI: Record<string, string | undefined> = { kosuyor: 'yellow', bitti: 'green', hata: 'red' }
 const OTURUM_RENGI = '#5b7fa6' // dış oturumlar: gri-mavi sabit (C1)
-const BOLUM_ADI: Record<OdaBolum, string> = { gorevler: 'Görevler', oturumlar: 'Oturumlar (kalıcı)', oneriler: 'Karar bekleyen öneriler', sohbet: 'Ortak sohbet (Salih · Jarvis · işçiler)', akis: 'Canlı akış (tüm işçiler)', olaylar: 'Son olaylar' }
+const BOLUM_ADI: Record<OdaBolum, string> = { gorevler: 'Görev ayrıntısı', oturumlar: 'Oturumlar (kalıcı)', oneriler: 'Karar bekleyen öneriler', sohbet: 'Ortak sohbet (Salih · Jarvis · işçiler)', akis: 'Canlı akış (tüm işçiler)', olaylar: 'Son olaylar' }
 
 /** Bölüm başlığı: ▾/▸ düğmesi (A3). */
 function Baslik($: EngineInterface, b: Baglam, bolum: OdaBolum, sayi: string, renk?: string): RenderElement {
@@ -75,18 +79,53 @@ function Gezinti($: EngineInterface, b: Baglam, liste: OdaListe, n: number): Ren
   )
 }
 
-/** İşçi düğmesi (A1): rengi görev numarasından; basınca ana transkript o işçiye geçer. */
+/** Çalışan düğmesi (A1): renk ajan kaydından (işçi renksiz); basınca ana transkript o çalışana geçer. */
 function IsciDugmesi($: EngineInterface, b: Baglam, g: OdaGorev | undefined, yazi: string, anahtar: string): RenderElement {
   const { Button, Text } = b.T
-  if (!g) return <Text key={anahtar} bold color="green">{yazi}</Text>
+  if (!g) return <Text key={anahtar} bold>{yazi}</Text>
   const izleniyor = b.izlenen && b.izlenen === g.agentId
   return (
     <Button key={anahtar} plain onPress={() => void isciyiIzle($, g.agentId)}>
-      <Text bold color={isciRengi(g.id)} underline={Boolean(izleniyor)}>
+      <Text bold color={calisanRengi(g)} underline={Boolean(izleniyor)}>
         {izleniyor ? '▶ ' : ''}
         {yazi}
       </Text>
     </Button>
+  )
+}
+
+const SUTUN = { tur: 9, ad: 16, model: 8, durum: 11, gorev: 34 } as const
+const SATIR_DURUM_RENGI: Record<string, string | undefined> = { koşuyor: 'yellow', bitti: 'green', hata: 'red' }
+
+/** Tablo başlığı: tür · ad · model · durum · görev · sonuç. */
+function TabloBasligi(b: Baglam): RenderElement {
+  const { Box, Text } = b.T
+  return (
+    <Box key="tablo-baslik" flexDirection="row">
+      <Box width={SUTUN.tur}><Text bold dimColor>tür</Text></Box>
+      <Box width={SUTUN.ad}><Text bold dimColor>ad</Text></Box>
+      <Box width={SUTUN.model}><Text bold dimColor>model</Text></Box>
+      <Box width={SUTUN.durum}><Text bold dimColor>durum</Text></Box>
+      <Box width={SUTUN.gorev}><Text bold dimColor>görev</Text></Box>
+      <Box flexGrow={1}><Text bold dimColor>sonuç</Text></Box>
+    </Box>
+  )
+}
+
+/** Tablo satırı: satır başına bir çalışan; ad düğmesi çalışanın transkriptini açar (A1). */
+function TabloSatiri($: EngineInterface, b: Baglam, r: PanoSatiri): RenderElement {
+  const { Box, Text } = b.T
+  const g = b.gorev(r.gorevId)
+  const on = r.girinti ? '  ↳ ' : ''
+  return (
+    <Box key={'satir-' + r.anahtar} flexDirection="row">
+      <Box width={SUTUN.tur}><Text bold={r.tur === 'alt-oda'} color={r.renk}>{on}{r.tur}</Text></Box>
+      <Box width={SUTUN.ad}>{g ? IsciDugmesi($, b, g, r.ad, 'izle-' + g.id) : <Text bold>{r.ad}</Text>}</Box>
+      <Box width={SUTUN.model}><Text dimColor>{r.model}</Text></Box>
+      <Box width={SUTUN.durum}><Text color={SATIR_DURUM_RENGI[r.durum]}>{r.durum}</Text></Box>
+      <Box width={SUTUN.gorev}><Text>{kisa(r.gorev, SUTUN.gorev - 2)}</Text></Box>
+      <Box flexGrow={1} flexShrink={1}><Text dimColor>{r.sonuc}</Text></Box>
+    </Box>
   )
 }
 
@@ -99,9 +138,8 @@ function GorevSatiri($: EngineInterface, b: Baglam, g: OdaGorev, a: AjanDurum | 
     <Box key={'gorev-' + g.id} flexDirection="column">
       <Box flexDirection="row" gap={1} flexWrap="wrap" alignItems="center">
         <Text color={DURUM_RENGI[g.durum]}>{DURUM_IMI[g.durum] ?? '○'}</Text>
-        {IsciDugmesi($, b, g, `#${g.id} ${kisa(g.baslik, 48)}`, 'izle-' + g.id)}
-        <Text color="magenta">[{sinifi(g)}]</Text>
-        {g.ajan ? <Text color="magenta">[{g.ajan}]</Text> : null}
+        {IsciDugmesi($, b, g, gorevEtiketi(g, 48), 'detay-' + g.id)}
+        <Text dimColor>[{sinifi(g)}]</Text>
         <Text dimColor>
           {g.zorluk}→{model} · {durumYazi}
         </Text>
@@ -182,7 +220,7 @@ function SohbetSatiri($: EngineInterface, b: Baglam, t: OdaTur, i: number): Rend
       <Box flexDirection="row" gap={1} flexWrap="wrap">
         <Text dimColor>{saat(t.ts, false)}</Text>
         {kimEl}
-        {etiketGorev ? <Text color={isciRengi(etiketGorev.id)} dimColor>[{gorevEtiketi(etiketGorev)}]</Text> : null}
+        {etiketGorev ? <Text color={calisanRengi(etiketGorev)} dimColor>[{gorevEtiketi(etiketGorev)}]</Text> : null}
         {t.tur === 'rapor' ? <Text dimColor>[rapor]</Text> : null}
       </Box>
       {RaporGovdesi($, b, t, t.tur === 'rapor' ? 120 : 240, '  ')}
@@ -197,7 +235,7 @@ function AkisSatiri($: EngineInterface, b: Baglam, hr: OdaHareket, i: number): R
     <Box key={'akis-' + i} flexDirection="row" gap={1} flexWrap="wrap">
       <Text dimColor>{saat(hr.ts)}</Text>
       {IsciDugmesi($, b, g, `#${hr.gorevId}`, 'akis-isci-' + i)}
-      {g ? <Text color={isciRengi(g.id)} dimColor>[{kisa(g.baslik, 24)} · {sinifi(g)}]</Text> : null}
+      {g ? <Text color={calisanRengi(g)} dimColor>[{gorevEtiketi(g)}]</Text> : null}
       <Text color={hr.tur === 'arac' ? 'blue' : undefined}>{hr.tur === 'arac' ? '⚙' : '…'}</Text>
       <Text>{kisa(hr.ozet, 140)}</Text>
     </Box>
@@ -226,6 +264,7 @@ export async function panoCiz($: EngineInterface, e: { surface: string; props?: 
   const izlenenGorev = izlenen ? oda.gorevler.find(g => g.agentId === izlenen) : undefined
 
   const bekleyen = oda.oneriler.filter(o => o.durum === 'bekliyor')
+  const satirlar = panoSatirlari(oda)
   const sohbet = oda.turlar.filter(t => t.tur === 'sohbet' || t.tur === 'rapor')
   const olaylar = oda.turlar.filter(t => t.tur !== 'sohbet' && t.tur !== 'rapor')
   const pSohbet = pencere(sohbet.length, PENCERE_BOY.sohbet, pano.ofset.sohbet)
@@ -244,8 +283,17 @@ export async function panoCiz($: EngineInterface, e: { surface: string; props?: 
 
   return (
     <Box flexDirection="column" padding={1} gap={1}>
-      <Box flexDirection="row" justifyContent="space-between" flexWrap="wrap">
-        <Text bold>Oda · {oda.baslik}</Text>
+      <Box key="ozet" flexDirection="row" gap={1} flexWrap="wrap" alignItems="center">
+        <Text bold>Oda · {ozetSatiri(oda)}</Text>
+        <Button key="sinir-az" plain onPress={() => void sinirAyarla($, 'salih', x => x - 1)}>
+          −
+        </Button>
+        <Button key="sinir-cok" plain onPress={() => void sinirAyarla($, 'salih', x => x + 1)}>
+          +
+        </Button>
+        <Button key="ayrinti" plain onPress={() => void ayrintiAcKapa($)}>
+          <Text color="cyan">{pano.ayrinti ? '▾ ayrıntı' : '▸ ayrıntı'}</Text>
+        </Button>
         <Button key="yenile" plain onPress={() => $.ui.invalidate('ui.render')}>
           ⟳
         </Button>
@@ -256,23 +304,42 @@ export async function panoCiz($: EngineInterface, e: { surface: string; props?: 
             ◀ ana sohbete dön
           </Button>
           <Text>
-            izlenen: <Text bold color={izlenenGorev ? isciRengi(izlenenGorev.id) : 'green'}>{izlenenGorev ? gorevEtiketi(izlenenGorev, 40) : izlenen}</Text>
+            izlenen: <Text bold color={izlenenGorev ? calisanRengi(izlenenGorev) : undefined}>{izlenenGorev ? gorevEtiketi(izlenenGorev, 40) : izlenen}</Text>
           </Text>
         </Box>
       )}
-      <Box flexDirection="row" gap={1} alignItems="center">
-        <Text>
-          koşan <Text bold color={kosan(oda) > 0 ? 'yellow' : undefined}>{kosan(oda)}</Text> / sınır <Text bold>{oda.maksParalel}</Text>
-          <Text dimColor> · kuyruk {kuyrukSayisi(oda)}</Text>
-        </Text>
-        <Button key="sinir-az" plain onPress={() => void sinirAyarla($, 'salih', x => x - 1)}>
-          −
-        </Button>
-        <Button key="sinir-cok" plain onPress={() => void sinirAyarla($, 'salih', x => x + 1)}>
-          +
-        </Button>
+      <Box key="tablo" flexDirection="column">
+        {TabloBasligi(b)}
+        {satirlar.length === 0 ? <Text dimColor>Henüz çalışan yok.</Text> : satirlar.map(r => TabloSatiri($, b, r))}
       </Box>
 
+      {bekleyen.length > 0 && (
+        <Box key="b-oneriler" flexDirection="column">
+          <Text bold color="yellow">Öneriler ({bekleyen.length} bekliyor)</Text>
+          {bekleyen.map(o => (
+              <Box key={'oneri-' + o.id} flexDirection="column">
+                <Text>
+                  Ö{o.id} <Text dimColor>{o.kim}:</Text> {kisa(o.metin, 160)}
+                </Text>
+                <Text dimColor>
+                  {'   gerekçe: '}
+                  {kisa(o.gerekce, 140)}
+                </Text>
+                <Box flexDirection="row" gap={1}>
+                  <Button key={'kabul-' + o.id} variant="primary" onPress={() => void oneriKarar($, 'salih', o.id, 'kabul')}>
+                    Kabul
+                  </Button>
+                  <Button key={'ret-' + o.id} onPress={() => void oneriKarar($, 'salih', o.id, 'ret')}>
+                    Ret
+                  </Button>
+                </Box>
+              </Box>
+            ))}
+        </Box>
+      )}
+
+      {pano.ayrinti && (
+        <Box key="ayrinti-govde" flexDirection="column" gap={1}>
       <Box key="b-gorevler" flexDirection="column">
         {Baslik($, b, 'gorevler', String(oda.gorevler.length))}
         {acik('gorevler') && oda.gorevler.length === 0 && <Text dimColor>Henüz görev yok.</Text>}
@@ -291,32 +358,6 @@ export async function panoCiz($: EngineInterface, e: { surface: string; props?: 
                 {o.rol ? <Text dimColor>· {kisa(o.rol, 60)}</Text> : null}
                 {o.dosyalar.length ? <Text dimColor>· {o.dosyalar.map(d => d.replace(/\\/g, '/').split('/').pop()).join(', ')}</Text> : null}
                 {o.son ? <Text dimColor>· son {saat(o.son, false)}</Text> : null}
-              </Box>
-            ))}
-        </Box>
-      )}
-
-      {bekleyen.length > 0 && (
-        <Box key="b-oneriler" flexDirection="column">
-          {Baslik($, b, 'oneriler', String(bekleyen.length), 'yellow')}
-          {acik('oneriler') &&
-            bekleyen.map(o => (
-              <Box key={'oneri-' + o.id} flexDirection="column">
-                <Text>
-                  Ö{o.id} <Text dimColor>{o.kim}:</Text> {kisa(o.metin, 160)}
-                </Text>
-                <Text dimColor>
-                  {'   gerekçe: '}
-                  {kisa(o.gerekce, 140)}
-                </Text>
-                <Box flexDirection="row" gap={1}>
-                  <Button key={'kabul-' + o.id} variant="primary" onPress={() => void oneriKarar($, 'salih', o.id, 'kabul')}>
-                    Kabul
-                  </Button>
-                  <Button key={'ret-' + o.id} onPress={() => void oneriKarar($, 'salih', o.id, 'ret')}>
-                    Ret
-                  </Button>
-                </Box>
               </Box>
             ))}
         </Box>
@@ -347,6 +388,8 @@ export async function panoCiz($: EngineInterface, e: { surface: string; props?: 
             </Text>
           ))}
       </Box>
+        </Box>
+      )}
     </Box>
   )
 }

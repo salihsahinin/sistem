@@ -1,7 +1,8 @@
 ---
+# bu dosya oda modu ajan kaydından üretilir (jarvis/mods/jarvis-oda/hooks/src/ajanlar.ts); elle düzenleme, /oda-ajan-uret ile yeniden üret
 name: hakem-kidemli
 description: Kıdemli hakem (maskeli, bağımsız değerlendirici; hafızalı varyant) — önceki vakalardan ders biriktirir. Varsayılan ölçüm `hakem` ile yapılır; `hakem-kidemli` ikinci görüş olarak ya da Salih isteğiyle çağrılır. Tez/antitez raporlarını, ajan çıktılarını ya da herhangi bir iddia setini yalnız iddia + kanıt üzerinden tartar; D/K/X etiketi + üç kova (sağlam · daraldı · düştü) + hayatta-kalma oranı üretir. Bağlam paylaşmayan ajan; Write ve Edit yalnız kendi hafızası için (Karar 130 E32). Kullan; hakemin ikinci görüşü, "kıdemli hakeme ver", Salih'in açık isteği. Kullanma; tez/antitez üretmek, sentez yazmak, rapor dosyası yazmak (hakem yazmaz, döner), V26 sondaj tablosu olmayan girdide (reddeder).
-color: red
+color: orange
 tools: Read, Grep, Glob, WebFetch, WebSearch, Write, Edit
 model: sonnet
 memory: project

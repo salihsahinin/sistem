@@ -170,7 +170,7 @@ test('B9-a: tur 1 bağımsız; girdide yalnız soru/kapsam/done; iki ajanın emr
     expect(s.prompt).not.toMatch(/^### /m)
     expect(s.prompt).not.toContain('metinleri')
   }
-  const [p1, p2] = o.spawnlar.map(s => s.prompt.replace(/Rolün \w+ ajan/, 'Rolün X ajan'))
+  const [p1, p2] = o.spawnlar.map(s => s.prompt.replace(/^\[[^\]]+\]\n/, '').replace(/Rolün \w+ ajan/, 'Rolün X ajan'))
   expect(p1).toBe(p2)
 })
 
@@ -263,7 +263,7 @@ test('B9-e2: hakem bitince işler ve hedef kanıtla kapanır; hakem raporu aynen
   const dokum = String((await $.tool.call({ tool: 'mcp__jarvis-oda__oda_oku', altOdaId: 1 })).result)
   expect(dokum).toMatch(/kütük hedef #1 ve 2 iş kapandı/)
   expect(dokum).toContain('# Hakem raporu\n' + METIN.hakem)
-  const ozet = String((await $.tool.call({ tool: 'mcp__jarvis-oda__oda_oku' })).result)
+  const ozet = String((await $.tool.call({ tool: 'mcp__jarvis-oda__oda_oku', ayrinti: true })).result)
   expect(ozet).toMatch(/alt-oda #1 \[bitti\]/)
   await new Promise(r => setTimeout(r, 20))
   expect(o.uyandirma.length).toBe(1)

@@ -95,7 +95,7 @@ test('K52-1: başarıda bitir; kanıt oda ve görev numarası; bildirimde tamam�
   // K52-2: gorevId verilince rapor kesilmez.
   const tam = await $.tool.call({ tool: 'mcp__jarvis-oda__oda_oku', gorevId: 1 })
   expect(String(tam.result)).toContain(uzun)
-  const ozet = await $.tool.call({ tool: 'mcp__jarvis-oda__oda_oku' })
+  const ozet = await $.tool.call({ tool: 'mcp__jarvis-oda__oda_oku', ayrinti: true })
   expect(String(ozet.result)).not.toContain(' SON')
   expect(String(ozet.result)).toMatch(/tamamı: oda_oku gorevId=1/)
   expect(String(ozet.result)).toMatch(/kütük: kütük iş #1 kapandı/)

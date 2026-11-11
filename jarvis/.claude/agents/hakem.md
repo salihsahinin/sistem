@@ -1,4 +1,5 @@
 ---
+# bu dosya oda modu ajan kaydından üretilir (jarvis/mods/jarvis-oda/hooks/src/ajanlar.ts); elle düzenleme, /oda-ajan-uret ile yeniden üret
 name: hakem
 description: Hakem (maskeli, bağımsız değerlendirici) — tez/antitez raporlarını, ajan çıktılarını ya da herhangi bir iddia setini yalnız iddia + kanıt üzerinden tartar; D/K/X etiketi + üç kova (sağlam · daraldı · düştü) + hayatta-kalma oranı üretir. Hafızasız (her koşum sıfırdan), bağlam paylaşmayan, salt-okur ajan (Karar 103 M1, İB-108). Kullan; atlas-kosum aşama 3 hakemlik, pipeline sentez-sonrası bağımsız doğrulama, "hakeme ver", "bağımsız değerlendir", "yapan ≠ ölçen" gereken her ölçüm. Kullanma; tez/antitez üretmek, sentez yazmak, rapor dosyası yazmak (hakem yazmaz, döner), V26 sondaj tablosu olmayan girdide (reddeder).
 color: red

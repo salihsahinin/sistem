@@ -10,7 +10,8 @@ import type { Oda, OdaAltOda, OdaAltOdaAsama, OdaAltOdaMetin, OdaGorev } from '.
 import { SINIF_BUTCE, odaYukle, turEkle, kosan } from './durum'
 import { altOdaTurEmri, altOdaSonKonumEmri, altOdaHakemEmri } from './metin'
 import { kisa, simdi } from './ortak'
-import { depoBul, durumKos, kaydet, kuyrukIsle, type ModAyar } from './araclar'
+import { durumKos, kaydet, kuyrukIsle, type ModAyar } from './araclar'
+import { ajanAdiHatasi, kayitliAdlar } from './ajanlar'
 
 /** Uzunluk sınırları: emir bu alanlara gömülemesin (özgünlük kuralı). */
 export const ALT_ODA_SINIR = { baslik: 120, soru: 600, kapsam: 400, done: 200 } as const
@@ -23,7 +24,7 @@ export const ALT_ODA_ARACI: ToolSpec = {
   isDeferred: false,
   name: 'oda_altoda_ac',
   description:
-    'Aktif odada alt-oda (münazara düğümü) açar: 2-5 rol ajanı (.claude/agents/<ad>.md) tur tur konuşur. Tur 1 bağımsız ilk görüş; sonraki turlarda her ajan diğerlerinin önceki tur metnini görür; son turdan sonra her ajan tek paragraf son konum yazar. Ortak çıktı (konuşmanın tamamı + son konumlar) değiştirilmeden saklanır, hakem ajanı done cümlesine göre tartar. Özgünlük kuralı: yalnız soru, kapsam ve done verilir; yöntem, üslup ya da görüş alanı yoktur, verilirse reddedilir. Durum kütüğünde hedef düğümü + ajan başına iş açılır. Bitince Jarvis "[oda] alt-oda #K" ile uyandırılır.',
+    'Aktif odada alt-oda (münazara düğümü) açar: 2-5 kayıtlı ajan ya da karakter (oda ajan kaydı) tur tur konuşur. Tur 1 bağımsız ilk görüş; sonraki turlarda her ajan diğerlerinin önceki tur metnini görür; son turdan sonra her ajan tek paragraf son konum yazar. Ortak çıktı (konuşmanın tamamı + son konumlar) değiştirilmeden saklanır, hakem ajanı done cümlesine göre tartar. Özgünlük kuralı: yalnız soru, kapsam ve done verilir; yöntem, üslup ya da görüş alanı yoktur, verilirse reddedilir. Durum kütüğünde hedef düğümü + ajan başına iş açılır. Bitince Jarvis "[oda] alt-oda #K" ile uyandırılır.',
   inputSchema: {
     type: 'object',
     additionalProperties: false,
@@ -32,7 +33,7 @@ export const ALT_ODA_ARACI: ToolSpec = {
       soru: { type: 'string', maxLength: ALT_ODA_SINIR.soru, description: 'Münazara sorusu (≤ 600 karakter)' },
       kapsam: { type: 'string', maxLength: ALT_ODA_SINIR.kapsam, description: 'Kapsam sınırı (≤ 400 karakter)' },
       done: { type: 'string', maxLength: ALT_ODA_SINIR.done, description: 'Tek cümle done (≤ 200 karakter); hakemin tek ölçütü' },
-      ajanlar: { type: 'array', items: { type: 'string' }, minItems: 2, maxItems: 5, description: '2-5 rol ajanı adı (.claude/agents/<ad>.md)' },
+      ajanlar: { type: 'array', items: { type: 'string' }, minItems: 2, maxItems: 5, description: `2-5 ajan adı, oda ajan kaydından (${kayitliAdlar().join(', ')})` },
       tur: { type: 'integer', minimum: 1, maximum: 4, description: 'Münazara tur sayısı (varsayılan 2, en çok 4)' },
       hakem: { type: 'string', description: 'İsteğe bağlı hakem ajanı (varsayılan hakem); katılımcı olamaz' },
     },
@@ -40,19 +41,9 @@ export const ALT_ODA_ARACI: ToolSpec = {
   },
 } as ToolSpec
 
-/** Ajan tanımı var mı: cwd/.claude/agents, depo/jarvis/.claude/agents, depo/.claude/agents. */
-async function ajanVarMi($: EngineInterface, ad: string): Promise<boolean> {
-  const cwd = (await $.session.cwd().catch(() => '')).replace(/\\/g, '/').replace(/\/+$/, '')
-  const depo = await depoBul($)
-  const adaylar = [cwd && `${cwd}/.claude/agents/${ad}.md`, depo && `${depo}/jarvis/.claude/agents/${ad}.md`, depo && `${depo}/.claude/agents/${ad}.md`].filter(Boolean) as string[]
-  for (const y of adaylar) {
-    try {
-      if (await $.fs.exists(y)) return true
-    } catch {
-      /* fs yok */
-    }
-  }
-  return false
+/** v0.9: ajan adı oda ajan kaydına göre doğrulanır (rol ya da karakter); md dosyasının varlığına bakılmaz. */
+function ajanKayitli(ad: string): boolean {
+  return ajanAdiHatasi(ad) === undefined
 }
 
 type AltOdaGirdi = Record<string, unknown>
@@ -80,8 +71,8 @@ async function dogrula($: EngineInterface, g: AltOdaGirdi): Promise<{ hata: stri
   if (!AJAN_ADI.test(hakem)) return { hata: 'hakem adı yalnız harf, rakam, - ve _ içerir.' }
   if (ajanlar.includes(hakem)) return { hata: `hakem (${hakem}) katılımcı olamaz: yapan ≠ ölçen.` }
   const yok: string[] = []
-  for (const a of [...ajanlar, hakem]) if (!(await ajanVarMi($, a))) yok.push(a)
-  if (yok.length) return { hata: `ajan tanımı yok: ${yok.join(', ')} (.claude/agents/<ad>.md).` }
+  for (const a of [...ajanlar, hakem]) if (!ajanKayitli(a)) yok.push(a)
+  if (yok.length) return { hata: `ajan tanımı yok: ${yok.join(', ')} (oda ajan kaydında rol ya da karakter değil; kayıtlı: ${kayitliAdlar().join(', ')}).` }
   return { baslik: metin.baslik!, soru: metin.soru!, kapsam: metin.kapsam!, done: metin.done!, ajanlar, tur: turHam, hakem }
 }
 

@@ -1,4 +1,5 @@
 ---
+# bu dosya oda modu ajan kaydından üretilir (jarvis/mods/jarvis-oda/hooks/src/ajanlar.ts); elle düzenleme, /oda-ajan-uret ile yeniden üret
 name: atlas
 description: Atlas (eski adı research-agent) — araştırma için bu ajanı kullan. Etik, epistemolojik ve ontolojik ilkelere dayalı derin araştırma yapar. Uzmanlık: mimari araştırması, teknoloji değerlendirmesi, felsefi çözümleme. Akademik makale araştırmasını da destekler — bir makalenin slots.json dosyasındaki araştırma yuvasını doldurmak için `--paper <dizin> --slot <id>` ver; sonuçlar makalenin results/ dizinine yazılır. Örnekler: <example>Bağlam: Mimari desen seçilmesi gerekiyor. user: 'Uygulamam için en iyi mimariyi araştır' assistant: 'Mimari desenleri epistemolojik titizlikle incelemek için atlas ajanını gönderiyorum' <commentary>Felsefi temellendirme gerektiren karmaşık araştırma</commentary></example> <example>Bağlam: Akademik makale için literatür taraması gerekiyor. user: '--paper <makale-dizini> --slot S01' assistant: 'slots.json'dan S01 yuvasını okuyor, araştırıyor, sonucu results/S01.md'ye yazıyorum' <commentary>Akademik makale araştırma yuvası doldurma</commentary></example>
 color: blue

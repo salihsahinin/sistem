@@ -22,6 +22,7 @@ import {
 import { isciEmri, odaMetni, gorevRaporu, aracOzeti, altOdaDokumu } from './metin'
 import { kisa, simdi, yolMutlak, yolNormal } from './ortak'
 import { aktifIsaretle, gidenYaz, oturumAdi } from './dis'
+import { ajanAdiHatasi, baslatmaTipi, gorunenAd, promptEtiketi, kayitliAdlar } from './ajanlar'
 
 const MODEL_HARITASI: Record<OdaZorluk, string> = { kolay: 'haiku', orta: 'sonnet', zor: 'opus' }
 const SINIFLAR: readonly OdaSinif[] = ['izole', 'planli', 'dosyali', 'rol']
@@ -49,7 +50,7 @@ export const ARACLAR: ToolSpec[] = [
     ...ortak,
     name: 'oda_gorev_ver',
     description:
-      'Aktif odada görev (iş nodu) açar; maksParalel sınırı altındaysa işçi ajanı hemen arka planda başlatır, değilse kuyruğa alır. Model zorluğa göre: kolay→haiku, orta→sonnet, zor→opus (model alanı verilirse o kazanır). sinif işçinin göreceği bağlamı belirler (bağlam karışması freni): izole = yalnız emir · planli = emir + son 3 plan turu · dosyali = emir + dosyalar listesi (≤ 4; liste dışı Edit/Write reddedilir) · rol = ajan alanındaki .claude/agents/<ad>.md rolü, oda bağlamı yok. done tek cümle zorunlu. butce araç çağrısı tavanı (varsayılan izole 10 · dosyali 15 · planli/rol 20; aşımda uyarı, 1.5 katında araçlar kapanır ve görev hata). Görev durum kütüğüne iş olarak yazılır (isId verilirse o işe bağlanır). Bitince rapor odaya düşer ve Jarvis uyandırılır.',
+      'Aktif odada görev (iş nodu) açar; maksParalel sınırı altındaysa işçi ajanı hemen arka planda başlatır, değilse kuyruğa alır. Model zorluğa göre: kolay→haiku, orta→sonnet, zor→opus (model alanı verilirse o kazanır). sinif işçinin göreceği bağlamı belirler (bağlam karışması freni): izole = yalnız emir · planli = emir + son 3 plan turu · dosyali = emir + dosyalar listesi (≤ 4; liste dışı Edit/Write reddedilir) · rol = ajan alanındaki kayıtlı ajan (oda ajan kaydı: hooks/src/ajanlar.ts), oda bağlamı yok. done tek cümle zorunlu. butce araç çağrısı tavanı (varsayılan izole 10 · dosyali 15 · planli/rol 20; aşımda uyarı, 1.5 katında araçlar kapanır ve görev hata). Görev durum kütüğüne iş olarak yazılır (isId verilirse o işe bağlanır). Bitince rapor odaya düşer ve Jarvis uyandırılır.',
     inputSchema: {
       type: 'object',
       properties: {
@@ -62,7 +63,7 @@ export const ARACLAR: ToolSpec[] = [
         butce: { type: 'integer', description: 'İsteğe bağlı araç çağrısı tavanı' },
         isId: { type: 'integer', description: 'İsteğe bağlı: bağlanacak mevcut durum kütüğü iş numarası' },
         model: { type: 'string', description: 'İsteğe bağlı: haiku | sonnet | opus' },
-        ajan: { type: 'string', description: 'İsteğe bağlı: .claude/agents/<ad>.md ajan tipi (ör. hakem, sokrates); verilirse sinif = rol.' },
+        ajan: { type: 'string', description: `İsteğe bağlı: oda ajan kaydındaki ad (${kayitliAdlar().join(', ')}); verilirse sinif = rol.` },
       },
       required: ['baslik', 'emir', 'zorluk', 'sinif', 'done'],
     },
@@ -70,11 +71,12 @@ export const ARACLAR: ToolSpec[] = [
   {
     ...ortak,
     name: 'oda_oku',
-    description: 'Aktif odanın durumunu metin olarak döndürür: paralel sayacı, görevler (sınıf, done, çağrı sayacı, iş numarası) + her işçinin son 3 hareketi, bekleyen öneriler, alt-odalar, son turlar (sohbet dahil). gorevId verilirse o görevin final raporunun tam metni döner.',
+    description: 'Aktif odanın durumunu panoyla aynı düzende döndürür: tek satır özet (koşan/sınır, kuyruk, bekleyen öneri), satır başına bir çalışan tablosu (tür işçi|ajan|karakter · ad · model · durum · görev · tek cümle sonuç; alt-odalar girintili), öneriler. ayrinti: true görev ayrıntısını (sınıf, done, çağrı sayacı, iş numarası, son hareketler), oturumları, alt-oda sorularını ve son turları ekler. gorevId verilirse o görevin final raporunun tam metni döner.',
     inputSchema: {
       type: 'object',
       properties: {
-        son: { type: 'integer', description: 'Kaç tur (varsayılan 12)' },
+        son: { type: 'integer', description: 'ayrinti açıkken kaç tur (varsayılan 12)' },
+        ayrinti: { type: 'boolean', description: 'İsteğe bağlı: görev ayrıntısı, oturumlar, alt-oda soruları ve son turlar da dönsün' },
         gorevId: { type: 'integer', description: 'İsteğe bağlı: verilirse yalnız o görevin final raporunun tam metni döner (kesilmez)' },
         altOdaId: { type: 'integer', description: 'İsteğe bağlı: verilirse o alt-odanın tam dökümü döner (turlar, son konumlar, hakem raporu; kesilmez)' },
       },
@@ -232,12 +234,15 @@ export async function kaydet($: EngineInterface, oda: Oda): Promise<void> {
 async function gorevBaslat($: EngineInterface, oda: Oda, id: number): Promise<Oda> {
   const gorev = oda.gorevler.find(g => g.id === id)
   if (!gorev) return oda
+  // v0.9: tanım ajan kaydından; görünen ad ve promptun ilk satırı çalışanın türünü söyler.
+  const altOdaAdi = gorev.altOda ? oda.altOdalar?.find(a => a.id === gorev.altOda!.id)?.baslik : undefined
+  const subagentType = await baslatmaTipi($, gorev)
   const spawn = await $.agent
     .spawn({
-      // B9: alt-oda çağrısının emri mod şablonudur (metin.ts), olduğu gibi gider.
-      prompt: gorev.altOda ? gorev.emir : isciEmri(oda, gorev),
-      description: `oda #${id} ${kisa(gorev.baslik, 40)}`,
-      subagentType: gorev.ajan ?? 'general-purpose',
+      // B9: alt-oda çağrısının emri mod şablonudur (metin.ts), olduğu gibi gider; önüne yalnız tür etiketi eklenir.
+      prompt: promptEtiketi(gorev) + '\n' + (gorev.altOda ? gorev.emir : isciEmri(oda, gorev)),
+      description: gorunenAd(gorev, altOdaAdi),
+      subagentType,
       ...(gorev.ajan && !gorev.modelAcik ? {} : { model: gorev.model }),
       name: `oda-${id}`,
     })
@@ -350,10 +355,16 @@ type GorevGirdi = { baslik?: string; emir?: string; zorluk?: OdaZorluk; model?: 
 export async function gorevVer($: EngineInterface, g0: GorevGirdi, ayar: ModAyar): Promise<string> {
   let oda = await odaYukle($)
   if (!oda) return 'Oda yok; önce oda_ac.'
-  const ajan = g0.ajan && /^[a-z0-9_-]+$/i.test(g0.ajan.trim()) ? g0.ajan.trim() : undefined
+  // v0.9: ajan adı oda ajan kaydına göre doğrulanır (md dosyasının varlığına göre değil).
+  const ajanHam = String(g0.ajan ?? '').trim()
+  if (ajanHam) {
+    const hata = ajanAdiHatasi(ajanHam)
+    if (hata) return 'Görev açılmadı: ' + hata + '.'
+  }
+  const ajan = ajanHam || undefined
   const sinif: OdaSinif | undefined = ajan ? 'rol' : SINIFLAR.find(s => s === g0.sinif)
   if (!sinif) return 'Görev açılmadı: sinif gerekli (izole | planli | dosyali | rol).'
-  if (sinif === 'rol' && !ajan) return 'Görev açılmadı: rol sınıfı ajan alanı ister (.claude/agents/<ad>.md).'
+  if (sinif === 'rol' && !ajan) return `Görev açılmadı: rol sınıfı ajan alanı ister (kayıtlı: ${kayitliAdlar().join(', ')}).`
   const done = String(g0.done ?? '').trim()
   if (!done) return 'Görev açılmadı: done (tek cümle) gerekli.'
   const cwd = await $.session.cwd().catch(() => '')
@@ -401,14 +412,14 @@ export async function gorevVer($: EngineInterface, g0: GorevGirdi, ayar: ModAyar
   return `Görev #${id} "${gorev.baslik}" kuyruğa alındı (paralel sınır ${son.maksParalel} dolu: ${kosan(son)} koşuyor).${ek} Biri bitince başlar; oda_ayar ile sınırı artırabilirsin.`
 }
 
-export async function odaOku($: EngineInterface, son: number, hareketler: Parameters<typeof odaMetni>[2], gorevId?: number, altOdaId?: number): Promise<string> {
+export async function odaOku($: EngineInterface, son: number, hareketler: Parameters<typeof odaMetni>[2], gorevId?: number, altOdaId?: number, ayrinti = false): Promise<string> {
   const oda = await odaYukle($)
   if (!oda) return 'Oda yok; önce oda_ac.'
   // B9: altOdaId verilirse alt-odanın tam dökümü kesilmeden döner.
   if (Number.isInteger(altOdaId) && Number(altOdaId) > 0) return altOdaDokumu(oda.altOdalar?.find(a => a.id === Number(altOdaId)), Number(altOdaId), oda.altOdalar?.length ?? 0)
   // K52: gorevId verilirse o görevin final raporu kesilmeden döner.
   if (Number.isInteger(gorevId) && Number(gorevId) > 0) return gorevRaporu(oda, Number(gorevId))
-  return odaMetni(oda, Number.isFinite(son) && son > 0 ? son : 12, hareketler)
+  return odaMetni(oda, Number.isFinite(son) && son > 0 ? son : 12, hareketler, ayrinti)
 }
 
 export async function oneriKarar($: EngineInterface, kim: 'jarvis' | 'salih', oneriId: number, karar: 'kabul' | 'ret', not?: string): Promise<string> {
@@ -560,6 +571,11 @@ export async function pencereKaydir($: EngineInterface, liste: OdaListe, n: numb
     if (yeni !== null && yeni >= enGeri) yeni = null
     return { ...p, ofset: { ...p.ofset, [liste]: yeni } } as OdaPano
   })
+}
+
+/** v0.9: "ayrıntı" eylemi; sohbet, canlı akış, olaylar, görev ayrıntısı ve oturumlar bunun arkasındadır. */
+export async function ayrintiAcKapa($: EngineInterface): Promise<void> {
+  await panoGuncelle($, p => ({ ...p, ayrinti: !p.ayrinti }))
 }
 
 export async function genisAcKapa($: EngineInterface, anahtar: string): Promise<void> {

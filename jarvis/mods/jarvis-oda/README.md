@@ -73,9 +73,38 @@ Kayıt üst odanın JSON'unda `altOdalar` altındadır (`ortak/oda/<odaId>.json`
 
 v0'da bilerek dışarıda: düşen (killed) ajan için alt-oda ilerletmesi (yoklama görevi `hata` yapar, alt-oda bekler), aynı tur içinde sıralı konuşma (tur içi çağrılar paralel sınıra kadar eşzamanlıdır), panoda ayrı alt-oda bölümü, alan içinde gizli emir arayan içerik denetimi.
 
+## Ajan kaydı (v0.9)
+
+**Ne:** odadaki her ajan tek tipli kayıttadır: `hooks/src/ajanlar.ts` (`AJAN_KAYDI`). Alanlar: `ad`, `tur` (`isci` | `rol` | `karakter`), `aciklama`, `prompt` kaynağı, `araclar`, `model`, `effort`, `renk`, `hafiza`, `maksTur`, `ekAlanlar`.
+
+| Ad | Tür | Prompt kaynağı | Renk |
+|---|---|---|---|
+| `isci-haiku`, `isci-sonnet`, `isci-opus` | işçi | görev emri (ayrı sistem metni yok; yerleşik general-purpose) | yok |
+| `hakem` | rol | `ajanlar/hakem.md` (mod içi) | red |
+| `hakem-kidemli` | rol | `ajanlar/hakem-kidemli.md` | orange |
+| `atlas` | rol | `ajanlar/atlas.md` | blue |
+| `sokrates` | karakter | `jarvis/core/sokrates-ajani.md` çekirdeği (`cekirdek:bas`/`cekirdek:son` arası, kod çiti atılır) | purple |
+
+**Kurma yolu:** motor programatik tanım kabul eder (`$.agent.register`). Mod açılışta rol ve karakterleri `jarvis-oda:<ad>` tipiyle kaydeder; spawn bu tipi kullanır. Bu tipler modelin ajan listesinden gizlenir (`agent.offer`). İstisna: hafızalı ajan (`hakem-kidemli`) ve kaynağı okunamayan ajan md tipiyle (`<ad>`) başlar; hafıza dizini `.claude/agent-memory/<ad>/` korunur.
+
+**md dosyaları çıktıdır:** `/oda-ajan-uret` kayıttan `jarvis/.claude/agents/<ad>.md` üretir (`renk` → `color`, `hafiza` → `memory`, `maksTur` → `maxTurns`; frontmatter'ın ilk satırı üretim uyarısıdır). Ana oturumun Agent aracı bu md'leri görür. `sokrates.md` `karakter-turet` çıktısıdır; bu komut yazmaz.
+
+**Doğrulama:** `oda_gorev_ver ajan` ve `oda_altoda_ac ajanlar/hakem` kayıttaki rol ya da karakter adlarına göre doğrulanır; bilinmeyen ad ve işçi adı reddedilir.
+
+**Etiket:** görünen ad (spawn `description`, arka plan görevleri listesi): `işçi·<model> · <görev>`, `ajan·<ad> · <görev>`, alt-odada `karakter·<ad> · <alt-oda> · tur N`. Promptun ilk satırı: `[işçi·opus]`, `[ajan·hakem]`, `[karakter·sokrates]`.
+
+## Pano (v0.9 sade)
+
+- Üstte tek satır: oda adı · koşan/sınır · kuyruk · bekleyen öneri (yanında −/+, ▸ ayrıntı, ⟳).
+- Tek tablo, satır başına bir çalışan: tür (işçi | ajan | karakter) · ad (basınca çalışanın transkripti) · model · durum (kuyrukta, koşuyor, bitti, hata) · görev · tek cümle sonuç (ilk cümle, ≤ 120 karakter). Alt-oda başlık satırı ve altında girintili (↳) çalışanlar.
+- Renk: ajan ve karakter kayıttaki renkle; işçi renksiz.
+- Bekleyen öneriler kısa liste (Kabul/Ret).
+- "▸ ayrıntı" arkasında: görev ayrıntısı (sınıf, done, dosyalar, çağrı sayacı, iş #N, tam rapor), oturumlar, ortak sohbet, canlı akış, olaylar (plan turları dahil).
+- `oda_oku` aynı düzeni metin tablosu olarak verir; `ayrinti: true` ayrıntıyı ekler.
+
 ## Araçlar, komut, ayarlar
 
-Araçlar: `oda_ac`, `oda_plan`, `oda_gorev_ver`, `oda_altoda_ac`, `oda_ayar`, `oda_sohbet`, `oda_oku`, `oda_oneri_karar`, `oda_oneri` (işçi), `oda_rapor` (işçi), `oda_katil` ve `oda_mesaj` (dış oturum). Komut: `/oda`. Ayarlar: `otoUyandir`, `maksParalel`, `durumKaydi`, `alan`.
+Araçlar: `oda_ac`, `oda_plan`, `oda_gorev_ver`, `oda_altoda_ac`, `oda_ayar`, `oda_sohbet`, `oda_oku`, `oda_oneri_karar`, `oda_oneri` (işçi), `oda_rapor` (işçi), `oda_katil` ve `oda_mesaj` (dış oturum). Komutlar: `/oda`, `/oda-ajan-uret`. Ayarlar: `otoUyandir`, `maksParalel`, `durumKaydi`, `alan`.
 
 ## Doğrulama
 
@@ -91,4 +120,4 @@ Testler (`tests/`) bellek-içi motorda koşar: pano penceresi, katlama, tam meti
 
 ## Sürümler
 
-v0.2 paralel sınır + ortak sohbet · v0.3 işçi akışı ve izleme · v0.4 rol ajanı (`ajan`) · v0.4.1 yerel saat · v0.5 (2026-11-03) katmanlı kaynak, tanrısal bakış panosu, iş nodu sınıfı, kütük köprüsü · v0.6 (2026-11-03) dış oturum kanalı · v0.7 (2026-11-11, Karar 130 K52) kütük işi başlarken `al`, başarıda `bitir` (hata/bütçe aşımında açık kalır, neden odaya yazılır), `oda_oku gorevId=N` tam rapor, işçi önerisi Jarvis'i uyandırır (tool.call içinden prompt.submit yasak; kuyruk 3 sn'lik saatte boşalır) · v0.8 (2026-11-11, Karar 130 B9) alt-oda: `oda_altoda_ac`, turlu münazara + son konum + hakem, kütükte hedef + alt graf, `oda_oku altOdaId=K`.
+v0.2 paralel sınır + ortak sohbet · v0.3 işçi akışı ve izleme · v0.4 rol ajanı (`ajan`) · v0.4.1 yerel saat · v0.5 (2026-11-03) katmanlı kaynak, tanrısal bakış panosu, iş nodu sınıfı, kütük köprüsü · v0.6 (2026-11-03) dış oturum kanalı · v0.7 (2026-11-11, Karar 130 K52) kütük işi başlarken `al`, başarıda `bitir` (hata/bütçe aşımında açık kalır, neden odaya yazılır), `oda_oku gorevId=N` tam rapor, işçi önerisi Jarvis'i uyandırır (tool.call içinden prompt.submit yasak; kuyruk 3 sn'lik saatte boşalır) · v0.8 (2026-11-11, Karar 130 B9) alt-oda: `oda_altoda_ac`, turlu münazara + son konum + hakem, kütükte hedef + alt graf, `oda_oku altOdaId=K` · v0.9 (2026-11-11) kod tabanlı ajan kaydı (`hooks/src/ajanlar.ts`, `$.agent.register`), tür etiketli görünen ad ve prompt, sade tek tablo pano, `oda_oku ayrinti`.
