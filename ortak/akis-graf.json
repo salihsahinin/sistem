@@ -2,10 +2,10 @@
   "meta": {
     "sema": "akis-graf v1 (Karar 122)",
     "uretici": "durum graf",
-    "tarih": "2026-11-11",
+    "tarih": "2026-11-16",
     "alan": null,
-    "dugum_sayisi": 122,
-    "kenar_sayisi": 165,
+    "dugum_sayisi": 146,
+    "kenar_sayisi": 211,
     "not": "türetilmiş görünüm; kaynak ortak/durum-olay.jsonl; gövde deterministik"
   },
   "dugumler": [
@@ -288,6 +288,78 @@
       ]
     },
     {
+      "id": "seans:2026-11-11-jarvis",
+      "tur": "seans",
+      "alan": "jarvis",
+      "etiket": "2026-11-11-jarvis",
+      "ac_ts": "2026-11-11T10:35:12Z",
+      "kapat_ts": "2026-11-16T11:52:24Z",
+      "hedef": "Salih hedef vermedi (\"seans hedefi bu oturum için belirtilmeyecek\"); verilen emirler: kalınan yerden devam, Salih hükmü gereken kalemleri Lavish masasına aç, masa hükümlerini uygula, oda arayüzünü okunur yap, ajanları kod tabanlı kur.",
+      "hedef_tutuldu": true,
+      "kayit": "jarvis/raporlar/seans/seans-teslim-2026-11-16-karar-130-icra.json",
+      "ortuk": false,
+      "dokunulan": [
+        9,
+        33,
+        108,
+        109,
+        110,
+        111,
+        112,
+        113,
+        114,
+        115,
+        116,
+        117,
+        118,
+        119,
+        120,
+        121,
+        122,
+        123,
+        124,
+        125,
+        126,
+        127,
+        128,
+        129,
+        130
+      ]
+    },
+    {
+      "id": "seans:oda-202611111035-denetim-kalan-teknik-kal",
+      "tur": "seans",
+      "alan": "jarvis",
+      "etiket": "oda-202611111035-denetim-kalan-teknik-kal",
+      "ac_ts": "2026-11-11T10:36:05Z",
+      "kapat_ts": null,
+      "hedef": null,
+      "hedef_tutuldu": null,
+      "kayit": null,
+      "ortuk": true,
+      "dokunulan": [
+        109,
+        110,
+        111,
+        112,
+        113,
+        114,
+        115,
+        116,
+        117,
+        118,
+        119,
+        120,
+        121,
+        122,
+        123,
+        124,
+        125,
+        126,
+        127
+      ]
+    },
+    {
       "id": "is:1",
       "tur": "is",
       "alan": "jarvis",
@@ -396,16 +468,17 @@
       "id": "is:9",
       "tur": "is",
       "alan": "jarvis",
-      "durum": "acik",
+      "durum": "tamam",
       "etiket": "veri bilimi şeridi evi + deney tasarımı PROBE",
       "sonraki_eylem": "Salih kararı: yeni ajan mı Calc altında mı; PROBE soru 1 (p=0.03) cevap bekliyor",
       "acilis_ts": "2026-10-14T15:28:02Z",
-      "al_ts": null,
-      "bitir_ts": null,
+      "al_ts": "2026-11-11T11:40:22Z",
+      "bitir_ts": "2026-11-11T11:40:22Z",
       "oturumlar": [
-        "jarvis-kapanis-10-14"
+        "jarvis-kapanis-10-14",
+        "2026-11-11-jarvis"
       ],
-      "sirada": true
+      "sirada": false
     },
     {
       "id": "is:10",
@@ -717,16 +790,17 @@
       "id": "is:33",
       "tur": "is",
       "alan": "jarvis",
-      "durum": "acik",
+      "durum": "tamam",
       "etiket": "Karar 113 M3: md'siz koşum (oturum başı = kütük özeti, CLAUDE.md asgari) Sage pilotu beklemeden tüm alan ajanlarına",
       "sonraki_eylem": "alan ajanı AGENTS.md'leri asgari + hook brifi durum oturum-basi; Karar 113 M2 'kanon metinleri pilot sonucuna bağlı' notu kapanır",
       "acilis_ts": "2026-10-25T18:11:37Z",
-      "al_ts": null,
-      "bitir_ts": null,
+      "al_ts": "2026-11-11T12:06:43Z",
+      "bitir_ts": "2026-11-11T12:06:43Z",
       "oturumlar": [
-        "2026-10-25-jarvis"
+        "2026-10-25-jarvis",
+        "2026-11-11-jarvis"
       ],
-      "sirada": true
+      "sirada": false
     },
     {
       "id": "is:34",
@@ -1842,14 +1916,364 @@
       "id": "is:108",
       "tur": "is",
       "alan": "jarvis",
-      "durum": "acik",
+      "durum": "tamam",
       "etiket": "Depo denetimi inceleme listesi: Salih hükmü bekleyen kalemler (rapor §3 A3,A5,A6,B9-B13,C16-C21,D22-D28,E29-E39 ve §5.3 41-54)",
       "sonraki_eylem": "Salih kalem seçer; raporlar/2026-11/denetim-depo-2026-11-10.md §3 ve §5.3",
       "acilis_ts": "2026-11-11T08:03:31Z",
+      "al_ts": "2026-11-16T11:50:27Z",
+      "bitir_ts": "2026-11-16T11:50:27Z",
+      "oturumlar": [
+        "2026-11-10-jarvis",
+        "2026-11-11-jarvis"
+      ],
+      "sirada": false
+    },
+    {
+      "id": "is:109",
+      "tur": "is",
+      "alan": "jarvis",
+      "durum": "tamam",
+      "etiket": "oda #1 G1 durum kütüğü bozuk satır dayanıklılığı",
+      "sonraki_eylem": "Kütükte bozuk ya da sıra dışı numaralı satır varken durum komutları uyarı basıp çalışır ve bunu sınayan test dahil crate testleri geçer.",
+      "acilis_ts": "2026-11-11T10:36:05Z",
+      "al_ts": "2026-11-11T10:44:14Z",
+      "bitir_ts": "2026-11-11T10:44:14Z",
+      "oturumlar": [
+        "oda-202611111035-denetim-kalan-teknik-kal",
+        "2026-11-11-jarvis"
+      ],
+      "sirada": false
+    },
+    {
+      "id": "is:110",
+      "tur": "is",
+      "alan": "jarvis",
+      "durum": "tamam",
+      "etiket": "oda #2 G2 rituel Windows yol ve veri hataları",
+      "sonraki_eylem": "Kalem 43, 44 ve 47'deki dört hata düzeltilmiş, her biri gerçek girdiyle önce/sonra gösterilmiş ve rituel crate testleri geçiyor.",
+      "acilis_ts": "2026-11-11T10:36:20Z",
+      "al_ts": "2026-11-11T10:55:31Z",
+      "bitir_ts": "2026-11-11T10:55:31Z",
+      "oturumlar": [
+        "oda-202611111035-denetim-kalan-teknik-kal",
+        "2026-11-11-jarvis"
+      ],
+      "sirada": false
+    },
+    {
+      "id": "is:111",
+      "tur": "is",
+      "alan": "jarvis",
+      "durum": "tamam",
+      "etiket": "oda #3 G3 devir kimliği süzme, core teli, K2 alarmı",
+      "sonraki_eylem": "Üç hata düzeltilmiş, her biri somut girdiyle önce/sonra gösterilmiş ve ilgili üç crate'in testleri geçiyor.",
+      "acilis_ts": "2026-11-11T10:36:34Z",
+      "al_ts": "2026-11-11T10:55:30Z",
+      "bitir_ts": "2026-11-11T10:55:30Z",
+      "oturumlar": [
+        "oda-202611111035-denetim-kalan-teknik-kal",
+        "2026-11-11-jarvis"
+      ],
+      "sirada": false
+    },
+    {
+      "id": "is:112",
+      "tur": "is",
+      "alan": "jarvis",
+      "durum": "tamam",
+      "etiket": "oda #4 G4 Python betikleri Windows ve test yalıtımı",
+      "sonraki_eylem": "Dört dosyadaki hatalar düzeltilmiş, üç betik Windows'ta hatasız koşuyor ve test_fren_hook.py'nin tüm testleri geçiyor.",
+      "acilis_ts": "2026-11-11T10:36:47Z",
+      "al_ts": "2026-11-11T10:44:14Z",
+      "bitir_ts": "2026-11-11T10:44:14Z",
+      "oturumlar": [
+        "oda-202611111035-denetim-kalan-teknik-kal",
+        "2026-11-11-jarvis"
+      ],
+      "sirada": false
+    },
+    {
+      "id": "is:113",
+      "tur": "is",
+      "alan": "jarvis",
+      "durum": "tamam",
+      "etiket": "oda #5 G5 artımlı transkript okuma ve anakronizm kütüğü",
+      "sonraki_eylem": "anakronizm-denetim kütüğü yinelenen koşumda büyümüyor, transkript okuyan adımlar değişmeyen dosyayı yeniden okumuyor, çıktı tam koşumla aynı ve rituel testleri geçiyor.",
+      "acilis_ts": "2026-11-11T10:55:49Z",
+      "al_ts": "2026-11-11T11:09:36Z",
+      "bitir_ts": "2026-11-11T11:09:36Z",
+      "oturumlar": [
+        "oda-202611111035-denetim-kalan-teknik-kal",
+        "2026-11-11-jarvis"
+      ],
+      "sirada": false
+    },
+    {
+      "id": "is:114",
+      "tur": "is",
+      "alan": "jarvis",
+      "durum": "tamam",
+      "etiket": "oda #6 G6 Python hat adımlarının hızı",
+      "sonraki_eylem": "Üç Python adımının süresi önce/sonra ölçülmüş, çıktıları değişmeden kısalmış ve ilgili Python testleri geçiyor.",
+      "acilis_ts": "2026-11-11T10:55:59Z",
+      "al_ts": "2026-11-11T10:59:00Z",
+      "bitir_ts": "2026-11-11T10:59:00Z",
+      "oturumlar": [
+        "oda-202611111035-denetim-kalan-teknik-kal",
+        "2026-11-11-jarvis"
+      ],
+      "sirada": false
+    },
+    {
+      "id": "is:115",
+      "tur": "is",
+      "alan": "jarvis",
+      "durum": "tamam",
+      "etiket": "oda #7 H1 hook: deny eşleme, ikili yoksa kes, sarmalsız çağrı",
+      "sonraki_eylem": "A5 ve D22 devrede ve uçtan uca sınanmış, A3 Rust kodu yazılmış ve sınanmış ama anahtarla kapalı duruyor, hook crate testleri geçiyor.",
+      "acilis_ts": "2026-11-11T11:38:54Z",
+      "al_ts": "2026-11-11T11:56:14Z",
+      "bitir_ts": "2026-11-11T11:56:14Z",
+      "oturumlar": [
+        "oda-202611111035-denetim-kalan-teknik-kal",
+        "2026-11-11-jarvis"
+      ],
+      "sirada": false
+    },
+    {
+      "id": "is:116",
+      "tur": "is",
+      "alan": "jarvis",
+      "durum": "tamam",
+      "etiket": "oda #8 H2 ortak crate ve göç aracı arşivi",
+      "sonraki_eylem": "argparse, py ve harness_anahtar tek ortak crate'te, kural ve rituel onu kullanıyor, yol_tasi arşivde ve çalışma alanının bütün testleri geçiyor.",
+      "acilis_ts": "2026-11-11T11:39:08Z",
+      "al_ts": "2026-11-11T12:00:36Z",
+      "bitir_ts": "2026-11-11T12:00:36Z",
+      "oturumlar": [
+        "oda-202611111035-denetim-kalan-teknik-kal",
+        "2026-11-11-jarvis"
+      ],
+      "sirada": false
+    },
+    {
+      "id": "is:117",
+      "tur": "is",
+      "alan": "jarvis",
+      "durum": "tamam",
+      "etiket": "oda #9 H3 dosya düzeni ve belgeler",
+      "sonraki_eylem": "Beş kalemin her biri uygulanmış, taşınan her dosya için eski yola işaret eden canlı pointer güncellenmiş ve rapor taşıma listesini veriyor.",
+      "acilis_ts": "2026-11-11T11:39:27Z",
+      "al_ts": "2026-11-11T11:48:10Z",
+      "bitir_ts": "2026-11-11T11:48:10Z",
+      "oturumlar": [
+        "oda-202611111035-denetim-kalan-teknik-kal",
+        "2026-11-11-jarvis"
+      ],
+      "sirada": false
+    },
+    {
+      "id": "is:118",
+      "tur": "is",
+      "alan": "jarvis",
+      "durum": "tamam",
+      "etiket": "oda #10 H4 oda modu üç eksik",
+      "sonraki_eylem": "Oda modunda biten görev kütük işini kapatıyor, oda_oku tam raporu verebiliyor, işçi önerisi geldiği anda Jarvis'i uyandırıyor ve değişiklikler modun kendi testleriyle sınanmış.",
+      "acilis_ts": "2026-11-11T11:39:43Z",
+      "al_ts": "2026-11-11T11:46:26Z",
+      "bitir_ts": "2026-11-11T11:46:26Z",
+      "oturumlar": [
+        "oda-202611111035-denetim-kalan-teknik-kal",
+        "2026-11-11-jarvis"
+      ],
+      "sirada": false
+    },
+    {
+      "id": "is:119",
+      "tur": "is",
+      "alan": "jarvis",
+      "durum": "tamam",
+      "etiket": "oda #11 H5 hakem tanımları, Atlas, Friday uyku, iskelet devirleri",
+      "sonraki_eylem": "İki hakem tanımı ve atlas.md yerinde, Friday uyku satırı ve iki düzeltmesi yazılmış, üç ajana iskelet dönüşü bırakılmış ve şablondan iskelet adımı çıkmış.",
+      "acilis_ts": "2026-11-11T11:40:06Z",
+      "al_ts": "2026-11-11T11:42:37Z",
+      "bitir_ts": "2026-11-11T11:42:37Z",
+      "oturumlar": [
+        "oda-202611111035-denetim-kalan-teknik-kal",
+        "2026-11-11-jarvis"
+      ],
+      "sirada": false
+    },
+    {
+      "id": "is:120",
+      "tur": "is",
+      "alan": "jarvis",
+      "durum": "tamam",
+      "etiket": "oda #12 H6 dokuz Lean modülünün açıklama eşi",
+      "sonraki_eylem": "Eşi olmayan her Lean modülünün yanında mevcut eşlerle aynı biçimde bir .lean.md dosyası var ve lake build geçiyor.",
+      "acilis_ts": "2026-11-11T11:40:17Z",
+      "al_ts": "2026-11-11T11:41:08Z",
+      "bitir_ts": "2026-11-11T11:41:08Z",
+      "oturumlar": [
+        "oda-202611111035-denetim-kalan-teknik-kal",
+        "2026-11-11-jarvis"
+      ],
+      "sirada": false
+    },
+    {
+      "id": "is:121",
+      "tur": "is",
+      "alan": "jarvis",
+      "durum": "tamam",
+      "etiket": "oda #13 J1 alt-oda v0 (oda modu)",
+      "sonraki_eylem": "Oda modunda alt-oda açılabiliyor, içindeki rol ajanları sırayla münazara edip ortak çıktı üretiyor, özgünlük kuralı kodla zorlanıyor, alt-oda akış grafına alt graf olarak iniyor ve modun testleri geç…",
+      "acilis_ts": "2026-11-11T12:01:10Z",
+      "al_ts": "2026-11-11T12:11:25Z",
+      "bitir_ts": "2026-11-11T12:11:25Z",
+      "oturumlar": [
+        "oda-202611111035-denetim-kalan-teknik-kal",
+        "2026-11-11-jarvis"
+      ],
+      "sirada": false
+    },
+    {
+      "id": "is:122",
+      "tur": "is",
+      "alan": "jarvis",
+      "durum": "tamam",
+      "etiket": "oda #14 J2 karakter kanonu: çekirdek, birikim, türetici",
+      "sonraki_eylem": "Sokrates kanonu çekirdek ve birikim dosyalarına ayrılmış, Rust türetici ajan ve skill kopyalarını çekirdekten üretiyor ve sınırı denetliyor, üretilen kopyalar yerinde.",
+      "acilis_ts": "2026-11-11T12:01:30Z",
+      "al_ts": "2026-11-11T12:07:13Z",
+      "bitir_ts": "2026-11-11T12:07:13Z",
+      "oturumlar": [
+        "oda-202611111035-denetim-kalan-teknik-kal",
+        "2026-11-11-jarvis"
+      ],
+      "sirada": false
+    },
+    {
+      "id": "is:123",
+      "tur": "is",
+      "alan": "jarvis",
+      "durum": "tamam",
+      "etiket": "oda #15 J3 karar defterini parçala, kuyruk kökünü arşivle",
+      "sonraki_eylem": "Karar defteri tüzükle aynı yöntemle parçalara bölünmüş, defteri okuyan her araç ve hat adımı parçalı düzende çalışıyor ve kapanmış kuyruk dosyaları arşivde pointer'lı duruyor.",
+      "acilis_ts": "2026-11-11T12:01:51Z",
+      "al_ts": "2026-11-11T12:30:29Z",
+      "bitir_ts": "2026-11-11T12:30:29Z",
+      "oturumlar": [
+        "oda-202611111035-denetim-kalan-teknik-kal",
+        "2026-11-11-jarvis"
+      ],
+      "sirada": false
+    },
+    {
+      "id": "is:124",
+      "tur": "is",
+      "alan": "jarvis",
+      "durum": "tamam",
+      "etiket": "oda #16 J4 bronz kütük aylık parça ve izleme düzeni",
+      "sonraki_eylem": "Ham bronz kütükler ay dosyalarına yazılıyor ve okunuyor, eski tek dosyalar kayıpsız bölünmüş, hat çıkışı ve satır sayıları öncekiyle aynı, ignore ve gitattributes satırları hazır ve git komut listesi…",
+      "acilis_ts": "2026-11-11T12:02:21Z",
+      "al_ts": "2026-11-11T12:30:29Z",
+      "bitir_ts": "2026-11-11T12:30:29Z",
+      "oturumlar": [
+        "oda-202611111035-denetim-kalan-teknik-kal",
+        "2026-11-11-jarvis"
+      ],
+      "sirada": false
+    },
+    {
+      "id": "is:125",
+      "tur": "is",
+      "alan": "jarvis",
+      "durum": "tamam",
+      "etiket": "oda #17 J5 alan ajanı kanon şablonu: asgari, oda icracısı",
+      "sonraki_eylem": "Alan ajanı AGENTS.md şablonu asgari sürümde ve rol tanımı odadan görev alan icracı, yedi ajan için üretilecek dosyalar hazır ve üretici testleri geçiyor.",
+      "acilis_ts": "2026-11-11T12:02:44Z",
+      "al_ts": "2026-11-11T12:06:43Z",
+      "bitir_ts": "2026-11-11T12:06:43Z",
+      "oturumlar": [
+        "oda-202611111035-denetim-kalan-teknik-kal",
+        "2026-11-11-jarvis"
+      ],
+      "sirada": false
+    },
+    {
+      "id": "is:126",
+      "tur": "is",
+      "alan": "jarvis",
+      "durum": "tamam",
+      "etiket": "oda #18 J6 defter okuyucularını parçalı düzene uydur",
+      "sonraki_eylem": "Karar defterini okuyan her betik ve Rust kodu ana dosya ile @ ile bağlı parçaları tek metin olarak okuyor ve ilgili testler geçiyor.",
+      "acilis_ts": "2026-11-11T12:05:41Z",
+      "al_ts": "2026-11-11T12:30:29Z",
+      "bitir_ts": "2026-11-11T12:30:29Z",
+      "oturumlar": [
+        "oda-202611111035-denetim-kalan-teknik-kal",
+        "2026-11-11-jarvis"
+      ],
+      "sirada": false
+    },
+    {
+      "id": "is:127",
+      "tur": "is",
+      "alan": "jarvis",
+      "durum": "tamam",
+      "etiket": "oda #19 K1 oda arayüzü ve kod tabanlı ajan kaydı",
+      "sonraki_eylem": "Oda modunda ajanlar tek bir kod kaydından kuruluyor, her çalışan arayüzde türü ve adıyla okunuyor, pano tek sade tabloya inmiş ve modun testleri geçiyor.",
+      "acilis_ts": "2026-11-11T12:34:16Z",
+      "al_ts": "2026-11-11T12:44:45Z",
+      "bitir_ts": "2026-11-11T12:44:45Z",
+      "oturumlar": [
+        "oda-202611111035-denetim-kalan-teknik-kal",
+        "2026-11-11-jarvis"
+      ],
+      "sirada": false
+    },
+    {
+      "id": "is:128",
+      "tur": "is",
+      "alan": "jarvis",
+      "durum": "acik",
+      "etiket": "Karar 130 kalanları: A3 anahtarı (Salih debug denetimi) · C16 (Salih eli) · C17 dev-mods (yazma teli kesti) · D28 hafıza indeksi · E31 no-mistakes · B11 izolasyon hükmünün Lean ve kilit eşlemesi · alan ajanı SessionStart hook'u (Ö2) · K51 ogrenme yol satırları",
+      "sonraki_eylem": "D28 sınıflandırma tablosu Salih'e; Izolasyon.lean + okuma kilidi B11 cümlesine eşlenir; Salih 'A3'ü aç' derse kök settings env JARVIS_DISPATCH_DENY=1",
+      "acilis_ts": "2026-11-16T11:50:27Z",
       "al_ts": null,
       "bitir_ts": null,
       "oturumlar": [
-        "2026-11-10-jarvis"
+        "2026-11-11-jarvis"
+      ],
+      "sirada": true
+    },
+    {
+      "id": "is:129",
+      "tur": "is",
+      "alan": "jarvis",
+      "durum": "acik",
+      "etiket": "Oda modu 0.9 canlı deneme: yeni pano ve ajan etiketleri Salih gözüyle; felsefe alt-odası için ikinci karakter (Salih seçer) + ilk münazara",
+      "sonraki_eylem": "mod yeniden yüklenir; Salih panoyu okur, fark listesi verir; ikinci karakter karakter-ajani şablonu + ajan kaydıyla kurulur; oda_altoda_ac ile ilk soru",
+      "acilis_ts": "2026-11-16T11:50:27Z",
+      "al_ts": null,
+      "bitir_ts": null,
+      "oturumlar": [
+        "2026-11-11-jarvis"
+      ],
+      "sirada": true
+    },
+    {
+      "id": "is:130",
+      "tur": "is",
+      "alan": "jarvis",
+      "durum": "acik",
+      "etiket": "Sokrates birikim ayrımı canlı sınanmadı: örnek konuşmalar artık her oturumda yüklenmiyor",
+      "sonraki_eylem": "Salih Sokrates'le konuşur; üslup zayıfsa iki örnek çekirdeğe geri alınır (162 kelime yer var)",
+      "acilis_ts": "2026-11-16T11:50:27Z",
+      "al_ts": null,
+      "bitir_ts": null,
+      "oturumlar": [
+        "2026-11-11-jarvis"
       ],
       "sirada": true
     },
@@ -2368,6 +2792,11 @@
     },
     {
       "k": "seans:oda-202611101157-depo-denetimi-2026-11-10",
+      "h": "seans:2026-11-11-jarvis",
+      "tur": "sonra"
+    },
+    {
+      "k": "seans:oda-202611101157-depo-denetimi-2026-11-10",
       "h": "is:89",
       "tur": "acti"
     },
@@ -2459,6 +2888,231 @@
     {
       "k": "seans:oda-202611101157-depo-denetimi-2026-11-10",
       "h": "is:107",
+      "tur": "acti"
+    },
+    {
+      "k": "seans:2026-11-11-jarvis",
+      "h": "seans:oda-202611111035-denetim-kalan-teknik-kal",
+      "tur": "sonra"
+    },
+    {
+      "k": "seans:2026-11-11-jarvis",
+      "h": "is:128",
+      "tur": "acti"
+    },
+    {
+      "k": "seans:2026-11-11-jarvis",
+      "h": "is:129",
+      "tur": "acti"
+    },
+    {
+      "k": "seans:2026-11-11-jarvis",
+      "h": "is:130",
+      "tur": "acti"
+    },
+    {
+      "k": "seans:2026-11-11-jarvis",
+      "h": "is:112",
+      "tur": "bitirdi"
+    },
+    {
+      "k": "seans:2026-11-11-jarvis",
+      "h": "is:109",
+      "tur": "bitirdi"
+    },
+    {
+      "k": "seans:2026-11-11-jarvis",
+      "h": "is:111",
+      "tur": "bitirdi"
+    },
+    {
+      "k": "seans:2026-11-11-jarvis",
+      "h": "is:110",
+      "tur": "bitirdi"
+    },
+    {
+      "k": "seans:2026-11-11-jarvis",
+      "h": "is:114",
+      "tur": "bitirdi"
+    },
+    {
+      "k": "seans:2026-11-11-jarvis",
+      "h": "is:113",
+      "tur": "bitirdi"
+    },
+    {
+      "k": "seans:2026-11-11-jarvis",
+      "h": "is:9",
+      "tur": "bitirdi"
+    },
+    {
+      "k": "seans:2026-11-11-jarvis",
+      "h": "is:120",
+      "tur": "bitirdi"
+    },
+    {
+      "k": "seans:2026-11-11-jarvis",
+      "h": "is:119",
+      "tur": "bitirdi"
+    },
+    {
+      "k": "seans:2026-11-11-jarvis",
+      "h": "is:118",
+      "tur": "bitirdi"
+    },
+    {
+      "k": "seans:2026-11-11-jarvis",
+      "h": "is:117",
+      "tur": "bitirdi"
+    },
+    {
+      "k": "seans:2026-11-11-jarvis",
+      "h": "is:115",
+      "tur": "bitirdi"
+    },
+    {
+      "k": "seans:2026-11-11-jarvis",
+      "h": "is:116",
+      "tur": "bitirdi"
+    },
+    {
+      "k": "seans:2026-11-11-jarvis",
+      "h": "is:125",
+      "tur": "bitirdi"
+    },
+    {
+      "k": "seans:2026-11-11-jarvis",
+      "h": "is:33",
+      "tur": "bitirdi"
+    },
+    {
+      "k": "seans:2026-11-11-jarvis",
+      "h": "is:122",
+      "tur": "bitirdi"
+    },
+    {
+      "k": "seans:2026-11-11-jarvis",
+      "h": "is:121",
+      "tur": "bitirdi"
+    },
+    {
+      "k": "seans:2026-11-11-jarvis",
+      "h": "is:123",
+      "tur": "bitirdi"
+    },
+    {
+      "k": "seans:2026-11-11-jarvis",
+      "h": "is:124",
+      "tur": "bitirdi"
+    },
+    {
+      "k": "seans:2026-11-11-jarvis",
+      "h": "is:126",
+      "tur": "bitirdi"
+    },
+    {
+      "k": "seans:2026-11-11-jarvis",
+      "h": "is:127",
+      "tur": "bitirdi"
+    },
+    {
+      "k": "seans:2026-11-11-jarvis",
+      "h": "is:108",
+      "tur": "bitirdi"
+    },
+    {
+      "k": "seans:oda-202611111035-denetim-kalan-teknik-kal",
+      "h": "is:109",
+      "tur": "acti"
+    },
+    {
+      "k": "seans:oda-202611111035-denetim-kalan-teknik-kal",
+      "h": "is:110",
+      "tur": "acti"
+    },
+    {
+      "k": "seans:oda-202611111035-denetim-kalan-teknik-kal",
+      "h": "is:111",
+      "tur": "acti"
+    },
+    {
+      "k": "seans:oda-202611111035-denetim-kalan-teknik-kal",
+      "h": "is:112",
+      "tur": "acti"
+    },
+    {
+      "k": "seans:oda-202611111035-denetim-kalan-teknik-kal",
+      "h": "is:113",
+      "tur": "acti"
+    },
+    {
+      "k": "seans:oda-202611111035-denetim-kalan-teknik-kal",
+      "h": "is:114",
+      "tur": "acti"
+    },
+    {
+      "k": "seans:oda-202611111035-denetim-kalan-teknik-kal",
+      "h": "is:115",
+      "tur": "acti"
+    },
+    {
+      "k": "seans:oda-202611111035-denetim-kalan-teknik-kal",
+      "h": "is:116",
+      "tur": "acti"
+    },
+    {
+      "k": "seans:oda-202611111035-denetim-kalan-teknik-kal",
+      "h": "is:117",
+      "tur": "acti"
+    },
+    {
+      "k": "seans:oda-202611111035-denetim-kalan-teknik-kal",
+      "h": "is:118",
+      "tur": "acti"
+    },
+    {
+      "k": "seans:oda-202611111035-denetim-kalan-teknik-kal",
+      "h": "is:119",
+      "tur": "acti"
+    },
+    {
+      "k": "seans:oda-202611111035-denetim-kalan-teknik-kal",
+      "h": "is:120",
+      "tur": "acti"
+    },
+    {
+      "k": "seans:oda-202611111035-denetim-kalan-teknik-kal",
+      "h": "is:121",
+      "tur": "acti"
+    },
+    {
+      "k": "seans:oda-202611111035-denetim-kalan-teknik-kal",
+      "h": "is:122",
+      "tur": "acti"
+    },
+    {
+      "k": "seans:oda-202611111035-denetim-kalan-teknik-kal",
+      "h": "is:123",
+      "tur": "acti"
+    },
+    {
+      "k": "seans:oda-202611111035-denetim-kalan-teknik-kal",
+      "h": "is:124",
+      "tur": "acti"
+    },
+    {
+      "k": "seans:oda-202611111035-denetim-kalan-teknik-kal",
+      "h": "is:125",
+      "tur": "acti"
+    },
+    {
+      "k": "seans:oda-202611111035-denetim-kalan-teknik-kal",
+      "h": "is:126",
+      "tur": "acti"
+    },
+    {
+      "k": "seans:oda-202611111035-denetim-kalan-teknik-kal",
+      "h": "is:127",
       "tur": "acti"
     },
     {

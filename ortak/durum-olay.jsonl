@@ -293,3 +293,71 @@
 {"olay":"bitir","id":107,"ts":"2026-11-11T07:49:31Z","kanit":["4ca74fcf"]}
 {"olay":"ac","id":108,"ts":"2026-11-11T08:03:31Z","alan":"jarvis","is":"Depo denetimi inceleme listesi: Salih hükmü bekleyen kalemler (rapor §3 A3,A5,A6,B9-B13,C16-C21,D22-D28,E29-E39 ve §5.3 41-54)","sonraki_eylem":"Salih kalem seçer; raporlar/2026-11/denetim-depo-2026-11-10.md §3 ve §5.3","kanit":["raporlar/2026-11/denetim-depo-2026-11-10.md"],"oturum":"2026-11-10-jarvis"}
 {"olay":"seans_kapat","ts":"2026-11-11T08:04:10Z","alan":"jarvis","oturum":"2026-11-10-jarvis","hedef_cumle":"Salih: sistem klasörünün tamamını oku; bozuk, tutarsız, verimsiz ya da artık gereksiz her şeyi bul; emin olunanı düzelt, kalanını Salih incelemesi için listele","hedef_tutuldu":true,"kayit":"jarvis/raporlar/seans/seans-teslim-2026-11-11-depo-denetimi.json","etiket":"depo-denetimi"}
+{"olay":"seans_ac","ts":"2026-11-11T10:35:12Z","alan":"jarvis","oturum":"2026-11-11-jarvis"}
+{"olay":"ac","id":109,"ts":"2026-11-11T10:36:05Z","alan":"jarvis","is":"oda #1 G1 durum kütüğü bozuk satır dayanıklılığı","sonraki_eylem":"Kütükte bozuk ya da sıra dışı numaralı satır varken durum komutları uyarı basıp çalışır ve bunu sınayan test dahil crate testleri geçer.","oturum":"oda-202611111035-denetim-kalan-teknik-kal"}
+{"olay":"ac","id":110,"ts":"2026-11-11T10:36:20Z","alan":"jarvis","is":"oda #2 G2 rituel Windows yol ve veri hataları","sonraki_eylem":"Kalem 43, 44 ve 47'deki dört hata düzeltilmiş, her biri gerçek girdiyle önce/sonra gösterilmiş ve rituel crate testleri geçiyor.","oturum":"oda-202611111035-denetim-kalan-teknik-kal"}
+{"olay":"ac","id":111,"ts":"2026-11-11T10:36:34Z","alan":"jarvis","is":"oda #3 G3 devir kimliği süzme, core teli, K2 alarmı","sonraki_eylem":"Üç hata düzeltilmiş, her biri somut girdiyle önce/sonra gösterilmiş ve ilgili üç crate'in testleri geçiyor.","oturum":"oda-202611111035-denetim-kalan-teknik-kal"}
+{"olay":"ac","id":112,"ts":"2026-11-11T10:36:47Z","alan":"jarvis","is":"oda #4 G4 Python betikleri Windows ve test yalıtımı","sonraki_eylem":"Dört dosyadaki hatalar düzeltilmiş, üç betik Windows'ta hatasız koşuyor ve test_fren_hook.py'nin tüm testleri geçiyor.","oturum":"oda-202611111035-denetim-kalan-teknik-kal"}
+{"olay":"al","id":112,"ts":"2026-11-11T10:44:14Z","oturum":"2026-11-11-jarvis"}
+{"olay":"bitir","id":112,"ts":"2026-11-11T10:44:14Z","kanit":["commit f617edc8"],"oturum":"2026-11-11-jarvis"}
+{"olay":"al","id":109,"ts":"2026-11-11T10:44:14Z","oturum":"2026-11-11-jarvis"}
+{"olay":"bitir","id":109,"ts":"2026-11-11T10:44:14Z","kanit":["commit d7a66e82"],"oturum":"2026-11-11-jarvis"}
+{"olay":"al","id":111,"ts":"2026-11-11T10:55:30Z","oturum":"2026-11-11-jarvis"}
+{"olay":"bitir","id":111,"ts":"2026-11-11T10:55:30Z","kanit":["commit 50a5a3c8"],"oturum":"2026-11-11-jarvis"}
+{"olay":"al","id":110,"ts":"2026-11-11T10:55:31Z","oturum":"2026-11-11-jarvis"}
+{"olay":"bitir","id":110,"ts":"2026-11-11T10:55:31Z","kanit":["commit cdcb3586"],"oturum":"2026-11-11-jarvis"}
+{"olay":"ac","id":113,"ts":"2026-11-11T10:55:49Z","alan":"jarvis","is":"oda #5 G5 artımlı transkript okuma ve anakronizm kütüğü","sonraki_eylem":"anakronizm-denetim kütüğü yinelenen koşumda büyümüyor, transkript okuyan adımlar değişmeyen dosyayı yeniden okumuyor, çıktı tam koşumla aynı ve rituel testleri geçiyor.","oturum":"oda-202611111035-denetim-kalan-teknik-kal"}
+{"olay":"ac","id":114,"ts":"2026-11-11T10:55:59Z","alan":"jarvis","is":"oda #6 G6 Python hat adımlarının hızı","sonraki_eylem":"Üç Python adımının süresi önce/sonra ölçülmüş, çıktıları değişmeden kısalmış ve ilgili Python testleri geçiyor.","oturum":"oda-202611111035-denetim-kalan-teknik-kal"}
+{"olay":"al","id":114,"ts":"2026-11-11T10:59:00Z","oturum":"2026-11-11-jarvis"}
+{"olay":"bitir","id":114,"ts":"2026-11-11T10:59:00Z","kanit":["commit dd06962d"],"oturum":"2026-11-11-jarvis"}
+{"olay":"al","id":113,"ts":"2026-11-11T11:09:36Z","oturum":"2026-11-11-jarvis"}
+{"olay":"bitir","id":113,"ts":"2026-11-11T11:09:36Z","kanit":["commit 38d7fe93"],"oturum":"2026-11-11-jarvis"}
+{"olay":"ac","id":115,"ts":"2026-11-11T11:38:54Z","alan":"jarvis","is":"oda #7 H1 hook: deny eşleme, ikili yoksa kes, sarmalsız çağrı","sonraki_eylem":"A5 ve D22 devrede ve uçtan uca sınanmış, A3 Rust kodu yazılmış ve sınanmış ama anahtarla kapalı duruyor, hook crate testleri geçiyor.","oturum":"oda-202611111035-denetim-kalan-teknik-kal"}
+{"olay":"ac","id":116,"ts":"2026-11-11T11:39:08Z","alan":"jarvis","is":"oda #8 H2 ortak crate ve göç aracı arşivi","sonraki_eylem":"argparse, py ve harness_anahtar tek ortak crate'te, kural ve rituel onu kullanıyor, yol_tasi arşivde ve çalışma alanının bütün testleri geçiyor.","oturum":"oda-202611111035-denetim-kalan-teknik-kal"}
+{"olay":"ac","id":117,"ts":"2026-11-11T11:39:27Z","alan":"jarvis","is":"oda #9 H3 dosya düzeni ve belgeler","sonraki_eylem":"Beş kalemin her biri uygulanmış, taşınan her dosya için eski yola işaret eden canlı pointer güncellenmiş ve rapor taşıma listesini veriyor.","oturum":"oda-202611111035-denetim-kalan-teknik-kal"}
+{"olay":"ac","id":118,"ts":"2026-11-11T11:39:43Z","alan":"jarvis","is":"oda #10 H4 oda modu üç eksik","sonraki_eylem":"Oda modunda biten görev kütük işini kapatıyor, oda_oku tam raporu verebiliyor, işçi önerisi geldiği anda Jarvis'i uyandırıyor ve değişiklikler modun kendi testleriyle sınanmış.","oturum":"oda-202611111035-denetim-kalan-teknik-kal"}
+{"olay":"ac","id":119,"ts":"2026-11-11T11:40:06Z","alan":"jarvis","is":"oda #11 H5 hakem tanımları, Atlas, Friday uyku, iskelet devirleri","sonraki_eylem":"İki hakem tanımı ve atlas.md yerinde, Friday uyku satırı ve iki düzeltmesi yazılmış, üç ajana iskelet dönüşü bırakılmış ve şablondan iskelet adımı çıkmış.","oturum":"oda-202611111035-denetim-kalan-teknik-kal"}
+{"olay":"ac","id":120,"ts":"2026-11-11T11:40:17Z","alan":"jarvis","is":"oda #12 H6 dokuz Lean modülünün açıklama eşi","sonraki_eylem":"Eşi olmayan her Lean modülünün yanında mevcut eşlerle aynı biçimde bir .lean.md dosyası var ve lake build geçiyor.","oturum":"oda-202611111035-denetim-kalan-teknik-kal"}
+{"olay":"al","id":9,"ts":"2026-11-11T11:40:22Z","oturum":"2026-11-11-jarvis"}
+{"olay":"bitir","id":9,"ts":"2026-11-11T11:40:22Z","kanit":["Karar 130 IS9: ev kararı gereksiz; yeni ajan yok; PROBE soru 1 kayıtta"],"oturum":"2026-11-11-jarvis"}
+{"olay":"al","id":120,"ts":"2026-11-11T11:41:08Z","oturum":"2026-11-11-jarvis"}
+{"olay":"bitir","id":120,"ts":"2026-11-11T11:41:08Z","kanit":["commit f3506bf3"],"oturum":"2026-11-11-jarvis"}
+{"olay":"al","id":119,"ts":"2026-11-11T11:42:37Z","oturum":"2026-11-11-jarvis"}
+{"olay":"bitir","id":119,"ts":"2026-11-11T11:42:37Z","kanit":["commit f3506bf3","b3d3e02a","38d7fe93"],"oturum":"2026-11-11-jarvis"}
+{"olay":"al","id":118,"ts":"2026-11-11T11:46:26Z","oturum":"2026-11-11-jarvis"}
+{"olay":"bitir","id":118,"ts":"2026-11-11T11:46:26Z","kanit":["commit a39be046"],"oturum":"2026-11-11-jarvis"}
+{"olay":"al","id":117,"ts":"2026-11-11T11:48:10Z","oturum":"2026-11-11-jarvis"}
+{"olay":"bitir","id":117,"ts":"2026-11-11T11:48:10Z","kanit":["commit 16c7a2d6 be0e2488 a39be046 f5e19859 03f87c30"],"oturum":"2026-11-11-jarvis"}
+{"olay":"al","id":115,"ts":"2026-11-11T11:56:14Z","oturum":"2026-11-11-jarvis"}
+{"olay":"bitir","id":115,"ts":"2026-11-11T11:56:14Z","kanit":["commit c550f7df ba1d9123"],"oturum":"2026-11-11-jarvis"}
+{"olay":"al","id":116,"ts":"2026-11-11T12:00:36Z","oturum":"2026-11-11-jarvis"}
+{"olay":"bitir","id":116,"ts":"2026-11-11T12:00:36Z","kanit":["commit 984590b5 4792987e"],"oturum":"2026-11-11-jarvis"}
+{"olay":"ac","id":121,"ts":"2026-11-11T12:01:10Z","alan":"jarvis","is":"oda #13 J1 alt-oda v0 (oda modu)","sonraki_eylem":"Oda modunda alt-oda açılabiliyor, içindeki rol ajanları sırayla münazara edip ortak çıktı üretiyor, özgünlük kuralı kodla zorlanıyor, alt-oda akış grafına alt graf olarak iniyor ve modun testleri geç…","oturum":"oda-202611111035-denetim-kalan-teknik-kal"}
+{"olay":"ac","id":122,"ts":"2026-11-11T12:01:30Z","alan":"jarvis","is":"oda #14 J2 karakter kanonu: çekirdek, birikim, türetici","sonraki_eylem":"Sokrates kanonu çekirdek ve birikim dosyalarına ayrılmış, Rust türetici ajan ve skill kopyalarını çekirdekten üretiyor ve sınırı denetliyor, üretilen kopyalar yerinde.","oturum":"oda-202611111035-denetim-kalan-teknik-kal"}
+{"olay":"ac","id":123,"ts":"2026-11-11T12:01:51Z","alan":"jarvis","is":"oda #15 J3 karar defterini parçala, kuyruk kökünü arşivle","sonraki_eylem":"Karar defteri tüzükle aynı yöntemle parçalara bölünmüş, defteri okuyan her araç ve hat adımı parçalı düzende çalışıyor ve kapanmış kuyruk dosyaları arşivde pointer'lı duruyor.","oturum":"oda-202611111035-denetim-kalan-teknik-kal"}
+{"olay":"ac","id":124,"ts":"2026-11-11T12:02:21Z","alan":"jarvis","is":"oda #16 J4 bronz kütük aylık parça ve izleme düzeni","sonraki_eylem":"Ham bronz kütükler ay dosyalarına yazılıyor ve okunuyor, eski tek dosyalar kayıpsız bölünmüş, hat çıkışı ve satır sayıları öncekiyle aynı, ignore ve gitattributes satırları hazır ve git komut listesi…","oturum":"oda-202611111035-denetim-kalan-teknik-kal"}
+{"olay":"ac","id":125,"ts":"2026-11-11T12:02:44Z","alan":"jarvis","is":"oda #17 J5 alan ajanı kanon şablonu: asgari, oda icracısı","sonraki_eylem":"Alan ajanı AGENTS.md şablonu asgari sürümde ve rol tanımı odadan görev alan icracı, yedi ajan için üretilecek dosyalar hazır ve üretici testleri geçiyor.","oturum":"oda-202611111035-denetim-kalan-teknik-kal"}
+{"olay":"ac","id":126,"ts":"2026-11-11T12:05:41Z","alan":"jarvis","is":"oda #18 J6 defter okuyucularını parçalı düzene uydur","sonraki_eylem":"Karar defterini okuyan her betik ve Rust kodu ana dosya ile @ ile bağlı parçaları tek metin olarak okuyor ve ilgili testler geçiyor.","oturum":"oda-202611111035-denetim-kalan-teknik-kal"}
+{"olay":"al","id":125,"ts":"2026-11-11T12:06:43Z","oturum":"2026-11-11-jarvis"}
+{"olay":"bitir","id":125,"ts":"2026-11-11T12:06:43Z","kanit":["commit 7d1d29db"],"oturum":"2026-11-11-jarvis"}
+{"olay":"al","id":33,"ts":"2026-11-11T12:06:43Z","oturum":"2026-11-11-jarvis"}
+{"olay":"bitir","id":33,"ts":"2026-11-11T12:06:43Z","kanit":["commit 7d1d29db"],"oturum":"2026-11-11-jarvis"}
+{"olay":"al","id":122,"ts":"2026-11-11T12:07:13Z","oturum":"2026-11-11-jarvis"}
+{"olay":"bitir","id":122,"ts":"2026-11-11T12:07:13Z","kanit":["commit 7d1d29db"],"oturum":"2026-11-11-jarvis"}
+{"olay":"al","id":121,"ts":"2026-11-11T12:11:25Z","oturum":"2026-11-11-jarvis"}
+{"olay":"bitir","id":121,"ts":"2026-11-11T12:11:25Z","kanit":["commit c094f2e6"],"oturum":"2026-11-11-jarvis"}
+{"olay":"al","id":123,"ts":"2026-11-11T12:30:29Z","oturum":"2026-11-11-jarvis"}
+{"olay":"al","id":124,"ts":"2026-11-11T12:30:29Z","oturum":"2026-11-11-jarvis"}
+{"olay":"al","id":126,"ts":"2026-11-11T12:30:29Z","oturum":"2026-11-11-jarvis"}
+{"olay":"bitir","id":123,"ts":"2026-11-11T12:30:29Z","kanit":["commit fde2e9e4 a4a38c89"],"oturum":"2026-11-11-jarvis"}
+{"olay":"bitir","id":124,"ts":"2026-11-11T12:30:29Z","kanit":["commit 0f17a739 966bbab6"],"oturum":"2026-11-11-jarvis"}
+{"olay":"bitir","id":126,"ts":"2026-11-11T12:30:29Z","kanit":["commit 1a35b405 0f17a739"],"oturum":"2026-11-11-jarvis"}
+{"olay":"ac","id":127,"ts":"2026-11-11T12:34:16Z","alan":"jarvis","is":"oda #19 K1 oda arayüzü ve kod tabanlı ajan kaydı","sonraki_eylem":"Oda modunda ajanlar tek bir kod kaydından kuruluyor, her çalışan arayüzde türü ve adıyla okunuyor, pano tek sade tabloya inmiş ve modun testleri geçiyor.","oturum":"oda-202611111035-denetim-kalan-teknik-kal"}
+{"olay":"al","id":127,"ts":"2026-11-11T12:44:45Z","oturum":"2026-11-11-jarvis"}
+{"olay":"bitir","id":127,"ts":"2026-11-11T12:44:45Z","kanit":["commit 4aede73e"],"oturum":"2026-11-11-jarvis"}
+{"olay":"al","id":108,"ts":"2026-11-16T11:50:27Z","oturum":"2026-11-11-jarvis"}
+{"olay":"bitir","id":108,"ts":"2026-11-16T11:50:27Z","kanit":["Karar 130 (masa 19): 31 kalem hükme bağlandı; commit b3d3e02a"],"oturum":"2026-11-11-jarvis"}
+{"olay":"ac","id":128,"ts":"2026-11-16T11:50:27Z","alan":"jarvis","is":"Karar 130 kalanları: A3 anahtarı (Salih debug denetimi) · C16 (Salih eli) · C17 dev-mods (yazma teli kesti) · D28 hafıza indeksi · E31 no-mistakes · B11 izolasyon hükmünün Lean ve kilit eşlemesi · alan ajanı SessionStart hook'u (Ö2) · K51 ogrenme yol satırları","sonraki_eylem":"D28 sınıflandırma tablosu Salih'e; Izolasyon.lean + okuma kilidi B11 cümlesine eşlenir; Salih 'A3'ü aç' derse kök settings env JARVIS_DISPATCH_DENY=1","oturum":"2026-11-11-jarvis"}
+{"olay":"ac","id":129,"ts":"2026-11-16T11:50:27Z","alan":"jarvis","is":"Oda modu 0.9 canlı deneme: yeni pano ve ajan etiketleri Salih gözüyle; felsefe alt-odası için ikinci karakter (Salih seçer) + ilk münazara","sonraki_eylem":"mod yeniden yüklenir; Salih panoyu okur, fark listesi verir; ikinci karakter karakter-ajani şablonu + ajan kaydıyla kurulur; oda_altoda_ac ile ilk soru","oturum":"2026-11-11-jarvis"}
+{"olay":"ac","id":130,"ts":"2026-11-16T11:50:27Z","alan":"jarvis","is":"Sokrates birikim ayrımı canlı sınanmadı: örnek konuşmalar artık her oturumda yüklenmiyor","sonraki_eylem":"Salih Sokrates'le konuşur; üslup zayıfsa iki örnek çekirdeğe geri alınır (162 kelime yer var)","oturum":"2026-11-11-jarvis"}
+{"olay":"seans_kapat","ts":"2026-11-16T11:52:24Z","alan":"jarvis","oturum":"2026-11-11-jarvis","hedef_cumle":"Salih hedef vermedi (\"seans hedefi bu oturum için belirtilmeyecek\"); verilen emirler: kalınan yerden devam, Salih hükmü gereken kalemleri Lavish masasına aç, masa hükümlerini uygula, oda arayüzünü okunur yap, ajanları kod tabanlı kur.","hedef_tutuldu":true,"kayit":"jarvis/raporlar/seans/seans-teslim-2026-11-16-karar-130-icra.json","etiket":"karar-130-icra"}

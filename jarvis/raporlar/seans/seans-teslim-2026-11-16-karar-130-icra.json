@@ -1,0 +1,228 @@
+{
+  "hedef": "Salih hedef vermedi (\"seans hedefi bu oturum için belirtilmeyecek\"); verilen emirler: kalınan yerden devam, Salih hükmü gereken kalemleri Lavish masasına aç, masa hükümlerini uygula, oda arayüzünü okunur yap, ajanları kod tabanlı kur.",
+  "hedef_tutuldu": true,
+  "sapma": "Seans 2026-11-11'de açıldı, 2026-11-16'da kapandı. Karar 130'un 31 kaleminden 25'i uygulandı; kalanlar iş #128, #129 ve #130'da.",
+  "ne_degisti": [
+    "Denetimin teknik arızaları kapandı: durum kütüğü bozuk satıra dayanıklı, Windows yol kaçakları, prompt_id bölünmesi, kod_sha, devir kimliği süzme, core teli yanlış pozitifi, K2 yanlış alarmı, artımlı transkript okuma, Python hat adımları (kalem 41-45, 47-50, A6, E29).",
+    "Masa 19 iki turda açıldı; Salih 31 kalemi hükme bağladı; kayıt Karar 130.",
+    "Jarvis kilit hook'ları ikili yoksa işlemi kesiyor (A5).",
+    "Hook ayarları ikiliyi doğrudan çağırıyor; dağıtıcı ajan dışında hemen çıkıyor; çocuk sürece zaman aşımı var (D22).",
+    "Ajan deny ve ask eşlemesi dağıtıcıda Rust ile yazıldı; JARVIS_DISPATCH_DENY anahtarıyla kapalı duruyor (A3).",
+    "argparse, py ve harness_anahtar tek ortak crate'te (jarvis-ortak); yol_tasi arşivde (K46, K53).",
+    "Karar defteri ana dosya ve beş parçaya bölündü; okuyucular ve okuma kilidi parçalı düzene uydu (D26).",
+    "Ham bronz kütükler ay dosyalarına yazılıyor; türev dosyalar izlemeden çıktı; hareket kütüğü sekiz ajanda izleniyor (D23, D25).",
+    "Yedi alan ajanının AGENTS.md dosyası asgari sürümde; rol odadan görev alan icracı (B9-1, iş #33).",
+    "Oda modu 0.7 → 0.9: kütük işi kapanışı, tam rapor, öneri uyandırması, alt-oda (oda_altoda_ac), kod tabanlı ajan kaydı, tür etiketleri, tek tablolu pano.",
+    "Sokrates kanonu çekirdek (1438 kelime) ve birikim olarak ayrıldı; karakter-turet aracı ve karakter ajanı şablonu eklendi (B12).",
+    "İki hakem: hakem hafızasız, hakem-kidemli hafızalı; research-agent.md atlas.md oldu (E32).",
+    "Kök kanon md.1: hakem yeri ve ogrenme cümlesi değişti (B10, B11).",
+    "Friday uykuya alındı; üç ders iskeleti devri kapandı; raporlar kökü ay klasörlerine taşındı; seans girdileri ayrı dizinde (B13, E37, D27, E35).",
+    "Oturumlar arası mesaj yolu denendi: bitirme oturumuna mesaj gitti ve cevap geri geldi."
+  ],
+  "kararlar": [
+    {
+      "ad": "Karar 130",
+      "ozet": "Depo denetiminin kalan 31 kalemi masa 19'da hükme bağlandı.",
+      "kaynak": "Salih Lavish masa 19, iki tur, 2026-11-11; ham hükümler kuyruk/masa-19-hukum-ham-tur1-2026-11-11.txt ve -tur2-",
+      "gerekce": "Denetim raporu §3 ve §5.3 kalemleri Salih hükmü bekliyordu.",
+      "geri_acma": "Her kalem ayrı commit; veto o commit'in revert'i."
+    }
+  ],
+  "adaylar": [
+    "Jarvis kanonu §2 daraltma cümlesi: ham hareket ve kararlar repoda; çalışma durumu, arayüz ve oturumlar arası mesaj Claude hizmetinde (Salih onayı bekliyor).",
+    "Commit teli süzgeci kısaltmaları vurgu sayıyor; altı kısaltma beyaz listeye eklendi, kalıcı çözüm kısaltma tanıma kuralı.",
+    "Arşive taşıma pointer kırıyor (ikinci kez): taşıma işçisinin emrine karar-borcu pointer denetimi zorunlu adım olarak girmeli.",
+    "Alt-ajan okuma kilidi işçinin kendi işi için gereken dosyayı kesiyor (defter bölme, Friday, gerçek transkript); iş başına dar istisna mekanizması.",
+    "Oturumların odaya otomatik katılımı; uygulamanın mesaj yolu çalıştığı için öncelik düştü."
+  ],
+  "sonraki_ilk_is": [
+    "#129: mod yeniden yüklenir; Salih yeni panoyu ve ajan etiketlerini okur, fark listesi verir.",
+    "#128: D28 hafıza indeksi sınıflandırma tablosu; B11 izolasyon hükmünün Lean ve kilit eşlemesi.",
+    "#130: Salih Sokrates'le konuşur; üslup zayıfsa örnekler çekirdeğe döner."
+  ],
+  "yeniden_acma": [
+    "A3: Salih debug tablosunu onaylarsa kök settings.json env JARVIS_DISPATCH_DENY=1.",
+    "Sokrates örnek konuşmaları: canlı konuşmada üslup zayıflarsa çekirdeğe geri alınır.",
+    "E34: .lean.md eşleri Lean dosyasının kopyasıdır; Türkçe açıklama ayrı tasarım kararıdır."
+  ],
+  "salih_karar": [
+    "A3 debug denetimi: hook-dispatch deny-denetle tablosu beklentiye uyuyor mu.",
+    "C16: üç emekli skill claude.ai ayarlarından kaldırılır (Salih eli).",
+    "C17: ~/.claude/dev-mods altında dört boş dizin ve 22 dosyalı bir dizin; yazma teli Jarvis'in komutunu kesti.",
+    "Kanon §2 daraltma cümlesi.",
+    "Felsefe alt-odasının ikinci karakteri."
+  ],
+  "baglar": {
+    "karar": [
+      "Karar 130"
+    ],
+    "pr": [],
+    "durum": [
+      9,
+      33,
+      108,
+      109,
+      110,
+      111,
+      112,
+      113,
+      114,
+      115,
+      116,
+      117,
+      118,
+      119,
+      120,
+      121,
+      122,
+      123,
+      124,
+      125,
+      126,
+      127,
+      128,
+      129,
+      130
+    ]
+  },
+  "sayaclar": {
+    "model": "Fable 5.2",
+    "kutu": 0,
+    "soru_dogru": 0,
+    "soru_yanlis": 0,
+    "pratik_salih_beyani": "yok"
+  },
+  "hasat": {
+    "ozutler": [
+      "Kütük işini commit çıktısını görmeden kapatmak yanlış kanıt üretir; kapanış ayrı adımda yapılır (bu seansta iki kez oldu).",
+      "Otomatik süzgeci kanon dosyasına uygulamadan önce kuru farkına bakılır; süzgeç kaynak kısaltmalarını bozdu, commit'ten önce geri alındı.",
+      "İşçi raporu kesik gelir; sapma ve açık kalan bölümü oda kaydından okunmadan iş kapanmaz.",
+      "Aynı dosyada iki işçi çalışınca testler ancak ikisi bitince anlamlıdır; yarım halde commit atılmaz.",
+      "Salih'in ölçütü arayüzün okunabilirliğidir; repoda iz bırakmak tek başına gerekçe değildir."
+    ],
+    "wiki_delta": [
+      "wiki/paralel-oturum-protokolu.md: oturumlar arası mesaj uygulamanın kendi yoluyla iki yönlü çalışıyor (aday not)."
+    ],
+    "verilebilir_miydi": "Evet: 19 oda görevi verildi (13 Opus 5.5, 6 Sonnet 5.5) ve bir araştırma alt-ajanı koştu. Defter bölme ve kanon cümleleri okuma kilidi ve Katman-1 yüzünden ana oturumda yapıldı.",
+    "token_zaman": "Alt-ajan koşumları oda kaydında (ortak/oda/202611111035-denetim-kalan-teknik-kal.json); araştırma alt-ajanı 149682 token, 92,8 sn (görev bildirimi). Ana oturum için tahmin yazılmadı."
+  },
+  "kapanis": {
+    "test_kapisi": "cargo test --workspace: 17 test grubu geçti (2026-11-11, J4 sonrası); oda modu 27/27; lake build 82 iş (işçi ölçümü, E34 sonrası); katman-hatti çıkış 0, 17 adım. Oda modu 0.9 ve alt-oda canlı denenmedi.",
+    "silver_saglik": "kapanışta koşuldu; sonuç seans kaydının ölçüm bölümünde değil, hat çıktısında",
+    "bayat_cekim": "kuyruk 8 · çekilen 0/3 (bu kapanışta canlı çekim yapılmadı, atlandı)",
+    "hafiza_ayna": "45 dosya · yeni 2 · değişen 1",
+    "kural_sayaci": "18 birim · OK",
+    "boyut": "CLAUDE.md 7157/7168 bayt, 40/80 satır; hafıza indeksi FIFO FLAG (D28 hükmü iş #128'de); karar defteri ana dosya 40,5 KB + beş parça",
+    "skill_esik": "7 çift tarandı · yeni-pencere sapması 0",
+    "uzun_kosum": "oturum bağlamı kapanışta dolmak üzereydi; iki kez bağlam özeti alındı",
+    "arac_ciktisi_asimi": "oda_oku çıktısı bir kez tümüyle bağlama döküldü (2026-11-11); Lavish poll çıktısı iki kez büyük geldi",
+    "atlanan": "bayat-çekim canlı çekimi · sıcak-katman FIFO taşıması (D28 ile birlikte) · Python tam test takımı (yalnız değişen betiklerin testleri koştu)"
+  },
+  "sema": "seans-teslim v1 (Karar 121/122)",
+  "alan": "jarvis",
+  "oturum": "2026-11-11-jarvis",
+  "tarih": "2026-11-16",
+  "etiket": "karar-130-icra",
+  "olcum": {
+    "ac_ts": "2026-11-11T10:35:12Z",
+    "kapat_ts": "2026-11-16T11:52:24Z",
+    "git": {
+      "head": "4aede73e",
+      "dal": "main",
+      "since": "2026-11-11T10:35:12Z",
+      "commit_sayisi": 33,
+      "commitler": [
+        "4aede73e [icra] Room mod 0.9: agents are built from one typed code registry (workers, role agents, characters) and registered programmatically, md agent files become generated output with colors; every worker carries a visible type label; the board is a single table",
+        "49820d9b [icra] Decision 130 K51: commit the two untracked lesson folders under ogrenme/ (one-time permission)",
+        "ad964984 [ariza] Repoint decision-debt pointers to the archived queue files",
+        "966bbab6 [icra] Decision 130 C19, E30: archive the empty memory mirror from a wrong working directory, ignore the room working state, add .gitattributes with LF for shell scripts and renormalize",
+        "0f17a739 [icra] Decision 130 D23, D25, D26: write and read raw bronze logs as monthly files through one shared helper (Rust and Python), split the existing logs without loss, track the action log in all eight agents, stop tracking regenerable derived files; hook reads the split decision ledger as one text and the read lock covers the ledger parts",
+        "c094f2e6 [icra] Decision 130 B9: sub-room v0 in the room mod (oda_altoda_ac): role agents debate in rounds from independent first positions, their text is never edited, a judge weighs the joint output, the sub-room lands in the ledger as a goal node with child jobs; originality rule enforced by a closed schema",
+        "1a35b405 [icra] Decision 130 D26: read the split decision ledger as one text (main file plus standalone @ parts) in the baglam crate and the Python helper, point the decision skills at the last part for new entries",
+        "866388be [icra] Decision 130 B12: split the Socrates canon into an always-loaded core (limit 1600 words) and an on-demand accumulation file, add the karakter-turet generator that derives agent and skill copies from the core and checks drift, add a character agent template; whitelist six abbreviations in the caps filter",
+        "7d1d29db [icra] Decision 130 B9-1, Decision 113 M3: minimal agent contract for the seven domain agents with the room executor role, ledger-based session start and an originality clause; move product and lane notes to core/alan-notlari.md; update the template",
+        "a4a38c89 [icra] Decision 130 D26: archive closed queue files under kuyruk/arsiv with an index",
+        "fde2e9e4 [icra] Decision 130 D26: split the decision ledger into a main file plus five parts linked by @ lines (byte-identical concatenation), keep the one-off splitter in the archive",
+        "351809a5 [icra] Decision 130 B10, B11: root canon points the judge at the agent definitions and binds ogrenme/ writes to Salih's request in the live conversation",
+        "984590b5 [icra] Decision 130 K46: move argparse, py and harness_anahtar into a shared jarvis-ortak crate used by kural and rituel; float_repr now matches Python repr in both",
+        "4792987e [icra] Decision 130 K53: archive the one-off Mac migration tool yol_tasi and repoint its references",
+        "c550f7df [icra] Decision 130 D22, A3: call the hook binary directly with a wrapper fallback, exit the dispatcher early outside agent directories, time out child hooks, add agent deny and ask rule matching in the dispatcher behind JARVIS_DISPATCH_DENY (off by default) with a deny-denetle dry run; drop a dead path from the sub-agent read lock",
+        "ba1d9123 [icra] Decision 130 A5: jarvis lock hooks fail closed with exit 2 and a build hint when the hook binary is missing (amends Decision 118 M2)",
+        "cf20fb50 [icra] Decision 130 E38: merge the two folder maps in the jarvis README, refresh the harness template from the live user file",
+        "936eeedf [icra] Decision 130 E36: complete the archive index, drop two empty patches with a note",
+        "c437d039 [icra] Decision 130 E33: resolve three broken wiki links, mark status tokens and two abbreviations as code in the wiki index",
+        "16c7a2d6 [icra] Decision 130 D27: move 37 root-level reports into month folders, keep the action log under raporlar/hareket only, write the prompt report into the month folder, repoint live references",
+        "be0e2488 [icra] Decision 130 E35: move session delivery inputs to raporlar/seans/girdi, align three off-schema session records, update the closing skill path",
+        "a39be046 [icra] Decision 130 K52: room mod takes and closes the ledger job with the worker lifecycle, oda_oku returns a full report by task id, worker proposals wake the main session within the 3 s tick",
+        "f5e19859 [icra] Decision 130 B13: mark Friday dormant, fix Mac paths and lead model name in its README",
+        "03f87c30 [icra] Decision 130 E37: close the three lesson skeleton requests with a return note and drop the skeleton step from the agent template",
+        "eb3f73f6 [icra] Decision 130 E32: split the judge into a memoryless default (hakem) and a memory-keeping senior (hakem-kidemli), rename research-agent.md to atlas.md, fix its docs tool name and lead model name",
+        "f3506bf3 [icra] Decision 130 E34: add the missing .lean.md mirrors for nine Kanon modules so the harness can load them",
+        "b3d3e02a [icra] Decision 130: record the 31 rulings of decision desk 19 on the remaining repo audit items (two rounds), with raw rulings, specs and desk surfaces",
+        "38d7fe93 [icra] Incremental transcript reading in hareket and seyir via a per-step state file, skip known runs in ambar, append only new findings to the anachronism log, write forward-slash file paths in the action log (audit item 42)",
+        "dd06962d [icra] Pipeline Python steps: cache the analyzed database copy in tarama-plan, update the FTS index only for changed rows in erisim-fts, scan prompts in a single pass in prompt-tablo (audit item 48)",
+        "50a5a3c8 [ariza] Reject unsafe handoff ids and match write permission on path component boundaries, match core write wire only at command position, narrow opening gate K2 to the pipeline status field (audit items 45, A6, E29)",
+        "cdcb3586 [ariza] rituel on Windows: emit forward-slash repo-relative paths, compare paths through one drive-prefix rule, keep a string prompt_id as one id, derive kod_sha from the Rust source instead of an archived Python file (audit items 43, 44, 47)",
+        "f617edc8 [ariza] Python tools on Windows: drop Mac path and head dependency, build the SQLite URI with pathlib, replace frozen capsule files in the hot set, isolate the brake hook test from the live session counter (audit items 49, 50)",
+        "d7a66e82 [ariza] durum ledger: skip a malformed line with a warning and fold out-of-order ids instead of failing every command (audit item 41)"
+      ],
+      "degisen_dosya_sayisi": 334
+    },
+    "durum": {
+      "acilan": [
+        128,
+        129,
+        130
+      ],
+      "alinan": [
+        112,
+        109,
+        111,
+        110,
+        114,
+        113,
+        9,
+        120,
+        119,
+        118,
+        117,
+        115,
+        116,
+        125,
+        33,
+        122,
+        121,
+        123,
+        124,
+        126,
+        127,
+        108
+      ],
+      "bitirilen": [
+        112,
+        109,
+        111,
+        110,
+        114,
+        113,
+        9,
+        120,
+        119,
+        118,
+        117,
+        115,
+        116,
+        125,
+        33,
+        122,
+        121,
+        123,
+        124,
+        126,
+        127,
+        108
+      ],
+      "acik_kalan": 24
+    }
+  }
+}

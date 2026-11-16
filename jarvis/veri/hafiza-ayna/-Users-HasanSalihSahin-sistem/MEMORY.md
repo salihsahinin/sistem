@@ -28,5 +28,7 @@
 - [Claude modları: jarvis-oda + jarvis-graf](project-claude-modlari-oda-graf.md) — 10-27: bağımsız oda modu (Fable planlar, Haiku/Sonnet/Opus uygular) + graf paneli; kanon jarvis/mods, canlı ~/.claude/dev-mods; iterasyon Salih kullanımıyla
 - [lobi-cli reposuna işlem yok](feedback-lobi-cli-repo-dokunulmaz.md) — Salih 11-03: yagizkaterli/lobi-cli ve fork salihsahinin/lobi-cli'ye commit/push/dal/PR yapılmaz; oda modu yalnız private salihsahinin/oda
 - [Sokrates ajanı ürünü](project-sokrates-ajani.md) — 10-29: C:\sistem\sokrates + public repo salihsahinin/sokrates; kanon jarvis/core/sokrates-ajani.md §7 tek kaynak; ajan yalnız Sokrates'i bilir; hakem odada görünür; 'ajan yap' → önce vizyon taraması
+- [Paralel oturum varsayılan açık](feedback-paralel-oturum-varsayilan-acik.md) — Salih 11-11: başka oturumlar hep açık say, K1 sorusu sorma; H4 + başkasının dosyasına yazma; hedef verilmediyse hedefsiz aç
+- [Repoda gösterme kaygısı yok](feedback-repoda-gosterme-kaygisi-yok.md) — Salih 11-11: "repoda iz kalsın" tek başına gerekçe değil; hazır Claude hizmeti önce; arayüz okunabilirliği öncelik
 - [Ders tempo: cevap başına tek fikir](feedback-ders-tempo-tek-fikir.md) — Salih 11-08: kutu 8 üç denetleyici tek cevapta anlaşılmadı; bir cevap = tek denklem, her sembol tanımlı, kutu alt adımlara bölünür
 - [Ders kitabı formatı](feedback-ders-kitabi-formati.md) — Salih 11-11: kutu kutu yerine sıfırdan, sayfa sayfa kitap anlatımı; taban mat. müh. lisans; soru Salih'in yan kanalında
