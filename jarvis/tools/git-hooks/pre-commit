@@ -10,7 +10,7 @@
 set -u
 KOK=$(git rev-parse --show-toplevel)
 PY=$(command -v python3 || command -v python)
-dosyalar=$(git diff --cached --name-only --diff-filter=ACM | grep -E '^(AGENTS\.md|jarvis/AGENTS\.md|jarvis/KILAVUZ\.md|jarvis/core/[^/]+\.md|jarvis/\.claude/skills/.*\.md|jarvis/\.claude/rules/[^/]+\.md|jarvis/wiki/[^/]+\.md|ogrenme/.*\.md)$' || true)
+dosyalar=$(git diff --cached --name-only --diff-filter=ACM | grep -E '^(AGENTS\.md|jarvis/AGENTS\.md|jarvis/KILAVUZ\.md|jarvis/core/[^/]+\.md|jarvis/\.claude/skills/.*\.md|jarvis/\.claude/rules/[^/]+\.md|jarvis/wiki/[^/]+\.md|ogrenme/.*\.md)$' | grep -v -E '^ogrenme/kaynaklar/' || true)  # ogrenme/kaynaklar = üçüncü-şahıs ham kaynak, değişmez; tel uygulanmaz (2026-11-17)
 [ -z "$dosyalar" ] && exit 0
 ihlal=0
 while IFS= read -r yol; do
