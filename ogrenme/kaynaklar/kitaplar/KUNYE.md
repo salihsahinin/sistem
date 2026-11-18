@@ -9,4 +9,4 @@ Salih'in okuduğu kitapların ham metinleri. Hepsi kamu malı sürümdür ve Pro
 | `russell-matematik-felsefesine-giris/` | Bertrand Russell, Introduction to Mathematical Philosophy (1919) | Özgün İngilizce metin | 41654 | 18 bölüm; HTML sürümünden düz metne çevrildi, matematik `$...$` içinde TeX |
 | `montaigne-denemeler/` | Montaigne, Denemeler (Essais) | Charles Cotton çevirisi (İngilizce) | 3600 | Tam metin: 3 kitap, 106 deneme dosyası |
 
-Eksik: Viktor Frankl, İnsanın Anlam Arayışı. Eser telif altındadır (yazar 1997'de öldü); yasal ücretsiz PDF kaynağı yoktur, indirilmedi. Salih kendi e-kitabını ya da PDF'ini verirse buraya eklenir.
+Depo dışı: Viktor Frankl, İnsanın Anlam Arayışı (çev. Selçuk Budak, Okuyanus, 2009). Eser telif altındadır; Salih'in kendi PDF'i `google indirilenler` klasöründe durur, ham metin depoya alınmaz. Özet sayfaları `ogrenme/kitaplar/frankl-insanin-anlam-arayisi/` altındadır.
