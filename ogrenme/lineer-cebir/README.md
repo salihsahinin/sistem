@@ -2,9 +2,9 @@
 
 Kaynaktan özütlenen bilgi tabanı. Yöntem: Salih videoyu izler ve Obsidian Web Clipper ile klipler; Jarvis klibi okur, bölüm özeti ve kavram sayfalarını yazar, bu index'i ve `log.md` kütüğünü günceller. Yazım kuralı [[sema]].
 
-- Ham kaynak: `ogrenme/kaynaklar/3b1b-essence-of-linear-algebra/` (13 klip, transkriptli; değişmez)
+- Ham kaynak: `ogrenme/kaynaklar/3b1b-essence-of-linear-algebra/` (14 klip, transkriptli; değişmez)
 - Klipleyicinin kaydettiği yer: `C:\Users\sasah\OneDrive\Masaüstü\google indirilenler\` (yeni klipler buradan alınır)
-- Seri: 3Blue1Brown, "Essence of linear algebra", Chapter 1-13; izlenme 2026-11-16 ve 2026-11-17 (Salih beyanı)
+- Seri: 3Blue1Brown, "Essence of linear algebra", Chapter 1-14; Chapter 1-13 izlenme 2026-11-16 ve 2026-11-17 (Salih beyanı), Chapter 14 klip tarihi 2026-11-18
 
 ## Bölümler (kaynak başına bir özet)
 
@@ -23,6 +23,7 @@ Kaynaktan özütlenen bilgi tabanı. Yöntem: Salih videoyu izler ve Obsidian We
 | 11 | [[11-cross-products-as-linear-transformations]] | Çapraz çarpımın dönüşüm diliyle açıklaması |
 | 12 | [[12-cramers-rule]] | Cramer kuralının geometrik açıklaması |
 | 13 | [[13-change-of-basis]] | Baz değişimi |
+| 14 | [[14-eigenvectors-and-eigenvalues]] | Özvektör, özdeğer, özbaz ve köşegenleştirme |
 
 ## Kavramlar (kavram başına bir sayfa)
 
@@ -31,6 +32,7 @@ Kaynaktan özütlenen bilgi tabanı. Yöntem: Salih videoyu izler ve Obsidian We
 - Ölçü ve çözüm: [[determinant]] · [[yonelim]] · [[lineer-denklem-sistemi]] · [[ters-matris]] · [[rank]] · [[sutun-uzayi]] · [[null-uzayi]] · [[cramer-kurali]]
 - Çarpımlar: [[nokta-carpimi]] · [[dualite]] · [[capraz-carpim]]
 - Koordinat sistemi: [[baz-degisimi]]
+- Özyapı: [[ozvektor]] · [[ozdeger]] · [[ozbaz-ve-kosegenlestirme]]
 
 ## Durum
 

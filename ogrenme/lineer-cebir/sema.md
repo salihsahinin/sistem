@@ -62,9 +62,10 @@ son_teyit: 2026-11-17
 
 ## Ad listesi (bağlantı hedefleri; başka ad kullanılmaz)
 
-Bölümler: `01-vectors` · `02-linear-combinations-span-basis` · `03-linear-transformations-and-matrices` · `04-matrix-multiplication-as-composition` · `05-three-dimensional-linear-transformations` · `06-the-determinant` · `07-inverse-matrices-column-space-null-space` · `08-nonsquare-matrices` · `09-dot-products-and-duality` · `10-cross-products` · `11-cross-products-as-linear-transformations` · `12-cramers-rule` · `13-change-of-basis`
+Bölümler: `01-vectors` · `02-linear-combinations-span-basis` · `03-linear-transformations-and-matrices` · `04-matrix-multiplication-as-composition` · `05-three-dimensional-linear-transformations` · `06-the-determinant` · `07-inverse-matrices-column-space-null-space` · `08-nonsquare-matrices` · `09-dot-products-and-duality` · `10-cross-products` · `11-cross-products-as-linear-transformations` · `12-cramers-rule` · `13-change-of-basis` · `14-eigenvectors-and-eigenvalues`
 
 Kavramlar:
 - B01-B04: `vektor` · `vektor-toplama-ve-skalerle-carpma` · `lineer-kombinasyon` · `span` · `lineer-bagimlilik` · `baz` · `lineer-donusum` · `matris` · `matris-vektor-carpimi` · `matris-carpimi`
 - B05-B08: `determinant` · `yonelim` · `lineer-denklem-sistemi` · `ters-matris` · `rank` · `sutun-uzayi` · `null-uzayi` · `kare-olmayan-matris`
 - B09-B13: `nokta-carpimi` · `dualite` · `capraz-carpim` · `cramer-kurali` · `baz-degisimi`
+- B14: `ozvektor` · `ozdeger` · `ozbaz-ve-kosegenlestirme`
