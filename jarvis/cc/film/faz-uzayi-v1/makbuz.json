@@ -1,0 +1,88 @@
+{
+ "schema": "herakles.film-receipt.v1",
+ "filmId": "faz-uzayi-v1",
+ "title": "Faz uzayı: sıfırdan",
+ "yontem": "herakles-film-factory üretim modeli (kaynak -> sahne -> MP4 -> makbuz); üretim akış grafı sistemiyle yürütüldü: hedef #131, işler #133-#139, oda 202611202108-film-retimi-2026-11-21-f",
+ "question": "Faz uzayı nedir ve bir iş sisteminin durumunu ölçmek için nasıl kullanılır?",
+ "render": {
+  "engine": "manim",
+  "version": "0.20.1",
+  "width": 1280,
+  "height": 720,
+  "fps": 30.0,
+  "durationSeconds": 290.733008,
+  "output": "raporlar/2026-11/2026-11-21-faz-uzayi-film-v1.mp4",
+  "bolumSureleri": {
+   "1": 49.2,
+   "2": 44.033008,
+   "3": 74.7,
+   "4": 69.7,
+   "5": 53.1
+  }
+ },
+ "render_command": "cd jarvis/cc/film/faz-uzayi-v1 && for N in 1..5: manim -qm --fps 30 --disable_caching --media_dir media -o bolum_N.mp4 bolum_N.py BolumN ; ffmpeg -f concat -safe 0 -i media/liste.txt -c copy media/faz-uzayi-v1.mp4",
+ "gates": {
+  "sourceParity": true,
+  "identity": true,
+  "narrative": false,
+  "outsiderRead": false,
+  "worldLink": false,
+  "reducedMotion": false
+ },
+ "gateNotes": {
+  "sourceParity": "sarkaç sayıları stil.py denkleminden, bölüm 5 sayıları kaynak json'dan hesaplanır",
+  "narrative": "Salih okuması bekler",
+  "outsiderRead": "dış okur denemesi yapılmadı",
+  "worldLink": "canlı kütüğe bağlı değil; 2026-11-21 anlık verisi",
+  "reducedMotion": "durağan kesim üretilmedi"
+ },
+ "qa": {
+  "isci": "her bölümü yazan işçi kendi levhasını gözle denetledi",
+  "jarvis": "birleşik filmden 10 saniyede bir kare (30 kare) gözle denetlendi; bölüm 4 türev gösterimi bölüm 3 ile eşitlendi ve yeniden işlendi"
+ },
+ "limit": "Bölüm 5'teki kapanma oranı yalnız iş sayar; iş büyüklüğünü ve süresini ölçmez. Bölüm 3 ve 4 hedef süreyi aşıyor. Ses yok.",
+ "sources": [
+  {
+   "path": "cc/film/faz-uzayi-v1/kaynak/akis-faz-yorunge-2026-11-21.json",
+   "sha256": "b8c72d832fcbbf30ce46de5f8b67cb0b767cbc5060b1ee84a18f37ec385ab1ad",
+   "role": "olay kütüğünden türetilen (açık, tamam) yörüngesi; bölüm 5 verisi"
+  },
+  {
+   "path": "cc/film/faz-uzayi-v1/stil.py",
+   "sha256": "b24942d2e0a92ee1df855ad617fded2348310e3cd58a4a83800fefd4b5939c06",
+   "role": "ortak stil ve sarkaç çözücüsü (RK4)"
+  },
+  {
+   "path": "cc/film/faz-uzayi-v1/bolum_1.py",
+   "sha256": "712e1d071b2280ec10c84986a49dbccbfbbceda385422edda6d20df18f1803e1",
+   "role": "deterministik sahne, bölüm 1"
+  },
+  {
+   "path": "cc/film/faz-uzayi-v1/bolum_2.py",
+   "sha256": "fd43c7e2e4ecc7c37e666d4eb299603457dfb83e53df51ce8b1c1271cd5f7df5",
+   "role": "deterministik sahne, bölüm 2"
+  },
+  {
+   "path": "cc/film/faz-uzayi-v1/bolum_3.py",
+   "sha256": "6c9480f38f94e268d39aeb74b2118dd85ce17dbd69714992d2ca17403ab44023",
+   "role": "deterministik sahne, bölüm 3"
+  },
+  {
+   "path": "cc/film/faz-uzayi-v1/bolum_4.py",
+   "sha256": "88ba6ca77450b3ca7ab010573d2fec5066b4518b00f137c4c6a958fdfa017cc0",
+   "role": "deterministik sahne, bölüm 4"
+  },
+  {
+   "path": "cc/film/faz-uzayi-v1/bolum_5.py",
+   "sha256": "ae0d50e75522594a7d02d75117c8070e044e2f957044d0618dda8df816d211b9",
+   "role": "deterministik sahne, bölüm 5"
+  }
+ ],
+ "source_digest": "c27a0b7bde616f77dbadb14f6d6f1ed89352b71c140aeb6fe66338c77eb7855e",
+ "source_digest_rule": "sha256 of 'path\u0000sha256\n' lines, sources in listed order",
+ "digests": {
+  "film_sha256": "6baab66f6c58d728bcc27f32ba0af787b5d23fdd268690ebce6e9314fb06904f",
+  "poster_sha256": "895d19a10127628e7fc28a08c6fa57f79cc80577c635429f69e95fd888512f86"
+ },
+ "status": "deterministic-render"
+}

@@ -1,0 +1,51 @@
+{
+ "schema": "herakles.film-receipt.v1",
+ "filmId": "akis-graf-v2",
+ "title": "Akış grafı atölyesi",
+ "yontem": "herakles-film-factory; üslup örneği showcase/films/shoe-studio-baba-v1.mp4; üretim akış grafı sistemiyle: hedef #132, iş #140, oda görev #6",
+ "render": {
+  "engine": "manim",
+  "version": "0.20.1",
+  "width": 1280,
+  "height": 720,
+  "fps": 30.0,
+  "durationSeconds": 93.830078,
+  "output": "raporlar/2026-11/2026-11-21-akis-graf-film-v2.mp4"
+ },
+ "gates": {
+  "sourceParity": true,
+  "identity": true,
+  "narrative": false,
+  "outsiderRead": false,
+  "worldLink": false,
+  "reducedMotion": false
+ },
+ "qa": {
+  "isci": "işçi levhayı gözle denetledi, bant sahnesini düzeltti",
+  "jarvis": "6 saniyede bir kare (16 kare) gözle denetlendi; taşma yok; düğüm türleri ve olay satırı kareleri geçiş anına denk geldi, tam halleri görülmedi"
+ },
+ "limit": "2026-11-20 anlık görüntüsü; ses yok; anlatı kapısı Salih okumasını bekler.",
+ "sources": [
+  {
+   "path": "cc/film/akis-graf-v1/kaynak/akis-graf.snapshot-2026-11-20.json",
+   "sha256": "f2aa59050602320e920c8b0cef56b46c05f88fb56bf2523ff5038b71bc88a4f0",
+   "role": "graf anlık görüntüsü"
+  },
+  {
+   "path": "cc/film/akis-graf-v1/kaynak/durum-olay.ilk-4-satir.jsonl",
+   "sha256": "e674b8a1b15c1b38f5f027d24a7a690687db8d721839894ff0529ad40a7cd0d8",
+   "role": "olay kütüğünün ilk 4 satırı"
+  },
+  {
+   "path": "cc/film/akis-graf-v2/sahne_akis_graf_v2.py",
+   "sha256": "359b0bfe999252673299fe96f78455032748e7f3441ac19cac1a7662f2131601",
+   "role": "deterministik sahne (atölye üslubu)"
+  }
+ ],
+ "source_digest": "bc6eb38aa55839f50efab5c09c95fcfc36d8b3f018a0dd227ef022e26eab70a6",
+ "digests": {
+  "film_sha256": "e735f020bf1c4023c45a9c0eef5ec390cdd42c3cb417bc85632fa94fb2412dcf",
+  "poster_sha256": "ecdf4ab48d711bfd934dd71ab0584813ad50b5b712d0bfc84ff5f8fcae4c373f"
+ },
+ "status": "deterministic-render"
+}
