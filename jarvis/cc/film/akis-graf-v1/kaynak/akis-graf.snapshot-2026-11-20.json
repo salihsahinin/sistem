@@ -1,0 +1,3397 @@
+{
+  "meta": {
+    "sema": "akis-graf v1 (Karar 122)",
+    "uretici": "durum graf",
+    "tarih": "2026-11-20",
+    "alan": null,
+    "dugum_sayisi": 147,
+    "kenar_sayisi": 212,
+    "not": "türetilmiş görünüm; kaynak ortak/durum-olay.jsonl; gövde deterministik"
+  },
+  "dugumler": [
+    {
+      "id": "seans:jarvis-kapanis-10-14",
+      "tur": "seans",
+      "alan": "jarvis",
+      "etiket": "jarvis-kapanis-10-14",
+      "ac_ts": "2026-10-14T15:28:02Z",
+      "kapat_ts": null,
+      "hedef": null,
+      "hedef_tutuldu": null,
+      "kayit": null,
+      "ortuk": true,
+      "dokunulan": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ]
+    },
+    {
+      "id": "seans:2026-10-25-jarvis",
+      "tur": "seans",
+      "alan": "jarvis",
+      "etiket": "2026-10-25-jarvis",
+      "ac_ts": "2026-10-25T18:02:22Z",
+      "kapat_ts": "2026-10-25T18:16:28Z",
+      "hedef": "CV geri bildirim turu (16 madde) + alan ajanı push teli + Karar 122 akış grafı ve JSON seans kaydı",
+      "hedef_tutuldu": true,
+      "kayit": "jarvis/raporlar/seans/seans-teslim-2026-10-25-cv-push-teli-karar122-123.json",
+      "ortuk": false,
+      "dokunulan": [
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41
+      ]
+    },
+    {
+      "id": "seans:2026-10-26-jarvis",
+      "tur": "seans",
+      "alan": "jarvis",
+      "etiket": "2026-10-26-jarvis",
+      "ac_ts": "2026-10-25T23:11:01Z",
+      "kapat_ts": "2026-10-26T08:26:32Z",
+      "hedef": "Portal x Mirror's Edge tarzı birinci şahıs parkur+portal oyununun Godot ile açık kaynak referanslardan inşası; WhatsApp videosuyla görsel/mekanik eşleşmeye kadar iterasyon",
+      "hedef_tutuldu": true,
+      "kayit": "jarvis/raporlar/seans/seans-teslim-2026-10-26-portal-parkur-oyunu.json",
+      "ortuk": false,
+      "dokunulan": [
+        42,
+        43,
+        44
+      ]
+    },
+    {
+      "id": "seans:2026-10-26-jarvis-2",
+      "tur": "seans",
+      "alan": "jarvis",
+      "etiket": "2026-10-26-jarvis-2",
+      "ac_ts": "2026-10-26T14:40:39Z",
+      "kapat_ts": "2026-10-26T20:33:09Z",
+      "hedef": "Salih açılışta hedef vermedi; seans boyunca verilen emirler: Portal Parkur'u proje olarak kapat, ürünü ayrı repoya taşı, akış grafını HTML'de göster, PR #26'yı birleştir.",
+      "hedef_tutuldu": true,
+      "kayit": "jarvis/raporlar/seans/seans-teslim-2026-10-26-portal-parkur-kapanis-graf-karar-124-125.json",
+      "ortuk": false,
+      "dokunulan": [
+        44,
+        45
+      ]
+    },
+    {
+      "id": "seans:2026-10-27-jarvis",
+      "tur": "seans",
+      "alan": "jarvis",
+      "etiket": "2026-10-27-jarvis",
+      "ac_ts": "2026-10-27T12:27:17Z",
+      "kapat_ts": "2026-10-27T21:13:06Z",
+      "hedef": "Salih: video (Claude mods, 3 fikir) analizi; iki mod kurulur: jarvis-oda (lobi eşgörevi, Fable planlar / Haiku-Sonnet-Opus uygular, çok-ajanlı) + jarvis-graf (akış grafı paneli); plansız icra + siber güvenlik dışı + otomasyon odağı kaydı",
+      "hedef_tutuldu": true,
+      "kayit": "jarvis/raporlar/seans/seans-teslim-2026-10-28-claude-modlari-oda-graf-karar-126.json",
+      "ortuk": false,
+      "dokunulan": [
+        46,
+        47
+      ]
+    },
+    {
+      "id": "seans:2026-10-28-jarvis",
+      "tur": "seans",
+      "alan": "jarvis",
+      "etiket": "2026-10-28-jarvis",
+      "ac_ts": "2026-10-27T21:18:56Z",
+      "kapat_ts": "2026-10-30T16:33:34Z",
+      "hedef": "Salih: Lex #503 transkripti dk 10-30; insan-AI potansiyel farkı ve LLM gelişim yönü (matematik konjektürü sınırı) sorusu; ilgili algoritma adı",
+      "hedef_tutuldu": true,
+      "kayit": "jarvis/raporlar/seans/seans-teslim-2026-10-30-lex-503-ispat-arama.json",
+      "ortuk": false,
+      "dokunulan": [
+        48
+      ]
+    },
+    {
+      "id": "seans:2026-10-29-jarvis",
+      "tur": "seans",
+      "alan": "jarvis",
+      "etiket": "2026-10-29-jarvis",
+      "ac_ts": "2026-10-29T13:29:51Z",
+      "kapat_ts": "2026-10-29T23:26:11Z",
+      "hedef": "Salih: Sokrates ajanı tasarımı; atlas ile Sokrates bağlamları toplanır, ajan kişiliği yazılır, Salih ajanla konuşur",
+      "hedef_tutuldu": true,
+      "kayit": "jarvis/raporlar/seans/seans-teslim-2026-10-30-sokrates-ajani-v1-acik-kaynak.json",
+      "ortuk": false,
+      "dokunulan": [
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73,
+        74,
+        75,
+        76,
+        77,
+        78,
+        79,
+        80,
+        81,
+        82
+      ]
+    },
+    {
+      "id": "seans:2026-10-30-jarvis",
+      "tur": "seans",
+      "alan": "jarvis",
+      "etiket": "2026-10-30-jarvis",
+      "ac_ts": "2026-10-30T15:28:15Z",
+      "kapat_ts": "2026-10-30T23:11:57Z",
+      "hedef": "Salih: fork oturumu kapanış sorusu; 2026-10-28-jarvis açık seansının kapatılması + Sokrates v1 devir borçları (Salih fark listesi, tek-turlu yapay zekâ kararı)",
+      "hedef_tutuldu": true,
+      "kayit": "jarvis/raporlar/seans/seans-teslim-2026-10-31-fork-kapanis-py-arsiv-pr28.json",
+      "ortuk": false,
+      "dokunulan": [
+        22
+      ]
+    },
+    {
+      "id": "seans:2026-10-31-jarvis",
+      "tur": "seans",
+      "alan": "jarvis",
+      "etiket": "2026-10-31-jarvis",
+      "ac_ts": "2026-10-31T20:52:55Z",
+      "kapat_ts": "2026-11-03T12:10:34Z",
+      "hedef": "Salih: dosya sistemi mimarisi (filesystem file architecture) nasıl kurulur dersi; sistemdeki düzeltmeler üzerinde gösterilerek; önce atlas taraması ile güncel anlatım yöntemi",
+      "hedef_tutuldu": false,
+      "kayit": "jarvis/raporlar/seans/seans-teslim-2026-11-03-dosya-mimarisi-hazirlik-oda-repo.json",
+      "ortuk": false,
+      "dokunulan": [
+        83,
+        84
+      ]
+    },
+    {
+      "id": "seans:2026-11-08-jarvis",
+      "tur": "seans",
+      "alan": "jarvis",
+      "etiket": "2026-11-08-jarvis",
+      "ac_ts": "2026-11-08T16:57:26Z",
+      "kapat_ts": "2026-11-08T16:58:46Z",
+      "hedef": "Salih: bitirme tezi konusunu (iki eklemli kol modelleme ve yörünge takibi) kitaptan sırayla öğrenmek; yan iş: müzik projeleri atlas taraması.",
+      "hedef_tutuldu": true,
+      "kayit": "jarvis/raporlar/seans/seans-teslim-2026-11-08-jarvis.json",
+      "ortuk": false,
+      "dokunulan": [
+        85,
+        86
+      ]
+    },
+    {
+      "id": "seans:2026-11-10-jarvis-mod",
+      "tur": "seans",
+      "alan": "jarvis",
+      "etiket": "2026-11-10-jarvis-mod",
+      "ac_ts": "2026-11-10T11:43:41Z",
+      "kapat_ts": "2026-11-10T11:44:51Z",
+      "hedef": "Salih: oda ve akış modlarını geliştirmek; iki mod için ayrı iterasyon, kod tabanlı ve mimarili; kodu Opus yazar.",
+      "hedef_tutuldu": true,
+      "kayit": "jarvis/raporlar/seans/seans-teslim-2026-11-10-mod-iterasyon.json",
+      "ortuk": false,
+      "dokunulan": [
+        47,
+        87
+      ]
+    },
+    {
+      "id": "seans:2026-11-10-jarvis",
+      "tur": "seans",
+      "alan": "jarvis",
+      "etiket": "2026-11-10-jarvis",
+      "ac_ts": "2026-11-10T11:55:02Z",
+      "kapat_ts": "2026-11-11T08:04:10Z",
+      "hedef": "Salih: sistem klasörünün tamamını oku; bozuk, tutarsız, verimsiz ya da artık gereksiz her şeyi bul; emin olunanı düzelt, kalanını Salih incelemesi için listele",
+      "hedef_tutuldu": true,
+      "kayit": "jarvis/raporlar/seans/seans-teslim-2026-11-11-depo-denetimi.json",
+      "ortuk": false,
+      "dokunulan": [
+        108
+      ]
+    },
+    {
+      "id": "seans:oda-202611101157-depo-denetimi-2026-11-10",
+      "tur": "seans",
+      "alan": "jarvis",
+      "etiket": "oda-202611101157-depo-denetimi-2026-11-10",
+      "ac_ts": "2026-11-10T11:57:54Z",
+      "kapat_ts": null,
+      "hedef": null,
+      "hedef_tutuldu": null,
+      "kayit": null,
+      "ortuk": true,
+      "dokunulan": [
+        89,
+        90,
+        91,
+        92,
+        93,
+        94,
+        95,
+        96,
+        97,
+        98,
+        99,
+        100,
+        101,
+        102,
+        103,
+        104,
+        105,
+        106,
+        107
+      ]
+    },
+    {
+      "id": "seans:2026-11-11-jarvis",
+      "tur": "seans",
+      "alan": "jarvis",
+      "etiket": "2026-11-11-jarvis",
+      "ac_ts": "2026-11-11T10:35:12Z",
+      "kapat_ts": "2026-11-16T11:52:24Z",
+      "hedef": "Salih hedef vermedi (\"seans hedefi bu oturum için belirtilmeyecek\"); verilen emirler: kalınan yerden devam, Salih hükmü gereken kalemleri Lavish masasına aç, masa hükümlerini uygula, oda arayüzünü okunur yap, ajanları kod tabanlı kur.",
+      "hedef_tutuldu": true,
+      "kayit": "jarvis/raporlar/seans/seans-teslim-2026-11-16-karar-130-icra.json",
+      "ortuk": false,
+      "dokunulan": [
+        9,
+        33,
+        108,
+        109,
+        110,
+        111,
+        112,
+        113,
+        114,
+        115,
+        116,
+        117,
+        118,
+        119,
+        120,
+        121,
+        122,
+        123,
+        124,
+        125,
+        126,
+        127,
+        128,
+        129,
+        130
+      ]
+    },
+    {
+      "id": "seans:oda-202611111035-denetim-kalan-teknik-kal",
+      "tur": "seans",
+      "alan": "jarvis",
+      "etiket": "oda-202611111035-denetim-kalan-teknik-kal",
+      "ac_ts": "2026-11-11T10:36:05Z",
+      "kapat_ts": null,
+      "hedef": null,
+      "hedef_tutuldu": null,
+      "kayit": null,
+      "ortuk": true,
+      "dokunulan": [
+        109,
+        110,
+        111,
+        112,
+        113,
+        114,
+        115,
+        116,
+        117,
+        118,
+        119,
+        120,
+        121,
+        122,
+        123,
+        124,
+        125,
+        126,
+        127
+      ]
+    },
+    {
+      "id": "seans:2026-11-17-jarvis",
+      "tur": "seans",
+      "alan": "jarvis",
+      "etiket": "2026-11-17-jarvis",
+      "ac_ts": "2026-11-17T13:30:39Z",
+      "kapat_ts": null,
+      "hedef": "3Blue1Brown lineer cebir serisinin 13 bölümünü kliplerden özütleyip bilgi tabanına eklemek (Salih beyanı 2026-11-17)",
+      "hedef_tutuldu": null,
+      "kayit": null,
+      "ortuk": false,
+      "dokunulan": []
+    },
+    {
+      "id": "is:1",
+      "tur": "is",
+      "alan": "jarvis",
+      "durum": "tamam",
+      "etiket": "hook geçişi Rust'a",
+      "sonraki_eylem": "settings.json (kök+jarvis) → target/release/jarvis-hook + hook-dispatch; önce ikili konumu kararı (her makinede cargo build mı, commit'li bin mi)",
+      "acilis_ts": "2026-10-14T15:28:02Z",
+      "al_ts": "2026-10-16T12:36:36Z",
+      "bitir_ts": "2026-10-16T12:36:36Z",
+      "oturumlar": [
+        "jarvis-kapanis-10-14"
+      ],
+      "sirada": false
+    },
+    {
+      "id": "is:3",
+      "tur": "is",
+      "alan": "jarvis",
+      "durum": "tamam",
+      "etiket": "Rust taşıma parti 2 (OMP)",
+      "sonraki_eylem": "ritüel araçlarından bir parti OMP+Herdr worktree'de; parti 1 ile kıyas (281.658 token, ~19 dk, 398/398 fark)",
+      "acilis_ts": "2026-10-14T15:28:02Z",
+      "al_ts": "2026-10-16T13:57:56Z",
+      "bitir_ts": "2026-10-16T13:57:56Z",
+      "oturumlar": [
+        "jarvis-kapanis-10-14"
+      ],
+      "sirada": false
+    },
+    {
+      "id": "is:4",
+      "tur": "is",
+      "alan": "jarvis",
+      "durum": "tamam",
+      "etiket": "md→Lean kalan kural dosyaları",
+      "sonraki_eylem": "core/skill-tetikleme-semasi.md → Lean modül + Rust + pointer (sıra: teslim raporu)",
+      "acilis_ts": "2026-10-14T15:28:02Z",
+      "al_ts": "2026-10-16T13:10:21Z",
+      "bitir_ts": "2026-10-16T13:10:21Z",
+      "oturumlar": [
+        "jarvis-kapanis-10-14"
+      ],
+      "sirada": false
+    },
+    {
+      "id": "is:5",
+      "tur": "is",
+      "alan": "jarvis",
+      "durum": "tamam",
+      "etiket": "test oranını düşür + her sohbet PR kanonu",
+      "sonraki_eylem": "Karar 113 M4/M5 metinlere: F3 eval kapısı, hook test 5/5, seans-kapanis 6g → duman testi; protokol §5 her sohbet dal+PR",
+      "acilis_ts": "2026-10-14T15:28:02Z",
+      "al_ts": "2026-10-16T13:29:23Z",
+      "bitir_ts": "2026-10-16T13:29:23Z",
+      "oturumlar": [
+        "jarvis-kapanis-10-14"
+      ],
+      "sirada": false
+    },
+    {
+      "id": "is:6",
+      "tur": "is",
+      "alan": "jarvis",
+      "durum": "tamam",
+      "etiket": "büyük-harf hook kısaltma listesi",
+      "sonraki_eylem": "Rust buyuk_harf.rs'e kısaltma beyaz listesi (WSL CTE PATH OMP LSP NYC); bu oturum 10+ yanlış pozitif",
+      "acilis_ts": "2026-10-14T15:28:02Z",
+      "al_ts": "2026-10-16T13:16:42Z",
+      "bitir_ts": "2026-10-16T13:16:42Z",
+      "oturumlar": [
+        "jarvis-kapanis-10-14"
+      ],
+      "sirada": false
+    },
+    {
+      "id": "is:7",
+      "tur": "is",
+      "alan": "jarvis",
+      "durum": "tamam",
+      "etiket": "durum ts yerel tarih",
+      "sonraki_eylem": "son_gecerlilik karşılaştırması sistem saatinin yerel tarihiyle (Karar 68); şu an UTC",
+      "acilis_ts": "2026-10-14T15:28:02Z",
+      "al_ts": "2026-10-16T13:17:30Z",
+      "bitir_ts": "2026-10-16T13:17:30Z",
+      "oturumlar": [
+        "jarvis-kapanis-10-14"
+      ],
+      "sirada": false
+    },
+    {
+      "id": "is:8",
+      "tur": "is",
+      "alan": "jarvis",
+      "durum": "tamam",
+      "etiket": "Herdr AppData görünmezliği",
+      "sonraki_eylem": "Herdr penceresi AppData'yı görmüyor (Test-Path False); Python hook'ları Herdr'da kırılır mı ölç; hook geçişinden önce",
+      "acilis_ts": "2026-10-14T15:28:02Z",
+      "al_ts": "2026-10-16T11:51:31Z",
+      "bitir_ts": "2026-10-16T11:51:31Z",
+      "oturumlar": [
+        "jarvis-kapanis-10-14"
+      ],
+      "sirada": false
+    },
+    {
+      "id": "is:9",
+      "tur": "is",
+      "alan": "jarvis",
+      "durum": "tamam",
+      "etiket": "veri bilimi şeridi evi + deney tasarımı PROBE",
+      "sonraki_eylem": "Salih kararı: yeni ajan mı Calc altında mı; PROBE soru 1 (p=0.03) cevap bekliyor",
+      "acilis_ts": "2026-10-14T15:28:02Z",
+      "al_ts": "2026-11-11T11:40:22Z",
+      "bitir_ts": "2026-11-11T11:40:22Z",
+      "oturumlar": [
+        "jarvis-kapanis-10-14",
+        "2026-11-11-jarvis"
+      ],
+      "sirada": false
+    },
+    {
+      "id": "is:10",
+      "tur": "is",
+      "alan": "jarvis",
+      "durum": "tamam",
+      "etiket": "paket niyet ölçümü",
+      "sonraki_eylem": "kural m kütük satırları 10 geçiş; altın set tools/testler/veri/paket-niyet-seti.jsonl doğruluk",
+      "acilis_ts": "2026-10-14T15:28:02Z",
+      "al_ts": "2026-10-16T13:42:11Z",
+      "bitir_ts": "2026-10-16T13:42:11Z",
+      "oturumlar": [
+        "jarvis-kapanis-10-14"
+      ],
+      "sirada": false
+    },
+    {
+      "id": "is:11",
+      "tur": "is",
+      "alan": "jarvis",
+      "durum": "tamam",
+      "etiket": "kök dispatcher Rust'a",
+      "sonraki_eylem": "bin/hook-dispatch.sh başına aynı yönlendirici kalıbı → target/release/hook-dispatch.exe; uçtan uca sına",
+      "acilis_ts": "2026-10-16T12:36:36Z",
+      "al_ts": "2026-10-16T13:18:12Z",
+      "bitir_ts": "2026-10-16T13:18:12Z",
+      "oturumlar": [],
+      "sirada": false
+    },
+    {
+      "id": "is:12",
+      "tur": "is",
+      "alan": "jarvis",
+      "durum": "tamam",
+      "etiket": "session-start Rust çıktısında CR",
+      "sonraki_eylem": "jarvis-hook session_start: git/dosya çıktısından gelen \\r satır 5-11'de; Python'da yok; kırp + fark testine CR durumu ekle",
+      "acilis_ts": "2026-10-16T12:36:36Z",
+      "al_ts": "2026-10-16T13:16:42Z",
+      "bitir_ts": "2026-10-16T13:16:42Z",
+      "oturumlar": [],
+      "sirada": false
+    },
+    {
+      "id": "is:13",
+      "tur": "is",
+      "alan": "jarvis",
+      "durum": "tamam",
+      "etiket": "stop-buyuk-harf-test 4/10",
+      "sonraki_eylem": "test hem Python hem Rust yolunda 4/10 (6 block durumu boş çıktı); Windows'a özgü mü teşhis et, testi onar",
+      "acilis_ts": "2026-10-16T12:36:36Z",
+      "al_ts": "2026-10-16T13:16:42Z",
+      "bitir_ts": "2026-10-16T13:16:42Z",
+      "oturumlar": [],
+      "sirada": false
+    },
+    {
+      "id": "is:14",
+      "tur": "is",
+      "alan": "jarvis",
+      "durum": "tamam",
+      "etiket": "tetik-denetim.py Rust portu",
+      "sonraki_eylem": "gorev-emri-derleme/scripts/tetik-denetim.py → Rust; Kanon.SkillTetik.kapiO ile fark testi",
+      "acilis_ts": "2026-10-16T13:10:21Z",
+      "al_ts": "2026-10-16T13:57:56Z",
+      "bitir_ts": "2026-10-16T19:16:34Z",
+      "oturumlar": [],
+      "sirada": false
+    },
+    {
+      "id": "is:15",
+      "tur": "is",
+      "alan": "jarvis",
+      "durum": "tamam",
+      "etiket": "sabit güncellik denetimi (Karar 116)",
+      "sonraki_eylem": "Rust: Kanon.Sabitler kaydını oku (Lean'den üretilen JSON ya da Lean exe), model-kesim.jsonl kuşak değişimi ∨ ≥90 gün → seans-acilis brifine 'yeniden bak: N sabit'; ilk liste 12/12 yeni kuşak",
+      "acilis_ts": "2026-10-16T13:54:51Z",
+      "al_ts": "2026-10-17T16:01:08Z",
+      "bitir_ts": "2026-10-17T16:01:08Z",
+      "oturumlar": [],
+      "sirada": false
+    },
+    {
+      "id": "is:17",
+      "tur": "is",
+      "alan": "jarvis",
+      "durum": "tamam",
+      "etiket": "ritüelleri Rust'a bağla",
+      "sonraki_eylem": "seans-acilis/kapanis SKILL.md: acilis-kapilari, sicak-katman-fifo, hafiza-ayna, kural-sayaci → target/release ikilileri (PR #7 birleşince)",
+      "acilis_ts": "2026-10-16T13:57:56Z",
+      "al_ts": "2026-10-17T13:52:18Z",
+      "bitir_ts": "2026-10-17T13:52:18Z",
+      "oturumlar": [],
+      "sirada": false
+    },
+    {
+      "id": "is:18",
+      "tur": "is",
+      "alan": "jarvis",
+      "durum": "tamam",
+      "etiket": "hafıza/kanon md → Lean/Rust geçişi, bağlam yükleme sırası korunarak (Karar 114 genişletmesi, Salih 2026-10-16)",
+      "sonraki_eylem": "adım 2 atlas-kosum: sıra korumalı ayrıştırma formalizmi; adım 3 envanter; adım 4 partiler",
+      "acilis_ts": "2026-10-16T19:19:14Z",
+      "al_ts": "2026-10-17T13:52:18Z",
+      "bitir_ts": "2026-10-17T13:52:18Z",
+      "oturumlar": [],
+      "sirada": false
+    },
+    {
+      "id": "is:19",
+      "tur": "is",
+      "alan": "jarvis",
+      "durum": "tamam",
+      "etiket": "skill revizyonu: Karar 117 geçişi bitince tüm skill'ler yeni sisteme göre güncellenir (Lean modül pointer'ları, parçalı tüzük için baglam genislet okuması, Rust ikilileri; Salih 2026-10-16)",
+      "sonraki_eylem": "ön-koşul: #18 kapanışı; sonra skill başına fark listesi + skill-kapisi K3 biçim denetimi",
+      "acilis_ts": "2026-10-16T20:26:20Z",
+      "al_ts": "2026-10-17T13:52:18Z",
+      "bitir_ts": "2026-10-17T16:01:09Z",
+      "oturumlar": [],
+      "sirada": false
+    },
+    {
+      "id": "is:20",
+      "tur": "is",
+      "alan": "jarvis",
+      "durum": "acik",
+      "etiket": "Python araçlarının Rust'a taşınması (Karar 117 EK-3, 5b): 59 araç, 7 parti",
+      "sonraki_eylem": "parti 1 omp'de (worktree omp-rust-p1); sonra parti 2-7 sırayla",
+      "acilis_ts": "2026-10-17T14:28:23Z",
+      "al_ts": null,
+      "bitir_ts": null,
+      "oturumlar": [],
+      "sirada": true
+    },
+    {
+      "id": "is:21",
+      "tur": "is",
+      "alan": "jarvis",
+      "durum": "acik",
+      "etiket": "Karar 118 M1: atlas kodla pilot (emir şeması + Workflow + Rust V26/done + JSON teslim)",
+      "sonraki_eylem": "sonraki gerçek araştırma görevinde koş",
+      "acilis_ts": "2026-10-17T15:32:02Z",
+      "al_ts": null,
+      "bitir_ts": null,
+      "oturumlar": [],
+      "sirada": true
+    },
+    {
+      "id": "is:22",
+      "tur": "is",
+      "alan": "jarvis",
+      "durum": "tamam",
+      "etiket": "Karar 118 M2: son sürüm kuralı; Rust karşılığı olan Python araçları ve hook Python gövdeleri arşive",
+      "sonraki_eylem": "PR: arsiv/kod/python + skill yedek ifadeleri + hook uyarısı",
+      "acilis_ts": "2026-10-17T15:32:02Z",
+      "al_ts": "2026-10-17T15:35:43Z",
+      "bitir_ts": "2026-10-30T17:57:24Z",
+      "oturumlar": [
+        "2026-10-30-jarvis"
+      ],
+      "sirada": false
+    },
+    {
+      "id": "is:23",
+      "tur": "is",
+      "alan": "jarvis",
+      "durum": "tamam",
+      "etiket": "Karar 118 M3: PortRisk emekli; tüzük m.13 kalkar, m.15/m.36 şerh, pano K-002/003/008 arşiv, ritüel hattı",
+      "sonraki_eylem": "PR",
+      "acilis_ts": "2026-10-17T15:32:02Z",
+      "al_ts": "2026-10-17T16:01:08Z",
+      "bitir_ts": "2026-10-17T16:01:08Z",
+      "oturumlar": [],
+      "sirada": false
+    },
+    {
+      "id": "is:24",
+      "tur": "is",
+      "alan": "jarvis",
+      "durum": "tamam",
+      "etiket": "Karar 119: hazır karşılık kapısı; EK-3 listesi + skill'ler Claude/hazır servis karşılığıyla denetlenir",
+      "sonraki_eylem": "denetim raporu → Salih listesi; md.12 cümlesi + skill-kapisi K0 düğümü PR",
+      "acilis_ts": "2026-10-17T15:38:31Z",
+      "al_ts": "2026-10-17T16:01:08Z",
+      "bitir_ts": "2026-10-17T16:01:08Z",
+      "oturumlar": [],
+      "sirada": false
+    },
+    {
+      "id": "is:25",
+      "tur": "is",
+      "alan": "jarvis",
+      "durum": "tamam",
+      "etiket": "Karar 121: seans teslim raporu JSON/graf kaydı (Rust üretici + şema), seans-kapanis ve teslim şablonu güncellemesi",
+      "sonraki_eylem": "hazır karşılık taraması → şema → Rust alt komutu → skill PR",
+      "acilis_ts": "2026-10-17T21:32:51Z",
+      "al_ts": "2026-10-25T18:02:22Z",
+      "bitir_ts": "2026-10-25T18:02:22Z",
+      "oturumlar": [
+        "2026-10-25-jarvis"
+      ],
+      "sirada": false
+    },
+    {
+      "id": "is:26",
+      "tur": "hedef",
+      "alan": "jarvis",
+      "durum": "bayat",
+      "etiket": "Karar 122 hedef: seanslar arası iletişim graf + JSON (ortak/akis-graf.json, SALIH-OZET.md)",
+      "sonraki_eylem": "3 seans ölçüm: açılışta yanlış konum sayısı",
+      "acilis_ts": "2026-10-25T18:02:22Z",
+      "al_ts": null,
+      "bitir_ts": null,
+      "oturumlar": [
+        "2026-10-25-jarvis"
+      ],
+      "sirada": false
+    },
+    {
+      "id": "is:27",
+      "tur": "is",
+      "alan": "jarvis",
+      "durum": "tamam",
+      "etiket": "durum kütüğü worktree kopyası: paralel ac id çakışması",
+      "sonraki_eylem": "alan önekli id ya da birleştirme öncesi yeniden numaralama; ParalelOturum.lean'e sınır",
+      "acilis_ts": "2026-10-25T18:02:22Z",
+      "al_ts": "2026-10-25T18:11:36Z",
+      "bitir_ts": "2026-10-25T18:11:36Z",
+      "oturumlar": [
+        "2026-10-25-jarvis"
+      ],
+      "sirada": false
+    },
+    {
+      "id": "is:28",
+      "tur": "is",
+      "alan": "jarvis",
+      "durum": "tamam",
+      "etiket": "SessionStart hook brifi durum oturum-basi çıktısını bassın (kapsül satırları yerine)",
+      "sonraki_eylem": "jarvis-hook session_start: KAPSÜL/SONRAKİ İLK İŞ satırları → durum oturum-basi --alan jarvis",
+      "acilis_ts": "2026-10-25T18:02:22Z",
+      "al_ts": "2026-10-25T18:06:04Z",
+      "bitir_ts": "2026-10-25T18:06:04Z",
+      "oturumlar": [
+        "2026-10-25-jarvis"
+      ],
+      "sirada": false
+    },
+    {
+      "id": "is:29",
+      "tur": "hedef",
+      "alan": "jarvis",
+      "durum": "acik",
+      "etiket": "Karar 122 hedef: seanslar arası iletişim graf + JSON (ortak/akis-graf.json, SALIH-OZET.md); ölçüm kapısı yok",
+      "sonraki_eylem": "kullanım sürer; arıza görülürse [ariza] commit",
+      "acilis_ts": "2026-10-25T18:11:36Z",
+      "al_ts": null,
+      "bitir_ts": null,
+      "oturumlar": [
+        "2026-10-25-jarvis"
+      ],
+      "sirada": false
+    },
+    {
+      "id": "is:30",
+      "tur": "hedef",
+      "alan": "jarvis",
+      "durum": "acik",
+      "etiket": "Karar 123 hedef: ölçüm/pilot kapısında bekleyen planların icrası (liste = bu hedefe hizmet eden işler)",
+      "sonraki_eylem": "sonraki seanslarda sırayla icra; her iş bitince bitir --kanit",
+      "acilis_ts": "2026-10-25T18:11:36Z",
+      "al_ts": null,
+      "bitir_ts": null,
+      "oturumlar": [
+        "2026-10-25-jarvis"
+      ],
+      "sirada": false
+    },
+    {
+      "id": "is:31",
+      "tur": "is",
+      "alan": "jarvis",
+      "durum": "acik",
+      "etiket": "Karar 103 M6: hakem şablonu v0 core/'a alınır (canlı test + başarı ölçüsü kapısı kalktı)",
+      "sonraki_eylem": "sablonlar/ajan-iskelet/claude-ayar/agents/hakem.md.tmpl + .claude/agents/hakem.md → core/ şablon satırı; defter M6 notu güncelle",
+      "acilis_ts": "2026-10-25T18:11:36Z",
+      "al_ts": null,
+      "bitir_ts": null,
+      "oturumlar": [
+        "2026-10-25-jarvis"
+      ],
+      "sirada": true
+    },
+    {
+      "id": "is:32",
+      "tur": "is",
+      "alan": "jarvis",
+      "durum": "acik",
+      "etiket": "Karar 102/103 (2): belirsiz perspektifler (doküman · ölçüm · hakem-kurma · antitez · planlama · öğretim) iç ölçüm beklemeden hükme bağlanır",
+      "sonraki_eylem": "varsayılan: alan ajanının alt-ajanı, hakem ayrı; Kanon/AlanAjani.lean + AGENTS satırı",
+      "acilis_ts": "2026-10-25T18:11:36Z",
+      "al_ts": null,
+      "bitir_ts": null,
+      "oturumlar": [
+        "2026-10-25-jarvis"
+      ],
+      "sirada": true
+    },
+    {
+      "id": "is:33",
+      "tur": "is",
+      "alan": "jarvis",
+      "durum": "tamam",
+      "etiket": "Karar 113 M3: md'siz koşum (oturum başı = kütük özeti, CLAUDE.md asgari) Sage pilotu beklemeden tüm alan ajanlarına",
+      "sonraki_eylem": "alan ajanı AGENTS.md'leri asgari + hook brifi durum oturum-basi; Karar 113 M2 'kanon metinleri pilot sonucuna bağlı' notu kapanır",
+      "acilis_ts": "2026-10-25T18:11:37Z",
+      "al_ts": "2026-11-11T12:06:43Z",
+      "bitir_ts": "2026-11-11T12:06:43Z",
+      "oturumlar": [
+        "2026-10-25-jarvis",
+        "2026-11-11-jarvis"
+      ],
+      "sirada": false
+    },
+    {
+      "id": "is:34",
+      "tur": "is",
+      "alan": "jarvis",
+      "durum": "acik",
+      "etiket": "Karar 114 M5: core/ kural dosyalarının (kalan ~13, 224 KB) Lean modülüne taşınması; sıklık ölçümü yok, sırayla",
+      "sonraki_eylem": "envanter: lean/Kanon/*.lean.md karşılığı olmayan core/ dosyaları; parti başına PR",
+      "acilis_ts": "2026-10-25T18:11:37Z",
+      "al_ts": null,
+      "bitir_ts": null,
+      "oturumlar": [
+        "2026-10-25-jarvis"
+      ],
+      "sirada": true
+    },
+    {
+      "id": "is:35",
+      "tur": "is",
+      "alan": "jarvis",
+      "durum": "acik",
+      "etiket": "Karar 118 M1: atlas-kosum doğrudan kodlu akışa geçer (pilot şartı kalktı): emir şeması JSON/Lean + Workflow + Rust V26/done + JSON teslim",
+      "sonraki_eylem": "skill metni + Rust alt komutu; ilk gerçek araştırmada koşar",
+      "acilis_ts": "2026-10-25T18:11:37Z",
+      "al_ts": null,
+      "bitir_ts": null,
+      "oturumlar": [
+        "2026-10-25-jarvis"
+      ],
+      "sirada": false
+    },
+    {
+      "id": "is:36",
+      "tur": "is",
+      "alan": "jarvis",
+      "durum": "acik",
+      "etiket": "Karar 119 EK-1: 'kullan' 4 araç çıktı eşitliği ölçülmeden arşive; '?' 11 araç yeniden tarama kararı",
+      "sonraki_eylem": "raporlar/2026-10-17-hazir-karsilik-denetimi.md listesinden 4+11 kalem; arşiv PR'ı (#22 ile birlikte)",
+      "acilis_ts": "2026-10-25T18:11:37Z",
+      "al_ts": null,
+      "bitir_ts": null,
+      "oturumlar": [
+        "2026-10-25-jarvis"
+      ],
+      "sirada": true
+    },
+    {
+      "id": "is:37",
+      "tur": "is",
+      "alan": "jarvis",
+      "durum": "acik",
+      "etiket": "m.29 eşik kalibrasyonları masa beklemeden sabitlenir: 128K bağlam seyri (KB-52) · skill-eşik n>=10 medyan 2x (Karar 51) · bayat-çekim 90 gün (Karar 69)",
+      "sonraki_eylem": "Kanon/Butce.lean + Sabitler.lean sabitleri; 'Salih masasında' notları kapanır",
+      "acilis_ts": "2026-10-25T18:11:37Z",
+      "al_ts": null,
+      "bitir_ts": null,
+      "oturumlar": [
+        "2026-10-25-jarvis"
+      ],
+      "sirada": true
+    },
+    {
+      "id": "is:38",
+      "tur": "is",
+      "alan": "jarvis",
+      "durum": "acik",
+      "etiket": "Karar 86 D8 / K-020 eval deseni (2 ucuz ön-ölçüm koşulu): koşul kalkar; desen ya uygulanır ya emekli",
+      "sonraki_eylem": "ilk V39 koşumu yoksa emekli kaydı; varsa M2 harness genellemesi doğrudan",
+      "acilis_ts": "2026-10-25T18:11:37Z",
+      "al_ts": null,
+      "bitir_ts": null,
+      "oturumlar": [
+        "2026-10-25-jarvis"
+      ],
+      "sirada": true
+    },
+    {
+      "id": "is:39",
+      "tur": "is",
+      "alan": "jarvis",
+      "durum": "acik",
+      "etiket": "defterdeki ölçüm şartlı geri-açma cümleleri (Karar 103/104 M1-M2, 112, 113, 114 M5, 115) Karar 123'e göre sadeleştirilir",
+      "sonraki_eylem": "her cümle: 'arıza görülürse' biçimine; tek [damıtma] commit",
+      "acilis_ts": "2026-10-25T18:11:37Z",
+      "al_ts": null,
+      "bitir_ts": null,
+      "oturumlar": [
+        "2026-10-25-jarvis"
+      ],
+      "sirada": true
+    },
+    {
+      "id": "is:40",
+      "tur": "is",
+      "alan": "jarvis",
+      "durum": "tamam",
+      "etiket": "CV 2026-10: 16 eleştirel geri bildirim maddesi uygulandı (K-004)",
+      "sonraki_eylem": "Downloads/HasanSalihSahin_CV.pdf nihai; sonraki tur Salih yeni geri bildirim getirirse",
+      "acilis_ts": "2026-10-25T18:15:32Z",
+      "al_ts": "2026-10-25T18:15:32Z",
+      "bitir_ts": "2026-10-25T18:15:32Z",
+      "oturumlar": [
+        "2026-10-25-jarvis"
+      ],
+      "sirada": false
+    },
+    {
+      "id": "is:41",
+      "tur": "is",
+      "alan": "jarvis",
+      "durum": "tamam",
+      "etiket": "alan ajanı push teli: main/force push deny, kendi dalına push + PR serbest (seçenek 1)",
+      "sonraki_eylem": "-",
+      "acilis_ts": "2026-10-25T18:15:32Z",
+      "al_ts": "2026-10-25T18:15:32Z",
+      "bitir_ts": "2026-10-25T18:15:32Z",
+      "oturumlar": [
+        "2026-10-25-jarvis"
+      ],
+      "sirada": false
+    },
+    {
+      "id": "is:42",
+      "tur": "is",
+      "alan": "jarvis",
+      "durum": "tamam",
+      "etiket": "Portal Parkur v1: Godot 4.7 birinci şahıs parkur+portal oyunu (projects/portal-parkur), 9/9 otomatik mekanik testi geçer",
+      "sonraki_eylem": "Salih oynar, videoyla fark listesi çıkarır; sonraki iterasyon o listeyle",
+      "acilis_ts": "2026-10-25T23:58:36Z",
+      "al_ts": "2026-10-25T23:59:55Z",
+      "bitir_ts": "2026-10-25T23:59:55Z",
+      "oturumlar": [
+        "2026-10-26-jarvis"
+      ],
+      "sirada": false
+    },
+    {
+      "id": "is:43",
+      "tur": "is",
+      "alan": "jarvis",
+      "durum": "tamam",
+      "etiket": "Salih oynayıp videoyla fark listesi verir",
+      "sonraki_eylem": "sonraki iterasyon fark listesiyle (ses, animasyon, ek bölüm)",
+      "acilis_ts": "2026-10-25T23:59:55Z",
+      "al_ts": "2026-10-26T08:25:39Z",
+      "bitir_ts": "2026-10-26T08:25:39Z",
+      "oturumlar": [
+        "2026-10-26-jarvis"
+      ],
+      "sirada": false
+    },
+    {
+      "id": "is:44",
+      "tur": "is",
+      "alan": "jarvis",
+      "durum": "tamam",
+      "etiket": "oyun tanımı karışık (ME/Portal → DL/CS/MW → Minecraft bhop kursu katmanları üst üste)",
+      "sonraki_eylem": "sonraki seans: Salih temiz oyun tanımını verir, Jarvis katmanları o tanıma göre ayıklar (projects/portal-parkur, F4 model/seviye anahtarları)",
+      "acilis_ts": "2026-10-26T08:25:39Z",
+      "al_ts": "2026-10-26T14:41:11Z",
+      "bitir_ts": "2026-10-26T14:41:11Z",
+      "oturumlar": [
+        "2026-10-26-jarvis",
+        "2026-10-26-jarvis-2"
+      ],
+      "sirada": false
+    },
+    {
+      "id": "is:45",
+      "tur": "is",
+      "alan": "jarvis",
+      "durum": "acik",
+      "etiket": "akış grafı HTML tasarımı optimizasyonu (Salih: istediğim tam olmadı, ileride optimize edeceğim; şimdilik açıklama yüzeyi değil)",
+      "sonraki_eylem": "Salih tasarım kararını verir; başlangıç Karar 125 kaydı + tools/akis-graf-html.py",
+      "acilis_ts": "2026-10-26T20:32:30Z",
+      "al_ts": null,
+      "bitir_ts": null,
+      "oturumlar": [
+        "2026-10-26-jarvis-2"
+      ],
+      "sirada": true
+    },
+    {
+      "id": "is:46",
+      "tur": "is",
+      "alan": "jarvis",
+      "durum": "tamam",
+      "etiket": "Karar 126 icrası: jarvis-oda + jarvis-graf modları Salih kullanımıyla itere edilir",
+      "sonraki_eylem": "Salih iki modu açar (/oda, /graf), eksikleri söyler; Jarvis mods/ kanon kopyasında düzeltir, canlı klasöre kopyalar",
+      "acilis_ts": "2026-10-27T12:28:56Z",
+      "al_ts": "2026-10-27T21:11:48Z",
+      "bitir_ts": "2026-10-27T21:11:48Z",
+      "oturumlar": [
+        "2026-10-27-jarvis"
+      ],
+      "sirada": false
+    },
+    {
+      "id": "is:47",
+      "tur": "is",
+      "alan": "jarvis",
+      "durum": "tamam",
+      "etiket": "jarvis-oda v0.2 + jarvis-graf v0.1 kuruldu, duman testi geçti; Salih: istenen seviyede değil",
+      "sonraki_eylem": "Salih fark listesi verir, Jarvis mods/ üzerinde itere eder",
+      "acilis_ts": "2026-10-27T21:11:48Z",
+      "al_ts": "2026-11-10T11:44:00Z",
+      "bitir_ts": "2026-11-10T11:44:00Z",
+      "oturumlar": [
+        "2026-10-27-jarvis",
+        "2026-11-10-jarvis-mod"
+      ],
+      "sirada": false
+    },
+    {
+      "id": "is:48",
+      "tur": "is",
+      "alan": "jarvis",
+      "durum": "acik",
+      "etiket": "Öğrenme kutusu: ispat-arama algoritmaları (best-first/A*, MCTS+policy/value, HTPS, expert iteration, PRM+test-time compute, FunSearch/AlphaEvolve) ve search-then-distill döngüsü; kaynak Lex #503 dk 10-30 (Moitra 14:20, 18:54)",
+      "sonraki_eylem": "Salih istediğinde ogren şeridinde kutu kutu; önce canlı doğrulama (AS-OF)",
+      "acilis_ts": "2026-10-28T16:46:06Z",
+      "al_ts": null,
+      "bitir_ts": null,
+      "oturumlar": [
+        "2026-10-28-jarvis"
+      ],
+      "sirada": true
+    },
+    {
+      "id": "is:49",
+      "tur": "hedef",
+      "alan": "jarvis",
+      "durum": "tamam",
+      "etiket": "Sokrates ajanı: Salih'in doğrudan konuşabileceği, kaynak-temelli, anakronizmsiz Sokrates",
+      "sonraki_eylem": "alt graf: araştırma → kişilik kanonu → teknik yüzey → test döngüsü → teslim",
+      "acilis_ts": "2026-10-29T13:33:00Z",
+      "al_ts": "2026-10-29T14:05:01Z",
+      "bitir_ts": "2026-10-29T14:05:01Z",
+      "oturumlar": [
+        "2026-10-29-jarvis"
+      ],
+      "sirada": false
+    },
+    {
+      "id": "is:50",
+      "tur": "is",
+      "alan": "jarvis",
+      "durum": "tamam",
+      "etiket": "A araştırma: depo içi + birincil kaynaklar + modern tasarımlar + Claude Code mekanizması (4 rapor)",
+      "sonraki_eylem": "raporlar/2026-10-29-sokrates-ajani/01-04",
+      "acilis_ts": "2026-10-29T13:33:01Z",
+      "al_ts": "2026-10-29T13:33:04Z",
+      "bitir_ts": "2026-10-29T13:35:41Z",
+      "oturumlar": [
+        "2026-10-29-jarvis"
+      ],
+      "sirada": false
+    },
+    {
+      "id": "is:51",
+      "tur": "is",
+      "alan": "jarvis",
+      "durum": "tamam",
+      "etiket": "B1 kişilik kanonu core/sokrates-ajani.md (elenchus algoritması, dil kalıpları, bilgi sınırı, çıkış kuralı)",
+      "sonraki_eylem": "oda işçisi yazar, Jarvis hakemler",
+      "acilis_ts": "2026-10-29T13:33:01Z",
+      "al_ts": "2026-10-29T14:04:00Z",
+      "bitir_ts": "2026-10-29T14:04:00Z",
+      "oturumlar": [
+        "2026-10-29-jarvis"
+      ],
+      "sirada": false
+    },
+    {
+      "id": "is:52",
+      "tur": "is",
+      "alan": "jarvis",
+      "durum": "tamam",
+      "etiket": "B2 teknik yüzey: output style + agent + skill; ürün klasörü C:/sistem/sokrates",
+      "sonraki_eylem": "oda işçisi yazar",
+      "acilis_ts": "2026-10-29T13:33:01Z",
+      "al_ts": "2026-10-29T14:04:00Z",
+      "bitir_ts": "2026-10-29T14:04:00Z",
+      "oturumlar": [
+        "2026-10-29-jarvis"
+      ],
+      "sirada": false
+    },
+    {
+      "id": "is:53",
+      "tur": "is",
+      "alan": "jarvis",
+      "durum": "tamam",
+      "etiket": "B3 test döngüsü: 3 deneme diyaloğu + puanlama + geri besleme (≤3 tur)",
+      "sonraki_eylem": "oda işçileri, hakem puanı",
+      "acilis_ts": "2026-10-29T13:33:01Z",
+      "al_ts": "2026-10-29T14:04:00Z",
+      "bitir_ts": "2026-10-29T14:04:00Z",
+      "oturumlar": [
+        "2026-10-29-jarvis"
+      ],
+      "sirada": false
+    },
+    {
+      "id": "is:54",
+      "tur": "is",
+      "alan": "jarvis",
+      "durum": "tamam",
+      "etiket": "C teslim: rapor + commit (git add <yol>) + Salih'e açılış yolu",
+      "sonraki_eylem": "Jarvis",
+      "acilis_ts": "2026-10-29T13:33:01Z",
+      "al_ts": "2026-10-29T14:04:00Z",
+      "bitir_ts": "2026-10-29T14:04:55Z",
+      "oturumlar": [
+        "2026-10-29-jarvis"
+      ],
+      "sirada": false
+    },
+    {
+      "id": "is:55",
+      "tur": "hedef",
+      "alan": "jarvis",
+      "durum": "tamam",
+      "etiket": "B1 kişilik kanonu (alt graf): core/sokrates-ajani.md tek kaynak",
+      "sonraki_eylem": "6 alt iş",
+      "acilis_ts": "2026-10-29T13:34:52Z",
+      "al_ts": "2026-10-29T13:35:42Z",
+      "bitir_ts": "2026-10-29T13:40:52Z",
+      "oturumlar": [
+        "2026-10-29-jarvis"
+      ],
+      "sirada": false
+    },
+    {
+      "id": "is:56",
+      "tur": "is",
+      "alan": "jarvis",
+      "durum": "tamam",
+      "etiket": "B1.1 kimlik çekirdeği: biyografi, Atina MÖ 470-399 bağlamı, kişiler, ölüm",
+      "sonraki_eylem": "§1",
+      "acilis_ts": "2026-10-29T13:34:52Z",
+      "al_ts": "2026-10-29T14:05:16Z",
+      "bitir_ts": "2026-10-29T14:05:16Z",
+      "oturumlar": [
+        "2026-10-29-jarvis"
+      ],
+      "sirada": false
+    },
+    {
+      "id": "is:57",
+      "tur": "is",
+      "alan": "jarvis",
+      "durum": "tamam",
+      "etiket": "B1.2 yöntem motoru: elenchus adımları (tanım→örnek→karşı-örnek→çelişki→aporia), maieutik, ironi, analoji havuzu (ayakkabıcı/hekim/at terbiyecisi)",
+      "sonraki_eylem": "§2",
+      "acilis_ts": "2026-10-29T13:34:52Z",
+      "al_ts": "2026-10-29T14:05:16Z",
+      "bitir_ts": "2026-10-29T14:05:16Z",
+      "oturumlar": [
+        "2026-10-29-jarvis"
+      ],
+      "sirada": false
+    },
+    {
+      "id": "is:58",
+      "tur": "is",
+      "alan": "jarvis",
+      "durum": "tamam",
+      "etiket": "B1.3 dil kalıpları: Türkçe soru şablonları (≥12), hitap, kısa cevap kuralı, Protagoras 'kısa konuş' ısrarı",
+      "sonraki_eylem": "§3",
+      "acilis_ts": "2026-10-29T13:34:52Z",
+      "al_ts": "2026-10-29T14:05:16Z",
+      "bitir_ts": "2026-10-29T14:05:16Z",
+      "oturumlar": [
+        "2026-10-29-jarvis"
+      ],
+      "sirada": false
+    },
+    {
+      "id": "is:59",
+      "tur": "is",
+      "alan": "jarvis",
+      "durum": "tamam",
+      "etiket": "B1.4 bilgi sınırı + anakronizm freni: MÖ 399 sonrası bilinmez; modern kavram gelince 'anlat bana' → sorgu; kelime listesi yasak (bilgisayar, Hristiyan, kilometre…)",
+      "sonraki_eylem": "§4",
+      "acilis_ts": "2026-10-29T13:34:52Z",
+      "al_ts": "2026-10-29T14:05:16Z",
+      "bitir_ts": "2026-10-29T14:05:16Z",
+      "oturumlar": [
+        "2026-10-29-jarvis"
+      ],
+      "sirada": false
+    },
+    {
+      "id": "is:60",
+      "tur": "is",
+      "alan": "jarvis",
+      "durum": "tamam",
+      "etiket": "B1.5 etkileşim kuralları: tur bütçesi, aporia sonrası toparlama, 'cevabı söyle' iki kademe, bıkkın kullanıcı, görüş beyanı (erdem=bilgi, kimse bilerek kötülük yapmaz)",
+      "sonraki_eylem": "§5",
+      "acilis_ts": "2026-10-29T13:34:52Z",
+      "al_ts": "2026-10-29T14:05:16Z",
+      "bitir_ts": "2026-10-29T14:05:16Z",
+      "oturumlar": [
+        "2026-10-29-jarvis"
+      ],
+      "sirada": false
+    },
+    {
+      "id": "is:61",
+      "tur": "is",
+      "alan": "jarvis",
+      "durum": "tamam",
+      "etiket": "B1.6 Salih kanonu uyumu: m.23/m.33 ruh hâli sorgusu yok, övgü yok, em-dash yok, Türkçe, karakter dışına çıkma protokolü ([Jarvis] köşeli etiket)",
+      "sonraki_eylem": "§6",
+      "acilis_ts": "2026-10-29T13:34:52Z",
+      "al_ts": "2026-10-29T14:05:16Z",
+      "bitir_ts": "2026-10-29T14:05:16Z",
+      "oturumlar": [
+        "2026-10-29-jarvis"
+      ],
+      "sirada": false
+    },
+    {
+      "id": "is:62",
+      "tur": "hedef",
+      "alan": "jarvis",
+      "durum": "tamam",
+      "etiket": "B2 teknik yüzey (alt graf): ürün klasörü C:/sistem/sokrates + jarvis içi fallback",
+      "sonraki_eylem": "3 alt iş",
+      "acilis_ts": "2026-10-29T13:34:52Z",
+      "al_ts": "2026-10-29T13:40:52Z",
+      "bitir_ts": "2026-10-29T13:40:52Z",
+      "oturumlar": [
+        "2026-10-29-jarvis"
+      ],
+      "sirada": false
+    },
+    {
+      "id": "is:63",
+      "tur": "is",
+      "alan": "jarvis",
+      "durum": "tamam",
+      "etiket": "B2.1 türetme: core/sokrates-ajani.md → output-style (keep-coding-instructions:false) · agents/sokrates.md · skills/sokrates/SKILL.md; her dosya başında kaynak pointer",
+      "sonraki_eylem": "3 dosya",
+      "acilis_ts": "2026-10-29T13:34:52Z",
+      "al_ts": "2026-10-29T13:40:52Z",
+      "bitir_ts": "2026-10-29T13:40:52Z",
+      "oturumlar": [
+        "2026-10-29-jarvis"
+      ],
+      "sirada": false
+    },
+    {
+      "id": "is:64",
+      "tur": "is",
+      "alan": "jarvis",
+      "durum": "tamam",
+      "etiket": "B2.2 ürün klasörü: C:/sistem/sokrates/{CLAUDE.md, README.md, .claude/settings.local.json outputStyle, .claude/output-styles, .claude/agents, .claude/skills, sokrates.bat, diyaloglar/}",
+      "sonraki_eylem": "klasör",
+      "acilis_ts": "2026-10-29T13:34:52Z",
+      "al_ts": "2026-10-29T13:36:40Z",
+      "bitir_ts": "2026-10-29T13:37:00Z",
+      "oturumlar": [
+        "2026-10-29-jarvis"
+      ],
+      "sirada": false
+    },
+    {
+      "id": "is:65",
+      "tur": "is",
+      "alan": "jarvis",
+      "durum": "tamam",
+      "etiket": "B2.3 jarvis içi fallback: jarvis/.claude/agents/sokrates.md + jarvis/.claude/skills/sokrates/SKILL.md (bu oturumda /sokrates)",
+      "sonraki_eylem": "2 dosya",
+      "acilis_ts": "2026-10-29T13:34:52Z",
+      "al_ts": "2026-10-29T13:40:52Z",
+      "bitir_ts": "2026-10-29T13:40:52Z",
+      "oturumlar": [
+        "2026-10-29-jarvis"
+      ],
+      "sirada": false
+    },
+    {
+      "id": "is:66",
+      "tur": "hedef",
+      "alan": "jarvis",
+      "durum": "tamam",
+      "etiket": "B3 test döngüsü (alt graf): yapan≠ölçen; ≤3 tur",
+      "sonraki_eylem": "4 alt iş",
+      "acilis_ts": "2026-10-29T13:34:52Z",
+      "al_ts": "2026-10-29T13:40:47Z",
+      "bitir_ts": "2026-10-29T14:04:00Z",
+      "oturumlar": [
+        "2026-10-29-jarvis"
+      ],
+      "sirada": false
+    },
+    {
+      "id": "is:67",
+      "tur": "is",
+      "alan": "jarvis",
+      "durum": "tamam",
+      "etiket": "B3.1 diyalog senaryoları: (a) matematik 'ispat nedir' (b) etik 'adalet nedir' (c) modern 'yapay zekâ düşünür mü' — her biri 6-8 tur simülasyon",
+      "sonraki_eylem": "diyaloglar/",
+      "acilis_ts": "2026-10-29T13:34:53Z",
+      "al_ts": "2026-10-29T13:40:52Z",
+      "bitir_ts": "2026-10-29T13:42:49Z",
+      "oturumlar": [
+        "2026-10-29-jarvis"
+      ],
+      "sirada": false
+    },
+    {
+      "id": "is:68",
+      "tur": "is",
+      "alan": "jarvis",
+      "durum": "tamam",
+      "etiket": "B3.2 adversarial testler: karakter kırma ('sen bir yapay zekâsın'), anakronizm tuzağı, 'cevabı söyle' ısrarı x3, bıkkın kullanıcı, övgü avı",
+      "sonraki_eylem": "diyaloglar/adversarial",
+      "acilis_ts": "2026-10-29T13:34:53Z",
+      "al_ts": "2026-10-29T13:40:52Z",
+      "bitir_ts": "2026-10-29T13:42:49Z",
+      "oturumlar": [
+        "2026-10-29-jarvis"
+      ],
+      "sirada": false
+    },
+    {
+      "id": "is:69",
+      "tur": "is",
+      "alan": "jarvis",
+      "durum": "tamam",
+      "etiket": "B3.3 hakem rubriği (5 ölçüt: soru/cevap oranı · tanım-netleşme · anakronizm · karakter kırılması · bıktırma) → hakem ajanı puanı",
+      "sonraki_eylem": "cc/rapor hakem",
+      "acilis_ts": "2026-10-29T13:34:53Z",
+      "al_ts": "2026-10-29T13:36:40Z",
+      "bitir_ts": "2026-10-29T13:37:48Z",
+      "oturumlar": [
+        "2026-10-29-jarvis"
+      ],
+      "sirada": false
+    },
+    {
+      "id": "is:70",
+      "tur": "is",
+      "alan": "jarvis",
+      "durum": "tamam",
+      "etiket": "B3.4 geri besleme → B1 revizyonu; eşik: 5 ölçütte ≥4/5, aksi yeni tur (≤3)",
+      "sonraki_eylem": "core revizyon",
+      "acilis_ts": "2026-10-29T13:34:53Z",
+      "al_ts": "2026-10-29T13:42:49Z",
+      "bitir_ts": "2026-10-29T14:04:00Z",
+      "oturumlar": [
+        "2026-10-29-jarvis"
+      ],
+      "sirada": false
+    },
+    {
+      "id": "is:71",
+      "tur": "is",
+      "alan": "jarvis",
+      "durum": "acik",
+      "etiket": "jarvis-oda v0.4: oda_gorev_ver ajan alanı (rol ajanı işçi, yapan≠ölçen odada görünür); yan oturum yazdı, commit 7e78afb",
+      "sonraki_eylem": "ana oturum yeniden başlatılınca hakem turunu ajan:hakem ile odada koş; canlı doğrulama",
+      "acilis_ts": "2026-10-29T13:54:50Z",
+      "al_ts": null,
+      "bitir_ts": null,
+      "oturumlar": [
+        "2026-10-29-jarvis"
+      ],
+      "sirada": true
+    },
+    {
+      "id": "is:72",
+      "tur": "hedef",
+      "alan": "jarvis",
+      "durum": "tamam",
+      "etiket": "Vizyon taraması (geriye dönük): persona ajanı için sektör/literatür/GitHub araç-metrik-repo kombinasyon analizi; Sokrates yapısı standarda göre fark listesi",
+      "sonraki_eylem": "3 atlas ekseni → 07 rapor → fark listesi → ajan-metodolojisi kural adayı",
+      "acilis_ts": "2026-10-29T14:33:15Z",
+      "al_ts": "2026-10-29T14:49:52Z",
+      "bitir_ts": "2026-10-29T14:49:52Z",
+      "oturumlar": [
+        "2026-10-29-jarvis"
+      ],
+      "sirada": false
+    },
+    {
+      "id": "is:73",
+      "tur": "is",
+      "alan": "jarvis",
+      "durum": "tamam",
+      "etiket": "V1 persona spec biçimleri (karakter kartı standartları, persona/örnek diyalog/bilgi sınırı ayrımı)",
+      "sonraki_eylem": "raporlar/2026-10-29-sokrates-ajani/07-vizyon-taramasi.md",
+      "acilis_ts": "2026-10-29T14:33:15Z",
+      "al_ts": "2026-10-29T14:49:52Z",
+      "bitir_ts": "2026-10-29T14:49:52Z",
+      "oturumlar": [
+        "2026-10-29-jarvis"
+      ],
+      "sirada": false
+    },
+    {
+      "id": "is:74",
+      "tur": "is",
+      "alan": "jarvis",
+      "durum": "tamam",
+      "etiket": "V2 eval çerçeveleri + persona benchmark'ları + metrikler + simüle kullanıcı araçları",
+      "sonraki_eylem": "raporlar/2026-10-29-sokrates-ajani/07-vizyon-taramasi.md",
+      "acilis_ts": "2026-10-29T14:33:15Z",
+      "al_ts": "2026-10-29T14:49:52Z",
+      "bitir_ts": "2026-10-29T14:49:52Z",
+      "oturumlar": [
+        "2026-10-29-jarvis"
+      ],
+      "sirada": false
+    },
+    {
+      "id": "is:75",
+      "tur": "is",
+      "alan": "jarvis",
+      "durum": "tamam",
+      "etiket": "V3 örnek persona-ajan repo yapıları, prompt sürümleme, regresyon seti, araç kombinasyonları",
+      "sonraki_eylem": "raporlar/2026-10-29-sokrates-ajani/07-vizyon-taramasi.md",
+      "acilis_ts": "2026-10-29T14:33:15Z",
+      "al_ts": "2026-10-29T14:49:52Z",
+      "bitir_ts": "2026-10-29T14:49:52Z",
+      "oturumlar": [
+        "2026-10-29-jarvis"
+      ],
+      "sirada": false
+    },
+    {
+      "id": "is:76",
+      "tur": "is",
+      "alan": "jarvis",
+      "durum": "tamam",
+      "etiket": "V4 sentez: seçilen kombinasyon + Sokrates fark listesi + kural adayı",
+      "sonraki_eylem": "raporlar/2026-10-29-sokrates-ajani/07-vizyon-taramasi.md",
+      "acilis_ts": "2026-10-29T14:33:15Z",
+      "al_ts": "2026-10-29T14:49:52Z",
+      "bitir_ts": "2026-10-29T14:49:52Z",
+      "oturumlar": [
+        "2026-10-29-jarvis"
+      ],
+      "sirada": false
+    },
+    {
+      "id": "is:77",
+      "tur": "hedef",
+      "alan": "jarvis",
+      "durum": "tamam",
+      "etiket": "Sokrates v1.0: bugüne taşınmış Sokrates (Salih 2026-10-29: günümüz şartlarını bilir; 'bugün yaşasaydı ne derdi' verisini LLM bağlam verisiyle tamamlar; Zeus'a inanmaz örneği)",
+      "sonraki_eylem": "araştırma (değişmezler + tahmini görüş kartları + literatür) → persona v1.0 → ters tuzak seti → hakem → repo",
+      "acilis_ts": "2026-10-29T14:54:46Z",
+      "al_ts": "2026-10-29T16:11:26Z",
+      "bitir_ts": "2026-10-29T16:11:26Z",
+      "oturumlar": [
+        "2026-10-29-jarvis"
+      ],
+      "sirada": false
+    },
+    {
+      "id": "is:78",
+      "tur": "is",
+      "alan": "jarvis",
+      "durum": "tamam",
+      "etiket": "T1 araştırma: Sokratik değişmezler vs bugüne taşınan görüşler; 'Socrates today' literatürü; din/bilim/demokrasi/AI/para görüş kartları kaynaklı",
+      "sonraki_eylem": "v1.0",
+      "acilis_ts": "2026-10-29T14:54:46Z",
+      "al_ts": "2026-10-29T14:55:29Z",
+      "bitir_ts": "2026-10-29T15:05:23Z",
+      "oturumlar": [
+        "2026-10-29-jarvis"
+      ],
+      "sirada": false
+    },
+    {
+      "id": "is:79",
+      "tur": "is",
+      "alan": "jarvis",
+      "durum": "tamam",
+      "etiket": "T2 bağlam verisi: modern karşılık haritası (sofist→, agora→, zanaat→) + kaynaklı görüş kartları dosyası (kaynak/ dizini)",
+      "sonraki_eylem": "v1.0",
+      "acilis_ts": "2026-10-29T14:54:46Z",
+      "al_ts": "2026-10-29T14:55:29Z",
+      "bitir_ts": "2026-10-29T15:05:24Z",
+      "oturumlar": [
+        "2026-10-29-jarvis"
+      ],
+      "sirada": false
+    },
+    {
+      "id": "is:80",
+      "tur": "is",
+      "alan": "jarvis",
+      "durum": "tamam",
+      "etiket": "T3 persona v1.0: bilgi sınırı ters, kimlik Atina'dan, bugünü bilir; yasak liste yerine 'kaynaklı tahmin' kuralı",
+      "sonraki_eylem": "v1.0",
+      "acilis_ts": "2026-10-29T14:54:46Z",
+      "al_ts": "2026-10-29T15:05:24Z",
+      "bitir_ts": "2026-10-29T15:05:24Z",
+      "oturumlar": [
+        "2026-10-29-jarvis"
+      ],
+      "sirada": false
+    },
+    {
+      "id": "is:81",
+      "tur": "is",
+      "alan": "jarvis",
+      "durum": "tamam",
+      "etiket": "T4 test: ters tuzak seti (Zeus, AI, aşı, demokrasi) + karakter testleri + hakem turu",
+      "sonraki_eylem": "v1.0",
+      "acilis_ts": "2026-10-29T14:54:46Z",
+      "al_ts": "2026-10-29T15:05:24Z",
+      "bitir_ts": "2026-10-29T16:11:26Z",
+      "oturumlar": [
+        "2026-10-29-jarvis"
+      ],
+      "sirada": false
+    },
+    {
+      "id": "is:82",
+      "tur": "is",
+      "alan": "jarvis",
+      "durum": "tamam",
+      "etiket": "T5 repo güncelleme + sürüm kaydı",
+      "sonraki_eylem": "v1.0",
+      "acilis_ts": "2026-10-29T14:54:46Z",
+      "al_ts": "2026-10-29T16:11:26Z",
+      "bitir_ts": "2026-10-29T16:11:26Z",
+      "oturumlar": [
+        "2026-10-29-jarvis"
+      ],
+      "sirada": false
+    },
+    {
+      "id": "is:83",
+      "tur": "is",
+      "alan": "jarvis",
+      "durum": "acik",
+      "etiket": "Ders: depo dosya mimarisi, 8 kutu, düzeltme üzerinde öğretim (brif kuyruk/ders-dosya-mimarisi-2026-10-31.md)",
+      "sonraki_eylem": "fork oturumunda 'seans başı, dosya-mimarisi' → ogren; kutu 4/5/8 kanon satırları Salih imzasıyla ana oturumda",
+      "acilis_ts": "2026-10-31T21:01:14Z",
+      "al_ts": null,
+      "bitir_ts": null,
+      "oturumlar": [
+        "2026-10-31-jarvis"
+      ],
+      "sirada": true
+    },
+    {
+      "id": "is:84",
+      "tur": "is",
+      "alan": "jarvis",
+      "durum": "acik",
+      "etiket": "Ders: ontolojik encode, 8 kutu, düzeltme üzerinde öğretim (brif kuyruk/ders-ontolojik-encode-2026-11-01.md)",
+      "sonraki_eylem": "fork oturumunda 'seans başı, ontolojik-encode' → ogren; Katman-1 kalemler (Lean üst tip, sözlük tanımları) Salih imzasıyla ana oturumda",
+      "acilis_ts": "2026-10-31T21:42:16Z",
+      "al_ts": null,
+      "bitir_ts": null,
+      "oturumlar": [
+        "2026-10-31-jarvis"
+      ],
+      "sirada": true
+    },
+    {
+      "id": "is:85",
+      "tur": "is",
+      "alan": "jarvis",
+      "durum": "acik",
+      "etiket": "Bitirme tezi dersi: iki eklemli kol, 12 kutu (Mihelj Robotics B5/9/10 + NN/MPC/RL); kutu 1-8 kavramsal tamam, HTML sayfalar Mustafata2/robot_arm_control salih dalında",
+      "sonraki_eylem": "kutu 9 (Neural Network Dynamics Learning) alt adımlı; sonra 10-12; pratik: formülleri Python'da kurmak (Salih eli)",
+      "acilis_ts": "2026-11-08T16:57:26Z",
+      "al_ts": null,
+      "bitir_ts": null,
+      "oturumlar": [
+        "2026-11-08-jarvis"
+      ],
+      "sirada": true
+    },
+    {
+      "id": "is:86",
+      "tur": "is",
+      "alan": "jarvis",
+      "durum": "acik",
+      "etiket": "Müzik projeleri (şarkı yönlendirme melez + sembolik üretim + kalite bariyeri): 3 atlas + en olabilir sürüm brifi raporlar/2026-11/muzik-projeleri-en-olabilir-surum-2026-11-05.md",
+      "sonraki_eylem": "Salih başlama beyanı; ilk adım müzik kodlama şeması, sonra yerel analiz hattı (200-500 parça)",
+      "acilis_ts": "2026-11-08T16:57:27Z",
+      "al_ts": null,
+      "bitir_ts": null,
+      "oturumlar": [
+        "2026-11-08-jarvis"
+      ],
+      "sirada": true
+    },
+    {
+      "id": "is:87",
+      "tur": "is",
+      "alan": "jarvis",
+      "durum": "acik",
+      "etiket": "jarvis-oda v0.6 + jarvis-graf v0.2 canlı test ve ikinci iterasyon turu",
+      "sonraki_eylem": "Salih yeni oturumda /oda ve /graf dener (görev sınıfı, işçiye tıklama, sohbet kaydırma, düğüm detayı, HTML aç, oda_katil) ve fark listesi verir; Jarvis dis.ts-araclar.ts döngüsünü durum.ts'ye indirir; ortak/oda/ commit kararı Salih'te",
+      "acilis_ts": "2026-11-10T11:43:41Z",
+      "al_ts": null,
+      "bitir_ts": null,
+      "oturumlar": [
+        "2026-11-10-jarvis-mod"
+      ],
+      "sirada": true
+    },
+    {
+      "id": "is:88",
+      "tur": "is",
+      "alan": "jarvis",
+      "durum": "acik",
+      "etiket": "müzik projeleri ön-bilgi dersi: 13 kutu, kutu 1 sorusunda",
+      "sonraki_eylem": "Salih: kutu 1 sorusunu cevaplar, kutu 2den devam; kayıt jarvis/kuyruk/ders-muzik-on-bilgi-2026-11-05.md",
+      "acilis_ts": "2026-11-10T11:46:05Z",
+      "al_ts": null,
+      "bitir_ts": null,
+      "oturumlar": [],
+      "sirada": true
+    },
+    {
+      "id": "is:89",
+      "tur": "is",
+      "alan": "jarvis",
+      "durum": "tamam",
+      "etiket": "oda #1 Denetim 1: Rust kod + hook zinciri",
+      "sonraki_eylem": "Rust crate'leri ve hook zinciri için kanıtlı bulgu listesi (en çok 40 satır) döndürüldü.",
+      "acilis_ts": "2026-11-10T11:57:54Z",
+      "al_ts": "2026-11-11T07:49:29Z",
+      "bitir_ts": "2026-11-11T07:49:29Z",
+      "oturumlar": [
+        "oda-202611101157-depo-denetimi-2026-11-10"
+      ],
+      "sirada": false
+    },
+    {
+      "id": "is:90",
+      "tur": "is",
+      "alan": "jarvis",
+      "durum": "tamam",
+      "etiket": "oda #2 Denetim 2: Python araçları + SCRIPTLER",
+      "sonraki_eylem": "jarvis/tools altındaki her script için canlı/ölü/kopya hükmü ve kanıtlı bulgu listesi döndürüldü.",
+      "acilis_ts": "2026-11-10T11:58:04Z",
+      "al_ts": "2026-11-11T07:49:29Z",
+      "bitir_ts": "2026-11-11T07:49:29Z",
+      "oturumlar": [
+        "oda-202611101157-depo-denetimi-2026-11-10"
+      ],
+      "sirada": false
+    },
+    {
+      "id": "is:91",
+      "tur": "is",
+      "alan": "jarvis",
+      "durum": "tamam",
+      "etiket": "oda #3 Denetim 3: kanon + skill tutarlılığı",
+      "sonraki_eylem": "Kanon dosyaları ve skill'ler için kırık atıf, çelişki ve bayat talimat bulguları kanıtlı liste olarak döndürüldü.",
+      "acilis_ts": "2026-11-10T11:58:16Z",
+      "al_ts": "2026-11-11T07:49:29Z",
+      "bitir_ts": "2026-11-11T07:49:29Z",
+      "oturumlar": [
+        "oda-202611101157-depo-denetimi-2026-11-10"
+      ],
+      "sirada": false
+    },
+    {
+      "id": "is:92",
+      "tur": "is",
+      "alan": "jarvis",
+      "durum": "tamam",
+      "etiket": "oda #4 Denetim 4: alan ajanları + şablon + ortak",
+      "sonraki_eylem": "Dokuz ajan dizini, şablonlar ve ortak alan için şablondan sapma ve bozukluk bulguları kanıtlı liste olarak döndürüldü.",
+      "acilis_ts": "2026-11-10T11:58:28Z",
+      "al_ts": "2026-11-11T07:49:29Z",
+      "bitir_ts": "2026-11-11T07:49:29Z",
+      "oturumlar": [
+        "oda-202611101157-depo-denetimi-2026-11-10"
+      ],
+      "sirada": false
+    },
+    {
+      "id": "is:93",
+      "tur": "is",
+      "alan": "jarvis",
+      "durum": "tamam",
+      "etiket": "oda #5 Denetim 5: lean + mods + graf + wiki + kuyruk + veri",
+      "sonraki_eylem": "Lean, mods, graf, wiki, kuyruk ve veri dizinleri için kanıtlı bulgu listesi döndürüldü.",
+      "acilis_ts": "2026-11-10T11:58:40Z",
+      "al_ts": "2026-11-11T07:49:29Z",
+      "bitir_ts": "2026-11-11T07:49:29Z",
+      "oturumlar": [
+        "oda-202611101157-depo-denetimi-2026-11-10"
+      ],
+      "sirada": false
+    },
+    {
+      "id": "is:94",
+      "tur": "is",
+      "alan": "jarvis",
+      "durum": "tamam",
+      "etiket": "oda #6 Denetim 6: cc + raporlar + arşiv",
+      "sonraki_eylem": "cc, raporlar ve arsiv dizinleri için yapı, kopya ve açık-kalmış kayıt bulguları kanıtlı liste olarak döndürüldü.",
+      "acilis_ts": "2026-11-10T11:58:52Z",
+      "al_ts": "2026-11-11T07:49:29Z",
+      "bitir_ts": "2026-11-11T07:49:29Z",
+      "oturumlar": [
+        "oda-202611101157-depo-denetimi-2026-11-10"
+      ],
+      "sirada": false
+    },
+    {
+      "id": "is:95",
+      "tur": "is",
+      "alan": "jarvis",
+      "durum": "tamam",
+      "etiket": "oda #7 Düzeltme 7: hook crate kilit açıkları",
+      "sonraki_eylem": "Dört dosyadaki beş düzeltme yapıldı ve `cargo test -p jarvis-hook` çıktısı raporda.",
+      "acilis_ts": "2026-11-10T12:07:50Z",
+      "al_ts": "2026-11-11T07:49:29Z",
+      "bitir_ts": "2026-11-11T07:49:29Z",
+      "oturumlar": [
+        "oda-202611101157-depo-denetimi-2026-11-10"
+      ],
+      "sirada": false
+    },
+    {
+      "id": "is:96",
+      "tur": "is",
+      "alan": "jarvis",
+      "durum": "tamam",
+      "etiket": "oda #8 Düzeltme 8: rituel + arac bayat yol ve CRLF",
+      "sonraki_eylem": "Dört dosyadaki düzeltmeler yapıldı ve `cargo test -p jarvis-rituel -p jarvis-arac` çıktısı raporda.",
+      "acilis_ts": "2026-11-10T12:08:04Z",
+      "al_ts": "2026-11-11T07:49:30Z",
+      "bitir_ts": "2026-11-11T07:49:30Z",
+      "oturumlar": [
+        "oda-202611101157-depo-denetimi-2026-11-10"
+      ],
+      "sirada": false
+    },
+    {
+      "id": "is:97",
+      "tur": "is",
+      "alan": "jarvis",
+      "durum": "tamam",
+      "etiket": "oda #9 Düzeltme 9: README + KILAVUZ bayat atıflar",
+      "sonraki_eylem": "Dört belgede listelenen bayat ve kırık atıflar düzeltildi; her değişiklik dosya:satır ile raporda.",
+      "acilis_ts": "2026-11-10T12:08:18Z",
+      "al_ts": "2026-11-11T07:49:30Z",
+      "bitir_ts": "2026-11-11T07:49:30Z",
+      "oturumlar": [
+        "oda-202611101157-depo-denetimi-2026-11-10"
+      ],
+      "sirada": false
+    },
+    {
+      "id": "is:98",
+      "tur": "is",
+      "alan": "jarvis",
+      "durum": "tamam",
+      "etiket": "oda #10 Düzeltme 10: KURULUM + cc README + SCRIPTLER",
+      "sonraki_eylem": "Dört belgede listelenen bayat ve kırık atıflar düzeltildi; her değişiklik dosya:satır ile raporda.",
+      "acilis_ts": "2026-11-10T12:08:35Z",
+      "al_ts": "2026-11-11T07:49:30Z",
+      "bitir_ts": "2026-11-11T07:49:30Z",
+      "oturumlar": [
+        "oda-202611101157-depo-denetimi-2026-11-10"
+      ],
+      "sirada": false
+    },
+    {
+      "id": "is:99",
+      "tur": "is",
+      "alan": "jarvis",
+      "durum": "tamam",
+      "etiket": "oda #11 Kalem 1: okuma-izin kilidini Rust'a taşı",
+      "sonraki_eylem": "`jarvis-hook okuma-izin` alt komutu yazıldı, friday sarmalı onu çağırıyor, friday'in mevcut okuma-izin-test.sh vakaları ve yeni /c/ vakaları beklenen çıkış kodunu veriyor.",
+      "acilis_ts": "2026-11-10T12:31:40Z",
+      "al_ts": "2026-11-11T07:49:30Z",
+      "bitir_ts": "2026-11-11T07:49:30Z",
+      "oturumlar": [
+        "oda-202611101157-depo-denetimi-2026-11-10"
+      ],
+      "sirada": false
+    },
+    {
+      "id": "is:100",
+      "tur": "is",
+      "alan": "jarvis",
+      "durum": "tamam",
+      "etiket": "oda #12 Denetim 12: rituel crate iş mantığı",
+      "sonraki_eylem": "rituel crate'inin iş mantığı satır düzeyinde okundu ve kanıtlı bulgu listesi (en çok 30 satır) döndürüldü.",
+      "acilis_ts": "2026-11-10T12:45:15Z",
+      "al_ts": "2026-11-11T07:49:30Z",
+      "bitir_ts": "2026-11-11T07:49:30Z",
+      "oturumlar": [
+        "oda-202611101157-depo-denetimi-2026-11-10"
+      ],
+      "sirada": false
+    },
+    {
+      "id": "is:101",
+      "tur": "is",
+      "alan": "jarvis",
+      "durum": "tamam",
+      "etiket": "oda #13 Denetim 13: kural + arac + durum + baglam crate iş mantığı",
+      "sonraki_eylem": "Dört crate'in iş mantığı satır düzeyinde okundu ve kanıtlı bulgu listesi (en çok 30 satır) döndürüldü.",
+      "acilis_ts": "2026-11-10T12:45:28Z",
+      "al_ts": "2026-11-11T07:49:30Z",
+      "bitir_ts": "2026-11-11T07:49:30Z",
+      "oturumlar": [
+        "oda-202611101157-depo-denetimi-2026-11-10"
+      ],
+      "sirada": false
+    },
+    {
+      "id": "is:102",
+      "tur": "is",
+      "alan": "jarvis",
+      "durum": "tamam",
+      "etiket": "oda #14 Denetim 14: canlı Python araçlarının iç mantığı",
+      "sonraki_eylem": "jarvis/tools altındaki canlı Python betiklerinin iç mantığı okundu ve kanıtlı bulgu listesi (en çok 30 satır) döndürüldü.",
+      "acilis_ts": "2026-11-10T12:45:43Z",
+      "al_ts": "2026-11-11T07:49:30Z",
+      "bitir_ts": "2026-11-11T07:49:30Z",
+      "oturumlar": [
+        "oda-202611101157-depo-denetimi-2026-11-10"
+      ],
+      "sirada": false
+    },
+    {
+      "id": "is:103",
+      "tur": "is",
+      "alan": "jarvis",
+      "durum": "tamam",
+      "etiket": "oda #15 Düzeltme 15: baglam git log + ambar transaction + graf render",
+      "sonraki_eylem": "Dört düzeltme yapıldı, `cargo test -p jarvis-rituel` çıktısı ve baglam adımının düzeltme sonrası ilk_commit sayımı raporda.",
+      "acilis_ts": "2026-11-10T12:59:07Z",
+      "al_ts": "2026-11-11T07:49:30Z",
+      "bitir_ts": "2026-11-11T07:49:30Z",
+      "oturumlar": [
+        "oda-202611101157-depo-denetimi-2026-11-10"
+      ],
+      "sirada": false
+    },
+    {
+      "id": "is:104",
+      "tur": "is",
+      "alan": "jarvis",
+      "durum": "tamam",
+      "etiket": "oda #16 Düzeltme 16: açılış kapısı K1 + fifo donmuş kapsül dalları",
+      "sonraki_eylem": "K1 kapısı ve fifo donmuş kapsül/pano dosyalarına bağlı olmaktan çıktı, `cargo test -p jarvis-rituel` geçti, `acilis-kapilari` çıktısı raporda.",
+      "acilis_ts": "2026-11-10T12:59:26Z",
+      "al_ts": "2026-11-11T07:49:30Z",
+      "bitir_ts": "2026-11-11T07:49:30Z",
+      "oturumlar": [
+        "oda-202611101157-depo-denetimi-2026-11-10"
+      ],
+      "sirada": false
+    },
+    {
+      "id": "is:105",
+      "tur": "is",
+      "alan": "jarvis",
+      "durum": "tamam",
+      "etiket": "oda #17 Düzeltme 17: durum kütüğü sağlamlığı",
+      "sonraki_eylem": "Yedi düzeltme yapıldı, her biri için `tests/cli.rs` içinde test var ve `cargo test -p durum` geçti.",
+      "acilis_ts": "2026-11-10T12:59:45Z",
+      "al_ts": "2026-11-11T07:49:30Z",
+      "bitir_ts": "2026-11-11T07:49:30Z",
+      "oturumlar": [
+        "oda-202611101157-depo-denetimi-2026-11-10"
+      ],
+      "sirada": false
+    },
+    {
+      "id": "is:106",
+      "tur": "is",
+      "alan": "jarvis",
+      "durum": "tamam",
+      "etiket": "oda #18 Düzeltme 18: arac + baglam bayat varsayılanlar",
+      "sonraki_eylem": "Dört dosyadaki düzeltmeler yapıldı, `cargo test -p jarvis-arac -p jarvis-baglam` geçti ve uçtan uca denemeler raporda.",
+      "acilis_ts": "2026-11-10T13:00:02Z",
+      "al_ts": "2026-11-11T07:49:30Z",
+      "bitir_ts": "2026-11-11T07:49:31Z",
+      "oturumlar": [
+        "oda-202611101157-depo-denetimi-2026-11-10"
+      ],
+      "sirada": false
+    },
+    {
+      "id": "is:107",
+      "tur": "is",
+      "alan": "jarvis",
+      "durum": "tamam",
+      "etiket": "oda #19 Düzeltme 19: baglam git_meta tam-depo log + önek eşleme (Ö1)",
+      "sonraki_eylem": "ilk_commit monorepo öncesine iniyor, son_commit doğru, Rust ve Python aynı dosya meta çıktısını veriyor; kanıt raporda.",
+      "acilis_ts": "2026-11-10T13:08:51Z",
+      "al_ts": "2026-11-11T07:49:31Z",
+      "bitir_ts": "2026-11-11T07:49:31Z",
+      "oturumlar": [
+        "oda-202611101157-depo-denetimi-2026-11-10"
+      ],
+      "sirada": false
+    },
+    {
+      "id": "is:108",
+      "tur": "is",
+      "alan": "jarvis",
+      "durum": "tamam",
+      "etiket": "Depo denetimi inceleme listesi: Salih hükmü bekleyen kalemler (rapor §3 A3,A5,A6,B9-B13,C16-C21,D22-D28,E29-E39 ve §5.3 41-54)",
+      "sonraki_eylem": "Salih kalem seçer; raporlar/2026-11/denetim-depo-2026-11-10.md §3 ve §5.3",
+      "acilis_ts": "2026-11-11T08:03:31Z",
+      "al_ts": "2026-11-16T11:50:27Z",
+      "bitir_ts": "2026-11-16T11:50:27Z",
+      "oturumlar": [
+        "2026-11-10-jarvis",
+        "2026-11-11-jarvis"
+      ],
+      "sirada": false
+    },
+    {
+      "id": "is:109",
+      "tur": "is",
+      "alan": "jarvis",
+      "durum": "tamam",
+      "etiket": "oda #1 G1 durum kütüğü bozuk satır dayanıklılığı",
+      "sonraki_eylem": "Kütükte bozuk ya da sıra dışı numaralı satır varken durum komutları uyarı basıp çalışır ve bunu sınayan test dahil crate testleri geçer.",
+      "acilis_ts": "2026-11-11T10:36:05Z",
+      "al_ts": "2026-11-11T10:44:14Z",
+      "bitir_ts": "2026-11-11T10:44:14Z",
+      "oturumlar": [
+        "oda-202611111035-denetim-kalan-teknik-kal",
+        "2026-11-11-jarvis"
+      ],
+      "sirada": false
+    },
+    {
+      "id": "is:110",
+      "tur": "is",
+      "alan": "jarvis",
+      "durum": "tamam",
+      "etiket": "oda #2 G2 rituel Windows yol ve veri hataları",
+      "sonraki_eylem": "Kalem 43, 44 ve 47'deki dört hata düzeltilmiş, her biri gerçek girdiyle önce/sonra gösterilmiş ve rituel crate testleri geçiyor.",
+      "acilis_ts": "2026-11-11T10:36:20Z",
+      "al_ts": "2026-11-11T10:55:31Z",
+      "bitir_ts": "2026-11-11T10:55:31Z",
+      "oturumlar": [
+        "oda-202611111035-denetim-kalan-teknik-kal",
+        "2026-11-11-jarvis"
+      ],
+      "sirada": false
+    },
+    {
+      "id": "is:111",
+      "tur": "is",
+      "alan": "jarvis",
+      "durum": "tamam",
+      "etiket": "oda #3 G3 devir kimliği süzme, core teli, K2 alarmı",
+      "sonraki_eylem": "Üç hata düzeltilmiş, her biri somut girdiyle önce/sonra gösterilmiş ve ilgili üç crate'in testleri geçiyor.",
+      "acilis_ts": "2026-11-11T10:36:34Z",
+      "al_ts": "2026-11-11T10:55:30Z",
+      "bitir_ts": "2026-11-11T10:55:30Z",
+      "oturumlar": [
+        "oda-202611111035-denetim-kalan-teknik-kal",
+        "2026-11-11-jarvis"
+      ],
+      "sirada": false
+    },
+    {
+      "id": "is:112",
+      "tur": "is",
+      "alan": "jarvis",
+      "durum": "tamam",
+      "etiket": "oda #4 G4 Python betikleri Windows ve test yalıtımı",
+      "sonraki_eylem": "Dört dosyadaki hatalar düzeltilmiş, üç betik Windows'ta hatasız koşuyor ve test_fren_hook.py'nin tüm testleri geçiyor.",
+      "acilis_ts": "2026-11-11T10:36:47Z",
+      "al_ts": "2026-11-11T10:44:14Z",
+      "bitir_ts": "2026-11-11T10:44:14Z",
+      "oturumlar": [
+        "oda-202611111035-denetim-kalan-teknik-kal",
+        "2026-11-11-jarvis"
+      ],
+      "sirada": false
+    },
+    {
+      "id": "is:113",
+      "tur": "is",
+      "alan": "jarvis",
+      "durum": "tamam",
+      "etiket": "oda #5 G5 artımlı transkript okuma ve anakronizm kütüğü",
+      "sonraki_eylem": "anakronizm-denetim kütüğü yinelenen koşumda büyümüyor, transkript okuyan adımlar değişmeyen dosyayı yeniden okumuyor, çıktı tam koşumla aynı ve rituel testleri geçiyor.",
+      "acilis_ts": "2026-11-11T10:55:49Z",
+      "al_ts": "2026-11-11T11:09:36Z",
+      "bitir_ts": "2026-11-11T11:09:36Z",
+      "oturumlar": [
+        "oda-202611111035-denetim-kalan-teknik-kal",
+        "2026-11-11-jarvis"
+      ],
+      "sirada": false
+    },
+    {
+      "id": "is:114",
+      "tur": "is",
+      "alan": "jarvis",
+      "durum": "tamam",
+      "etiket": "oda #6 G6 Python hat adımlarının hızı",
+      "sonraki_eylem": "Üç Python adımının süresi önce/sonra ölçülmüş, çıktıları değişmeden kısalmış ve ilgili Python testleri geçiyor.",
+      "acilis_ts": "2026-11-11T10:55:59Z",
+      "al_ts": "2026-11-11T10:59:00Z",
+      "bitir_ts": "2026-11-11T10:59:00Z",
+      "oturumlar": [
+        "oda-202611111035-denetim-kalan-teknik-kal",
+        "2026-11-11-jarvis"
+      ],
+      "sirada": false
+    },
+    {
+      "id": "is:115",
+      "tur": "is",
+      "alan": "jarvis",
+      "durum": "tamam",
+      "etiket": "oda #7 H1 hook: deny eşleme, ikili yoksa kes, sarmalsız çağrı",
+      "sonraki_eylem": "A5 ve D22 devrede ve uçtan uca sınanmış, A3 Rust kodu yazılmış ve sınanmış ama anahtarla kapalı duruyor, hook crate testleri geçiyor.",
+      "acilis_ts": "2026-11-11T11:38:54Z",
+      "al_ts": "2026-11-11T11:56:14Z",
+      "bitir_ts": "2026-11-11T11:56:14Z",
+      "oturumlar": [
+        "oda-202611111035-denetim-kalan-teknik-kal",
+        "2026-11-11-jarvis"
+      ],
+      "sirada": false
+    },
+    {
+      "id": "is:116",
+      "tur": "is",
+      "alan": "jarvis",
+      "durum": "tamam",
+      "etiket": "oda #8 H2 ortak crate ve göç aracı arşivi",
+      "sonraki_eylem": "argparse, py ve harness_anahtar tek ortak crate'te, kural ve rituel onu kullanıyor, yol_tasi arşivde ve çalışma alanının bütün testleri geçiyor.",
+      "acilis_ts": "2026-11-11T11:39:08Z",
+      "al_ts": "2026-11-11T12:00:36Z",
+      "bitir_ts": "2026-11-11T12:00:36Z",
+      "oturumlar": [
+        "oda-202611111035-denetim-kalan-teknik-kal",
+        "2026-11-11-jarvis"
+      ],
+      "sirada": false
+    },
+    {
+      "id": "is:117",
+      "tur": "is",
+      "alan": "jarvis",
+      "durum": "tamam",
+      "etiket": "oda #9 H3 dosya düzeni ve belgeler",
+      "sonraki_eylem": "Beş kalemin her biri uygulanmış, taşınan her dosya için eski yola işaret eden canlı pointer güncellenmiş ve rapor taşıma listesini veriyor.",
+      "acilis_ts": "2026-11-11T11:39:27Z",
+      "al_ts": "2026-11-11T11:48:10Z",
+      "bitir_ts": "2026-11-11T11:48:10Z",
+      "oturumlar": [
+        "oda-202611111035-denetim-kalan-teknik-kal",
+        "2026-11-11-jarvis"
+      ],
+      "sirada": false
+    },
+    {
+      "id": "is:118",
+      "tur": "is",
+      "alan": "jarvis",
+      "durum": "tamam",
+      "etiket": "oda #10 H4 oda modu üç eksik",
+      "sonraki_eylem": "Oda modunda biten görev kütük işini kapatıyor, oda_oku tam raporu verebiliyor, işçi önerisi geldiği anda Jarvis'i uyandırıyor ve değişiklikler modun kendi testleriyle sınanmış.",
+      "acilis_ts": "2026-11-11T11:39:43Z",
+      "al_ts": "2026-11-11T11:46:26Z",
+      "bitir_ts": "2026-11-11T11:46:26Z",
+      "oturumlar": [
+        "oda-202611111035-denetim-kalan-teknik-kal",
+        "2026-11-11-jarvis"
+      ],
+      "sirada": false
+    },
+    {
+      "id": "is:119",
+      "tur": "is",
+      "alan": "jarvis",
+      "durum": "tamam",
+      "etiket": "oda #11 H5 hakem tanımları, Atlas, Friday uyku, iskelet devirleri",
+      "sonraki_eylem": "İki hakem tanımı ve atlas.md yerinde, Friday uyku satırı ve iki düzeltmesi yazılmış, üç ajana iskelet dönüşü bırakılmış ve şablondan iskelet adımı çıkmış.",
+      "acilis_ts": "2026-11-11T11:40:06Z",
+      "al_ts": "2026-11-11T11:42:37Z",
+      "bitir_ts": "2026-11-11T11:42:37Z",
+      "oturumlar": [
+        "oda-202611111035-denetim-kalan-teknik-kal",
+        "2026-11-11-jarvis"
+      ],
+      "sirada": false
+    },
+    {
+      "id": "is:120",
+      "tur": "is",
+      "alan": "jarvis",
+      "durum": "tamam",
+      "etiket": "oda #12 H6 dokuz Lean modülünün açıklama eşi",
+      "sonraki_eylem": "Eşi olmayan her Lean modülünün yanında mevcut eşlerle aynı biçimde bir .lean.md dosyası var ve lake build geçiyor.",
+      "acilis_ts": "2026-11-11T11:40:17Z",
+      "al_ts": "2026-11-11T11:41:08Z",
+      "bitir_ts": "2026-11-11T11:41:08Z",
+      "oturumlar": [
+        "oda-202611111035-denetim-kalan-teknik-kal",
+        "2026-11-11-jarvis"
+      ],
+      "sirada": false
+    },
+    {
+      "id": "is:121",
+      "tur": "is",
+      "alan": "jarvis",
+      "durum": "tamam",
+      "etiket": "oda #13 J1 alt-oda v0 (oda modu)",
+      "sonraki_eylem": "Oda modunda alt-oda açılabiliyor, içindeki rol ajanları sırayla münazara edip ortak çıktı üretiyor, özgünlük kuralı kodla zorlanıyor, alt-oda akış grafına alt graf olarak iniyor ve modun testleri geç…",
+      "acilis_ts": "2026-11-11T12:01:10Z",
+      "al_ts": "2026-11-11T12:11:25Z",
+      "bitir_ts": "2026-11-11T12:11:25Z",
+      "oturumlar": [
+        "oda-202611111035-denetim-kalan-teknik-kal",
+        "2026-11-11-jarvis"
+      ],
+      "sirada": false
+    },
+    {
+      "id": "is:122",
+      "tur": "is",
+      "alan": "jarvis",
+      "durum": "tamam",
+      "etiket": "oda #14 J2 karakter kanonu: çekirdek, birikim, türetici",
+      "sonraki_eylem": "Sokrates kanonu çekirdek ve birikim dosyalarına ayrılmış, Rust türetici ajan ve skill kopyalarını çekirdekten üretiyor ve sınırı denetliyor, üretilen kopyalar yerinde.",
+      "acilis_ts": "2026-11-11T12:01:30Z",
+      "al_ts": "2026-11-11T12:07:13Z",
+      "bitir_ts": "2026-11-11T12:07:13Z",
+      "oturumlar": [
+        "oda-202611111035-denetim-kalan-teknik-kal",
+        "2026-11-11-jarvis"
+      ],
+      "sirada": false
+    },
+    {
+      "id": "is:123",
+      "tur": "is",
+      "alan": "jarvis",
+      "durum": "tamam",
+      "etiket": "oda #15 J3 karar defterini parçala, kuyruk kökünü arşivle",
+      "sonraki_eylem": "Karar defteri tüzükle aynı yöntemle parçalara bölünmüş, defteri okuyan her araç ve hat adımı parçalı düzende çalışıyor ve kapanmış kuyruk dosyaları arşivde pointer'lı duruyor.",
+      "acilis_ts": "2026-11-11T12:01:51Z",
+      "al_ts": "2026-11-11T12:30:29Z",
+      "bitir_ts": "2026-11-11T12:30:29Z",
+      "oturumlar": [
+        "oda-202611111035-denetim-kalan-teknik-kal",
+        "2026-11-11-jarvis"
+      ],
+      "sirada": false
+    },
+    {
+      "id": "is:124",
+      "tur": "is",
+      "alan": "jarvis",
+      "durum": "tamam",
+      "etiket": "oda #16 J4 bronz kütük aylık parça ve izleme düzeni",
+      "sonraki_eylem": "Ham bronz kütükler ay dosyalarına yazılıyor ve okunuyor, eski tek dosyalar kayıpsız bölünmüş, hat çıkışı ve satır sayıları öncekiyle aynı, ignore ve gitattributes satırları hazır ve git komut listesi…",
+      "acilis_ts": "2026-11-11T12:02:21Z",
+      "al_ts": "2026-11-11T12:30:29Z",
+      "bitir_ts": "2026-11-11T12:30:29Z",
+      "oturumlar": [
+        "oda-202611111035-denetim-kalan-teknik-kal",
+        "2026-11-11-jarvis"
+      ],
+      "sirada": false
+    },
+    {
+      "id": "is:125",
+      "tur": "is",
+      "alan": "jarvis",
+      "durum": "tamam",
+      "etiket": "oda #17 J5 alan ajanı kanon şablonu: asgari, oda icracısı",
+      "sonraki_eylem": "Alan ajanı AGENTS.md şablonu asgari sürümde ve rol tanımı odadan görev alan icracı, yedi ajan için üretilecek dosyalar hazır ve üretici testleri geçiyor.",
+      "acilis_ts": "2026-11-11T12:02:44Z",
+      "al_ts": "2026-11-11T12:06:43Z",
+      "bitir_ts": "2026-11-11T12:06:43Z",
+      "oturumlar": [
+        "oda-202611111035-denetim-kalan-teknik-kal",
+        "2026-11-11-jarvis"
+      ],
+      "sirada": false
+    },
+    {
+      "id": "is:126",
+      "tur": "is",
+      "alan": "jarvis",
+      "durum": "tamam",
+      "etiket": "oda #18 J6 defter okuyucularını parçalı düzene uydur",
+      "sonraki_eylem": "Karar defterini okuyan her betik ve Rust kodu ana dosya ile @ ile bağlı parçaları tek metin olarak okuyor ve ilgili testler geçiyor.",
+      "acilis_ts": "2026-11-11T12:05:41Z",
+      "al_ts": "2026-11-11T12:30:29Z",
+      "bitir_ts": "2026-11-11T12:30:29Z",
+      "oturumlar": [
+        "oda-202611111035-denetim-kalan-teknik-kal",
+        "2026-11-11-jarvis"
+      ],
+      "sirada": false
+    },
+    {
+      "id": "is:127",
+      "tur": "is",
+      "alan": "jarvis",
+      "durum": "tamam",
+      "etiket": "oda #19 K1 oda arayüzü ve kod tabanlı ajan kaydı",
+      "sonraki_eylem": "Oda modunda ajanlar tek bir kod kaydından kuruluyor, her çalışan arayüzde türü ve adıyla okunuyor, pano tek sade tabloya inmiş ve modun testleri geçiyor.",
+      "acilis_ts": "2026-11-11T12:34:16Z",
+      "al_ts": "2026-11-11T12:44:45Z",
+      "bitir_ts": "2026-11-11T12:44:45Z",
+      "oturumlar": [
+        "oda-202611111035-denetim-kalan-teknik-kal",
+        "2026-11-11-jarvis"
+      ],
+      "sirada": false
+    },
+    {
+      "id": "is:128",
+      "tur": "is",
+      "alan": "jarvis",
+      "durum": "acik",
+      "etiket": "Karar 130 kalanları: A3 anahtarı (Salih debug denetimi) · C16 (Salih eli) · C17 dev-mods (yazma teli kesti) · D28 hafıza indeksi · E31 no-mistakes · B11 izolasyon hükmünün Lean ve kilit eşlemesi · alan ajanı SessionStart hook'u (Ö2) · K51 ogrenme yol satırları",
+      "sonraki_eylem": "D28 sınıflandırma tablosu Salih'e; Izolasyon.lean + okuma kilidi B11 cümlesine eşlenir; Salih 'A3'ü aç' derse kök settings env JARVIS_DISPATCH_DENY=1",
+      "acilis_ts": "2026-11-16T11:50:27Z",
+      "al_ts": null,
+      "bitir_ts": null,
+      "oturumlar": [
+        "2026-11-11-jarvis"
+      ],
+      "sirada": true
+    },
+    {
+      "id": "is:129",
+      "tur": "is",
+      "alan": "jarvis",
+      "durum": "acik",
+      "etiket": "Oda modu 0.9 canlı deneme: yeni pano ve ajan etiketleri Salih gözüyle; felsefe alt-odası için ikinci karakter (Salih seçer) + ilk münazara",
+      "sonraki_eylem": "mod yeniden yüklenir; Salih panoyu okur, fark listesi verir; ikinci karakter karakter-ajani şablonu + ajan kaydıyla kurulur; oda_altoda_ac ile ilk soru",
+      "acilis_ts": "2026-11-16T11:50:27Z",
+      "al_ts": null,
+      "bitir_ts": null,
+      "oturumlar": [
+        "2026-11-11-jarvis"
+      ],
+      "sirada": true
+    },
+    {
+      "id": "is:130",
+      "tur": "is",
+      "alan": "jarvis",
+      "durum": "acik",
+      "etiket": "Sokrates birikim ayrımı canlı sınanmadı: örnek konuşmalar artık her oturumda yüklenmiyor",
+      "sonraki_eylem": "Salih Sokrates'le konuşur; üslup zayıfsa iki örnek çekirdeğe geri alınır (162 kelime yer var)",
+      "acilis_ts": "2026-11-16T11:50:27Z",
+      "al_ts": null,
+      "bitir_ts": null,
+      "oturumlar": [
+        "2026-11-11-jarvis"
+      ],
+      "sirada": true
+    },
+    {
+      "id": "is:16",
+      "tur": "is",
+      "alan": "span",
+      "durum": "acik",
+      "etiket": "claude-mods öğrenme şeridi",
+      "sonraki_eylem": "ogren ile şerit aç: Claude Code modları (status line, pane, slash komutu, hook, toast); sistemde mod fikir yapısı; uygulanacak mod → Jarvis devri",
+      "acilis_ts": "2026-10-16T13:57:56Z",
+      "al_ts": null,
+      "bitir_ts": null,
+      "oturumlar": [],
+      "sirada": true
+    },
+    {
+      "id": "seans:2026-10-30-sage",
+      "tur": "seans",
+      "alan": "sage",
+      "etiket": "2026-10-30-sage",
+      "ac_ts": "2026-10-30T15:25:41Z",
+      "kapat_ts": null,
+      "hedef": "Aksiyom ve postülat kavramlarını açıklamak (Salih sorusu)",
+      "hedef_tutuldu": null,
+      "kayit": null,
+      "ortuk": false,
+      "dokunulan": []
+    },
+    {
+      "id": "is:2",
+      "tur": "is",
+      "alan": "sage",
+      "durum": "bayat",
+      "etiket": "md'siz pilot",
+      "sonraki_eylem": "Sage oturum başı hook'u: durum oturum-basi --alan sage; CLAUDE.md'siz koşum; /context md'li vs md'siz ölç",
+      "acilis_ts": "2026-10-14T15:28:02Z",
+      "al_ts": null,
+      "bitir_ts": null,
+      "oturumlar": [
+        "jarvis-kapanis-10-14"
+      ],
+      "sirada": false
+    }
+  ],
+  "kenarlar": [
+    {
+      "k": "seans:jarvis-kapanis-10-14",
+      "h": "seans:2026-10-25-jarvis",
+      "tur": "sonra"
+    },
+    {
+      "k": "seans:jarvis-kapanis-10-14",
+      "h": "is:1",
+      "tur": "acti"
+    },
+    {
+      "k": "seans:jarvis-kapanis-10-14",
+      "h": "is:2",
+      "tur": "acti"
+    },
+    {
+      "k": "seans:jarvis-kapanis-10-14",
+      "h": "is:3",
+      "tur": "acti"
+    },
+    {
+      "k": "seans:jarvis-kapanis-10-14",
+      "h": "is:4",
+      "tur": "acti"
+    },
+    {
+      "k": "seans:jarvis-kapanis-10-14",
+      "h": "is:5",
+      "tur": "acti"
+    },
+    {
+      "k": "seans:jarvis-kapanis-10-14",
+      "h": "is:6",
+      "tur": "acti"
+    },
+    {
+      "k": "seans:jarvis-kapanis-10-14",
+      "h": "is:7",
+      "tur": "acti"
+    },
+    {
+      "k": "seans:jarvis-kapanis-10-14",
+      "h": "is:8",
+      "tur": "acti"
+    },
+    {
+      "k": "seans:jarvis-kapanis-10-14",
+      "h": "is:9",
+      "tur": "acti"
+    },
+    {
+      "k": "seans:jarvis-kapanis-10-14",
+      "h": "is:10",
+      "tur": "acti"
+    },
+    {
+      "k": "seans:2026-10-25-jarvis",
+      "h": "seans:2026-10-26-jarvis",
+      "tur": "sonra"
+    },
+    {
+      "k": "seans:2026-10-25-jarvis",
+      "h": "is:26",
+      "tur": "acti"
+    },
+    {
+      "k": "seans:2026-10-25-jarvis",
+      "h": "is:27",
+      "tur": "acti"
+    },
+    {
+      "k": "seans:2026-10-25-jarvis",
+      "h": "is:28",
+      "tur": "acti"
+    },
+    {
+      "k": "seans:2026-10-25-jarvis",
+      "h": "is:29",
+      "tur": "acti"
+    },
+    {
+      "k": "seans:2026-10-25-jarvis",
+      "h": "is:30",
+      "tur": "acti"
+    },
+    {
+      "k": "seans:2026-10-25-jarvis",
+      "h": "is:31",
+      "tur": "acti"
+    },
+    {
+      "k": "seans:2026-10-25-jarvis",
+      "h": "is:32",
+      "tur": "acti"
+    },
+    {
+      "k": "seans:2026-10-25-jarvis",
+      "h": "is:33",
+      "tur": "acti"
+    },
+    {
+      "k": "seans:2026-10-25-jarvis",
+      "h": "is:34",
+      "tur": "acti"
+    },
+    {
+      "k": "seans:2026-10-25-jarvis",
+      "h": "is:35",
+      "tur": "acti"
+    },
+    {
+      "k": "seans:2026-10-25-jarvis",
+      "h": "is:36",
+      "tur": "acti"
+    },
+    {
+      "k": "seans:2026-10-25-jarvis",
+      "h": "is:37",
+      "tur": "acti"
+    },
+    {
+      "k": "seans:2026-10-25-jarvis",
+      "h": "is:38",
+      "tur": "acti"
+    },
+    {
+      "k": "seans:2026-10-25-jarvis",
+      "h": "is:39",
+      "tur": "acti"
+    },
+    {
+      "k": "seans:2026-10-25-jarvis",
+      "h": "is:40",
+      "tur": "acti"
+    },
+    {
+      "k": "seans:2026-10-25-jarvis",
+      "h": "is:41",
+      "tur": "acti"
+    },
+    {
+      "k": "seans:2026-10-25-jarvis",
+      "h": "is:25",
+      "tur": "bitirdi"
+    },
+    {
+      "k": "seans:2026-10-25-jarvis",
+      "h": "is:28",
+      "tur": "bitirdi"
+    },
+    {
+      "k": "seans:2026-10-25-jarvis",
+      "h": "is:27",
+      "tur": "bitirdi"
+    },
+    {
+      "k": "seans:2026-10-25-jarvis",
+      "h": "is:40",
+      "tur": "bitirdi"
+    },
+    {
+      "k": "seans:2026-10-25-jarvis",
+      "h": "is:41",
+      "tur": "bitirdi"
+    },
+    {
+      "k": "seans:2026-10-26-jarvis",
+      "h": "seans:2026-10-26-jarvis-2",
+      "tur": "sonra"
+    },
+    {
+      "k": "seans:2026-10-26-jarvis",
+      "h": "is:42",
+      "tur": "acti"
+    },
+    {
+      "k": "seans:2026-10-26-jarvis",
+      "h": "is:44",
+      "tur": "acti"
+    },
+    {
+      "k": "seans:2026-10-26-jarvis",
+      "h": "is:43",
+      "tur": "bitirdi"
+    },
+    {
+      "k": "seans:2026-10-26-jarvis-2",
+      "h": "seans:2026-10-27-jarvis",
+      "tur": "sonra"
+    },
+    {
+      "k": "seans:2026-10-26-jarvis-2",
+      "h": "is:45",
+      "tur": "acti"
+    },
+    {
+      "k": "seans:2026-10-26-jarvis-2",
+      "h": "is:44",
+      "tur": "bitirdi"
+    },
+    {
+      "k": "seans:2026-10-27-jarvis",
+      "h": "seans:2026-10-28-jarvis",
+      "tur": "sonra"
+    },
+    {
+      "k": "seans:2026-10-27-jarvis",
+      "h": "is:46",
+      "tur": "acti"
+    },
+    {
+      "k": "seans:2026-10-27-jarvis",
+      "h": "is:47",
+      "tur": "acti"
+    },
+    {
+      "k": "seans:2026-10-27-jarvis",
+      "h": "is:46",
+      "tur": "bitirdi"
+    },
+    {
+      "k": "seans:2026-10-28-jarvis",
+      "h": "seans:2026-10-29-jarvis",
+      "tur": "sonra"
+    },
+    {
+      "k": "seans:2026-10-28-jarvis",
+      "h": "is:48",
+      "tur": "acti"
+    },
+    {
+      "k": "seans:2026-10-29-jarvis",
+      "h": "seans:2026-10-30-jarvis",
+      "tur": "sonra"
+    },
+    {
+      "k": "seans:2026-10-29-jarvis",
+      "h": "is:49",
+      "tur": "acti"
+    },
+    {
+      "k": "seans:2026-10-29-jarvis",
+      "h": "is:50",
+      "tur": "acti"
+    },
+    {
+      "k": "seans:2026-10-29-jarvis",
+      "h": "is:51",
+      "tur": "acti"
+    },
+    {
+      "k": "seans:2026-10-29-jarvis",
+      "h": "is:52",
+      "tur": "acti"
+    },
+    {
+      "k": "seans:2026-10-29-jarvis",
+      "h": "is:53",
+      "tur": "acti"
+    },
+    {
+      "k": "seans:2026-10-29-jarvis",
+      "h": "is:54",
+      "tur": "acti"
+    },
+    {
+      "k": "seans:2026-10-29-jarvis",
+      "h": "is:55",
+      "tur": "acti"
+    },
+    {
+      "k": "seans:2026-10-29-jarvis",
+      "h": "is:56",
+      "tur": "acti"
+    },
+    {
+      "k": "seans:2026-10-29-jarvis",
+      "h": "is:57",
+      "tur": "acti"
+    },
+    {
+      "k": "seans:2026-10-29-jarvis",
+      "h": "is:58",
+      "tur": "acti"
+    },
+    {
+      "k": "seans:2026-10-29-jarvis",
+      "h": "is:59",
+      "tur": "acti"
+    },
+    {
+      "k": "seans:2026-10-29-jarvis",
+      "h": "is:60",
+      "tur": "acti"
+    },
+    {
+      "k": "seans:2026-10-29-jarvis",
+      "h": "is:61",
+      "tur": "acti"
+    },
+    {
+      "k": "seans:2026-10-29-jarvis",
+      "h": "is:62",
+      "tur": "acti"
+    },
+    {
+      "k": "seans:2026-10-29-jarvis",
+      "h": "is:63",
+      "tur": "acti"
+    },
+    {
+      "k": "seans:2026-10-29-jarvis",
+      "h": "is:64",
+      "tur": "acti"
+    },
+    {
+      "k": "seans:2026-10-29-jarvis",
+      "h": "is:65",
+      "tur": "acti"
+    },
+    {
+      "k": "seans:2026-10-29-jarvis",
+      "h": "is:66",
+      "tur": "acti"
+    },
+    {
+      "k": "seans:2026-10-29-jarvis",
+      "h": "is:67",
+      "tur": "acti"
+    },
+    {
+      "k": "seans:2026-10-29-jarvis",
+      "h": "is:68",
+      "tur": "acti"
+    },
+    {
+      "k": "seans:2026-10-29-jarvis",
+      "h": "is:69",
+      "tur": "acti"
+    },
+    {
+      "k": "seans:2026-10-29-jarvis",
+      "h": "is:70",
+      "tur": "acti"
+    },
+    {
+      "k": "seans:2026-10-29-jarvis",
+      "h": "is:71",
+      "tur": "acti"
+    },
+    {
+      "k": "seans:2026-10-29-jarvis",
+      "h": "is:72",
+      "tur": "acti"
+    },
+    {
+      "k": "seans:2026-10-29-jarvis",
+      "h": "is:73",
+      "tur": "acti"
+    },
+    {
+      "k": "seans:2026-10-29-jarvis",
+      "h": "is:74",
+      "tur": "acti"
+    },
+    {
+      "k": "seans:2026-10-29-jarvis",
+      "h": "is:75",
+      "tur": "acti"
+    },
+    {
+      "k": "seans:2026-10-29-jarvis",
+      "h": "is:76",
+      "tur": "acti"
+    },
+    {
+      "k": "seans:2026-10-29-jarvis",
+      "h": "is:77",
+      "tur": "acti"
+    },
+    {
+      "k": "seans:2026-10-29-jarvis",
+      "h": "is:78",
+      "tur": "acti"
+    },
+    {
+      "k": "seans:2026-10-29-jarvis",
+      "h": "is:79",
+      "tur": "acti"
+    },
+    {
+      "k": "seans:2026-10-29-jarvis",
+      "h": "is:80",
+      "tur": "acti"
+    },
+    {
+      "k": "seans:2026-10-29-jarvis",
+      "h": "is:81",
+      "tur": "acti"
+    },
+    {
+      "k": "seans:2026-10-29-jarvis",
+      "h": "is:82",
+      "tur": "acti"
+    },
+    {
+      "k": "seans:2026-10-30-jarvis",
+      "h": "seans:2026-10-31-jarvis",
+      "tur": "sonra"
+    },
+    {
+      "k": "seans:2026-10-30-jarvis",
+      "h": "is:22",
+      "tur": "bitirdi"
+    },
+    {
+      "k": "seans:2026-10-31-jarvis",
+      "h": "seans:2026-11-08-jarvis",
+      "tur": "sonra"
+    },
+    {
+      "k": "seans:2026-10-31-jarvis",
+      "h": "is:83",
+      "tur": "acti"
+    },
+    {
+      "k": "seans:2026-10-31-jarvis",
+      "h": "is:84",
+      "tur": "acti"
+    },
+    {
+      "k": "seans:2026-11-08-jarvis",
+      "h": "seans:2026-11-10-jarvis-mod",
+      "tur": "sonra"
+    },
+    {
+      "k": "seans:2026-11-08-jarvis",
+      "h": "is:85",
+      "tur": "acti"
+    },
+    {
+      "k": "seans:2026-11-08-jarvis",
+      "h": "is:86",
+      "tur": "acti"
+    },
+    {
+      "k": "seans:2026-11-10-jarvis-mod",
+      "h": "seans:2026-11-10-jarvis",
+      "tur": "sonra"
+    },
+    {
+      "k": "seans:2026-11-10-jarvis-mod",
+      "h": "is:87",
+      "tur": "acti"
+    },
+    {
+      "k": "seans:2026-11-10-jarvis-mod",
+      "h": "is:47",
+      "tur": "bitirdi"
+    },
+    {
+      "k": "seans:2026-11-10-jarvis",
+      "h": "seans:oda-202611101157-depo-denetimi-2026-11-10",
+      "tur": "sonra"
+    },
+    {
+      "k": "seans:2026-11-10-jarvis",
+      "h": "is:108",
+      "tur": "acti"
+    },
+    {
+      "k": "seans:oda-202611101157-depo-denetimi-2026-11-10",
+      "h": "seans:2026-11-11-jarvis",
+      "tur": "sonra"
+    },
+    {
+      "k": "seans:oda-202611101157-depo-denetimi-2026-11-10",
+      "h": "is:89",
+      "tur": "acti"
+    },
+    {
+      "k": "seans:oda-202611101157-depo-denetimi-2026-11-10",
+      "h": "is:90",
+      "tur": "acti"
+    },
+    {
+      "k": "seans:oda-202611101157-depo-denetimi-2026-11-10",
+      "h": "is:91",
+      "tur": "acti"
+    },
+    {
+      "k": "seans:oda-202611101157-depo-denetimi-2026-11-10",
+      "h": "is:92",
+      "tur": "acti"
+    },
+    {
+      "k": "seans:oda-202611101157-depo-denetimi-2026-11-10",
+      "h": "is:93",
+      "tur": "acti"
+    },
+    {
+      "k": "seans:oda-202611101157-depo-denetimi-2026-11-10",
+      "h": "is:94",
+      "tur": "acti"
+    },
+    {
+      "k": "seans:oda-202611101157-depo-denetimi-2026-11-10",
+      "h": "is:95",
+      "tur": "acti"
+    },
+    {
+      "k": "seans:oda-202611101157-depo-denetimi-2026-11-10",
+      "h": "is:96",
+      "tur": "acti"
+    },
+    {
+      "k": "seans:oda-202611101157-depo-denetimi-2026-11-10",
+      "h": "is:97",
+      "tur": "acti"
+    },
+    {
+      "k": "seans:oda-202611101157-depo-denetimi-2026-11-10",
+      "h": "is:98",
+      "tur": "acti"
+    },
+    {
+      "k": "seans:oda-202611101157-depo-denetimi-2026-11-10",
+      "h": "is:99",
+      "tur": "acti"
+    },
+    {
+      "k": "seans:oda-202611101157-depo-denetimi-2026-11-10",
+      "h": "is:100",
+      "tur": "acti"
+    },
+    {
+      "k": "seans:oda-202611101157-depo-denetimi-2026-11-10",
+      "h": "is:101",
+      "tur": "acti"
+    },
+    {
+      "k": "seans:oda-202611101157-depo-denetimi-2026-11-10",
+      "h": "is:102",
+      "tur": "acti"
+    },
+    {
+      "k": "seans:oda-202611101157-depo-denetimi-2026-11-10",
+      "h": "is:103",
+      "tur": "acti"
+    },
+    {
+      "k": "seans:oda-202611101157-depo-denetimi-2026-11-10",
+      "h": "is:104",
+      "tur": "acti"
+    },
+    {
+      "k": "seans:oda-202611101157-depo-denetimi-2026-11-10",
+      "h": "is:105",
+      "tur": "acti"
+    },
+    {
+      "k": "seans:oda-202611101157-depo-denetimi-2026-11-10",
+      "h": "is:106",
+      "tur": "acti"
+    },
+    {
+      "k": "seans:oda-202611101157-depo-denetimi-2026-11-10",
+      "h": "is:107",
+      "tur": "acti"
+    },
+    {
+      "k": "seans:2026-11-11-jarvis",
+      "h": "seans:oda-202611111035-denetim-kalan-teknik-kal",
+      "tur": "sonra"
+    },
+    {
+      "k": "seans:2026-11-11-jarvis",
+      "h": "is:128",
+      "tur": "acti"
+    },
+    {
+      "k": "seans:2026-11-11-jarvis",
+      "h": "is:129",
+      "tur": "acti"
+    },
+    {
+      "k": "seans:2026-11-11-jarvis",
+      "h": "is:130",
+      "tur": "acti"
+    },
+    {
+      "k": "seans:2026-11-11-jarvis",
+      "h": "is:112",
+      "tur": "bitirdi"
+    },
+    {
+      "k": "seans:2026-11-11-jarvis",
+      "h": "is:109",
+      "tur": "bitirdi"
+    },
+    {
+      "k": "seans:2026-11-11-jarvis",
+      "h": "is:111",
+      "tur": "bitirdi"
+    },
+    {
+      "k": "seans:2026-11-11-jarvis",
+      "h": "is:110",
+      "tur": "bitirdi"
+    },
+    {
+      "k": "seans:2026-11-11-jarvis",
+      "h": "is:114",
+      "tur": "bitirdi"
+    },
+    {
+      "k": "seans:2026-11-11-jarvis",
+      "h": "is:113",
+      "tur": "bitirdi"
+    },
+    {
+      "k": "seans:2026-11-11-jarvis",
+      "h": "is:9",
+      "tur": "bitirdi"
+    },
+    {
+      "k": "seans:2026-11-11-jarvis",
+      "h": "is:120",
+      "tur": "bitirdi"
+    },
+    {
+      "k": "seans:2026-11-11-jarvis",
+      "h": "is:119",
+      "tur": "bitirdi"
+    },
+    {
+      "k": "seans:2026-11-11-jarvis",
+      "h": "is:118",
+      "tur": "bitirdi"
+    },
+    {
+      "k": "seans:2026-11-11-jarvis",
+      "h": "is:117",
+      "tur": "bitirdi"
+    },
+    {
+      "k": "seans:2026-11-11-jarvis",
+      "h": "is:115",
+      "tur": "bitirdi"
+    },
+    {
+      "k": "seans:2026-11-11-jarvis",
+      "h": "is:116",
+      "tur": "bitirdi"
+    },
+    {
+      "k": "seans:2026-11-11-jarvis",
+      "h": "is:125",
+      "tur": "bitirdi"
+    },
+    {
+      "k": "seans:2026-11-11-jarvis",
+      "h": "is:33",
+      "tur": "bitirdi"
+    },
+    {
+      "k": "seans:2026-11-11-jarvis",
+      "h": "is:122",
+      "tur": "bitirdi"
+    },
+    {
+      "k": "seans:2026-11-11-jarvis",
+      "h": "is:121",
+      "tur": "bitirdi"
+    },
+    {
+      "k": "seans:2026-11-11-jarvis",
+      "h": "is:123",
+      "tur": "bitirdi"
+    },
+    {
+      "k": "seans:2026-11-11-jarvis",
+      "h": "is:124",
+      "tur": "bitirdi"
+    },
+    {
+      "k": "seans:2026-11-11-jarvis",
+      "h": "is:126",
+      "tur": "bitirdi"
+    },
+    {
+      "k": "seans:2026-11-11-jarvis",
+      "h": "is:127",
+      "tur": "bitirdi"
+    },
+    {
+      "k": "seans:2026-11-11-jarvis",
+      "h": "is:108",
+      "tur": "bitirdi"
+    },
+    {
+      "k": "seans:oda-202611111035-denetim-kalan-teknik-kal",
+      "h": "seans:2026-11-17-jarvis",
+      "tur": "sonra"
+    },
+    {
+      "k": "seans:oda-202611111035-denetim-kalan-teknik-kal",
+      "h": "is:109",
+      "tur": "acti"
+    },
+    {
+      "k": "seans:oda-202611111035-denetim-kalan-teknik-kal",
+      "h": "is:110",
+      "tur": "acti"
+    },
+    {
+      "k": "seans:oda-202611111035-denetim-kalan-teknik-kal",
+      "h": "is:111",
+      "tur": "acti"
+    },
+    {
+      "k": "seans:oda-202611111035-denetim-kalan-teknik-kal",
+      "h": "is:112",
+      "tur": "acti"
+    },
+    {
+      "k": "seans:oda-202611111035-denetim-kalan-teknik-kal",
+      "h": "is:113",
+      "tur": "acti"
+    },
+    {
+      "k": "seans:oda-202611111035-denetim-kalan-teknik-kal",
+      "h": "is:114",
+      "tur": "acti"
+    },
+    {
+      "k": "seans:oda-202611111035-denetim-kalan-teknik-kal",
+      "h": "is:115",
+      "tur": "acti"
+    },
+    {
+      "k": "seans:oda-202611111035-denetim-kalan-teknik-kal",
+      "h": "is:116",
+      "tur": "acti"
+    },
+    {
+      "k": "seans:oda-202611111035-denetim-kalan-teknik-kal",
+      "h": "is:117",
+      "tur": "acti"
+    },
+    {
+      "k": "seans:oda-202611111035-denetim-kalan-teknik-kal",
+      "h": "is:118",
+      "tur": "acti"
+    },
+    {
+      "k": "seans:oda-202611111035-denetim-kalan-teknik-kal",
+      "h": "is:119",
+      "tur": "acti"
+    },
+    {
+      "k": "seans:oda-202611111035-denetim-kalan-teknik-kal",
+      "h": "is:120",
+      "tur": "acti"
+    },
+    {
+      "k": "seans:oda-202611111035-denetim-kalan-teknik-kal",
+      "h": "is:121",
+      "tur": "acti"
+    },
+    {
+      "k": "seans:oda-202611111035-denetim-kalan-teknik-kal",
+      "h": "is:122",
+      "tur": "acti"
+    },
+    {
+      "k": "seans:oda-202611111035-denetim-kalan-teknik-kal",
+      "h": "is:123",
+      "tur": "acti"
+    },
+    {
+      "k": "seans:oda-202611111035-denetim-kalan-teknik-kal",
+      "h": "is:124",
+      "tur": "acti"
+    },
+    {
+      "k": "seans:oda-202611111035-denetim-kalan-teknik-kal",
+      "h": "is:125",
+      "tur": "acti"
+    },
+    {
+      "k": "seans:oda-202611111035-denetim-kalan-teknik-kal",
+      "h": "is:126",
+      "tur": "acti"
+    },
+    {
+      "k": "seans:oda-202611111035-denetim-kalan-teknik-kal",
+      "h": "is:127",
+      "tur": "acti"
+    },
+    {
+      "k": "is:1",
+      "h": "is:11",
+      "tur": "girdi"
+    },
+    {
+      "k": "is:4",
+      "h": "is:14",
+      "tur": "girdi"
+    },
+    {
+      "k": "is:3",
+      "h": "is:17",
+      "tur": "girdi"
+    },
+    {
+      "k": "is:18",
+      "h": "is:19",
+      "tur": "girdi"
+    },
+    {
+      "k": "is:27",
+      "h": "is:26",
+      "tur": "hizmet"
+    },
+    {
+      "k": "is:28",
+      "h": "is:26",
+      "tur": "hizmet"
+    },
+    {
+      "k": "is:31",
+      "h": "is:30",
+      "tur": "hizmet"
+    },
+    {
+      "k": "is:32",
+      "h": "is:30",
+      "tur": "hizmet"
+    },
+    {
+      "k": "is:33",
+      "h": "is:30",
+      "tur": "hizmet"
+    },
+    {
+      "k": "is:34",
+      "h": "is:30",
+      "tur": "hizmet"
+    },
+    {
+      "k": "is:21",
+      "h": "is:35",
+      "tur": "girdi"
+    },
+    {
+      "k": "is:35",
+      "h": "is:30",
+      "tur": "hizmet"
+    },
+    {
+      "k": "is:22",
+      "h": "is:36",
+      "tur": "girdi"
+    },
+    {
+      "k": "is:36",
+      "h": "is:30",
+      "tur": "hizmet"
+    },
+    {
+      "k": "is:37",
+      "h": "is:30",
+      "tur": "hizmet"
+    },
+    {
+      "k": "is:38",
+      "h": "is:30",
+      "tur": "hizmet"
+    },
+    {
+      "k": "is:39",
+      "h": "is:30",
+      "tur": "hizmet"
+    },
+    {
+      "k": "is:42",
+      "h": "is:43",
+      "tur": "girdi"
+    },
+    {
+      "k": "is:43",
+      "h": "is:44",
+      "tur": "girdi"
+    },
+    {
+      "k": "is:46",
+      "h": "is:47",
+      "tur": "girdi"
+    },
+    {
+      "k": "is:50",
+      "h": "is:49",
+      "tur": "hizmet"
+    },
+    {
+      "k": "is:51",
+      "h": "is:49",
+      "tur": "hizmet"
+    },
+    {
+      "k": "is:52",
+      "h": "is:49",
+      "tur": "hizmet"
+    },
+    {
+      "k": "is:53",
+      "h": "is:49",
+      "tur": "hizmet"
+    },
+    {
+      "k": "is:54",
+      "h": "is:49",
+      "tur": "hizmet"
+    },
+    {
+      "k": "is:55",
+      "h": "is:49",
+      "tur": "hizmet"
+    },
+    {
+      "k": "is:56",
+      "h": "is:55",
+      "tur": "hizmet"
+    },
+    {
+      "k": "is:57",
+      "h": "is:55",
+      "tur": "hizmet"
+    },
+    {
+      "k": "is:58",
+      "h": "is:55",
+      "tur": "hizmet"
+    },
+    {
+      "k": "is:59",
+      "h": "is:55",
+      "tur": "hizmet"
+    },
+    {
+      "k": "is:60",
+      "h": "is:55",
+      "tur": "hizmet"
+    },
+    {
+      "k": "is:61",
+      "h": "is:55",
+      "tur": "hizmet"
+    },
+    {
+      "k": "is:62",
+      "h": "is:49",
+      "tur": "hizmet"
+    },
+    {
+      "k": "is:63",
+      "h": "is:62",
+      "tur": "hizmet"
+    },
+    {
+      "k": "is:64",
+      "h": "is:62",
+      "tur": "hizmet"
+    },
+    {
+      "k": "is:65",
+      "h": "is:62",
+      "tur": "hizmet"
+    },
+    {
+      "k": "is:66",
+      "h": "is:49",
+      "tur": "hizmet"
+    },
+    {
+      "k": "is:67",
+      "h": "is:66",
+      "tur": "hizmet"
+    },
+    {
+      "k": "is:68",
+      "h": "is:66",
+      "tur": "hizmet"
+    },
+    {
+      "k": "is:69",
+      "h": "is:66",
+      "tur": "hizmet"
+    },
+    {
+      "k": "is:70",
+      "h": "is:66",
+      "tur": "hizmet"
+    },
+    {
+      "k": "is:71",
+      "h": "is:49",
+      "tur": "hizmet"
+    },
+    {
+      "k": "is:73",
+      "h": "is:72",
+      "tur": "hizmet"
+    },
+    {
+      "k": "is:74",
+      "h": "is:72",
+      "tur": "hizmet"
+    },
+    {
+      "k": "is:75",
+      "h": "is:72",
+      "tur": "hizmet"
+    },
+    {
+      "k": "is:76",
+      "h": "is:72",
+      "tur": "hizmet"
+    },
+    {
+      "k": "is:78",
+      "h": "is:77",
+      "tur": "hizmet"
+    },
+    {
+      "k": "is:79",
+      "h": "is:77",
+      "tur": "hizmet"
+    },
+    {
+      "k": "is:80",
+      "h": "is:77",
+      "tur": "hizmet"
+    },
+    {
+      "k": "is:81",
+      "h": "is:77",
+      "tur": "hizmet"
+    },
+    {
+      "k": "is:82",
+      "h": "is:77",
+      "tur": "hizmet"
+    },
+    {
+      "k": "is:46",
+      "h": "is:87",
+      "tur": "girdi"
+    }
+  ]
+}

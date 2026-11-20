@@ -1,0 +1,62 @@
+{
+ "schema": "herakles.film-receipt.v1",
+ "filmId": "akis-graf-v1",
+ "title": "Akış grafı: iş nerede, sırada ne var",
+ "yontem": "herakles-film-factory (github.com/yagizkaterli/herakles-film-factory, commit f564586) üretim modeli: kaynak -> sahne -> MP4 -> makbuz",
+ "question": "Akış grafı nedir, neyden türetilir ve bir işin sırada olduğuna nasıl karar verilir?",
+ "render": {
+  "engine": "manim",
+  "version": "0.20.1",
+  "width": 1280,
+  "height": 720,
+  "fps": 30.0,
+  "durationSeconds": 70.394141,
+  "output": "raporlar/2026-11/2026-11-20-akis-graf-film-v1.mp4"
+ },
+ "render_command": "cd jarvis/cc/film/akis-graf-v1 && manim -qm --fps 30 --disable_caching -o akis-graf-v1.mp4 sahne_akis_graf_v1.py AkisGrafV1",
+ "gates": {
+  "sourceParity": true,
+  "identity": true,
+  "narrative": false,
+  "outsiderRead": false,
+  "worldLink": false,
+  "reducedMotion": false
+ },
+ "gateNotes": {
+  "sourceParity": "ekrandaki her sayı sahne kodunda anlık görüntüden hesaplanır; elle sayı yok",
+  "narrative": "Salih okuması bekler",
+  "outsiderRead": "dış okur denemesi yapılmadı",
+  "worldLink": "canlı kütüğe bağlı değil; 2026-11-20 anlık görüntüsü",
+  "reducedMotion": "durağan kesim üretilmedi; yalnız poster var"
+ },
+ "qa": {
+  "kare_qa": "11 kare gözle denetlendi (Jarvis); taşma ve üst üste binme düzeltildi, son graf karesi poster olarak alındı"
+ },
+ "limit": "Film grafın 2026-11-20 anlık görüntüsünü anlatır. Doğruluk kaynağı ortak/durum-olay.jsonl kütüğüdür; film ve graf türetilmiş görünümdür.",
+ "sources": [
+  {
+   "path": "cc/film/akis-graf-v1/kaynak/akis-graf.snapshot-2026-11-20.json",
+   "sha256": "f2aa59050602320e920c8b0cef56b46c05f88fb56bf2523ff5038b71bc88a4f0",
+   "role": "graf anlık görüntüsü (ortak/akis-graf.json kopyası, durum graf üretimi)"
+  },
+  {
+   "path": "cc/film/akis-graf-v1/kaynak/durum-olay.ilk-4-satir.jsonl",
+   "sha256": "e674b8a1b15c1b38f5f027d24a7a690687db8d721839894ff0529ad40a7cd0d8",
+   "role": "olay kütüğünün ilk 4 satırı (ortak/durum-olay.jsonl)"
+  },
+  {
+   "path": "cc/film/akis-graf-v1/sahne_akis_graf_v1.py",
+   "sha256": "a46198000adf5b0a72cfb4e6446abc02adac5662cb6d184e1be26d5b8ebbf2e4",
+   "role": "deterministik sahne"
+  }
+ ],
+ "source_digest": "d46345a74d8a21715625e00eb1140957739b343cd83109b55b589e3966fe0453",
+ "source_digest_rule": "sha256 of 'path\u0000sha256\n' lines, sources in listed order",
+ "digests": {
+  "film_sha256": "83edd98f8414e99994f207d1063961805d98d681c6222cc5deb0b5af09177246",
+  "poster_sha256": "963f1816c4e0fcac9b57fd1a432df283953d3bc58eee88db5459cd621af57362",
+  "preview_sha256": "6b0c07d764f9f477f87a32ac6d44efe70449e0ea1da878f3a3de440a07497f19",
+  "scene_sha256": "a46198000adf5b0a72cfb4e6446abc02adac5662cb6d184e1be26d5b8ebbf2e4"
+ },
+ "status": "deterministic-render"
+}
