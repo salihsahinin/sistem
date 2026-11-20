@@ -1,13 +1,13 @@
 yol,yol_bicimi,sayi,dosya_sayisi,ilk_dosya,ilk_kayit
-tools/hareket-tablo.py,yol,141,77,arsiv/kuyruk-arsiv/senaryo-defteri-arsiv-2026-08-21.md,arsiv/kuyruk-arsiv/senaryo-defteri-arsiv-2026-08-21.md#14-27#8cc35c63
+tools/hareket-tablo.py,yol,142,78,arsiv/kuyruk-arsiv/senaryo-defteri-arsiv-2026-08-21.md,arsiv/kuyruk-arsiv/senaryo-defteri-arsiv-2026-08-21.md#14-27#8cc35c63
 tools/ambar-tablo.py,yol,99,19,cc/gorev/2026-08/gorev-2026-08-21-1.md,cc/gorev/2026-08/gorev-2026-08-21-1.md#51-68#47da1de8
-veri/bronz/hareket-olay.jsonl,yol,96,76,AGENTS.md,AGENTS.md#14-14#a3e75978
+veri/bronz/hareket-olay.jsonl,yol,97,77,AGENTS.md,AGENTS.md#14-14#a3e75978
 tools/atlas-derle.py,yol,70,43,arsiv/kuyruk-arsiv/fikir-kutusu-arsivi-2026-09-09.md,arsiv/kuyruk-arsiv/fikir-kutusu-arsivi-2026-09-09.md#9-9#85be9226
 tools/silver-saglik.py,yol,69,37,cc/devir/devir-2026-09-09-opus-parti34.md,cc/devir/devir-2026-09-09-opus-parti34.md#83-83#bf1b2d94
 tools/paralel-kapi.py,yol,53,31,cc/devir/devir-2026-08-31-opus-icra.md,cc/devir/devir-2026-08-31-opus-icra.md#107-107#8a4cfc3b
 tools/anakronizm-denetim.py,yol,51,16,arsiv/kuyruk-arsiv/senaryo-defteri-arsiv-2026-08-29.md,arsiv/kuyruk-arsiv/senaryo-defteri-arsiv-2026-08-29.md#33-36#7801731c
 tools/acilis-kapilari.py,yol,50,16,arsiv/kuyruk-arsiv/senaryo-defteri-arsivi-2026-09-21.md,arsiv/kuyruk-arsiv/senaryo-defteri-arsivi-2026-09-21.md#58-58#4aa6ea78
-veri/bronz/prompt-olay.jsonl,yol,49,49,arsiv/worktree-kalinti-2026-11-10/omp-rust-p1/takipsiz/jarvis/raporlar/2026-10-17-son-50-prompt.md,arsiv/worktree-kalinti-2026-11-10/omp-rust-p1/takipsiz/jarvis/raporlar/2026-10-17-son-50-prompt.md#3-3#e8e3510a
+veri/bronz/prompt-olay.jsonl,yol,50,50,arsiv/worktree-kalinti-2026-11-10/omp-rust-p1/takipsiz/jarvis/raporlar/2026-10-17-son-50-prompt.md,arsiv/worktree-kalinti-2026-11-10/omp-rust-p1/takipsiz/jarvis/raporlar/2026-10-17-son-50-prompt.md#3-3#e8e3510a
 tools/d2-eval.py,yol,48,18,cc/denetci-kalibrasyon/paket-5.md,cc/denetci-kalibrasyon/paket-5.md#3-4#6bb1132e
 .claude/CLAUDE.md,yol,47,30,arsiv/kuyruk-arsiv/senaryo-defteri-arsivi-2026-09-21.md,arsiv/kuyruk-arsiv/senaryo-defteri-arsivi-2026-09-21.md#55-55#3fdb2fee
 silver-saglik.py,ciplak_ad,44,25,arsiv/kuyruk-arsiv/senaryo-defteri-arsiv-2026-09-04.md,arsiv/kuyruk-arsiv/senaryo-defteri-arsiv-2026-09-04.md#38-44#837685b5

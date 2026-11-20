@@ -1,0 +1,126 @@
+{
+  "hedef": "3Blue1Brown lineer cebir serisinin 13 bölümünü kliplerden özütleyip bilgi tabanına eklemek (Salih beyanı 2026-11-17)",
+  "hedef_tutuldu": true,
+  "sapma": "Seans hedefin dışına genişledi: kitap bilgi tabanı, ders kaynağı listesi, akış grafı filmleri ve faz uzayı filmi Salih'in oturum içi beyanlarıyla eklendi. Seans dört takvim günü açık kaldı.",
+  "ne_degisti": [
+    "Lineer cebir bilgi tabanı kuruldu: 14 bölüm ve 26 kavram sayfası ogrenme/lineer-cebir altında (commit 9ea5d453, fdd97ad1).",
+    "Chapter 8, 9, 10 klip transkriptleri Arapça çıktı; İngilizce altyazı indirildi ve sayfalar buna göre düzeltildi.",
+    "Kitap bilgi tabanı kuruldu: Russell, Platon, Marcus Aurelius ve Frankl için 45 bölüm ve 60 kavram sayfası ogrenme/kitaplar altında (commit bf0a1cb1, ab556eae).",
+    "Pre-commit büyük harf teli ogrenme/kaynaklar dizinini artık atlıyor (commit ffee12df).",
+    "Akış grafı HTML'i yeniden üretildi; sorun bugünün dosyasının hiç üretilmemiş olmasıydı.",
+    "Akış grafı filmi v1 üretildi: 70,4 saniye, Manim, makbuzlu (commit 747615a9).",
+    "Faz uzayı filmi v1 üretildi: 5 bölüm, 290,7 saniye; bölüm 5 kütükten çıkan gerçek yörüngeyi çiziyor (commit 55a9a73a).",
+    "Akış grafı filmi v2 atölye üslubunda üretildi: 93,8 saniye (commit 55a9a73a).",
+    "Film üretimi akış grafı sistemiyle yürütüldü: hedef #131 ve #132, iş #133-#141, oda 6 görev.",
+    "Manim 0.20.1 C:\\tools\\manim-venv altına kuruldu."
+  ],
+  "kararlar": [],
+  "adaylar": [
+    "Film üretim yöntemi (kaynak, sahne, MP4, makbuz) bir skill adayıdır.",
+    "Akış grafı HTML'i d3 kütüphanesini internetten çekiyor; çevrimdışı açılmaz. Kütüphane dosyaya gömülebilir.",
+    "durum graf komutu HTML'i de üretebilir (SCRIPTLER.md Rust adayı satırı).",
+    "Oda paralel sınırı 3 iken iki iş, işlem süresinden uzun kuyrukta bekledi; sınır 6 denenebilir.",
+    "Kütük yeniden işi ve açılıştan önce yapılan işi ölçmüyor; verim ölçümü için olay türü eksik."
+  ],
+  "sonraki_ilk_is": [
+    "Salih iki filmi izler; hüküm verirse hedef #131 ve #132 kapanır.",
+    "Salih Montaigne Say seçmesinin içindekiler sayfasını atınca denemeler eşleştirilip özütlenir.",
+    "#20 Python araçlarının Rust'a taşınması, parti 2-7."
+  ],
+  "yeniden_acma": [
+    "Frankl sayfaları: s. 62 ve s. 58 dipnotu taramada bozuk; temiz kaynak gelirse yeniden özütlenir.",
+    "Faz filmi bölüm 3 ve 4 hedef süreyi aşıyor; Salih kısaltma isterse beklemeler kırpılır."
+  ],
+  "salih_karar": [
+    "Push beyanı: main, origin'in 7 commit önünde.",
+    "Hedef #131 ve #132 için izleme hükmü.",
+    "Montaigne: Say seçmesi mi, Eyüboğlu çevirisi mi esas alınacak."
+  ],
+  "baglar": {
+    "karar": [],
+    "pr": [],
+    "durum": [
+      131,
+      132,
+      133,
+      134,
+      135,
+      136,
+      137,
+      138,
+      139,
+      140,
+      141
+    ]
+  },
+  "sayaclar": {
+    "model": "Fable 5.2",
+    "kutu": 0,
+    "soru_dogru": 0,
+    "soru_yanlis": 0,
+    "pratik_salih_beyani": "KALAN"
+  },
+  "hasat": {
+    "ozutler": [
+      "Kaynaktan bilgi tabanı: şema dosyası ve sabit ad listesi, paralel işçilerde çapraz bağlantıyı tutarlı tuttu.",
+      "Film bölümlerini ayrı sahne dosyalarına bölmek ve ffmpeg ile birleştirmek paralel üretimi mümkün kıldı.",
+      "İşçinin alıntılarını ham metinde mekanik aramak iki uydurma alıntıyı yakaladı.",
+      "sed ile ters eğik çizgili LaTeX değişimi sessizce uygulanmadı; Python replace güvenli."
+    ],
+    "olcum": "Film üretimi: akış süresi 660 sn, toplam işlem 1208 sn, paralel kazanç 1,83 kat, işçi çağrısı 60/166 (kaynak ortak/durum-olay.jsonl, iş #133-#141)."
+  },
+  "kapanis": {
+    "test_kapisi": "cargo build PASS · lake build PASS (82 iş) · hook testleri PASS 2 FAIL 0",
+    "silver_saglik": "çıkış 0; WARN: T-C6 2 · T-B-YETIM 639 · T-SA-FORMAT 5 · T-SA-KOKEN 1",
+    "hareket": "142 yeni çağrı, testler PASS",
+    "skill_esik": "7 çift, yeni pencere sapması 0",
+    "kural_sayaci": "18, eşik 100 altında",
+    "baglam_seyri": "uzun-koşum: oturum 4c7939a1 max bağlam 281356, 244 tur 128K üstünde",
+    "hafiza_ayna": "45 dosya · yeni 0 · değişen 0",
+    "bayat_cekim": "atlandı: canlı yeniden-çekim yapılmadı",
+    "sicak_katman_fifo": "FLAG satırları çıktı; kapsül donduğu için taşıma yapılmadı"
+  },
+  "sema": "seans-teslim v1 (Karar 121/122)",
+  "alan": "jarvis",
+  "oturum": "2026-11-17-jarvis",
+  "tarih": "2026-11-21",
+  "etiket": "bilgi-tabani-film",
+  "olcum": {
+    "ac_ts": "2026-11-17T13:30:39Z",
+    "kapat_ts": "2026-11-20T21:49:07Z",
+    "git": {
+      "head": "55a9a73a",
+      "dal": "main",
+      "since": "2026-11-17T13:30:39Z",
+      "commit_sayisi": 7,
+      "commitler": [
+        "55a9a73a [icra] Phase space explainer film v1 (5 Manim sections + shared style, real flow-graph trajectory from the event log) and flow graph film v2 (workshop style); receipts with digests; produced through the flow graph system (goals #131 #132, tasks #133-#141)",
+        "747615a9 [icra] Flow graph explainer film v1: Manim scene bound to the 2026-11-20 graph snapshot, receipt with digests, MP4 + poster + preview (method: herakles-film-factory)",
+        "ab556eae [icra] Book knowledge base: ingest Frankl, Man's Search for Meaning (5 chapter pages, 9 concept pages) from the user's own PDF; raw text kept out of the repo",
+        "fdd97ad1 [icra] Linear algebra knowledge base: ingest chapter 14 (eigenvectors and eigenvalues): chapter page, three concept pages, index and schema name list",
+        "bf0a1cb1 [icra] Book knowledge base: ingest Russell (Introduction to Mathematical Philosophy), Plato (Republic) and Marcus Aurelius (Meditations) into ogrenme/kitaplar (40 chapter pages, 51 concept pages, index, schema, log); public-domain source texts incl. Montaigne under ogrenme/kaynaklar/kitaplar",
+        "9ea5d453 [icra] Linear algebra knowledge base: ingest 13 clipped chapters of 3Blue1Brown Essence of linear algebra into ogrenme/lineer-cebir (13 chapter pages, 23 concept pages, index, schema, log); raw clips and English captions for chapters 8-10 under ogrenme/kaynaklar",
+        "ffee12df [ariza] Pre-commit caps wire: skip ogrenme/kaynaklar (immutable third-party raw sources)"
+      ],
+      "degisen_dosya_sayisi": 340
+    },
+    "durum": {
+      "acilan": [
+        131,
+        132,
+        133,
+        134,
+        135,
+        136,
+        137,
+        138,
+        139,
+        140,
+        141
+      ],
+      "alinan": [],
+      "bitirilen": [],
+      "acik_kalan": 26
+    }
+  }
+}

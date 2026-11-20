@@ -2,10 +2,10 @@
   "meta": {
     "sema": "akis-graf v1 (Karar 122)",
     "uretici": "durum graf",
-    "tarih": "2026-11-16",
+    "tarih": "2026-11-21",
     "alan": null,
-    "dugum_sayisi": 146,
-    "kenar_sayisi": 211,
+    "dugum_sayisi": 159,
+    "kenar_sayisi": 251,
     "not": "türetilmiş görünüm; kaynak ortak/durum-olay.jsonl; gövde deterministik"
   },
   "dugumler": [
@@ -357,6 +357,51 @@
         125,
         126,
         127
+      ]
+    },
+    {
+      "id": "seans:2026-11-17-jarvis",
+      "tur": "seans",
+      "alan": "jarvis",
+      "etiket": "2026-11-17-jarvis",
+      "ac_ts": "2026-11-17T13:30:39Z",
+      "kapat_ts": "2026-11-20T21:49:07Z",
+      "hedef": "3Blue1Brown lineer cebir serisinin 13 bölümünü kliplerden özütleyip bilgi tabanına eklemek (Salih beyanı 2026-11-17)",
+      "hedef_tutuldu": true,
+      "kayit": "jarvis/raporlar/seans/seans-teslim-2026-11-21-bilgi-tabani-film.json",
+      "ortuk": false,
+      "dokunulan": [
+        131,
+        132,
+        133,
+        134,
+        135,
+        136,
+        137,
+        138,
+        139,
+        140,
+        141
+      ]
+    },
+    {
+      "id": "seans:oda-202611202108-film-retimi-2026-11-21-f",
+      "tur": "seans",
+      "alan": "jarvis",
+      "etiket": "oda-202611202108-film-retimi-2026-11-21-f",
+      "ac_ts": "2026-11-20T21:09:45Z",
+      "kapat_ts": null,
+      "hedef": null,
+      "hedef_tutuldu": null,
+      "kayit": null,
+      "ortuk": true,
+      "dokunulan": [
+        134,
+        135,
+        136,
+        137,
+        138,
+        140
       ]
     },
     {
@@ -2278,6 +2323,177 @@
       "sirada": true
     },
     {
+      "id": "is:131",
+      "tur": "hedef",
+      "alan": "jarvis",
+      "durum": "acik",
+      "etiket": "Faz uzayı filmi: sıfırdan ayrıntılı anlatım, akış grafı sistemiyle üretim (Salih 2026-11-21)",
+      "sonraki_eylem": "5 bölüm + montaj + makbuz; verim ölçümü kütükten",
+      "acilis_ts": "2026-11-20T21:08:21Z",
+      "al_ts": null,
+      "bitir_ts": null,
+      "oturumlar": [
+        "2026-11-17-jarvis"
+      ],
+      "sirada": false
+    },
+    {
+      "id": "is:132",
+      "tur": "hedef",
+      "alan": "jarvis",
+      "durum": "acik",
+      "etiket": "Akış grafı filmi v2: shoe-studio-baba-v1 üslubunda (Salih 2026-11-21)",
+      "sonraki_eylem": "sahne + işleme + makbuz",
+      "acilis_ts": "2026-11-20T21:08:21Z",
+      "al_ts": null,
+      "bitir_ts": null,
+      "oturumlar": [
+        "2026-11-17-jarvis"
+      ],
+      "sirada": false
+    },
+    {
+      "id": "is:133",
+      "tur": "is",
+      "alan": "jarvis",
+      "durum": "tamam",
+      "etiket": "Faz filmi: ortak stil modülü + kütükten faz yörüngesi verisi",
+      "sonraki_eylem": "stil.py + kaynak/akis-faz-yorunge json",
+      "acilis_ts": "2026-11-20T21:08:31Z",
+      "al_ts": "2026-11-20T21:08:31Z",
+      "bitir_ts": "2026-11-20T21:08:31Z",
+      "oturumlar": [
+        "2026-11-17-jarvis"
+      ],
+      "sirada": false
+    },
+    {
+      "id": "is:134",
+      "tur": "is",
+      "alan": "jarvis",
+      "durum": "tamam",
+      "etiket": "Faz filmi bölüm 1 durum nedir: konum yetmez, durum = (konum, hız)",
+      "sonraki_eylem": "bolum_N.py yaz, işle, kare denetle",
+      "acilis_ts": "2026-11-20T21:08:31Z",
+      "al_ts": "2026-11-20T21:09:45Z",
+      "bitir_ts": "2026-11-20T21:11:47Z",
+      "oturumlar": [
+        "2026-11-17-jarvis",
+        "oda-202611202108-film-retimi-2026-11-21-f"
+      ],
+      "sirada": false
+    },
+    {
+      "id": "is:135",
+      "tur": "is",
+      "alan": "jarvis",
+      "durum": "tamam",
+      "etiket": "Faz filmi bölüm 2 yörünge: sarkaç ile faz noktası yan yana",
+      "sonraki_eylem": "bolum_N.py yaz, işle, kare denetle",
+      "acilis_ts": "2026-11-20T21:08:31Z",
+      "al_ts": "2026-11-20T21:09:57Z",
+      "bitir_ts": "2026-11-20T21:12:51Z",
+      "oturumlar": [
+        "2026-11-17-jarvis",
+        "oda-202611202108-film-retimi-2026-11-21-f"
+      ],
+      "sirada": false
+    },
+    {
+      "id": "is:136",
+      "tur": "is",
+      "alan": "jarvis",
+      "durum": "tamam",
+      "etiket": "Faz filmi bölüm 3 vektör alanı ve faz portresi",
+      "sonraki_eylem": "bolum_N.py yaz, işle, kare denetle",
+      "acilis_ts": "2026-11-20T21:08:31Z",
+      "al_ts": "2026-11-20T21:10:10Z",
+      "bitir_ts": "2026-11-20T21:14:30Z",
+      "oturumlar": [
+        "2026-11-17-jarvis",
+        "oda-202611202108-film-retimi-2026-11-21-f"
+      ],
+      "sirada": false
+    },
+    {
+      "id": "is:137",
+      "tur": "is",
+      "alan": "jarvis",
+      "durum": "tamam",
+      "etiket": "Faz filmi bölüm 4 sürtünme, çekici, n boyut",
+      "sonraki_eylem": "bolum_N.py yaz, işle, kare denetle",
+      "acilis_ts": "2026-11-20T21:08:31Z",
+      "al_ts": "2026-11-20T21:11:47Z",
+      "bitir_ts": "2026-11-20T21:14:48Z",
+      "oturumlar": [
+        "2026-11-17-jarvis",
+        "oda-202611202108-film-retimi-2026-11-21-f"
+      ],
+      "sirada": false
+    },
+    {
+      "id": "is:138",
+      "tur": "is",
+      "alan": "jarvis",
+      "durum": "tamam",
+      "etiket": "Faz filmi bölüm 5 akış grafının faz uzayı: gerçek kütük verisi",
+      "sonraki_eylem": "bolum_N.py yaz, işle, kare denetle",
+      "acilis_ts": "2026-11-20T21:08:31Z",
+      "al_ts": "2026-11-20T21:12:52Z",
+      "bitir_ts": "2026-11-20T21:14:53Z",
+      "oturumlar": [
+        "2026-11-17-jarvis",
+        "oda-202611202108-film-retimi-2026-11-21-f"
+      ],
+      "sirada": false
+    },
+    {
+      "id": "is:139",
+      "tur": "is",
+      "alan": "jarvis",
+      "durum": "tamam",
+      "etiket": "Faz filmi: montaj + poster + makbuz",
+      "sonraki_eylem": "ffmpeg birleştir, makbuz yaz",
+      "acilis_ts": "2026-11-20T21:08:31Z",
+      "al_ts": "2026-11-20T21:14:59Z",
+      "bitir_ts": "2026-11-20T21:15:58Z",
+      "oturumlar": [
+        "2026-11-17-jarvis"
+      ],
+      "sirada": false
+    },
+    {
+      "id": "is:140",
+      "tur": "is",
+      "alan": "jarvis",
+      "durum": "tamam",
+      "etiket": "Akış grafı filmi v2 sahnesi (baba üslubu): yaz, işle, kare denetle",
+      "sonraki_eylem": "sahne_akis_graf_v2.py",
+      "acilis_ts": "2026-11-20T21:08:31Z",
+      "al_ts": "2026-11-20T21:14:30Z",
+      "bitir_ts": "2026-11-20T21:19:21Z",
+      "oturumlar": [
+        "2026-11-17-jarvis",
+        "oda-202611202108-film-retimi-2026-11-21-f"
+      ],
+      "sirada": false
+    },
+    {
+      "id": "is:141",
+      "tur": "is",
+      "alan": "jarvis",
+      "durum": "tamam",
+      "etiket": "Verim ölçümü: iki film üretiminin kütük zaman damgalarından süre ve akış ölçümü",
+      "sonraki_eylem": "ac/al/bitir farkları, işçi çağrı sayıları",
+      "acilis_ts": "2026-11-20T21:08:31Z",
+      "al_ts": "2026-11-20T21:19:39Z",
+      "bitir_ts": "2026-11-20T21:19:57Z",
+      "oturumlar": [
+        "2026-11-17-jarvis"
+      ],
+      "sirada": false
+    },
+    {
       "id": "is:16",
       "tur": "is",
       "alan": "span",
@@ -3022,6 +3238,11 @@
     },
     {
       "k": "seans:oda-202611111035-denetim-kalan-teknik-kal",
+      "h": "seans:2026-11-17-jarvis",
+      "tur": "sonra"
+    },
+    {
+      "k": "seans:oda-202611111035-denetim-kalan-teknik-kal",
       "h": "is:109",
       "tur": "acti"
     },
@@ -3114,6 +3335,96 @@
       "k": "seans:oda-202611111035-denetim-kalan-teknik-kal",
       "h": "is:127",
       "tur": "acti"
+    },
+    {
+      "k": "seans:2026-11-17-jarvis",
+      "h": "seans:oda-202611202108-film-retimi-2026-11-21-f",
+      "tur": "sonra"
+    },
+    {
+      "k": "seans:2026-11-17-jarvis",
+      "h": "is:131",
+      "tur": "acti"
+    },
+    {
+      "k": "seans:2026-11-17-jarvis",
+      "h": "is:132",
+      "tur": "acti"
+    },
+    {
+      "k": "seans:2026-11-17-jarvis",
+      "h": "is:133",
+      "tur": "acti"
+    },
+    {
+      "k": "seans:2026-11-17-jarvis",
+      "h": "is:134",
+      "tur": "acti"
+    },
+    {
+      "k": "seans:2026-11-17-jarvis",
+      "h": "is:135",
+      "tur": "acti"
+    },
+    {
+      "k": "seans:2026-11-17-jarvis",
+      "h": "is:136",
+      "tur": "acti"
+    },
+    {
+      "k": "seans:2026-11-17-jarvis",
+      "h": "is:137",
+      "tur": "acti"
+    },
+    {
+      "k": "seans:2026-11-17-jarvis",
+      "h": "is:138",
+      "tur": "acti"
+    },
+    {
+      "k": "seans:2026-11-17-jarvis",
+      "h": "is:139",
+      "tur": "acti"
+    },
+    {
+      "k": "seans:2026-11-17-jarvis",
+      "h": "is:140",
+      "tur": "acti"
+    },
+    {
+      "k": "seans:2026-11-17-jarvis",
+      "h": "is:141",
+      "tur": "acti"
+    },
+    {
+      "k": "seans:oda-202611202108-film-retimi-2026-11-21-f",
+      "h": "is:134",
+      "tur": "aldi"
+    },
+    {
+      "k": "seans:oda-202611202108-film-retimi-2026-11-21-f",
+      "h": "is:135",
+      "tur": "aldi"
+    },
+    {
+      "k": "seans:oda-202611202108-film-retimi-2026-11-21-f",
+      "h": "is:136",
+      "tur": "aldi"
+    },
+    {
+      "k": "seans:oda-202611202108-film-retimi-2026-11-21-f",
+      "h": "is:137",
+      "tur": "aldi"
+    },
+    {
+      "k": "seans:oda-202611202108-film-retimi-2026-11-21-f",
+      "h": "is:138",
+      "tur": "aldi"
+    },
+    {
+      "k": "seans:oda-202611202108-film-retimi-2026-11-21-f",
+      "h": "is:140",
+      "tur": "aldi"
     },
     {
       "k": "is:1",
@@ -3374,6 +3685,111 @@
       "k": "is:46",
       "h": "is:87",
       "tur": "girdi"
+    },
+    {
+      "k": "is:133",
+      "h": "is:131",
+      "tur": "hizmet"
+    },
+    {
+      "k": "is:133",
+      "h": "is:134",
+      "tur": "girdi"
+    },
+    {
+      "k": "is:134",
+      "h": "is:131",
+      "tur": "hizmet"
+    },
+    {
+      "k": "is:133",
+      "h": "is:135",
+      "tur": "girdi"
+    },
+    {
+      "k": "is:135",
+      "h": "is:131",
+      "tur": "hizmet"
+    },
+    {
+      "k": "is:133",
+      "h": "is:136",
+      "tur": "girdi"
+    },
+    {
+      "k": "is:136",
+      "h": "is:131",
+      "tur": "hizmet"
+    },
+    {
+      "k": "is:133",
+      "h": "is:137",
+      "tur": "girdi"
+    },
+    {
+      "k": "is:137",
+      "h": "is:131",
+      "tur": "hizmet"
+    },
+    {
+      "k": "is:133",
+      "h": "is:138",
+      "tur": "girdi"
+    },
+    {
+      "k": "is:138",
+      "h": "is:131",
+      "tur": "hizmet"
+    },
+    {
+      "k": "is:134",
+      "h": "is:139",
+      "tur": "girdi"
+    },
+    {
+      "k": "is:135",
+      "h": "is:139",
+      "tur": "girdi"
+    },
+    {
+      "k": "is:136",
+      "h": "is:139",
+      "tur": "girdi"
+    },
+    {
+      "k": "is:137",
+      "h": "is:139",
+      "tur": "girdi"
+    },
+    {
+      "k": "is:138",
+      "h": "is:139",
+      "tur": "girdi"
+    },
+    {
+      "k": "is:139",
+      "h": "is:131",
+      "tur": "hizmet"
+    },
+    {
+      "k": "is:140",
+      "h": "is:132",
+      "tur": "hizmet"
+    },
+    {
+      "k": "is:139",
+      "h": "is:141",
+      "tur": "girdi"
+    },
+    {
+      "k": "is:140",
+      "h": "is:141",
+      "tur": "girdi"
+    },
+    {
+      "k": "is:141",
+      "h": "is:131",
+      "tur": "hizmet"
     }
   ]
 }

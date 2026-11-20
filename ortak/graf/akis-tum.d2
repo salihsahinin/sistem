@@ -1,4 +1,4 @@
-# akış grafı · üretici: durum graf · tarih 2026-11-16 · kaynak ortak/durum-olay.jsonl · render: d2 --layout=elk <bu dosya> <çıktı.svg>
+# akış grafı · üretici: durum graf · tarih 2026-11-21 · kaynak ortak/durum-olay.jsonl · render: d2 --layout=elk <bu dosya> <çıktı.svg>
 direction: right
 classes: {
   acik: {style.fill: "#fff3bf"; style.stroke: "#f08c00"}
@@ -33,6 +33,8 @@ jarvis: {
   seans_oda_202611101157_depo_denetimi_2026_11_10: {label: "seans oda-202611101157-depo-denetimi-2026-11-10\nörtük · 2026-11-10"; class: seans}
   seans_2026_11_11_jarvis: {label: "seans 2026-11-11-jarvis\n2026-11-16\nhedef: Salih hedef vermedi ('seans hedefi bu oturum için belirtilme… ✓"; class: seans}
   seans_oda_202611111035_denetim_kalan_teknik_kal: {label: "seans oda-202611111035-denetim-kalan-teknik-kal\nörtük · 2026-11-11"; class: seans}
+  seans_2026_11_17_jarvis: {label: "seans 2026-11-17-jarvis\n2026-11-20\nhedef: 3Blue1Brown lineer cebir serisinin 13 bölümünü kliplerden öz… ✓"; class: seans}
+  seans_oda_202611202108_film_retimi_2026_11_21_f: {label: "seans oda-202611202108-film-retimi-2026-11-21-f\nörtük · 2026-11-20"; class: seans}
   is1: {label: "#1 hook geçişi Rust'a"; class: [tamam]}
   is3: {label: "#3 Rust taşıma parti 2 (OMP)"; class: [tamam]}
   is4: {label: "#4 md→Lean kalan kural dosyaları"; class: [tamam]}
@@ -161,6 +163,17 @@ jarvis: {
   is128: {label: "#128 Karar 130 kalanları: A3 anahtarı (Salih debug de…\nD28 sınıflandırma tablosu Salih'e; Izolasyon.lean + okum…"; class: [acik; sirada]}
   is129: {label: "#129 Oda modu 0.9 canlı deneme: yeni pano ve ajan eti…\nmod yeniden yüklenir; Salih panoyu okur, fark listesi ve…"; class: [acik; sirada]}
   is130: {label: "#130 Sokrates birikim ayrımı canlı sınanmadı: örnek k…\nSalih Sokrates'le konuşur; üslup zayıfsa iki örnek çekir…"; class: [acik; sirada]}
+  is131: {label: "#131 Faz uzayı filmi: sıfırdan ayrıntılı anlatım, akı…\n5 bölüm + montaj + makbuz; verim ölçümü kütükten"; class: [hedef]}
+  is132: {label: "#132 Akış grafı filmi v2: shoe-studio-baba-v1 üslubun…\nsahne + işleme + makbuz"; class: [hedef]}
+  is133: {label: "#133 Faz filmi: ortak stil modülü + kütükten faz yörü…"; class: [tamam]}
+  is134: {label: "#134 Faz filmi bölüm 1 durum nedir: konum yetmez, dur…"; class: [tamam]}
+  is135: {label: "#135 Faz filmi bölüm 2 yörünge: sarkaç ile faz noktas…"; class: [tamam]}
+  is136: {label: "#136 Faz filmi bölüm 3 vektör alanı ve faz portresi"; class: [tamam]}
+  is137: {label: "#137 Faz filmi bölüm 4 sürtünme, çekici, n boyut"; class: [tamam]}
+  is138: {label: "#138 Faz filmi bölüm 5 akış grafının faz uzayı: gerçe…"; class: [tamam]}
+  is139: {label: "#139 Faz filmi: montaj + poster + makbuz"; class: [tamam]}
+  is140: {label: "#140 Akış grafı filmi v2 sahnesi (baba üslubu): yaz, …"; class: [tamam]}
+  is141: {label: "#141 Verim ölçümü: iki film üretiminin kütük zaman da…"; class: [tamam]}
   is1 -> is11: girdi
   is4 -> is14: girdi
   is3 -> is17: girdi
@@ -213,6 +226,27 @@ jarvis: {
   is81 -> is77: hizmet {style.stroke-dash: 3}
   is82 -> is77: hizmet {style.stroke-dash: 3}
   is46 -> is87: girdi
+  is133 -> is131: hizmet {style.stroke-dash: 3}
+  is133 -> is134: girdi
+  is134 -> is131: hizmet {style.stroke-dash: 3}
+  is133 -> is135: girdi
+  is135 -> is131: hizmet {style.stroke-dash: 3}
+  is133 -> is136: girdi
+  is136 -> is131: hizmet {style.stroke-dash: 3}
+  is133 -> is137: girdi
+  is137 -> is131: hizmet {style.stroke-dash: 3}
+  is133 -> is138: girdi
+  is138 -> is131: hizmet {style.stroke-dash: 3}
+  is134 -> is139: girdi
+  is135 -> is139: girdi
+  is136 -> is139: girdi
+  is137 -> is139: girdi
+  is138 -> is139: girdi
+  is139 -> is131: hizmet {style.stroke-dash: 3}
+  is140 -> is132: hizmet {style.stroke-dash: 3}
+  is139 -> is141: girdi
+  is140 -> is141: girdi
+  is141 -> is131: hizmet {style.stroke-dash: 3}
   seans_jarvis_kapanis_10_14 -> seans_2026_10_25_jarvis: sonra {style.stroke: "#7048e8"; style.bold: true}
   seans_jarvis_kapanis_10_14 -> is1: açtı {style.stroke: "#7048e8"; style.stroke-dash: 2}
   seans_jarvis_kapanis_10_14 -> is3: açtı {style.stroke: "#7048e8"; style.stroke-dash: 2}
@@ -352,6 +386,7 @@ jarvis: {
   seans_2026_11_11_jarvis -> is126: bitirdi {style.stroke: "#2f9e44"; style.stroke-dash: 2}
   seans_2026_11_11_jarvis -> is127: bitirdi {style.stroke: "#2f9e44"; style.stroke-dash: 2}
   seans_2026_11_11_jarvis -> is108: bitirdi {style.stroke: "#2f9e44"; style.stroke-dash: 2}
+  seans_oda_202611111035_denetim_kalan_teknik_kal -> seans_2026_11_17_jarvis: sonra {style.stroke: "#7048e8"; style.bold: true}
   seans_oda_202611111035_denetim_kalan_teknik_kal -> is109: açtı {style.stroke: "#7048e8"; style.stroke-dash: 2}
   seans_oda_202611111035_denetim_kalan_teknik_kal -> is110: açtı {style.stroke: "#7048e8"; style.stroke-dash: 2}
   seans_oda_202611111035_denetim_kalan_teknik_kal -> is111: açtı {style.stroke: "#7048e8"; style.stroke-dash: 2}
@@ -371,6 +406,18 @@ jarvis: {
   seans_oda_202611111035_denetim_kalan_teknik_kal -> is125: açtı {style.stroke: "#7048e8"; style.stroke-dash: 2}
   seans_oda_202611111035_denetim_kalan_teknik_kal -> is126: açtı {style.stroke: "#7048e8"; style.stroke-dash: 2}
   seans_oda_202611111035_denetim_kalan_teknik_kal -> is127: açtı {style.stroke: "#7048e8"; style.stroke-dash: 2}
+  seans_2026_11_17_jarvis -> seans_oda_202611202108_film_retimi_2026_11_21_f: sonra {style.stroke: "#7048e8"; style.bold: true}
+  seans_2026_11_17_jarvis -> is131: açtı {style.stroke: "#7048e8"; style.stroke-dash: 2}
+  seans_2026_11_17_jarvis -> is132: açtı {style.stroke: "#7048e8"; style.stroke-dash: 2}
+  seans_2026_11_17_jarvis -> is133: açtı {style.stroke: "#7048e8"; style.stroke-dash: 2}
+  seans_2026_11_17_jarvis -> is134: açtı {style.stroke: "#7048e8"; style.stroke-dash: 2}
+  seans_2026_11_17_jarvis -> is135: açtı {style.stroke: "#7048e8"; style.stroke-dash: 2}
+  seans_2026_11_17_jarvis -> is136: açtı {style.stroke: "#7048e8"; style.stroke-dash: 2}
+  seans_2026_11_17_jarvis -> is137: açtı {style.stroke: "#7048e8"; style.stroke-dash: 2}
+  seans_2026_11_17_jarvis -> is138: açtı {style.stroke: "#7048e8"; style.stroke-dash: 2}
+  seans_2026_11_17_jarvis -> is139: açtı {style.stroke: "#7048e8"; style.stroke-dash: 2}
+  seans_2026_11_17_jarvis -> is140: açtı {style.stroke: "#7048e8"; style.stroke-dash: 2}
+  seans_2026_11_17_jarvis -> is141: açtı {style.stroke: "#7048e8"; style.stroke-dash: 2}
 }
 span: {
   label: "span"

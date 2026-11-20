@@ -1,17 +1,17 @@
 imza_sha8,durum,k_W,n,toplam_tekrar,skill_ici,kapsanan,ilk_tarih,son_tarih,ornek_oturum,imza
-6621a797,ADAY,16,2,31,0,0,2026-08-18,2026-11-03,14da067d,Bash:cat → Bash:py:inline
-9ea5a732,ADAY,15,2,24,0,0,2026-08-18,2026-11-03,14da067d,Bash:py:inline → Bash:cat
-228c0b3f,ADAY,14,2,25,0,0,2026-08-18,2026-10-29,0fa78c95,Write:raporlar → Bash:py:inline
-c70a0d0c,ADAY,14,2,17,0,0,2026-08-18,2026-11-10,1268ffa1,Bash:py:inline → Write:dış
-e0578429,ADAY,14,2,17,0,0,2026-08-18,2026-11-10,1268ffa1,Bash:sed → Bash:py:inline
+6621a797,ADAY,15,2,29,0,0,2026-08-20,2026-11-03,14da067d,Bash:cat → Bash:py:inline
+228c0b3f,ADAY,14,2,25,0,0,2026-08-19,2026-10-29,0fa78c95,Write:raporlar → Bash:py:inline
+9ea5a732,ADAY,14,2,23,0,0,2026-08-20,2026-11-03,14da067d,Bash:py:inline → Bash:cat
+c70a0d0c,ADAY,14,2,16,0,0,2026-08-19,2026-11-10,1268ffa1,Bash:py:inline → Write:dış
 372eef2d,ADAY,14,2,16,0,0,2026-08-30,2026-11-11,1268ffa1,Write:dış → Edit:dış
-565800b2,ADAY,14,2,14,1,0,2026-08-18,2026-10-05,0019c6bb,Read:core/durum-kapsulu.md → Read:core/pano.md
 1b636b21,ADAY,13,2,65,0,0,2026-08-29,2026-10-31,2e46680c,Read:dış → Edit:dış
+e0578429,ADAY,13,2,15,0,0,2026-08-20,2026-11-10,1268ffa1,Bash:sed → Bash:py:inline
+565800b2,ADAY,13,2,13,1,0,2026-08-20,2026-10-05,0019c6bb,Read:core/durum-kapsulu.md → Read:core/pano.md
 9a868b77,ADAY,11,2,17,0,0,2026-08-29,2026-11-11,0e5df1e6,Write:dış → Bash:py:inline
 03e1ddc2,ADAY,11,2,12,0,0,2026-08-20,2026-11-03,0fa78c95,Bash:py:inline → Bash:git:add
+4126aa32,ADAY,11,2,11,1,0,2026-10-24,2026-11-17,1335bea6,Skill:seans-acilis → Bash:acilis-kapilari+1+head
 4259434b,ADAY,10,2,15,0,0,2026-08-24,2026-11-03,3ed3cca0,mcp__Claude_Browser__navigate → mcp__Claude_Browser__computer
 5bcf23b3,ADAY,10,2,11,0,0,2026-08-20,2026-10-31,11b49d44,Bash:py:inline → Bash:git:add+git:commit
-4126aa32,ADAY,10,2,10,1,0,2026-10-24,2026-11-11,1335bea6,Skill:seans-acilis → Bash:acilis-kapilari+1+head
 f6608bd8,ADAY,9,2,9,1,0,2026-09-15,2026-10-16,2f73aa04,Skill:seans-acilis → Bash:py:acilis-kapilari+1+head
 0e0d9da5,ADAY,9,2,9,0,0,2026-08-26,2026-11-08,14da067d,Write:dış → Bash:printf
 31b44ad3,ADAY,8,2,10,0,0,2026-08-20,2026-10-16,1801d9ae,Bash:git:add → Bash:git:commit
@@ -19,11 +19,9 @@ a18a2ef7,ADAY,8,2,8,0,0,2026-08-21,2026-09-22,0e5df1e6,Bash:git:add → Bash:git
 d79d6eef,ADAY,8,2,8,1,0,2026-08-20,2026-10-05,024f2785,Skill:seans-acilis → Read:core/durum-kapsulu.md
 5be55e49,ADAY,7,3,7,1,0,2026-08-20,2026-10-05,2fc42451,Skill:seans-acilis → Read:core/durum-kapsulu.md → Read:core/pano.md
 c21d77f8,ADAY,7,2,14,0,0,2026-08-21,2026-11-10,11b49d44,Read:.claude/skills → Edit:.claude/skills
-b1ce058e,ADAY,7,2,8,0,0,2026-08-18,2026-10-26,0fa78c95,Bash:py:inline → Write:tools
 2afcf8b2,ADAY,7,2,7,0,0,2026-08-26,2026-10-27,0e5df1e6,Bash:py:inline → Edit:dış
 1f94b34d,ADAY,7,2,7,0,0,2026-08-21,2026-11-10,2b89f382,Edit:core → Edit:.claude/skills
 1451e6ad,ADAY,7,2,7,0,0,2026-08-26,2026-10-27,0e5df1e6,Edit:dış → Bash:py:inline
-26b853e9,ADAY,7,2,7,1,0,2026-08-18,2026-08-30,11b49d44,Skill:seans-acilis → Bash:date+echo+git:log
 9abcd002,ADAY,7,2,7,0,0,2026-08-31,2026-11-11,1335bea6,ToolSearch → SendMessage
 27f07d39,ADAY,7,2,7,0,0,2026-08-21,2026-10-09,14da067d,ToolSearch → WebFetch
 777d6446,ADAY,6,2,41,0,0,2026-09-22,2026-10-26,351e6dbd,Read:C: → Edit:C:
@@ -36,10 +34,11 @@ fb1a22b0,ADAY,6,2,10,0,0,2026-08-20,2026-09-18,7b351190,Bash:cat → Edit:core/d
 a89d67a0,ADAY,6,2,8,1,0,2026-08-20,2026-09-18,33beff9d,Bash:sed+cut+echo → Bash:py:inline
 e0a9f0c5,ADAY,6,2,8,0,0,2026-08-20,2026-09-10,1268ffa1,Edit:core/tuzuk-v0.md → Edit:core
 d1829feb,ADAY,6,2,7,0,0,2026-08-26,2026-10-26,0fa78c95,Bash:py:inline → Write:raporlar
+b1ce058e,ADAY,6,2,7,0,0,2026-08-22,2026-10-26,0fa78c95,Bash:py:inline → Write:tools
 f3dbae9d,ADAY,6,2,7,1,0,2026-08-20,2026-09-20,1268ffa1,Write:raporlar → Edit:core/durum-kapsulu.md
 f7a528f9,ADAY,6,2,6,0,0,2026-08-21,2026-11-10,1268ffa1,Bash:git:add → Bash:git:push+1+tail
 a7196d6e,ADAY,6,2,6,0,0,2026-08-20,2026-10-16,2fc42451,Bash:sed+cut → Bash:py:inline
-6bdcfe66,ADAY,6,2,6,1,0,2026-08-18,2026-09-15,25679332,Read:core/durum-kapsulu.md → Edit:core/durum-kapsulu.md
+26b853e9,ADAY,6,2,6,1,0,2026-08-21,2026-08-30,11b49d44,Skill:seans-acilis → Bash:date+echo+git:log
 b3c6a986,ADAY,6,2,6,0,0,2026-08-30,2026-11-01,2c13ad80,Write:dış → Bash:echo
 96b1060c,ADAY,5,3,5,0,0,2026-08-29,2026-10-05,4ac5ca1c,mcp__visualize__read_me → Read:dış → mcp__visualize__show_widget
 b5aae6de,ADAY,5,2,7,0,0,2026-08-20,2026-11-10,11b49d44,Bash:py:inline → Read:.claude/skills
@@ -54,6 +53,7 @@ ec2226b8,ADAY,5,2,5,0,0,2026-08-22,2026-10-16,11b49d44,Bash:py:inline → Edit:.
 d7e14c20,ADAY,5,2,5,1,0,2026-08-26,2026-09-15,33beff9d,Bash:py:inline → Skill:seans-kapanis
 e3fbf2f6,ADAY,5,2,5,0,0,2026-08-21,2026-09-26,232f3a09,Edit:kuyruk/senaryo-defteri.md → Edit:core/durum-kapsulu.md
 533001a8,ADAY,5,2,5,0,0,2026-08-24,2026-09-15,0fa78c95,Edit:tools → Bash:py:inline
+6bdcfe66,ADAY,5,2,5,1,0,2026-08-26,2026-09-15,34f8f4dd,Read:core/durum-kapsulu.md → Edit:core/durum-kapsulu.md
 6321ee5d,ADAY,5,2,5,0,1,2026-08-29,2026-10-05,4ac5ca1c,Read:dış → mcp__visualize__show_widget
 d6d09b4e,ADAY,5,2,5,1,0,2026-08-26,2026-09-10,0fa78c95,Skill:seans-acilis → Bash:git:log+cut+echo
 0383bee5,ADAY,5,2,5,0,0,2026-08-29,2026-10-16,0fa78c95,ToolSearch → TaskStop
@@ -67,14 +67,12 @@ b0bf901d,ADAY,4,3,4,1,0,2026-09-15,2026-09-22,2f73aa04,Skill:seans-acilis → Ba
 f360f4f8,ADAY,4,2,27,0,0,2026-09-02,2026-09-10,1268ffa1,Edit:dış → Read:dış
 31753672,ADAY,4,2,14,0,0,2026-08-28,2026-09-02,443ef247,mcp__Claude_Browser__navigate → mcp__Claude_Browser__javascript_tool
 2ebef862,ADAY,4,2,13,0,0,2026-09-22,2026-10-26,351e6dbd,Edit:C: → Read:C:
-303252dc,ADAY,4,2,12,0,0,2026-08-18,2026-09-10,25679332,Bash:python → Bash:py:inline
 f52ee75c,ADAY,4,2,9,0,0,2026-08-28,2026-09-10,6fbbc390,Bash:py:inline → Bash:python
 1e6a9efd,ADAY,4,2,9,0,0,2026-08-22,2026-10-24,6ee346a0,Bash:py:inline → Read:dış
 d29853aa,ADAY,4,2,8,0,0,2026-08-28,2026-09-10,6fbbc390,Bash:cat → Bash:python
 81173055,ADAY,4,2,8,0,0,2026-08-24,2026-10-16,0e5df1e6,Edit:kuyruk/senaryo-defteri.md → Bash:git:add+git:commit
 b200bf47,ADAY,4,2,7,0,0,2026-08-25,2026-09-02,443ef247,mcp__Claude_Browser__computer → mcp__Claude_Browser__javascript_tool
 d822db0e,ADAY,4,2,6,0,0,2026-08-24,2026-09-10,1268ffa1,Bash:lavish-axi+1+head → Bash:lavish-axi
-8d21b56d,ADAY,4,2,6,0,0,2026-08-18,2026-08-30,11b49d44,Bash:py:inline → Write:cc
 43f62454,ADAY,4,2,6,0,0,2026-08-20,2026-09-01,3311c08d,Edit:core/durum-kapsulu.md → Bash:wc
 0d666fad,ADAY,4,2,6,0,0,2026-08-21,2026-08-31,0fa78c95,Read:tools → Edit:tools
 4cc2f838,ADAY,4,2,6,0,0,2026-09-20,2026-11-11,2f73aa04,Write:dış → Bash:cat
@@ -94,7 +92,6 @@ b567c387,ADAY,4,2,4,1,1,2026-09-15,2026-09-22,2f73aa04,Bash:py:acilis-kapilari+1
 638ede41,ADAY,4,2,4,0,0,2026-08-22,2026-10-26,34f8f4dd,Bash:py:inline → Bash:-
 0ac15d2f,ADAY,4,2,4,0,0,2026-08-29,2026-10-05,0fa78c95,Bash:py:inline → Edit:.claude/hooks
 b4b063db,ADAY,4,2,4,0,0,2026-08-20,2026-08-29,0fa78c95,Bash:py:inline → Edit:raporlar
-58518374,ADAY,4,2,4,0,0,2026-08-18,2026-09-09,25679332,Bash:py:inline → ToolSearch
 485218f2,ADAY,4,2,4,0,0,2026-08-20,2026-09-11,11b49d44,Bash:py:katman-hatti+1+grep → Bash:py:inline
 8e5bcc3e,ADAY,4,2,4,1,0,2026-09-04,2026-10-31,2e46680c,Edit:dış → Skill:seans-kapanis
 fcb4d871,ADAY,4,2,4,1,1,2026-08-21,2026-08-30,0019c6bb,Read:core/pano.md → Bash:tail
@@ -114,6 +111,7 @@ c1b5ff93,ADAY,3,3,3,0,0,2026-08-29,2026-09-14,76a8d28a,Write:dış → Read:dı�
 fa2075f5,ADAY,3,3,3,1,0,2026-08-22,2026-09-11,14da067d,Write:raporlar → Bash:py:inline → Edit:core/durum-kapsulu.md
 9410d1d9,ADAY,3,3,3,0,0,2026-08-24,2026-09-15,58141fb3,mcp__Claude_Browser__computer → mcp__Claude_Browser__navigate → mcp__Claude_Browser__computer
 6a2ba1bc,ADAY,3,3,3,0,0,2026-10-29,2026-11-10,2b89f382,mcp__jarvis-oda__oda_plan → mcp__jarvis-oda__oda_gorev_ver → Bash:py:inline
+303252dc,ADAY,3,2,11,0,0,2026-08-28,2026-09-10,6fbbc390,Bash:python → Bash:py:inline
 3878d59e,ADAY,3,2,10,0,0,2026-08-28,2026-09-02,443ef247,mcp__Claude_Browser__javascript_tool → mcp__Claude_Browser__computer
 df1b9346,ADAY,3,2,9,0,0,2026-08-28,2026-09-08,6fbbc390,Bash:python → Bash:cat
 b0f99449,ADAY,3,2,9,0,0,2026-09-26,2026-10-26,232f3a09,Write:C: → Edit:C:
@@ -123,27 +121,24 @@ be7e8170,ADAY,3,2,9,0,0,2026-08-29,2026-09-14,4ac5ca1c,Write:ogrenme → Edit:og
 d4075418,ADAY,3,2,7,0,0,2026-08-31,2026-11-08,4b1f454e,Bash:py:inline → mcp__Claude_Browser__browser_batch
 7b3e47c4,ADAY,3,2,6,0,0,2026-08-30,2026-09-15,58141fb3,Bash:py:inline → Agent:general-purpose
 f0f47997,ADAY,3,2,6,0,0,2026-09-04,2026-11-03,5020a24a,Bash:py:inline → Bash:sed
-4377c98b,ADAY,3,2,6,0,0,2026-08-18,2026-09-09,25679332,Edit:core/durum-kapsulu.md → Bash:wc+awk+git:add
 3110a542,ADAY,3,2,6,0,0,2026-09-10,2026-09-21,1268ffa1,Edit:dış → Edit:core/durum-kapsulu.md
 71ec4578,ADAY,3,2,6,0,0,2026-10-16,2026-11-10,2b89f382,Edit:kod → Bash:cargo+1+grep
 b38341cf,ADAY,3,2,6,0,0,2026-08-21,2026-09-01,0fa78c95,Edit:tools → Write:tools
-4eb6b0b5,ADAY,3,2,6,0,0,2026-08-18,2026-10-08,239c2df3,Read:dış → Bash:py:inline
 064b8230,ADAY,3,2,6,0,1,2026-10-29,2026-11-10,2b89f382,mcp__jarvis-oda__oda_gorev_ver → Bash:py:inline
 31876dee,ADAY,3,2,5,0,0,2026-08-31,2026-09-03,67243832,Bash:cp → mcp__Claude_Browser__navigate
 c76fa977,ADAY,3,2,5,1,0,2026-08-22,2026-08-29,11b49d44,Bash:echo+sed+cut → Bash:py:inline
 cb1a1946,ADAY,3,2,5,0,0,2026-08-31,2026-09-15,1268ffa1,Edit:.claude/skills → Edit:core/durum-kapsulu.md
+4377c98b,ADAY,3,2,5,0,0,2026-08-19,2026-09-09,25679332,Edit:core/durum-kapsulu.md → Bash:wc+awk+git:add
 b0d15d70,ADAY,3,2,5,0,0,2026-08-29,2026-09-03,0fa78c95,TaskStop → Monitor
 e6451b46,ADAY,3,2,5,0,0,2026-08-22,2026-08-30,11b49d44,Write:cc → Bash:py:inline
 efef1443,ADAY,3,2,5,0,0,2026-08-28,2026-09-03,1b40c0b3,mcp__Claude_Browser__browser_batch → mcp__Claude_Browser__javascript_tool
 8adde5c9,ADAY,3,2,4,0,0,2026-08-26,2026-10-16,351e6dbd,Bash:cat → Bash:git:push+1+tail
 9ae982c1,ADAY,3,2,4,0,0,2026-08-21,2026-09-18,a2f39e9d,Bash:git:add+git:commit → Agent:general-purpose
 021cd685,ADAY,3,2,4,0,0,2026-08-20,2026-08-29,11b49d44,Bash:git:add+git:commit → Bash:py:inline
+8d21b56d,ADAY,3,2,4,0,0,2026-08-22,2026-08-30,11b49d44,Bash:py:inline → Write:cc
 97d86ead,ADAY,3,2,4,0,0,2026-09-02,2026-09-03,1b40c0b3,Bash:python3 → Monitor
 a6d099b5,ADAY,3,2,4,0,0,2026-08-29,2026-09-14,4ac5ca1c,Edit:ogrenme → Write:ogrenme
-adfa8a5c,ADAY,3,2,4,0,0,2026-08-18,2026-09-15,0fa78c95,WebFetch → Bash:-
-5956b0d8,ADAY,3,2,4,1,0,2026-08-18,2026-09-04,501b9a20,Write:raporlar → Bash:cat
 557f9e84,ADAY,3,2,4,0,0,2026-08-29,2026-11-08,b2f6586d,mcp__visualize__show_widget → Write:dış
-e4a343f3,ADAY,3,2,3,0,0,2026-08-18,2026-09-21,1268ffa1,Bash:cat → Bash:git:add
 b5ec7638,ADAY,3,2,3,0,0,2026-08-29,2026-08-31,95cf0efa,Bash:cat → Edit:kuyruk
 8f472313,ADAY,3,2,3,0,0,2026-08-24,2026-11-03,75ecb346,Bash:cat → ToolSearch
 1cf1703a,ADAY,3,2,3,0,0,2026-10-16,2026-10-30,0c685ec7,Bash:durum.exe → Bash:git:add+git:commit
@@ -168,21 +163,19 @@ fa2dc2ee,ADAY,3,2,3,0,0,2026-09-03,2026-09-11,14da067d,Bash:py:anahtar-denetim+1
 e131bb97,ADAY,3,2,3,0,0,2026-08-29,2026-09-15,0fa78c95,Bash:py:inline → Edit:tools
 e1ea7f5c,ADAY,3,2,3,0,0,2026-08-31,2026-10-29,2ee5b403,Bash:py:inline → SendMessage
 7820de76,ADAY,3,2,3,0,0,2026-08-20,2026-09-26,232f3a09,Bash:py:inline → SendUserFile
-b8b726ed,ADAY,3,2,3,0,0,2026-08-18,2026-08-26,25679332,Bash:py:inline → Workflow
+58518374,ADAY,3,2,3,0,0,2026-08-30,2026-09-09,75ecb346,Bash:py:inline → ToolSearch
 b17964b7,ADAY,3,2,3,1,0,2026-08-24,2026-09-10,1268ffa1,Bash:py:katman-hatti+1+grep → Write:raporlar
 c09eaf46,ADAY,3,2,3,0,0,2026-09-26,2026-10-16,232f3a09,Bash:sed+cut → Edit:C:
 2bc878e3,ADAY,3,2,3,0,0,2026-09-02,2026-09-18,019b71b1,Bash:wc → Read:dış
 56129d40,ADAY,3,2,3,0,0,2026-08-20,2026-09-08,405e80db,Edit:.claude/skills → Edit:core
 b962f3e7,ADAY,3,2,3,0,0,2026-10-16,2026-10-26,351e6dbd,Edit:C: → Bash:git:add+git:commit
 e204f21f,ADAY,3,2,3,0,0,2026-09-11,2026-09-21,14da067d,Edit:core/durum-kapsulu.md → Bash:py:inline
-469a19bb,ADAY,3,2,3,0,0,2026-08-18,2026-09-08,25679332,Edit:core/durum-kapsulu.md → Bash:wc+git:add
 bf9496fd,ADAY,3,2,3,0,0,2026-08-30,2026-09-26,232f3a09,Edit:raporlar → Bash:git:add+git:commit
 dd6ceb1d,ADAY,3,2,3,0,0,2026-08-30,2026-09-15,1268ffa1,Edit:tools → Bash:sed
 4f0ba602,ADAY,3,2,3,0,0,2026-08-21,2026-09-18,405e80db,Read:core → Read:.claude/skills
 fd17f41b,ADAY,3,2,3,0,1,2026-08-25,2026-10-27,443ef247,Read:dış → Bash:grep
 aff358d7,ADAY,3,2,3,0,0,2026-09-02,2026-10-20,443ef247,Read:dış → Write:dış
 bcd9aa2b,ADAY,3,2,3,1,0,2026-09-15,2026-10-16,351e6dbd,Skill:atlas-kosum → Agent:atlas
-79df932a,ADAY,3,2,3,1,0,2026-08-18,2026-09-11,14da067d,Skill:seans-acilis → Bash:date+git:log+cut
 61483716,ADAY,3,2,3,1,0,2026-09-01,2026-10-26,4b1f454e,Skill:seans-kapanis → Bash:cat+head+echo
 4b8b6a29,ADAY,3,2,3,1,0,2026-08-31,2026-11-03,785218a6,Skill:seans-kapanis → Bash:git:status+head+echo
 36571727,ADAY,3,2,3,0,0,2026-08-24,2026-09-22,0e5df1e6,ToolSearch → WebSearch
@@ -268,11 +261,9 @@ efa42a3e,ESIK-ALTI,2,3,2,0,0,2026-08-28,2026-10-08,6ee346a0,Bash:py:inline → B
 4980951d,ESIK-ALTI,2,3,2,0,0,2026-10-27,2026-10-29,5fcbb2ab,Bash:py:inline → mcp__jarvis-oda__oda_plan → mcp__jarvis-oda__oda_gorev_ver
 562e1ca9,ESIK-ALTI,2,3,2,0,0,2026-08-28,2026-09-08,6fbbc390,Bash:python+1+grep → Bash:python → Bash:py:inline
 d6b1f48d,ESIK-ALTI,2,3,2,0,0,2026-08-26,2026-09-10,72eb3a58,Bash:sed+cut → Bash:py:inline → Bash:cat
-d726243a,ESIK-ALTI,2,3,2,1,0,2026-08-18,2026-08-29,25679332,Bash:sed+cut+echo → Bash:cat → Bash:py:inline
 b2bfdadd,ESIK-ALTI,2,3,2,0,0,2026-08-31,2026-09-08,cf025135,Edit:core → Edit:.claude/agents → Edit:.claude/skills
 3634c842,ESIK-ALTI,2,3,2,1,0,2026-08-31,2026-09-08,cf025135,Edit:core/durum-kapsulu.md → Bash:cat → Edit:core/durum-kapsulu.md
 3a82f3c8,ESIK-ALTI,2,3,2,0,0,2026-08-21,2026-08-29,aa937b62,Edit:core/durum-kapsulu.md → Bash:git:add → Bash:git:push+1+tail
-07754a02,ESIK-ALTI,2,3,2,1,0,2026-08-18,2026-09-09,25679332,Edit:core/durum-kapsulu.md → Bash:wc+awk+git:add → Skill:seans-kapanis
 ddc67f31,ESIK-ALTI,2,3,2,0,0,2026-08-26,2026-09-08,75ecb346,Edit:core/durum-kapsulu.md → Bash:wc+git:add → Bash:git:pull+1+tail
 b921912b,ESIK-ALTI,2,3,2,0,0,2026-08-31,2026-09-08,cf025135,Edit:core/tuzuk-v0.md → Edit:core → Edit:.claude/agents
 7759e045,ESIK-ALTI,2,3,2,0,0,2026-10-16,2026-10-24,351e6dbd,Edit:dış → Write:raporlar → Bash:durum.exe
@@ -321,6 +312,7 @@ d0ebaa3c,ESIK-ALTI,2,2,5,0,0,2026-08-24,2026-09-22,0e5df1e6,Bash:py:inline → E
 d3f31050,ESIK-ALTI,2,2,5,0,0,2026-08-20,2026-09-11,14da067d,Edit:core → Bash:py:inline
 779e28db,ESIK-ALTI,2,2,5,0,0,2026-09-11,2026-09-14,4ac5ca1c,Edit:ogrenme → Bash:git:add+git:status
 d24a9109,ESIK-ALTI,2,2,5,0,0,2026-09-15,2026-10-16,34f8f4dd,Read:.claude/hooks → Edit:.claude/hooks
+4eb6b0b5,ESIK-ALTI,2,2,5,0,0,2026-08-22,2026-10-08,6ee346a0,Read:dış → Bash:py:inline
 54e889d2,ESIK-ALTI,2,2,5,0,0,2026-08-31,2026-10-26,4b1f454e,mcp__Claude_Browser__browser_batch → Bash:py:inline
 d2e78f16,ESIK-ALTI,2,2,4,0,0,2026-08-29,2026-08-31,c2e5f984,Agent:general-purpose → Bash:git:add+git:commit
 476cdc23,ESIK-ALTI,2,2,4,0,0,2026-08-29,2026-08-30,95cf0efa,Bash:cat → Edit:core/pano.md
@@ -343,7 +335,6 @@ ecaab458,ESIK-ALTI,2,2,4,0,0,2026-09-11,2026-09-14,4ac5ca1c,mcp__visualize__show
 8e7a4ef3,ESIK-ALTI,2,2,3,0,0,2026-08-29,2026-09-18,a2f39e9d,Agent:atlas → Bash:git:add+git:commit
 e885ca51,ESIK-ALTI,2,2,3,0,0,2026-09-09,2026-10-09,2c13ad80,Bash:bash+1+tail → Write:dış
 86cbfea7,ESIK-ALTI,2,2,3,0,0,2026-10-16,2026-11-10,2b89f382,Bash:cargo+1+tail → Bash:cargo+1+grep
-80396649,ESIK-ALTI,2,2,3,0,0,2026-08-18,2026-08-29,25679332,Bash:echo → Bash:py:inline
 74f66218,ESIK-ALTI,2,2,3,0,0,2026-08-29,2026-08-31,cf025135,Bash:py:gorsellestir → mcp__Claude_Browser__navigate
 26222c5c,ESIK-ALTI,2,2,3,0,0,2026-08-20,2026-08-31,15a8e689,Bash:py:inline → Bash:git:log+cut+echo
 f31f5e58,ESIK-ALTI,2,2,3,0,0,2026-08-29,2026-10-31,2e46680c,Bash:py:inline → Bash:mkdir+cp+rm
@@ -367,13 +358,14 @@ dcbebdb5,ESIK-ALTI,2,2,3,1,0,2026-09-03,2026-09-03,485ccfaf,Edit:core/durum-kaps
 8a966efa,ESIK-ALTI,2,2,3,0,0,2026-09-18,2026-10-16,351e6dbd,Edit:kuyruk/senaryo-defteri.md → Bash:git:add
 b11ef059,ESIK-ALTI,2,2,3,0,0,2026-08-24,2026-08-29,0fa78c95,Edit:tools → Bash:py:katman-hatti+1+grep
 f1e30bdb,ESIK-ALTI,2,2,3,0,0,2026-10-16,2026-11-10,2b89f382,Read:C: → Write:C:
+adfa8a5c,ESIK-ALTI,2,2,3,0,0,2026-08-29,2026-09-15,0fa78c95,WebFetch → Bash:-
 225f31e0,ESIK-ALTI,2,2,3,0,0,2026-10-26,2026-10-29,4b1f454e,Write:C: → Bash:py:inline
 0d85495d,ESIK-ALTI,2,2,3,0,0,2026-10-09,2026-10-16,351e6dbd,Write:C: → Read:C:
 a50c8ec3,ESIK-ALTI,2,2,3,0,0,2026-10-29,2026-11-10,2b89f382,Write:C: → Write:dış
-d75b1d89,ESIK-ALTI,2,2,3,0,0,2026-08-18,2026-08-21,25679332,Write:cc → Bash:py:tetik-denetim+echo
 bad3ffb4,ESIK-ALTI,2,2,3,0,0,2026-10-16,2026-10-29,351e6dbd,Write:cc/rapor → Write:dış
 dbd2c832,ESIK-ALTI,2,2,3,0,0,2026-10-16,2026-10-29,351e6dbd,Write:cc/rapor → Write:raporlar
 52b1ef10,ESIK-ALTI,2,2,3,1,0,2026-08-29,2026-09-03,3ed3cca0,Write:dış → Bash:py:gorsellestir
+5956b0d8,ESIK-ALTI,2,2,3,0,0,2026-08-29,2026-09-04,c2e5f984,Write:raporlar → Bash:cat
 22409954,ESIK-ALTI,2,2,3,0,0,2026-08-22,2026-08-26,11b49d44,Write:wiki → Bash:py:inline
 cf718a46,ESIK-ALTI,2,2,3,0,0,2026-08-31,2026-11-08,b2f6586d,mcp__Claude_Browser__browser_batch → mcp__Claude_Browser__computer
 71d4eb14,ESIK-ALTI,2,2,3,0,0,2026-09-02,2026-09-02,443ef247,mcp__Claude_Browser__computer → mcp__Claude_Browser__get_page_text
@@ -392,8 +384,8 @@ a3583bde,ESIK-ALTI,2,2,2,1,0,2026-10-16,2026-10-28,c1b02a3c,Bash:cargo+1+tail �
 7d8f53e7,ESIK-ALTI,2,2,2,1,0,2026-08-31,2026-09-09,95fd3d15,Bash:cat → Agent:general-purpose
 24aa8c44,ESIK-ALTI,2,2,2,1,0,2026-10-24,2026-10-28,8899f41a,Bash:cat → Bash:cat+cut
 36db37b1,ESIK-ALTI,2,2,2,1,0,2026-09-10,2026-09-20,1268ffa1,Bash:cat → Bash:echo+grep+^###
+e4a343f3,ESIK-ALTI,2,2,2,0,0,2026-09-10,2026-09-21,1268ffa1,Bash:cat → Bash:git:add
 c81b2be2,ESIK-ALTI,2,2,2,1,0,2026-09-09,2026-09-18,7b351190,Bash:cat → Bash:ls+grep+echo
-4c0af160,ESIK-ALTI,2,2,2,1,0,2026-08-18,2026-08-31,501b9a20,Bash:cat → Bash:py:hareket-tablo+1+tail
 5efc8bd5,ESIK-ALTI,2,2,2,0,0,2026-09-10,2026-10-16,351e6dbd,Bash:cat → Bash:py:inline+for
 bc9d1d99,ESIK-ALTI,2,2,2,1,0,2026-09-11,2026-09-21,14da067d,Bash:cat → Bash:py:katman-hatti+1+tail
 22007ea8,ESIK-ALTI,2,2,2,0,0,2026-09-10,2026-09-20,1268ffa1,Bash:cat → Edit:dış
@@ -404,7 +396,6 @@ f102711f,ESIK-ALTI,2,2,2,0,0,2026-08-26,2026-08-29,c274360b,Bash:cat → Write:k
 642e4077,ESIK-ALTI,2,2,2,0,0,2026-08-22,2026-08-26,11b49d44,Bash:cat → Write:tools
 de807aa8,ESIK-ALTI,2,2,2,0,0,2026-08-28,2026-09-10,6fbbc390,Bash:cat → mcp__Claude_Browser__navigate
 08504ef3,ESIK-ALTI,2,2,2,0,0,2026-11-03,2026-11-11,785218a6,Bash:cat → mcp__jarvis-oda__oda_plan
-773977db,ESIK-ALTI,2,2,2,1,0,2026-08-18,2026-09-09,25679332,Bash:cat+echo → Bash:cat
 e99e5ca5,ESIK-ALTI,2,2,2,0,0,2026-08-31,2026-10-26,3e1fa2e3,Bash:cat+echo → Bash:sed
 e78e7e48,ESIK-ALTI,2,2,2,1,0,2026-08-26,2026-08-29,405e80db,Bash:date+git:/Users/HasanSalihSahin/jarvis → Read:core/durum-kapsulu.md
 46ef1186,ESIK-ALTI,2,2,2,1,0,2026-09-09,2026-09-11,14da067d,Bash:date+git:log+cut → Bash:cat
@@ -446,12 +437,10 @@ b0ca6d32,ESIK-ALTI,2,2,2,0,0,2026-09-22,2026-10-26,3e1fa2e3,Bash:git:add+git:com
 c166a496,ESIK-ALTI,2,2,2,1,0,2026-08-29,2026-08-31,0fa78c95,Bash:git:log+cut+echo → Read:core/durum-kapsulu.md
 2c8eb3c9,ESIK-ALTI,2,2,2,1,0,2026-08-24,2026-08-29,2fc42451,Bash:git:log+head+echo → Read:core/durum-kapsulu.md
 b7558617,ESIK-ALTI,2,2,2,0,0,2026-09-03,2026-09-08,d547519c,Bash:git:status+grep+^ → Bash:git:add
-cda92845,ESIK-ALTI,2,2,2,0,0,2026-08-18,2026-08-30,25679332,Bash:git:status+head → Bash:git:add
 f918fd45,ESIK-ALTI,2,2,2,0,0,2026-08-31,2026-09-22,ea858cf5,Bash:grep++def → Bash:sed
 9f184b08,ESIK-ALTI,2,2,2,0,0,2026-08-24,2026-08-31,2fc42451,Bash:grep++def → Read:tools
 c05bfc06,ESIK-ALTI,2,2,2,0,0,2026-10-09,2026-10-29,8d737bf2,Bash:grep+^###+head → Bash:sed+cut
 2cc639be,ESIK-ALTI,2,2,2,0,0,2026-10-16,2026-10-26,351e6dbd,Bash:grep+cut → Edit:C:
-3e6b7cec,ESIK-ALTI,2,2,2,0,0,2026-08-18,2026-08-20,25679332,Bash:grep+cut → Read:core/durum-kapsulu.md
 69ff68f6,ESIK-ALTI,2,2,2,0,0,2026-09-04,2026-10-29,2ee5b403,Bash:grep+head → Bash:py:inline
 161f6bdf,ESIK-ALTI,2,2,2,0,0,2026-08-21,2026-08-21,68d0d8ee,Bash:grep+head → Edit:tools/SCRIPTLER.md
 888d1f8b,ESIK-ALTI,2,2,2,0,0,2026-08-21,2026-09-02,4ba46e89,Bash:grep+head → Read:dış
@@ -462,6 +451,7 @@ bd916f26,ESIK-ALTI,2,2,2,1,0,2026-09-15,2026-09-18,58141fb3,Bash:lavish-axi+1+ta
 950a3cfe,ESIK-ALTI,2,2,2,0,0,2026-08-28,2026-10-31,2e46680c,Bash:ls+echo+find → Bash:ls+head+echo
 c7d0147f,ESIK-ALTI,2,2,2,0,0,2026-09-04,2026-09-22,0e5df1e6,Bash:ls+echo+grep → Write:dış
 eb5eb8d2,ESIK-ALTI,2,2,2,0,0,2026-09-20,2026-11-10,2b89f382,Bash:ls+head → Bash:py:inline
+23d9d97f,ESIK-ALTI,2,2,2,1,0,2026-10-31,2026-11-17,2e46680c,Bash:ls+head+echo → Bash:cat+head+echo
 d0afa13a,ESIK-ALTI,2,2,2,1,0,2026-09-01,2026-09-10,084f221c,Bash:ls+head+echo → Bash:grep+head
 6717b7af,ESIK-ALTI,2,2,2,0,0,2026-10-24,2026-10-26,4b1f454e,Bash:ls+head+grep → Write:C:
 de9a1b26,ESIK-ALTI,2,2,2,0,0,2026-08-22,2026-10-08,11b49d44,Bash:mkdir → Bash:py:inline
@@ -475,7 +465,6 @@ db81ac5c,ESIK-ALTI,2,2,2,0,0,2026-08-28,2026-10-09,6fbbc390,Bash:py:inline → B
 7d6c5b36,ESIK-ALTI,2,2,2,0,0,2026-08-22,2026-08-29,0fa78c95,Bash:py:inline → Bash:echo+grep
 849c4d1f,ESIK-ALTI,2,2,2,0,0,2026-08-29,2026-08-31,33beff9d,Bash:py:inline → Bash:echo+sed
 5a3afcd6,ESIK-ALTI,2,2,2,0,0,2026-10-05,2026-11-10,2b89f382,Bash:py:inline → Bash:git:push+1+tail
-5ffc907b,ESIK-ALTI,2,2,2,0,0,2026-08-18,2026-08-31,25679332,Bash:py:inline → Bash:git:status+head
 82901434,ESIK-ALTI,2,2,2,0,0,2026-08-20,2026-09-18,a2f39e9d,Bash:py:inline → Bash:grep+cut
 d611ef38,ESIK-ALTI,2,2,2,0,0,2026-08-29,2026-09-03,485ccfaf,Bash:py:inline → Bash:grep+head+echo
 efd2272c,ESIK-ALTI,2,2,2,0,0,2026-08-29,2026-08-31,7ae8954e,Bash:py:inline → Bash:head
@@ -489,6 +478,7 @@ a69d2828,ESIK-ALTI,2,2,2,1,0,2026-09-04,2026-09-08,d547519c,Bash:py:inline → B
 e249ae63,ESIK-ALTI,2,2,2,0,0,2026-08-20,2026-10-16,aa05a9d1,Bash:py:inline → Bash:sed+echo
 24be9f3b,ESIK-ALTI,2,2,2,0,0,2026-08-20,2026-08-31,aa05a9d1,Bash:py:inline → Bash:sed+echo+grep
 7e1df89e,ESIK-ALTI,2,2,2,1,0,2026-08-21,2026-10-18,1e6cf688,Bash:py:inline → Bash:timeout+1+tail
+b8b726ed,ESIK-ALTI,2,2,2,0,0,2026-08-22,2026-08-26,361bbb9d,Bash:py:inline → Workflow
 30416b59,ESIK-ALTI,2,2,2,0,0,2026-08-31,2026-10-26,4b1f454e,Bash:py:inline → mcp__Claude_Browser__navigate
 bf04ebe3,ESIK-ALTI,2,2,2,0,0,2026-09-02,2026-09-04,bce684ce,Bash:py:inline → mcp__visualize__read_me
 887a7445,ESIK-ALTI,2,2,2,0,0,2026-08-21,2026-09-03,485ccfaf,Bash:py:inline+1+tail → Edit:core/durum-kapsulu.md
@@ -508,14 +498,10 @@ b54f9c33,ESIK-ALTI,2,2,2,0,0,2026-08-25,2026-09-08,1801d9ae,Bash:python → Writ
 77b4ea5d,ESIK-ALTI,2,2,2,1,0,2026-09-18,2026-09-21,6a0bab8a,Bash:sed → Bash:sed+echo
 5325532f,ESIK-ALTI,2,2,2,0,0,2026-10-16,2026-10-24,351e6dbd,Bash:sed → Edit:C:
 95547946,ESIK-ALTI,2,2,2,0,0,2026-09-08,2026-09-11,14da067d,Bash:sed+cut → Edit:.claude/skills
-e92ea7d4,ESIK-ALTI,2,2,2,1,0,2026-08-18,2026-08-29,25679332,Bash:sed+cut+echo → Bash:cat
 a229eb8c,ESIK-ALTI,2,2,2,0,0,2026-09-08,2026-09-10,1268ffa1,Bash:sed+cut+echo → Bash:mkdir+cat
-4a9a618b,ESIK-ALTI,2,2,2,1,0,2026-08-18,2026-09-22,25679332,Bash:sed+cut+echo → Write:raporlar
+4a9a618b,ESIK-ALTI,2,2,2,1,0,2026-08-19,2026-09-22,25679332,Bash:sed+cut+echo → Write:raporlar
 29b0010c,ESIK-ALTI,2,2,2,1,0,2026-08-31,2026-09-15,58141fb3,Bash:sed+echo+grep → Bash:py:inline
 9c0a139c,ESIK-ALTI,2,2,2,1,0,2026-08-29,2026-08-30,95cf0efa,Bash:tail → Bash:py:katman-hatti+1+tail
-85c39d1f,ESIK-ALTI,2,2,2,0,0,2026-08-18,2026-08-26,25679332,Bash:tail+cut → Bash:cat
-3c06e665,ESIK-ALTI,2,2,2,1,0,2026-08-18,2026-08-29,25679332,Bash:tail+cut+echo → Bash:cat
-4680f8af,ESIK-ALTI,2,2,2,1,0,2026-08-18,2026-09-09,25679332,Bash:wc+awk+git:add → Skill:seans-kapanis
 777887da,ESIK-ALTI,2,2,2,0,0,2026-08-26,2026-09-08,75ecb346,Bash:wc+git:add → Bash:git:pull+1+tail
 71d1e3ea,ESIK-ALTI,2,2,2,0,0,2026-08-24,2026-08-29,0fa78c95,Edit:.claude → Bash:py:inline
 60dab9bc,ESIK-ALTI,2,2,2,0,0,2026-08-31,2026-09-08,cf025135,Edit:.claude/agents → Edit:.claude/skills
@@ -531,7 +517,8 @@ ee7d902b,ESIK-ALTI,2,2,2,0,0,2026-08-20,2026-08-29,7ae8954e,Edit:core → Bash:c
 5c997af5,ESIK-ALTI,2,2,2,0,0,2026-08-31,2026-09-08,cf025135,Edit:core → Edit:.claude/agents
 5b768f8a,ESIK-ALTI,2,2,2,1,0,2026-09-22,2026-10-30,0c685ec7,Edit:core → Edit:C:
 5f1fd179,ESIK-ALTI,2,2,2,0,0,2026-09-10,2026-09-20,1268ffa1,Edit:core → Edit:dış
-0abbcf17,ESIK-ALTI,2,2,2,0,0,2026-08-18,2026-08-29,25679332,Edit:core/durum-kapsulu.md → Bash:wc+awk+grep
+0abbcf17,ESIK-ALTI,2,2,2,0,0,2026-08-19,2026-08-29,25679332,Edit:core/durum-kapsulu.md → Bash:wc+awk+grep
+469a19bb,ESIK-ALTI,2,2,2,0,0,2026-08-26,2026-09-08,75ecb346,Edit:core/durum-kapsulu.md → Bash:wc+git:add
 0734171a,ESIK-ALTI,2,2,2,0,0,2026-09-03,2026-10-16,351e6dbd,Edit:core/durum-kapsulu.md → Edit:raporlar
 610872eb,ESIK-ALTI,2,2,2,0,0,2026-08-31,2026-09-08,cf025135,Edit:core/pano.md → Edit:.claude/skills
 cb82b8d6,ESIK-ALTI,2,2,2,0,0,2026-08-20,2026-08-29,aa05a9d1,Edit:core/tuzuk-v0.md → Edit:KILAVUZ.md
@@ -565,14 +552,13 @@ df510d3d,ESIK-ALTI,2,2,2,1,0,2026-08-22,2026-09-21,9af986ca,SendUserFile → Ski
 8f9dbce9,ESIK-ALTI,2,2,2,1,0,2026-09-15,2026-09-18,58141fb3,Skill:karar-masasi → Bash:ls+tail+py:inline
 7e63225d,ESIK-ALTI,2,2,2,1,0,2026-08-26,2026-09-10,1268ffa1,Skill:lavish → Bash:lavish-axi+1+head
 eef90c73,ESIK-ALTI,2,2,2,1,0,2026-08-26,2026-08-29,405e80db,Skill:seans-acilis → Bash:date+git:/Users/HasanSalihSahin/jarvis
+79df932a,ESIK-ALTI,2,2,2,1,0,2026-09-09,2026-09-11,14da067d,Skill:seans-acilis → Bash:date+git:log+cut
 d42f563b,ESIK-ALTI,2,2,2,1,0,2026-08-21,2026-08-24,68d0d8ee,Skill:seans-acilis → Bash:git:log+echo
 db1b2fb5,ESIK-ALTI,2,2,2,1,0,2026-08-30,2026-09-15,34f8f4dd,Skill:seans-acilis → Bash:git:log+echo+git:status
 3f6157b0,ESIK-ALTI,2,2,2,1,0,2026-09-10,2026-09-18,1268ffa1,Skill:seans-kapanis → Bash:echo+py:hareket-tablo+1
 50bf90a4,ESIK-ALTI,2,2,2,0,0,2026-08-30,2026-09-03,67243832,TaskStop → Bash:py:inline
-cbd2c3b9,ESIK-ALTI,2,2,2,0,0,2026-08-18,2026-09-08,25679332,ToolSearch → Bash:cat
 a765a00a,ESIK-ALTI,2,2,2,1,0,2026-10-30,2026-11-11,0c685ec7,ToolSearch → mcp__ccd_session_mgmt__list_sessions
 d671e469,ESIK-ALTI,2,2,2,0,0,2026-10-18,2026-10-31,1fd056d1,ToolSearch → mcp__lobi__list_rooms
-412f1707,ESIK-ALTI,2,2,2,0,0,2026-08-18,2026-08-26,25679332,Workflow → Bash:cp
 b19af1c0,ESIK-ALTI,2,2,2,0,0,2026-10-16,2026-10-16,5c6eac8f,Write:.claude/hooks → Read:.claude/hooks
 55798c84,ESIK-ALTI,2,2,2,0,0,2026-08-26,2026-08-30,361bbb9d,Write:cc → Bash:cat
 55ce2194,ESIK-ALTI,2,2,2,1,0,2026-08-31,2026-09-03,cf025135,Write:cc → Bash:git:add+git:commit
