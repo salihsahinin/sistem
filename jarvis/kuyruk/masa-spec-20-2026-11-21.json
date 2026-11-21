@@ -1,0 +1,30 @@
+{"no": 20, "tarih": "2026-11-21", "baslik": "sorf: kampüs dalı, RL ölçümü, Portal Parkur düzeltmesi",
+ "giris": "sorf (salihsahinin/sorf) oturumunda bekleyen üç hüküm. Önerilen seçenek her kalemde ilk sırada.",
+ "tetik": "aslında biz zaten böyle çalışmış oluyorduk karar masalarımızı cevaplayarak yani o düzenden devam",
+ "once_yapildi": "Veri kaynağı kararı masa öncesi verildi: Salih 'marpilladan olabildiğince büyük bir data çek' dedi; indirme betiği PR #2'de (salihsahinin/sorf). Mapillary anahtarını Salih alacak.",
+ "asof": "2026-11-21, git log C:\\sistem\\sorf ve C:\\sistem\\portal-parkur",
+ "kanit": [
+  {"bulgu": "kampus-modu dalı yerel commit", "deger": "bfdcdc2, 11 bölüm, başlangıç 395 m, bitiş (954, 30, 0)", "kaynak": "test --kampus çıktısı", "etiket": "D"},
+  {"bulgu": "sonsuz mod testi aynı dalda", "deger": "en yüksek 1073 birim/sn, düşme 0, tür 7/7", "kaynak": "test çıktısı", "etiket": "D"},
+  {"bulgu": "main dal koruması", "deger": "1 onay, yönetici dahil, eski onay düşer", "kaynak": "GitHub API geri okuma", "etiket": "D"},
+  {"bulgu": "Yağız davet durumu", "deger": "bekliyor (write)", "kaynak": "gh api invitations", "etiket": "D"},
+  {"bulgu": "Portal Parkur oyna.bat", "deger": "9b608e3 yerel, push yok; depo arşiv durumda", "kaynak": "git log", "etiket": "D"}
+ ],
+ "kalemler": [
+  {"id": "M1", "baslik": "kampus-modu dalı GitHub'a gitsin mi", "rozet": "Katman-1 · dışarı çıkan iş", "ne_demek": "Kampüs sabit parkuru şu an yalnız bu makinede. Gönderilirse PR açılır, Yağız onaylayınca main'e girer.", "coklu": false,
+   "secenekler": [
+    {"etiket": "(a) gönder + PR aç", "value": "kampus-modu dalı push edilir ve main'e PR açılır", "oneri": true, "aciklama": "Ne yaparım: dalı gönderir, PR açar, PR'ı izlerim. Artı: Yağız da oynayıp onaylayabilir; iş kaybolmaz. Eksi: elle oynanmadan PR'a girer. Gerekçe: dal koruması zaten onay istiyor; oynama testi PR üstünde yapılır."},
+    {"etiket": "(b) önce ben oynayayım", "value": "kampus-modu dalı Salih oynayana kadar yerelde bekler", "aciklama": "Ne yaparım: bekletirim. Artı: hatalı parkur PR'a girmez. Eksi: Yağız göremez; tek makinede kalır."}
+   ]},
+  {"id": "M2", "baslik": "RL ölçüm hattı ne zaman kurulsun", "rozet": "Katman-2 · iş sırası", "ne_demek": "Godot RL Agents ile eğitilen ajan parkuru yüzlerce kez koşar; düştüğü bölüm türleri netlik ölçüsü olur.", "coklu": false,
+   "secenekler": [
+    {"etiket": "(a) Salih kampüsü oynadıktan sonra", "value": "RL ölçüm hattı Salih kampüs parkurunu oynayıp fark listesi verdikten sonra ayrı dalda kurulur", "oneri": true, "aciklama": "Ne yaparım: senin fark listen gelince ödül tasarımını ona göre yazarım. Artı: ajan insanın zorlandığı şeyi ölçer. Eksi: bir tur gecikir. Gerekçe: ödül yanlış kurulursa ajan yanlış şeyi optimize eder."},
+    {"etiket": "(b) sonraki oturumda hemen", "value": "RL ölçüm hattı sonraki oturumda ayrı dalda kurulur", "aciklama": "Ne yaparım: eklentiyi kurar, Godot 4.7 uyumunu doğrular, ilk ajanı eğitirim. Artı: ölçüm erken başlar. Eksi: ödül tasarımı insan verisi olmadan yapılır."},
+    {"etiket": "(c) şimdilik yok", "value": "RL ölçüm hattı ertelenir", "aciklama": "Ne yaparım: issue açıp bırakırım. Artı: odak veri ve eğitimde kalır. Eksi: netlik ölçümü elle yapılır."}
+   ]},
+  {"id": "M3", "baslik": "Portal Parkur oyna.bat düzeltmesi gönderilsin mi", "rozet": "Katman-1 · dışarı çıkan iş", "ne_demek": "Yeni klonda oyun boş açılıyordu; düzeltme önbelleği ilk açılışta üretir. Depo arşiv durumda.", "coklu": false,
+   "secenekler": [
+    {"etiket": "(a) gönder", "value": "portal-parkur 9b608e3 main'e push edilir", "oneri": true, "aciklama": "Ne yaparım: commit'i gönderirim. Artı: depoyu klonlayan herkes oyunu açabilir. Eksi: arşiv depoya yeni commit girer. Gerekçe: düzeltme tek dosya, oynanışı değiştirmiyor."},
+    {"etiket": "(b) yerelde kalsın", "value": "portal-parkur 9b608e3 yerelde kalır", "aciklama": "Ne yaparım: dokunmam. Artı: arşiv donuk kalır. Eksi: GitHub'dan klonlayan oyunu boş görür."}
+   ]}
+ ]}

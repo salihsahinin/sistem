@@ -1,0 +1,44 @@
+{
+ "schema": "herakles.film-receipt.v1",
+ "film": "catboost-v1",
+ "tarih": "2026-11-21",
+ "sure_sn": 310.0,
+ "bolum_sn": [
+  49.8,
+  50.7,
+  48.1,
+  53.0,
+  57.1,
+  51.3
+ ],
+ "kaynak": [
+  "stil.py",
+  "ISCI-ORTAK.md",
+  "bolum_1.py",
+  "bolum_2.py",
+  "bolum_3.py",
+  "bolum_4.py",
+  "bolum_5.py",
+  "bolum_6.py"
+ ],
+ "source_digest": "d03f57f01208f412fd609bac9dd4a277501aec6edf142d5bec7bbbe1333ceed6",
+ "cikti": {
+  "mp4": "raporlar/2026-11/2026-11-21-catboost-film-v1.mp4",
+  "sha256": "df25be9e7f1ad4d6fbab22644ab83e17dff40dea46373de1cc9389c431332e0b",
+  "poster": "raporlar/2026-11/2026-11-21-catboost-film-v1-poster.png"
+ },
+ "uretim": "jarvis-oda 7 görev (kütük iş #142-#148), Sonnet işçiler, Manim 0.20.1 -qm 30 fps, ffmpeg concat",
+ "kapilar": {
+  "sourceParity": "geçti: ekrandaki sayılar stil.VERI'den hesaplanır",
+  "identity": "geçti",
+  "narrative": "açık: baştan sona izlenmedi, kare levhasıyla denetlendi",
+  "outsiderRead": "açık",
+  "worldLink": "açık",
+  "reducedMotion": "açık"
+ },
+ "bilinen": [
+  "ses yok",
+  "bölüm 5 sayısal örneği bir kez düzeltildi (klasik artık tanımı)",
+  "bölüm 6 atfı düzeltildi (bölüm 2 → 4)"
+ ]
+}

@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="tr" data-theme="luxury">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Karar Masası 20 — sorf: kampüs dalı, RL ölçümü, Portal Parkur düzeltmesi (2026-11-21)</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/daisyui@5.5.19/daisyui.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/daisyui@5.5.19/themes.css">
+<script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4.2.4/dist/index.global.js"></script>
+<style>
+  *, *::before, *::after { box-sizing: border-box; }
+  :where(.grid, .flex) > * { min-width: 0; }
+  :where(p, h1, h2, h3, h4, li, td, th, .badge, .label) { overflow-wrap: anywhere; }
+  body { background: var(--color-base-200); }
+  .opt { border-left: 3px solid var(--color-base-300); }
+  .opt.oneri { border-left-color: var(--color-primary); }
+  .kanit { border-left: 3px solid var(--color-success); }
+  .hakem { border-left: 3px solid var(--color-warning); }
+</style>
+</head>
+<body class="min-h-screen text-base-content">
+<div class="max-w-5xl mx-auto p-4 sm:p-6 space-y-5">
+
+  <header class="card bg-base-100 shadow-md">
+    <div class="card-body">
+      <h1 class="card-title text-2xl">Karar Masası 20 — sorf: kampüs dalı, RL ölçümü, Portal Parkur düzeltmesi <span class="badge badge-primary">3 kalem</span></h1>
+      <p class="text-sm opacity-80">sorf (salihsahinin/sorf) oturumunda bekleyen üç hüküm. Önerilen seçenek her kalemde ilk sırada. Tetik: <em>aslında biz zaten böyle çalışmış oluyorduk karar masalarımızı cevaplayarak yani o düzenden devam</em>. Her kalemde: ne demek · seçenek başına ne yaparım · artı · eksi · öneri + gerekçe; önerilen ilk sırada (m.40 eki).</p>
+      <p class="text-sm opacity-80"><strong>Masa öncesi fiilen yapıldı (Katman-2, veto = revert):</strong> Veri kaynağı kararı masa öncesi verildi: Salih &#x27;marpilladan olabildiğince büyük bir data çek&#x27; dedi; indirme betiği PR #2&#x27;de (salihsahinin/sorf). Mapillary anahtarını Salih alacak.</p>
+      <p class="text-xs opacity-60">AS-OF 2026-11-21, git log C:\sistem\sorf ve C:\sistem\portal-parkur · rakamlar kaynaklı (m.39); <code>[?]</code> kestirim · üreten `karar-masasi` skill'i (deterministik).</p>
+    </div>
+  </header>
+
+  <section class="card bg-base-100 shadow-md kanit">
+    <div class="card-body">
+      <h2 class="card-title text-lg">Kanıt tabanı (karar istemez)</h2>
+      <div class="overflow-x-auto"><table class="table table-sm">
+        <thead><tr><th>Bulgu</th><th>Değer</th><th>Kaynak · etiket</th></tr></thead>
+        <tbody>
+          <tr><td>kampus-modu dalı yerel commit</td><td>bfdcdc2, 11 bölüm, başlangıç 395 m, bitiş (954, 30, 0)</td><td>test --kampus çıktısı · <strong>D</strong></td></tr>
+          <tr><td>sonsuz mod testi aynı dalda</td><td>en yüksek 1073 birim/sn, düşme 0, tür 7/7</td><td>test çıktısı · <strong>D</strong></td></tr>
+          <tr><td>main dal koruması</td><td>1 onay, yönetici dahil, eski onay düşer</td><td>GitHub API geri okuma · <strong>D</strong></td></tr>
+          <tr><td>Yağız davet durumu</td><td>bekliyor (write)</td><td>gh api invitations · <strong>D</strong></td></tr>
+          <tr><td>Portal Parkur oyna.bat</td><td>9b608e3 yerel, push yok; depo arşiv durumda</td><td>git log · <strong>D</strong></td></tr>
+        </tbody>
+      </table></div>
+    </div>
+  </section>
+
+
+  <!-- M1 -->
+  <section class="card bg-base-100 shadow-md" data-lavish-question="M1">
+    <div class="card-body">
+      <h2 class="card-title">M1 · kampus-modu dalı GitHub&#x27;a gitsin mi <span class="badge badge-outline">Katman-1 · dışarı çıkan iş</span></h2>
+      <p class="text-sm opacity-80"><strong>Ne demek:</strong> Kampüs sabit parkuru şu an yalnız bu makinede. Gönderilirse PR açılır, Yağız onaylayınca main&#x27;e girer.</p>
+      <form onsubmit="event.preventDefault(); kuyrukla(this,'M1',&quot;kampus-modu dalı GitHub&#x27;a gitsin mi&quot;);">
+      <div class="space-y-2">
+        <label class="opt oneri block p-3 rounded bg-base-200 cursor-pointer"><input type="radio" name="secim" value="kampus-modu dalı push edilir ve main&#x27;e PR açılır"> <strong>(a) gönder + PR aç</strong>
+          <div class="text-sm opacity-80 mt-1">Ne yaparım: dalı gönderir, PR açar, PR&#x27;ı izlerim. Artı: Yağız da oynayıp onaylayabilir; iş kaybolmaz. Eksi: elle oynanmadan PR&#x27;a girer. Gerekçe: dal koruması zaten onay istiyor; oynama testi PR üstünde yapılır.</div></label>
+        <label class="opt block p-3 rounded bg-base-200 cursor-pointer"><input type="radio" name="secim" value="kampus-modu dalı Salih oynayana kadar yerelde bekler"> <strong>(b) önce ben oynayayım</strong>
+          <div class="text-sm opacity-80 mt-1">Ne yaparım: bekletirim. Artı: hatalı parkur PR&#x27;a girmez. Eksi: Yağız göremez; tek makinede kalır.</div></label>
+      </div>
+      <button type="submit" class="btn btn-primary btn-sm mt-3">Beyanı kuyruğa yaz</button> <span class="text-xs opacity-60 durum"></span>
+      </form>
+    </div>
+  </section>
+  <!-- M2 -->
+  <section class="card bg-base-100 shadow-md" data-lavish-question="M2">
+    <div class="card-body">
+      <h2 class="card-title">M2 · RL ölçüm hattı ne zaman kurulsun <span class="badge badge-outline">Katman-2 · iş sırası</span></h2>
+      <p class="text-sm opacity-80"><strong>Ne demek:</strong> Godot RL Agents ile eğitilen ajan parkuru yüzlerce kez koşar; düştüğü bölüm türleri netlik ölçüsü olur.</p>
+      <form onsubmit="event.preventDefault(); kuyrukla(this,'M2',&quot;RL ölçüm hattı ne zaman kurulsun&quot;);">
+      <div class="space-y-2">
+        <label class="opt oneri block p-3 rounded bg-base-200 cursor-pointer"><input type="radio" name="secim" value="RL ölçüm hattı Salih kampüs parkurunu oynayıp fark listesi verdikten sonra ayrı dalda kurulur"> <strong>(a) Salih kampüsü oynadıktan sonra</strong>
+          <div class="text-sm opacity-80 mt-1">Ne yaparım: senin fark listen gelince ödül tasarımını ona göre yazarım. Artı: ajan insanın zorlandığı şeyi ölçer. Eksi: bir tur gecikir. Gerekçe: ödül yanlış kurulursa ajan yanlış şeyi optimize eder.</div></label>
+        <label class="opt block p-3 rounded bg-base-200 cursor-pointer"><input type="radio" name="secim" value="RL ölçüm hattı sonraki oturumda ayrı dalda kurulur"> <strong>(b) sonraki oturumda hemen</strong>
+          <div class="text-sm opacity-80 mt-1">Ne yaparım: eklentiyi kurar, Godot 4.7 uyumunu doğrular, ilk ajanı eğitirim. Artı: ölçüm erken başlar. Eksi: ödül tasarımı insan verisi olmadan yapılır.</div></label>
+        <label class="opt block p-3 rounded bg-base-200 cursor-pointer"><input type="radio" name="secim" value="RL ölçüm hattı ertelenir"> <strong>(c) şimdilik yok</strong>
+          <div class="text-sm opacity-80 mt-1">Ne yaparım: issue açıp bırakırım. Artı: odak veri ve eğitimde kalır. Eksi: netlik ölçümü elle yapılır.</div></label>
+      </div>
+      <button type="submit" class="btn btn-primary btn-sm mt-3">Beyanı kuyruğa yaz</button> <span class="text-xs opacity-60 durum"></span>
+      </form>
+    </div>
+  </section>
+  <!-- M3 -->
+  <section class="card bg-base-100 shadow-md" data-lavish-question="M3">
+    <div class="card-body">
+      <h2 class="card-title">M3 · Portal Parkur oyna.bat düzeltmesi gönderilsin mi <span class="badge badge-outline">Katman-1 · dışarı çıkan iş</span></h2>
+      <p class="text-sm opacity-80"><strong>Ne demek:</strong> Yeni klonda oyun boş açılıyordu; düzeltme önbelleği ilk açılışta üretir. Depo arşiv durumda.</p>
+      <form onsubmit="event.preventDefault(); kuyrukla(this,'M3',&quot;Portal Parkur oyna.bat düzeltmesi gönder&quot;);">
+      <div class="space-y-2">
+        <label class="opt oneri block p-3 rounded bg-base-200 cursor-pointer"><input type="radio" name="secim" value="portal-parkur 9b608e3 main&#x27;e push edilir"> <strong>(a) gönder</strong>
+          <div class="text-sm opacity-80 mt-1">Ne yaparım: commit&#x27;i gönderirim. Artı: depoyu klonlayan herkes oyunu açabilir. Eksi: arşiv depoya yeni commit girer. Gerekçe: düzeltme tek dosya, oynanışı değiştirmiyor.</div></label>
+        <label class="opt block p-3 rounded bg-base-200 cursor-pointer"><input type="radio" name="secim" value="portal-parkur 9b608e3 yerelde kalır"> <strong>(b) yerelde kalsın</strong>
+          <div class="text-sm opacity-80 mt-1">Ne yaparım: dokunmam. Artı: arşiv donuk kalır. Eksi: GitHub&#x27;dan klonlayan oyunu boş görür.</div></label>
+      </div>
+      <button type="submit" class="btn btn-primary btn-sm mt-3">Beyanı kuyruğa yaz</button> <span class="text-xs opacity-60 durum"></span>
+      </form>
+    </div>
+  </section>
+
+  <footer class="text-xs opacity-60 px-2">
+    Kaynak: <code>kaynak-kodu/lavish/masa-20-2026-11-21.html</code> · kalıcı kopya <code>raporlar/masa/masa-20-karar-yuzeyi-2026-11-21.html</code>. Hükümler deftere sonraki Karar olarak iner (karar-kaydet).
+  </footer>
+</div>
+
+<script>
+function kuyrukla(form, kalem, ad) {
+  const secim = new FormData(form).get('secim');
+  const durum = form.querySelector('.durum');
+  if (!secim) { durum.textContent = 'Önce bir seçenek işaretle.'; return; }
+  if (!(window.lavish && window.lavish.queuePrompt)) { durum.textContent = 'Lavish yok — hükmü sohbete yaz: ' + kalem + ' ' + secim; return; }
+  window.lavish.queuePrompt(kalem + ' (' + ad + ') hükmü: ' + secim, { tag: 'hukum', text: kalem + ': ' + secim, element: form, queueKey: kalem, data: { kalem: kalem, hukum: secim } });
+  durum.textContent = 'Kuyruğa yazıldı: ' + secim + ' — göndermek için sağ panelden Send to Agent.';
+}
+function kuyruklaCoklu(form, kalem, ad) {
+  const secim = new FormData(form).getAll('secim');
+  const durum = form.querySelector('.durum');
+  const metin = secim.length ? secim.join(' | ') : 'HİÇBİRİ';
+  if (!(window.lavish && window.lavish.queuePrompt)) { durum.textContent = 'Lavish yok — seçimi sohbete yaz: ' + kalem + ' ' + metin; return; }
+  window.lavish.queuePrompt(kalem + ' (' + ad + ') seçim: ' + metin, { tag: 'hukum', text: kalem + ': ' + metin, element: form, queueKey: kalem, data: { kalem: kalem, secim: secim } });
+  durum.textContent = 'Kuyruğa yazıldı: ' + metin + ' — göndermek için sağ panelden Send to Agent.';
+}
+</script>
+</body>
+</html>
