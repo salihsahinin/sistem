@@ -392,3 +392,56 @@
 {"olay":"al","id":141,"ts":"2026-11-20T21:19:39Z"}
 {"olay":"bitir","id":141,"ts":"2026-11-20T21:19:57Z","kanit":["cc/film/faz-uzayi-v1/makbuz.json"]}
 {"olay":"seans_kapat","ts":"2026-11-20T21:49:07Z","alan":"jarvis","oturum":"2026-11-17-jarvis","hedef_cumle":"3Blue1Brown lineer cebir serisinin 13 bölümünü kliplerden özütleyip bilgi tabanına eklemek (Salih beyanı 2026-11-17)","hedef_tutuldu":true,"kayit":"jarvis/raporlar/seans/seans-teslim-2026-11-21-bilgi-tabani-film.json","etiket":"bilgi-tabani-film"}
+{"olay":"ac","id":142,"ts":"2026-11-21T01:43:12Z","alan":"jarvis","is":"oda #1 Bölüm 1: tablo verisi ve karar ağacı","sonraki_eylem":"media/videos/bolum_1/720p30/bolum_1.mp4 üretildi, levha denetlendi, taşma ve üst üste binme yok.","oturum":"oda-202611210142-catboost-filmi-v1-manim-"}
+{"olay":"al","id":142,"ts":"2026-11-21T01:43:13Z","oturum":"oda-202611210142-catboost-filmi-v1-manim-"}
+{"olay":"ac","id":143,"ts":"2026-11-21T01:43:21Z","alan":"jarvis","is":"oda #2 Bölüm 2: gradient boosting","sonraki_eylem":"media/videos/bolum_2/720p30/bolum_2.mp4 üretildi, levha denetlendi, taşma ve üst üste binme yok.","oturum":"oda-202611210142-catboost-filmi-v1-manim-"}
+{"olay":"al","id":143,"ts":"2026-11-21T01:43:21Z","oturum":"oda-202611210142-catboost-filmi-v1-manim-"}
+{"olay":"ac","id":144,"ts":"2026-11-21T01:43:29Z","alan":"jarvis","is":"oda #3 Bölüm 3: kategorik değişken ve hedef sızıntısı","sonraki_eylem":"media/videos/bolum_3/720p30/bolum_3.mp4 üretildi, levha denetlendi, taşma ve üst üste binme yok.","oturum":"oda-202611210142-catboost-filmi-v1-manim-"}
+{"olay":"al","id":144,"ts":"2026-11-21T01:43:29Z","oturum":"oda-202611210142-catboost-filmi-v1-manim-"}
+{"olay":"ac","id":145,"ts":"2026-11-21T01:43:37Z","alan":"jarvis","is":"oda #4 Bölüm 4: sıralı hedef istatistiği","sonraki_eylem":"media/videos/bolum_4/720p30/bolum_4.mp4 üretildi, levha denetlendi, taşma ve üst üste binme yok.","oturum":"oda-202611210142-catboost-filmi-v1-manim-"}
+{"olay":"al","id":145,"ts":"2026-11-21T01:43:37Z","oturum":"oda-202611210142-catboost-filmi-v1-manim-"}
+{"olay":"ac","id":146,"ts":"2026-11-21T01:43:46Z","alan":"jarvis","is":"oda #5 Bölüm 5: sıralı boosting","sonraki_eylem":"media/videos/bolum_5/720p30/bolum_5.mp4 üretildi, levha denetlendi, taşma ve üst üste binme yok.","oturum":"oda-202611210142-catboost-filmi-v1-manim-"}
+{"olay":"al","id":146,"ts":"2026-11-21T01:43:46Z","oturum":"oda-202611210142-catboost-filmi-v1-manim-"}
+{"olay":"ac","id":147,"ts":"2026-11-21T01:43:54Z","alan":"jarvis","is":"oda #6 Bölüm 6: simetrik ağaçlar ve özet","sonraki_eylem":"media/videos/bolum_6/720p30/bolum_6.mp4 üretildi, levha denetlendi, taşma ve üst üste binme yok.","oturum":"oda-202611210142-catboost-filmi-v1-manim-"}
+{"olay":"al","id":147,"ts":"2026-11-21T01:43:55Z","oturum":"oda-202611210142-catboost-filmi-v1-manim-"}
+{"olay":"bitir","id":142,"ts":"2026-11-21T01:44:56Z","kanit":["oda 202611210142-catboost-filmi-v1-manim- görev #1"]}
+{"olay":"bitir","id":146,"ts":"2026-11-21T01:45:34Z","kanit":["oda 202611210142-catboost-filmi-v1-manim- görev #5"]}
+{"olay":"ac","id":148,"ts":"2026-11-21T01:45:47Z","alan":"jarvis","is":"oda #7 Bölüm 5 düzeltme: klasik artık tanımı","sonraki_eylem":"bolum_5.mp4 yeniden üretildi; tabloda klasik artığın mutlak değeri üç satırda da sıralı artıktan küçük.","oturum":"oda-202611210142-catboost-filmi-v1-manim-"}
+{"olay":"al","id":148,"ts":"2026-11-21T01:45:48Z","oturum":"oda-202611210142-catboost-filmi-v1-manim-"}
+{"olay":"bitir","id":144,"ts":"2026-11-21T01:46:02Z","kanit":["oda 202611210142-catboost-filmi-v1-manim- görev #3"]}
+{"olay":"bitir","id":147,"ts":"2026-11-21T01:46:22Z","kanit":["oda 202611210142-catboost-filmi-v1-manim- görev #6"]}
+{"olay":"bitir","id":143,"ts":"2026-11-21T01:46:25Z","kanit":["oda 202611210142-catboost-filmi-v1-manim- görev #2"]}
+{"olay":"bitir","id":145,"ts":"2026-11-21T01:46:30Z","kanit":["oda 202611210142-catboost-filmi-v1-manim- görev #4"]}
+{"olay":"bitir","id":148,"ts":"2026-11-21T01:46:46Z","kanit":["oda 202611210142-catboost-filmi-v1-manim- görev #7"]}
+{"olay":"ac","id":149,"ts":"2026-11-21T02:25:04Z","alan":"jarvis","is":"Sistem tanıtım filmi v1: İK sunumu, 10 bölüm, yaklaşık 10 dakika","sonraki_eylem":"bölümleri işçilere dağıt","oturum":"2026-11-21-film","tur":"hedef"}
+{"olay":"ac","id":150,"ts":"2026-11-21T02:25:09Z","alan":"jarvis","is":"Film bölüm 1: Sistem nedir","sonraki_eylem":"sahne dosyasını yaz ve işle","oturum":"2026-11-21-film","hedef":149}
+{"olay":"ac","id":151,"ts":"2026-11-21T02:25:09Z","alan":"jarvis","is":"Film bölüm 2: Roller ve organizasyon","sonraki_eylem":"sahne dosyasını yaz ve işle","oturum":"2026-11-21-film","hedef":149}
+{"olay":"ac","id":152,"ts":"2026-11-21T02:25:09Z","alan":"jarvis","is":"Film bölüm 3: Kural kitabı ve yetki","sonraki_eylem":"sahne dosyasını yaz ve işle","oturum":"2026-11-21-film","hedef":149}
+{"olay":"ac","id":153,"ts":"2026-11-21T02:25:09Z","alan":"jarvis","is":"Film bölüm 4: Karar nasıl alınır","sonraki_eylem":"sahne dosyasını yaz ve işle","oturum":"2026-11-21-film","hedef":149}
+{"olay":"ac","id":154,"ts":"2026-11-21T02:25:09Z","alan":"jarvis","is":"Film bölüm 5: İş nasıl bölünür","sonraki_eylem":"sahne dosyasını yaz ve işle","oturum":"2026-11-21-film","hedef":149}
+{"olay":"ac","id":155,"ts":"2026-11-21T02:25:09Z","alan":"jarvis","is":"Film bölüm 6: İş takibi ve akış grafı","sonraki_eylem":"sahne dosyasını yaz ve işle","oturum":"2026-11-21-film","hedef":149}
+{"olay":"ac","id":156,"ts":"2026-11-21T02:25:09Z","alan":"jarvis","is":"Film bölüm 7: Kalite kontrol","sonraki_eylem":"sahne dosyasını yaz ve işle","oturum":"2026-11-21-film","hedef":149}
+{"olay":"ac","id":157,"ts":"2026-11-21T02:25:09Z","alan":"jarvis","is":"Film bölüm 8: Hafıza ve kayıt","sonraki_eylem":"sahne dosyasını yaz ve işle","oturum":"2026-11-21-film","hedef":149}
+{"olay":"ac","id":158,"ts":"2026-11-21T02:25:09Z","alan":"jarvis","is":"Film bölüm 9: Günlük ritim","sonraki_eylem":"sahne dosyasını yaz ve işle","oturum":"2026-11-21-film","hedef":149}
+{"olay":"ac","id":159,"ts":"2026-11-21T02:25:10Z","alan":"jarvis","is":"Film bölüm 10: Örnek vaka ve özet","sonraki_eylem":"sahne dosyasını yaz ve işle","oturum":"2026-11-21-film","hedef":149}
+{"olay":"al","id":150,"ts":"2026-11-21T02:25:22Z","oturum":"oda-202611210225-sistem-tan-t-m-filmi-v1-"}
+{"olay":"al","id":151,"ts":"2026-11-21T02:25:30Z","oturum":"oda-202611210225-sistem-tan-t-m-filmi-v1-"}
+{"olay":"al","id":152,"ts":"2026-11-21T02:25:38Z","oturum":"oda-202611210225-sistem-tan-t-m-filmi-v1-"}
+{"olay":"al","id":153,"ts":"2026-11-21T02:25:46Z","oturum":"oda-202611210225-sistem-tan-t-m-filmi-v1-"}
+{"olay":"al","id":154,"ts":"2026-11-21T02:25:54Z","oturum":"oda-202611210225-sistem-tan-t-m-filmi-v1-"}
+{"olay":"al","id":155,"ts":"2026-11-21T02:26:04Z","oturum":"oda-202611210225-sistem-tan-t-m-filmi-v1-"}
+{"olay":"al","id":156,"ts":"2026-11-21T02:26:12Z","oturum":"oda-202611210225-sistem-tan-t-m-filmi-v1-"}
+{"olay":"al","id":157,"ts":"2026-11-21T02:26:20Z","oturum":"oda-202611210225-sistem-tan-t-m-filmi-v1-"}
+{"olay":"al","id":158,"ts":"2026-11-21T02:26:28Z","oturum":"oda-202611210225-sistem-tan-t-m-filmi-v1-"}
+{"olay":"al","id":159,"ts":"2026-11-21T02:26:37Z","oturum":"oda-202611210225-sistem-tan-t-m-filmi-v1-"}
+{"olay":"bitir","id":152,"ts":"2026-11-21T02:27:07Z","kanit":["oda 202611210225-sistem-tan-t-m-filmi-v1- görev #3"]}
+{"olay":"bitir","id":150,"ts":"2026-11-21T02:27:25Z","kanit":["oda 202611210225-sistem-tan-t-m-filmi-v1- görev #1"]}
+{"olay":"bitir","id":151,"ts":"2026-11-21T02:28:08Z","kanit":["oda 202611210225-sistem-tan-t-m-filmi-v1- görev #2"]}
+{"olay":"bitir","id":156,"ts":"2026-11-21T02:28:13Z","kanit":["oda 202611210225-sistem-tan-t-m-filmi-v1- görev #7"]}
+{"olay":"bitir","id":153,"ts":"2026-11-21T02:28:53Z","kanit":["oda 202611210225-sistem-tan-t-m-filmi-v1- görev #4"]}
+{"olay":"bitir","id":159,"ts":"2026-11-21T02:29:01Z","kanit":["oda 202611210225-sistem-tan-t-m-filmi-v1- görev #10"]}
+{"olay":"bitir","id":157,"ts":"2026-11-21T02:29:08Z","kanit":["oda 202611210225-sistem-tan-t-m-filmi-v1- görev #8"]}
+{"olay":"bitir","id":158,"ts":"2026-11-21T02:29:36Z","kanit":["oda 202611210225-sistem-tan-t-m-filmi-v1- görev #9"]}
+{"olay":"bitir","id":154,"ts":"2026-11-21T02:29:42Z","kanit":["oda 202611210225-sistem-tan-t-m-filmi-v1- görev #5"]}
+{"olay":"bitir","id":155,"ts":"2026-11-21T02:31:04Z","kanit":["oda 202611210225-sistem-tan-t-m-filmi-v1- görev #6"]}
+{"olay":"seans_kapat","ts":"2026-11-21T02:32:39Z","alan":"jarvis","oturum":"2026-11-21-film","hedef_cumle":"hedefsiz (Salih seans hedefi beyan etmedi; işler oturum içi beyanlarla geldi)","hedef_tutuldu":true,"kayit":"jarvis/raporlar/seans/seans-teslim-2026-11-21-sorf-filmler.json","etiket":"sorf-filmler"}

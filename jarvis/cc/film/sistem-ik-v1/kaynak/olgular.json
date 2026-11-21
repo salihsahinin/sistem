@@ -1,0 +1,32 @@
+{
+ "as_of": "2026-11-21",
+ "kaynak": "depo sayımı (git, dosya sistemi, ortak/akis-graf.json)",
+ "ajan_dizinleri": [
+  "jarvis",
+  "friday",
+  "tart",
+  "gard",
+  "span",
+  "calc",
+  "deci",
+  "vega",
+  "sage"
+ ],
+ "ajan_sayisi": 9,
+ "commit_sayisi": 1373,
+ "kutuk_satiri": 415,
+ "graf_dugum": 167,
+ "graf_kenar": 266,
+ "lean_hukum_dosyasi": 34,
+ "skill_sayisi": 20,
+ "seans_kaydi": 14,
+ "karar_masasi": 21,
+ "kok_kanon_satir_butcesi": 25,
+ "jarvis_sozlesme_satir_butcesi": 80,
+ "model_katmanlari": [
+  "Fable (ana-sıra, planlar)",
+  "Opus 5.5 (lider)",
+  "Sonnet (işçi)"
+ ],
+ "isci_cagri_butcesi": "10-15"
+}

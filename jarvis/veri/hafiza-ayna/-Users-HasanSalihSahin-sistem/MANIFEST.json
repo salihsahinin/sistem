@@ -3,14 +3,14 @@
  "kaynak": "C:\\Users\\sasah/.claude/projects/C--sistem-sistem/memory",
  "uretim": "2026-11-21",
  "karar": "Karar 104 M3 (2026-09-20)",
- "dosya_sayisi": 45,
+ "dosya_sayisi": 47,
  "kaynakta_yok": [],
  "dosyalar": [
   {
    "ad": "MEMORY.md",
-   "sha256": "65a186752908bb6d463cf5fa8ddc9072e6fa4c54585ea1dd1cfc61d3df192b81",
-   "bayt": 6919,
-   "kaynak_mtime": "2026-11-11T15:23:41",
+   "sha256": "18e47ddacfd23819b8c84647c843c5f3ec3a5eef5540d54737d473b1c57d78b1",
+   "bayt": 7315,
+   "kaynak_mtime": "2026-11-21T05:20:28",
    "durum": "ayna"
   },
   {
@@ -39,6 +39,13 @@
    "sha256": "8506eb69977c355d319c682d01e17398dc42fadcf05d25d62f0c5aa7041f2a1e",
    "bayt": 3167,
    "kaynak_mtime": "2026-09-22T18:41:43",
+   "durum": "ayna"
+  },
+  {
+   "ad": "feedback-demo-ciktisini-her-iterasyonda-goster.md",
+   "sha256": "bac3716c6a2c5f847750fa49047d4f8d6062b965c2cbbf458c5759cd4cec912c",
+   "bayt": 1311,
+   "kaynak_mtime": "2026-11-21T04:28:17",
    "durum": "ayna"
   },
   {
@@ -242,6 +249,13 @@
    "sha256": "1175d64cfd5f21087ff1d9984667bd57270963e0cf5dc88ba87d0d33f14a74f2",
    "bayt": 1615,
    "kaynak_mtime": "2026-10-26T18:00:18",
+   "durum": "ayna"
+  },
+  {
+   "ad": "feedback-urun-once-ogretim-istekle.md",
+   "sha256": "a47a3bee44d963ea22ab16e0d08ffb6245873a860c3bd80eb55d2a2a22d95b25",
+   "bayt": 1366,
+   "kaynak_mtime": "2026-11-21T05:20:27",
    "durum": "ayna"
   },
   {

@@ -4,8 +4,8 @@
     "uretici": "durum graf",
     "tarih": "2026-11-21",
     "alan": null,
-    "dugum_sayisi": 159,
-    "kenar_sayisi": 251,
+    "dugum_sayisi": 180,
+    "kenar_sayisi": 299,
     "not": "türetilmiş görünüm; kaynak ortak/durum-olay.jsonl; gövde deterministik"
   },
   "dugumler": [
@@ -402,6 +402,76 @@
         137,
         138,
         140
+      ]
+    },
+    {
+      "id": "seans:oda-202611210142-catboost-filmi-v1-manim-",
+      "tur": "seans",
+      "alan": "jarvis",
+      "etiket": "oda-202611210142-catboost-filmi-v1-manim-",
+      "ac_ts": "2026-11-21T01:43:12Z",
+      "kapat_ts": null,
+      "hedef": null,
+      "hedef_tutuldu": null,
+      "kayit": null,
+      "ortuk": true,
+      "dokunulan": [
+        142,
+        143,
+        144,
+        145,
+        146,
+        147,
+        148
+      ]
+    },
+    {
+      "id": "seans:2026-11-21-film",
+      "tur": "seans",
+      "alan": "jarvis",
+      "etiket": "2026-11-21-film",
+      "ac_ts": "2026-11-21T02:25:04Z",
+      "kapat_ts": "2026-11-21T02:32:39Z",
+      "hedef": "hedefsiz (Salih seans hedefi beyan etmedi; işler oturum içi beyanlarla geldi)",
+      "hedef_tutuldu": true,
+      "kayit": "jarvis/raporlar/seans/seans-teslim-2026-11-21-sorf-filmler.json",
+      "ortuk": true,
+      "dokunulan": [
+        149,
+        150,
+        151,
+        152,
+        153,
+        154,
+        155,
+        156,
+        157,
+        158,
+        159
+      ]
+    },
+    {
+      "id": "seans:oda-202611210225-sistem-tan-t-m-filmi-v1-",
+      "tur": "seans",
+      "alan": "jarvis",
+      "etiket": "oda-202611210225-sistem-tan-t-m-filmi-v1-",
+      "ac_ts": "2026-11-21T02:25:22Z",
+      "kapat_ts": null,
+      "hedef": null,
+      "hedef_tutuldu": null,
+      "kayit": null,
+      "ortuk": true,
+      "dokunulan": [
+        150,
+        151,
+        152,
+        153,
+        154,
+        155,
+        156,
+        157,
+        158,
+        159
       ]
     },
     {
@@ -2494,6 +2564,286 @@
       "sirada": false
     },
     {
+      "id": "is:142",
+      "tur": "is",
+      "alan": "jarvis",
+      "durum": "tamam",
+      "etiket": "oda #1 Bölüm 1: tablo verisi ve karar ağacı",
+      "sonraki_eylem": "media/videos/bolum_1/720p30/bolum_1.mp4 üretildi, levha denetlendi, taşma ve üst üste binme yok.",
+      "acilis_ts": "2026-11-21T01:43:12Z",
+      "al_ts": "2026-11-21T01:43:13Z",
+      "bitir_ts": "2026-11-21T01:44:56Z",
+      "oturumlar": [
+        "oda-202611210142-catboost-filmi-v1-manim-"
+      ],
+      "sirada": false
+    },
+    {
+      "id": "is:143",
+      "tur": "is",
+      "alan": "jarvis",
+      "durum": "tamam",
+      "etiket": "oda #2 Bölüm 2: gradient boosting",
+      "sonraki_eylem": "media/videos/bolum_2/720p30/bolum_2.mp4 üretildi, levha denetlendi, taşma ve üst üste binme yok.",
+      "acilis_ts": "2026-11-21T01:43:21Z",
+      "al_ts": "2026-11-21T01:43:21Z",
+      "bitir_ts": "2026-11-21T01:46:25Z",
+      "oturumlar": [
+        "oda-202611210142-catboost-filmi-v1-manim-"
+      ],
+      "sirada": false
+    },
+    {
+      "id": "is:144",
+      "tur": "is",
+      "alan": "jarvis",
+      "durum": "tamam",
+      "etiket": "oda #3 Bölüm 3: kategorik değişken ve hedef sızıntısı",
+      "sonraki_eylem": "media/videos/bolum_3/720p30/bolum_3.mp4 üretildi, levha denetlendi, taşma ve üst üste binme yok.",
+      "acilis_ts": "2026-11-21T01:43:29Z",
+      "al_ts": "2026-11-21T01:43:29Z",
+      "bitir_ts": "2026-11-21T01:46:02Z",
+      "oturumlar": [
+        "oda-202611210142-catboost-filmi-v1-manim-"
+      ],
+      "sirada": false
+    },
+    {
+      "id": "is:145",
+      "tur": "is",
+      "alan": "jarvis",
+      "durum": "tamam",
+      "etiket": "oda #4 Bölüm 4: sıralı hedef istatistiği",
+      "sonraki_eylem": "media/videos/bolum_4/720p30/bolum_4.mp4 üretildi, levha denetlendi, taşma ve üst üste binme yok.",
+      "acilis_ts": "2026-11-21T01:43:37Z",
+      "al_ts": "2026-11-21T01:43:37Z",
+      "bitir_ts": "2026-11-21T01:46:30Z",
+      "oturumlar": [
+        "oda-202611210142-catboost-filmi-v1-manim-"
+      ],
+      "sirada": false
+    },
+    {
+      "id": "is:146",
+      "tur": "is",
+      "alan": "jarvis",
+      "durum": "tamam",
+      "etiket": "oda #5 Bölüm 5: sıralı boosting",
+      "sonraki_eylem": "media/videos/bolum_5/720p30/bolum_5.mp4 üretildi, levha denetlendi, taşma ve üst üste binme yok.",
+      "acilis_ts": "2026-11-21T01:43:46Z",
+      "al_ts": "2026-11-21T01:43:46Z",
+      "bitir_ts": "2026-11-21T01:45:34Z",
+      "oturumlar": [
+        "oda-202611210142-catboost-filmi-v1-manim-"
+      ],
+      "sirada": false
+    },
+    {
+      "id": "is:147",
+      "tur": "is",
+      "alan": "jarvis",
+      "durum": "tamam",
+      "etiket": "oda #6 Bölüm 6: simetrik ağaçlar ve özet",
+      "sonraki_eylem": "media/videos/bolum_6/720p30/bolum_6.mp4 üretildi, levha denetlendi, taşma ve üst üste binme yok.",
+      "acilis_ts": "2026-11-21T01:43:54Z",
+      "al_ts": "2026-11-21T01:43:55Z",
+      "bitir_ts": "2026-11-21T01:46:22Z",
+      "oturumlar": [
+        "oda-202611210142-catboost-filmi-v1-manim-"
+      ],
+      "sirada": false
+    },
+    {
+      "id": "is:148",
+      "tur": "is",
+      "alan": "jarvis",
+      "durum": "tamam",
+      "etiket": "oda #7 Bölüm 5 düzeltme: klasik artık tanımı",
+      "sonraki_eylem": "bolum_5.mp4 yeniden üretildi; tabloda klasik artığın mutlak değeri üç satırda da sıralı artıktan küçük.",
+      "acilis_ts": "2026-11-21T01:45:47Z",
+      "al_ts": "2026-11-21T01:45:48Z",
+      "bitir_ts": "2026-11-21T01:46:46Z",
+      "oturumlar": [
+        "oda-202611210142-catboost-filmi-v1-manim-"
+      ],
+      "sirada": false
+    },
+    {
+      "id": "is:149",
+      "tur": "hedef",
+      "alan": "jarvis",
+      "durum": "acik",
+      "etiket": "Sistem tanıtım filmi v1: İK sunumu, 10 bölüm, yaklaşık 10 dakika",
+      "sonraki_eylem": "bölümleri işçilere dağıt",
+      "acilis_ts": "2026-11-21T02:25:04Z",
+      "al_ts": null,
+      "bitir_ts": null,
+      "oturumlar": [
+        "2026-11-21-film"
+      ],
+      "sirada": false
+    },
+    {
+      "id": "is:150",
+      "tur": "is",
+      "alan": "jarvis",
+      "durum": "tamam",
+      "etiket": "Film bölüm 1: Sistem nedir",
+      "sonraki_eylem": "sahne dosyasını yaz ve işle",
+      "acilis_ts": "2026-11-21T02:25:09Z",
+      "al_ts": "2026-11-21T02:25:22Z",
+      "bitir_ts": "2026-11-21T02:27:25Z",
+      "oturumlar": [
+        "2026-11-21-film",
+        "oda-202611210225-sistem-tan-t-m-filmi-v1-"
+      ],
+      "sirada": false
+    },
+    {
+      "id": "is:151",
+      "tur": "is",
+      "alan": "jarvis",
+      "durum": "tamam",
+      "etiket": "Film bölüm 2: Roller ve organizasyon",
+      "sonraki_eylem": "sahne dosyasını yaz ve işle",
+      "acilis_ts": "2026-11-21T02:25:09Z",
+      "al_ts": "2026-11-21T02:25:30Z",
+      "bitir_ts": "2026-11-21T02:28:08Z",
+      "oturumlar": [
+        "2026-11-21-film",
+        "oda-202611210225-sistem-tan-t-m-filmi-v1-"
+      ],
+      "sirada": false
+    },
+    {
+      "id": "is:152",
+      "tur": "is",
+      "alan": "jarvis",
+      "durum": "tamam",
+      "etiket": "Film bölüm 3: Kural kitabı ve yetki",
+      "sonraki_eylem": "sahne dosyasını yaz ve işle",
+      "acilis_ts": "2026-11-21T02:25:09Z",
+      "al_ts": "2026-11-21T02:25:38Z",
+      "bitir_ts": "2026-11-21T02:27:07Z",
+      "oturumlar": [
+        "2026-11-21-film",
+        "oda-202611210225-sistem-tan-t-m-filmi-v1-"
+      ],
+      "sirada": false
+    },
+    {
+      "id": "is:153",
+      "tur": "is",
+      "alan": "jarvis",
+      "durum": "tamam",
+      "etiket": "Film bölüm 4: Karar nasıl alınır",
+      "sonraki_eylem": "sahne dosyasını yaz ve işle",
+      "acilis_ts": "2026-11-21T02:25:09Z",
+      "al_ts": "2026-11-21T02:25:46Z",
+      "bitir_ts": "2026-11-21T02:28:53Z",
+      "oturumlar": [
+        "2026-11-21-film",
+        "oda-202611210225-sistem-tan-t-m-filmi-v1-"
+      ],
+      "sirada": false
+    },
+    {
+      "id": "is:154",
+      "tur": "is",
+      "alan": "jarvis",
+      "durum": "tamam",
+      "etiket": "Film bölüm 5: İş nasıl bölünür",
+      "sonraki_eylem": "sahne dosyasını yaz ve işle",
+      "acilis_ts": "2026-11-21T02:25:09Z",
+      "al_ts": "2026-11-21T02:25:54Z",
+      "bitir_ts": "2026-11-21T02:29:42Z",
+      "oturumlar": [
+        "2026-11-21-film",
+        "oda-202611210225-sistem-tan-t-m-filmi-v1-"
+      ],
+      "sirada": false
+    },
+    {
+      "id": "is:155",
+      "tur": "is",
+      "alan": "jarvis",
+      "durum": "tamam",
+      "etiket": "Film bölüm 6: İş takibi ve akış grafı",
+      "sonraki_eylem": "sahne dosyasını yaz ve işle",
+      "acilis_ts": "2026-11-21T02:25:09Z",
+      "al_ts": "2026-11-21T02:26:04Z",
+      "bitir_ts": "2026-11-21T02:31:04Z",
+      "oturumlar": [
+        "2026-11-21-film",
+        "oda-202611210225-sistem-tan-t-m-filmi-v1-"
+      ],
+      "sirada": false
+    },
+    {
+      "id": "is:156",
+      "tur": "is",
+      "alan": "jarvis",
+      "durum": "tamam",
+      "etiket": "Film bölüm 7: Kalite kontrol",
+      "sonraki_eylem": "sahne dosyasını yaz ve işle",
+      "acilis_ts": "2026-11-21T02:25:09Z",
+      "al_ts": "2026-11-21T02:26:12Z",
+      "bitir_ts": "2026-11-21T02:28:13Z",
+      "oturumlar": [
+        "2026-11-21-film",
+        "oda-202611210225-sistem-tan-t-m-filmi-v1-"
+      ],
+      "sirada": false
+    },
+    {
+      "id": "is:157",
+      "tur": "is",
+      "alan": "jarvis",
+      "durum": "tamam",
+      "etiket": "Film bölüm 8: Hafıza ve kayıt",
+      "sonraki_eylem": "sahne dosyasını yaz ve işle",
+      "acilis_ts": "2026-11-21T02:25:09Z",
+      "al_ts": "2026-11-21T02:26:20Z",
+      "bitir_ts": "2026-11-21T02:29:08Z",
+      "oturumlar": [
+        "2026-11-21-film",
+        "oda-202611210225-sistem-tan-t-m-filmi-v1-"
+      ],
+      "sirada": false
+    },
+    {
+      "id": "is:158",
+      "tur": "is",
+      "alan": "jarvis",
+      "durum": "tamam",
+      "etiket": "Film bölüm 9: Günlük ritim",
+      "sonraki_eylem": "sahne dosyasını yaz ve işle",
+      "acilis_ts": "2026-11-21T02:25:09Z",
+      "al_ts": "2026-11-21T02:26:28Z",
+      "bitir_ts": "2026-11-21T02:29:36Z",
+      "oturumlar": [
+        "2026-11-21-film",
+        "oda-202611210225-sistem-tan-t-m-filmi-v1-"
+      ],
+      "sirada": false
+    },
+    {
+      "id": "is:159",
+      "tur": "is",
+      "alan": "jarvis",
+      "durum": "tamam",
+      "etiket": "Film bölüm 10: Örnek vaka ve özet",
+      "sonraki_eylem": "sahne dosyasını yaz ve işle",
+      "acilis_ts": "2026-11-21T02:25:10Z",
+      "al_ts": "2026-11-21T02:26:37Z",
+      "bitir_ts": "2026-11-21T02:29:01Z",
+      "oturumlar": [
+        "2026-11-21-film",
+        "oda-202611210225-sistem-tan-t-m-filmi-v1-"
+      ],
+      "sirada": false
+    },
+    {
       "id": "is:16",
       "tur": "is",
       "alan": "span",
@@ -3398,6 +3748,11 @@
     },
     {
       "k": "seans:oda-202611202108-film-retimi-2026-11-21-f",
+      "h": "seans:oda-202611210142-catboost-filmi-v1-manim-",
+      "tur": "sonra"
+    },
+    {
+      "k": "seans:oda-202611202108-film-retimi-2026-11-21-f",
       "h": "is:134",
       "tur": "aldi"
     },
@@ -3424,6 +3779,191 @@
     {
       "k": "seans:oda-202611202108-film-retimi-2026-11-21-f",
       "h": "is:140",
+      "tur": "aldi"
+    },
+    {
+      "k": "seans:oda-202611210142-catboost-filmi-v1-manim-",
+      "h": "seans:2026-11-21-film",
+      "tur": "sonra"
+    },
+    {
+      "k": "seans:oda-202611210142-catboost-filmi-v1-manim-",
+      "h": "is:142",
+      "tur": "acti"
+    },
+    {
+      "k": "seans:oda-202611210142-catboost-filmi-v1-manim-",
+      "h": "is:143",
+      "tur": "acti"
+    },
+    {
+      "k": "seans:oda-202611210142-catboost-filmi-v1-manim-",
+      "h": "is:144",
+      "tur": "acti"
+    },
+    {
+      "k": "seans:oda-202611210142-catboost-filmi-v1-manim-",
+      "h": "is:145",
+      "tur": "acti"
+    },
+    {
+      "k": "seans:oda-202611210142-catboost-filmi-v1-manim-",
+      "h": "is:146",
+      "tur": "acti"
+    },
+    {
+      "k": "seans:oda-202611210142-catboost-filmi-v1-manim-",
+      "h": "is:147",
+      "tur": "acti"
+    },
+    {
+      "k": "seans:oda-202611210142-catboost-filmi-v1-manim-",
+      "h": "is:148",
+      "tur": "acti"
+    },
+    {
+      "k": "seans:oda-202611210142-catboost-filmi-v1-manim-",
+      "h": "is:142",
+      "tur": "aldi"
+    },
+    {
+      "k": "seans:oda-202611210142-catboost-filmi-v1-manim-",
+      "h": "is:143",
+      "tur": "aldi"
+    },
+    {
+      "k": "seans:oda-202611210142-catboost-filmi-v1-manim-",
+      "h": "is:144",
+      "tur": "aldi"
+    },
+    {
+      "k": "seans:oda-202611210142-catboost-filmi-v1-manim-",
+      "h": "is:145",
+      "tur": "aldi"
+    },
+    {
+      "k": "seans:oda-202611210142-catboost-filmi-v1-manim-",
+      "h": "is:146",
+      "tur": "aldi"
+    },
+    {
+      "k": "seans:oda-202611210142-catboost-filmi-v1-manim-",
+      "h": "is:147",
+      "tur": "aldi"
+    },
+    {
+      "k": "seans:oda-202611210142-catboost-filmi-v1-manim-",
+      "h": "is:148",
+      "tur": "aldi"
+    },
+    {
+      "k": "seans:2026-11-21-film",
+      "h": "seans:oda-202611210225-sistem-tan-t-m-filmi-v1-",
+      "tur": "sonra"
+    },
+    {
+      "k": "seans:2026-11-21-film",
+      "h": "is:149",
+      "tur": "acti"
+    },
+    {
+      "k": "seans:2026-11-21-film",
+      "h": "is:150",
+      "tur": "acti"
+    },
+    {
+      "k": "seans:2026-11-21-film",
+      "h": "is:151",
+      "tur": "acti"
+    },
+    {
+      "k": "seans:2026-11-21-film",
+      "h": "is:152",
+      "tur": "acti"
+    },
+    {
+      "k": "seans:2026-11-21-film",
+      "h": "is:153",
+      "tur": "acti"
+    },
+    {
+      "k": "seans:2026-11-21-film",
+      "h": "is:154",
+      "tur": "acti"
+    },
+    {
+      "k": "seans:2026-11-21-film",
+      "h": "is:155",
+      "tur": "acti"
+    },
+    {
+      "k": "seans:2026-11-21-film",
+      "h": "is:156",
+      "tur": "acti"
+    },
+    {
+      "k": "seans:2026-11-21-film",
+      "h": "is:157",
+      "tur": "acti"
+    },
+    {
+      "k": "seans:2026-11-21-film",
+      "h": "is:158",
+      "tur": "acti"
+    },
+    {
+      "k": "seans:2026-11-21-film",
+      "h": "is:159",
+      "tur": "acti"
+    },
+    {
+      "k": "seans:oda-202611210225-sistem-tan-t-m-filmi-v1-",
+      "h": "is:150",
+      "tur": "aldi"
+    },
+    {
+      "k": "seans:oda-202611210225-sistem-tan-t-m-filmi-v1-",
+      "h": "is:151",
+      "tur": "aldi"
+    },
+    {
+      "k": "seans:oda-202611210225-sistem-tan-t-m-filmi-v1-",
+      "h": "is:152",
+      "tur": "aldi"
+    },
+    {
+      "k": "seans:oda-202611210225-sistem-tan-t-m-filmi-v1-",
+      "h": "is:153",
+      "tur": "aldi"
+    },
+    {
+      "k": "seans:oda-202611210225-sistem-tan-t-m-filmi-v1-",
+      "h": "is:154",
+      "tur": "aldi"
+    },
+    {
+      "k": "seans:oda-202611210225-sistem-tan-t-m-filmi-v1-",
+      "h": "is:155",
+      "tur": "aldi"
+    },
+    {
+      "k": "seans:oda-202611210225-sistem-tan-t-m-filmi-v1-",
+      "h": "is:156",
+      "tur": "aldi"
+    },
+    {
+      "k": "seans:oda-202611210225-sistem-tan-t-m-filmi-v1-",
+      "h": "is:157",
+      "tur": "aldi"
+    },
+    {
+      "k": "seans:oda-202611210225-sistem-tan-t-m-filmi-v1-",
+      "h": "is:158",
+      "tur": "aldi"
+    },
+    {
+      "k": "seans:oda-202611210225-sistem-tan-t-m-filmi-v1-",
+      "h": "is:159",
       "tur": "aldi"
     },
     {
@@ -3789,6 +4329,56 @@
     {
       "k": "is:141",
       "h": "is:131",
+      "tur": "hizmet"
+    },
+    {
+      "k": "is:150",
+      "h": "is:149",
+      "tur": "hizmet"
+    },
+    {
+      "k": "is:151",
+      "h": "is:149",
+      "tur": "hizmet"
+    },
+    {
+      "k": "is:152",
+      "h": "is:149",
+      "tur": "hizmet"
+    },
+    {
+      "k": "is:153",
+      "h": "is:149",
+      "tur": "hizmet"
+    },
+    {
+      "k": "is:154",
+      "h": "is:149",
+      "tur": "hizmet"
+    },
+    {
+      "k": "is:155",
+      "h": "is:149",
+      "tur": "hizmet"
+    },
+    {
+      "k": "is:156",
+      "h": "is:149",
+      "tur": "hizmet"
+    },
+    {
+      "k": "is:157",
+      "h": "is:149",
+      "tur": "hizmet"
+    },
+    {
+      "k": "is:158",
+      "h": "is:149",
+      "tur": "hizmet"
+    },
+    {
+      "k": "is:159",
+      "h": "is:149",
       "tur": "hizmet"
     }
   ]

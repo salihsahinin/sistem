@@ -35,6 +35,9 @@ jarvis: {
   seans_oda_202611111035_denetim_kalan_teknik_kal: {label: "seans oda-202611111035-denetim-kalan-teknik-kal\nörtük · 2026-11-11"; class: seans}
   seans_2026_11_17_jarvis: {label: "seans 2026-11-17-jarvis\n2026-11-20\nhedef: 3Blue1Brown lineer cebir serisinin 13 bölümünü kliplerden öz… ✓"; class: seans}
   seans_oda_202611202108_film_retimi_2026_11_21_f: {label: "seans oda-202611202108-film-retimi-2026-11-21-f\nörtük · 2026-11-20"; class: seans}
+  seans_oda_202611210142_catboost_filmi_v1_manim_: {label: "seans oda-202611210142-catboost-filmi-v1-manim-\nörtük · 2026-11-21"; class: seans}
+  seans_2026_11_21_film: {label: "seans 2026-11-21-film\n2026-11-21\nhedef: hedefsiz (Salih seans hedefi beyan etmedi; işler oturum içi … ✓"; class: seans}
+  seans_oda_202611210225_sistem_tan_t_m_filmi_v1_: {label: "seans oda-202611210225-sistem-tan-t-m-filmi-v1-\nörtük · 2026-11-21"; class: seans}
   is1: {label: "#1 hook geçişi Rust'a"; class: [tamam]}
   is3: {label: "#3 Rust taşıma parti 2 (OMP)"; class: [tamam]}
   is4: {label: "#4 md→Lean kalan kural dosyaları"; class: [tamam]}
@@ -174,6 +177,24 @@ jarvis: {
   is139: {label: "#139 Faz filmi: montaj + poster + makbuz"; class: [tamam]}
   is140: {label: "#140 Akış grafı filmi v2 sahnesi (baba üslubu): yaz, …"; class: [tamam]}
   is141: {label: "#141 Verim ölçümü: iki film üretiminin kütük zaman da…"; class: [tamam]}
+  is142: {label: "#142 oda #1 Bölüm 1: tablo verisi ve karar ağacı"; class: [tamam]}
+  is143: {label: "#143 oda #2 Bölüm 2: gradient boosting"; class: [tamam]}
+  is144: {label: "#144 oda #3 Bölüm 3: kategorik değişken ve hedef sızı…"; class: [tamam]}
+  is145: {label: "#145 oda #4 Bölüm 4: sıralı hedef istatistiği"; class: [tamam]}
+  is146: {label: "#146 oda #5 Bölüm 5: sıralı boosting"; class: [tamam]}
+  is147: {label: "#147 oda #6 Bölüm 6: simetrik ağaçlar ve özet"; class: [tamam]}
+  is148: {label: "#148 oda #7 Bölüm 5 düzeltme: klasik artık tanımı"; class: [tamam]}
+  is149: {label: "#149 Sistem tanıtım filmi v1: İK sunumu, 10 bölüm, ya…\nbölümleri işçilere dağıt"; class: [hedef]}
+  is150: {label: "#150 Film bölüm 1: Sistem nedir"; class: [tamam]}
+  is151: {label: "#151 Film bölüm 2: Roller ve organizasyon"; class: [tamam]}
+  is152: {label: "#152 Film bölüm 3: Kural kitabı ve yetki"; class: [tamam]}
+  is153: {label: "#153 Film bölüm 4: Karar nasıl alınır"; class: [tamam]}
+  is154: {label: "#154 Film bölüm 5: İş nasıl bölünür"; class: [tamam]}
+  is155: {label: "#155 Film bölüm 6: İş takibi ve akış grafı"; class: [tamam]}
+  is156: {label: "#156 Film bölüm 7: Kalite kontrol"; class: [tamam]}
+  is157: {label: "#157 Film bölüm 8: Hafıza ve kayıt"; class: [tamam]}
+  is158: {label: "#158 Film bölüm 9: Günlük ritim"; class: [tamam]}
+  is159: {label: "#159 Film bölüm 10: Örnek vaka ve özet"; class: [tamam]}
   is1 -> is11: girdi
   is4 -> is14: girdi
   is3 -> is17: girdi
@@ -247,6 +268,16 @@ jarvis: {
   is139 -> is141: girdi
   is140 -> is141: girdi
   is141 -> is131: hizmet {style.stroke-dash: 3}
+  is150 -> is149: hizmet {style.stroke-dash: 3}
+  is151 -> is149: hizmet {style.stroke-dash: 3}
+  is152 -> is149: hizmet {style.stroke-dash: 3}
+  is153 -> is149: hizmet {style.stroke-dash: 3}
+  is154 -> is149: hizmet {style.stroke-dash: 3}
+  is155 -> is149: hizmet {style.stroke-dash: 3}
+  is156 -> is149: hizmet {style.stroke-dash: 3}
+  is157 -> is149: hizmet {style.stroke-dash: 3}
+  is158 -> is149: hizmet {style.stroke-dash: 3}
+  is159 -> is149: hizmet {style.stroke-dash: 3}
   seans_jarvis_kapanis_10_14 -> seans_2026_10_25_jarvis: sonra {style.stroke: "#7048e8"; style.bold: true}
   seans_jarvis_kapanis_10_14 -> is1: açtı {style.stroke: "#7048e8"; style.stroke-dash: 2}
   seans_jarvis_kapanis_10_14 -> is3: açtı {style.stroke: "#7048e8"; style.stroke-dash: 2}
@@ -418,6 +449,27 @@ jarvis: {
   seans_2026_11_17_jarvis -> is139: açtı {style.stroke: "#7048e8"; style.stroke-dash: 2}
   seans_2026_11_17_jarvis -> is140: açtı {style.stroke: "#7048e8"; style.stroke-dash: 2}
   seans_2026_11_17_jarvis -> is141: açtı {style.stroke: "#7048e8"; style.stroke-dash: 2}
+  seans_oda_202611202108_film_retimi_2026_11_21_f -> seans_oda_202611210142_catboost_filmi_v1_manim_: sonra {style.stroke: "#7048e8"; style.bold: true}
+  seans_oda_202611210142_catboost_filmi_v1_manim_ -> seans_2026_11_21_film: sonra {style.stroke: "#7048e8"; style.bold: true}
+  seans_oda_202611210142_catboost_filmi_v1_manim_ -> is142: açtı {style.stroke: "#7048e8"; style.stroke-dash: 2}
+  seans_oda_202611210142_catboost_filmi_v1_manim_ -> is143: açtı {style.stroke: "#7048e8"; style.stroke-dash: 2}
+  seans_oda_202611210142_catboost_filmi_v1_manim_ -> is144: açtı {style.stroke: "#7048e8"; style.stroke-dash: 2}
+  seans_oda_202611210142_catboost_filmi_v1_manim_ -> is145: açtı {style.stroke: "#7048e8"; style.stroke-dash: 2}
+  seans_oda_202611210142_catboost_filmi_v1_manim_ -> is146: açtı {style.stroke: "#7048e8"; style.stroke-dash: 2}
+  seans_oda_202611210142_catboost_filmi_v1_manim_ -> is147: açtı {style.stroke: "#7048e8"; style.stroke-dash: 2}
+  seans_oda_202611210142_catboost_filmi_v1_manim_ -> is148: açtı {style.stroke: "#7048e8"; style.stroke-dash: 2}
+  seans_2026_11_21_film -> seans_oda_202611210225_sistem_tan_t_m_filmi_v1_: sonra {style.stroke: "#7048e8"; style.bold: true}
+  seans_2026_11_21_film -> is149: açtı {style.stroke: "#7048e8"; style.stroke-dash: 2}
+  seans_2026_11_21_film -> is150: açtı {style.stroke: "#7048e8"; style.stroke-dash: 2}
+  seans_2026_11_21_film -> is151: açtı {style.stroke: "#7048e8"; style.stroke-dash: 2}
+  seans_2026_11_21_film -> is152: açtı {style.stroke: "#7048e8"; style.stroke-dash: 2}
+  seans_2026_11_21_film -> is153: açtı {style.stroke: "#7048e8"; style.stroke-dash: 2}
+  seans_2026_11_21_film -> is154: açtı {style.stroke: "#7048e8"; style.stroke-dash: 2}
+  seans_2026_11_21_film -> is155: açtı {style.stroke: "#7048e8"; style.stroke-dash: 2}
+  seans_2026_11_21_film -> is156: açtı {style.stroke: "#7048e8"; style.stroke-dash: 2}
+  seans_2026_11_21_film -> is157: açtı {style.stroke: "#7048e8"; style.stroke-dash: 2}
+  seans_2026_11_21_film -> is158: açtı {style.stroke: "#7048e8"; style.stroke-dash: 2}
+  seans_2026_11_21_film -> is159: açtı {style.stroke: "#7048e8"; style.stroke-dash: 2}
 }
 span: {
   label: "span"

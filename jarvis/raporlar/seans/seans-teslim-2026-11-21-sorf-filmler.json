@@ -1,0 +1,120 @@
+{
+  "hedef": "hedefsiz (Salih seans hedefi beyan etmedi; işler oturum içi beyanlarla geldi)",
+  "hedef_tutuldu": true,
+  "sapma": "Önceki kapanıştan sonra aynı oturumda devam edildi. İşin çoğu jarvis deposu dışında, sorf ürün deposunda yapıldı.",
+  "ne_degisti": [
+    "sorf ürünü doğdu: C:\\sistem\\sorf ve GitHub salihsahinin/sorf (açık, MIT). Godot 4.7 ile Source hareket modelli sörf oyunu.",
+    "sorf'a sonsuz harita, kampüs alçak sörf (Vadi Yurtları'ndan MED'e, 68 rampa) ve sokak modu eklendi; arka plan OpenStreetMap binaları.",
+    "sorf main dalı korumaya alındı (1 onay, yönetici dahil). Yağız depoya davet edildi; PR #2 ve PR #4 onay bekliyor.",
+    "sorf eğitim ortamı kuruldu: C:\\tools\\sorf-venv (torch 2.11.0 cu128, catboost 1.2.10).",
+    "sorf'ta oynanış kaydı, düşme modeli, SHAP grafiği ve hiperparametre taraması betikleri yazıldı.",
+    "Portal Parkur oyna.bat düzeltildi (yerel commit 9b608e3, push yok).",
+    "CatBoost filmi v1 üretildi: 6 bölüm, 310 saniye (commit d7eadd78).",
+    "Sistem tanıtım filmi (İK sunumu) üretildi: 10 bölüm, 604 saniye; ana-sıra kare denetimi yapılmadı.",
+    "Karar masası 20 açıldı; M1 fiilen yapıldı, M2 ve M3 cevap bekliyor.",
+    "Hafızaya iki kural yazıldı: demo çıktısını her iterasyonda göster; ürün önce, öğretim istekle."
+  ],
+  "kararlar": [],
+  "adaylar": [
+    "Oynanış kaydındaki yeniden doğuş döngüsü 144 satırın 121'ini kirletti; kirli veriyle rapor verildi ve sonra düzeltildi. Kural adayı: model sonucu raporlanmadan önce veri satırları elle örneklenir.",
+    "git add tek bir geçersiz yolla bütünüyle reddediliyor; commit sessizce düşüyor. Commit sonrası git log denetimi zorunlu olmalı.",
+    "Bash heredoc içinde tek tırnak komutu çalıştırmadan düşürüyor; uzun betikler Write ile yazılmalı (hafıza kuralı vardı, yine çiğnendi)."
+  ],
+  "sonraki_ilk_is": [
+    "kuyruk/devam-notu-2026-11-21-sorf.md dosyasını oku.",
+    "Sistem tanıtım filminin kare denetimini yap, altyazı boyunu büyüt, makbuz yaz, hedef #149'u kapat.",
+    "SHAP grafiğini Salih'in göstereceği HTML şemasına uyarla; hiperparametre taramasını genişlet."
+  ],
+  "yeniden_acma": [
+    "sorf köşe yumuşatması kirli veriye dayanarak eklendi; temiz veriyle doğrulanmadı.",
+    "sorf görsel kümeleme betiği yalnız uydurma veriyle sınandı."
+  ],
+  "salih_karar": [
+    "Push beyanı: jarvis main, origin'in önünde.",
+    "Karar masası 20: M2 (RL ölçümü) ve M3 (portal-parkur push).",
+    "Mapillary anahtarı: sahne modeli verisi bunu bekliyor.",
+    "Sistem tanıtım filmi ve CatBoost filmi için izleme hükmü."
+  ],
+  "baglar": {
+    "karar": [],
+    "pr": [
+      "salihsahinin/sorf#2",
+      "salihsahinin/sorf#4"
+    ],
+    "durum": [
+      149,
+      150,
+      151,
+      152,
+      153,
+      154,
+      155,
+      156,
+      157,
+      158,
+      159
+    ]
+  },
+  "sayaclar": {
+    "model": "Fable 5.2 (arada Opus 5.5)",
+    "kutu": 0,
+    "soru_dogru": 0,
+    "soru_yanlis": 0,
+    "pratik_salih_beyani": "yok"
+  },
+  "hasat": {
+    "ozutler": [
+      "Graf düğümü başına tek işçi ve yalnız o düğümün emri: 10 bölüm 10 işçide karışmadan üretildi.",
+      "Model başarısı şüpheli derecede yüksekse (AUC 0,975) önce veri satırlarına bakılır.",
+      "Demo işinde sabit noktadan galeri karesi, her turda önce ve sonra karşılaştırmasını mümkün kıldı."
+    ],
+    "olcum": "yok: bu seans için kütük süre ölçümü çıkarılmadı"
+  },
+  "kapanis": {
+    "not": "Bağlam dolu olduğu için kapanış kısaltıldı; atlanan adımlar aşağıda.",
+    "atlanan": [
+      "silver sağlık kapısı",
+      "skill eşik koşumu",
+      "kural sayacı",
+      "bağlam seyri",
+      "bayat çekim",
+      "sıcak katman",
+      "ingest turu"
+    ]
+  },
+  "sema": "seans-teslim v1 (Karar 121/122)",
+  "alan": "jarvis",
+  "oturum": "2026-11-21-film",
+  "tarih": "2026-11-21",
+  "etiket": "sorf-filmler",
+  "olcum": {
+    "ac_ts": "2026-11-21T02:25:04Z",
+    "kapat_ts": "2026-11-21T02:32:39Z",
+    "git": {
+      "head": "d7eadd78",
+      "dal": "main",
+      "since": "2026-11-21T02:25:04Z",
+      "commit_sayisi": 0,
+      "commitler": [],
+      "degisen_dosya_sayisi": 0
+    },
+    "durum": {
+      "acilan": [
+        149,
+        150,
+        151,
+        152,
+        153,
+        154,
+        155,
+        156,
+        157,
+        158,
+        159
+      ],
+      "alinan": [],
+      "bitirilen": [],
+      "acik_kalan": 27
+    }
+  }
+}

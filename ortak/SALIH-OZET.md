@@ -4,7 +4,7 @@ Bu dosya her seans kapanışında yeniden üretilir. Elle düzenlenmez. Görsel:
 
 ## jarvis
 
-**Konum:** seans `oda-202611202108-film-retimi-2026-11-21-f` (açık).
+**Konum:** seans `oda-202611210225-sistem-tan-t-m-filmi-v1-` (açık).
 
 **Sırada (girdileri tamam)**
 - #20 Python araçlarının Rust'a taşınması (Karar 117 EK-3, 5b): 59 araç, 7 parti. Sonraki adım: parti 1 omp'de (worktree omp-rust-p1); sonra parti 2-7 sırayla.

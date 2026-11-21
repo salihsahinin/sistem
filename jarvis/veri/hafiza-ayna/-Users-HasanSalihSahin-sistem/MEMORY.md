@@ -31,4 +31,6 @@
 - [Paralel oturum varsayılan açık](feedback-paralel-oturum-varsayilan-acik.md) — Salih 11-11: başka oturumlar hep açık say, K1 sorusu sorma; H4 + başkasının dosyasına yazma; hedef verilmediyse hedefsiz aç
 - [Repoda gösterme kaygısı yok](feedback-repoda-gosterme-kaygisi-yok.md) — Salih 11-11: "repoda iz kalsın" tek başına gerekçe değil; hazır Claude hizmeti önce; arayüz okunabilirliği öncelik
 - [Ders tempo: cevap başına tek fikir](feedback-ders-tempo-tek-fikir.md) — Salih 11-08: kutu 8 üç denetleyici tek cevapta anlaşılmadı; bir cevap = tek denklem, her sembol tanımlı, kutu alt adımlara bölünür
+- [Demo çıktısını her iterasyonda göster](feedback-demo-ciktisini-her-iterasyonda-goster.md) — Salih 11-21 sorf: her tur galeri SendUserFile + oyun önde yeniden açılır; arka planda sessiz iterasyon yok
+- [Ürün önce, öğretim istekle](feedback-urun-once-ogretim-istekle.md) — Salih 11-21: ürün işinde öğretim planlama, bilgi düzeyi varsayma; soruya kısa doğrudan cevap
 - [Ders kitabı formatı](feedback-ders-kitabi-formati.md) — Salih 11-11: kutu kutu yerine sıfırdan, sayfa sayfa kitap anlatımı; taban mat. müh. lisans; soru Salih'in yan kanalında
