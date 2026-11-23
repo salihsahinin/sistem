@@ -1,4 +1,4 @@
-# akış grafı · üretici: durum graf · tarih 2026-11-21 · kaynak ortak/durum-olay.jsonl · render: d2 --layout=elk <bu dosya> <çıktı.svg>
+# akış grafı · üretici: durum graf · tarih 2026-11-23 · kaynak ortak/durum-olay.jsonl · render: d2 --layout=elk <bu dosya> <çıktı.svg>
 direction: right
 classes: {
   acik: {style.fill: "#fff3bf"; style.stroke: "#f08c00"}
@@ -38,6 +38,7 @@ jarvis: {
   seans_oda_202611210142_catboost_filmi_v1_manim_: {label: "seans oda-202611210142-catboost-filmi-v1-manim-\nörtük · 2026-11-21"; class: seans}
   seans_2026_11_21_film: {label: "seans 2026-11-21-film\n2026-11-21\nhedef: hedefsiz (Salih seans hedefi beyan etmedi; işler oturum içi … ✓"; class: seans}
   seans_oda_202611210225_sistem_tan_t_m_filmi_v1_: {label: "seans oda-202611210225-sistem-tan-t-m-filmi-v1-\nörtük · 2026-11-21"; class: seans}
+  seans_2026_11_21_jarvis: {label: "seans 2026-11-21-jarvis\n2026-11-23\nhedef: sorf demosu: gerçekçilik yerine Minecraft / sandbox / uygun … ✓"; class: seans}
   is1: {label: "#1 hook geçişi Rust'a"; class: [tamam]}
   is3: {label: "#3 Rust taşıma parti 2 (OMP)"; class: [tamam]}
   is4: {label: "#4 md→Lean kalan kural dosyaları"; class: [tamam]}
@@ -195,6 +196,13 @@ jarvis: {
   is157: {label: "#157 Film bölüm 8: Hafıza ve kayıt"; class: [tamam]}
   is158: {label: "#158 Film bölüm 9: Günlük ritim"; class: [tamam]}
   is159: {label: "#159 Film bölüm 10: Örnek vaka ve özet"; class: [tamam]}
+  is160: {label: "#160 sorf demo hedefi: evren gerçekçi kampüs yerine b…\nSalih evreni seçer (Godot blok · Minecraft · Source sand…"; class: [hedef]}
+  is161: {label: "#161 Durak 1: blok kampüs v1 (OSM bina+yol bloklara, …"; class: [tamam]}
+  is162: {label: "#162 Durak 2: Salih geri bildirimi blok evrene uygula…\nSalih'in fark listesini bekle"; class: [acik; sirada]}
+  is163: {label: "#163 Durak 3: rampalar blok diline çevrilir (şimdi pü…\nrampa yüzüne blok malzemesi + basamaklı siluet dene"; class: [acik; sirada]}
+  is164: {label: "#164 Durak 4: fotoğraflardaki yapıların model eliyle …\nfotoğraf konumu yok; yerleşimi Salih söyler ya da OSM ad…"; class: [acik; sirada]}
+  is165: {label: "#165 Durak 1b: bayır modu (Arı Kapı -> Merkezi Dersli…"; class: [tamam]}
+  is166: {label: "#166 Durak 1c: sınırlı evren (yol çevresi 45 m, 0,5 m…\nSalih oynar, geri bildirim verir; sonraki detay turu o l…"; class: [acik; sirada]}
   is1 -> is11: girdi
   is4 -> is14: girdi
   is3 -> is17: girdi
@@ -278,6 +286,12 @@ jarvis: {
   is157 -> is149: hizmet {style.stroke-dash: 3}
   is158 -> is149: hizmet {style.stroke-dash: 3}
   is159 -> is149: hizmet {style.stroke-dash: 3}
+  is161 -> is160: hizmet {style.stroke-dash: 3}
+  is162 -> is160: hizmet {style.stroke-dash: 3}
+  is163 -> is160: hizmet {style.stroke-dash: 3}
+  is164 -> is160: hizmet {style.stroke-dash: 3}
+  is165 -> is160: hizmet {style.stroke-dash: 3}
+  is166 -> is160: hizmet {style.stroke-dash: 3}
   seans_jarvis_kapanis_10_14 -> seans_2026_10_25_jarvis: sonra {style.stroke: "#7048e8"; style.bold: true}
   seans_jarvis_kapanis_10_14 -> is1: açtı {style.stroke: "#7048e8"; style.stroke-dash: 2}
   seans_jarvis_kapanis_10_14 -> is3: açtı {style.stroke: "#7048e8"; style.stroke-dash: 2}
@@ -470,4 +484,12 @@ jarvis: {
   seans_2026_11_21_film -> is157: açtı {style.stroke: "#7048e8"; style.stroke-dash: 2}
   seans_2026_11_21_film -> is158: açtı {style.stroke: "#7048e8"; style.stroke-dash: 2}
   seans_2026_11_21_film -> is159: açtı {style.stroke: "#7048e8"; style.stroke-dash: 2}
+  seans_oda_202611210225_sistem_tan_t_m_filmi_v1_ -> seans_2026_11_21_jarvis: sonra {style.stroke: "#7048e8"; style.bold: true}
+  seans_2026_11_21_jarvis -> is160: açtı {style.stroke: "#7048e8"; style.stroke-dash: 2}
+  seans_2026_11_21_jarvis -> is161: açtı {style.stroke: "#7048e8"; style.stroke-dash: 2}
+  seans_2026_11_21_jarvis -> is162: açtı {style.stroke: "#7048e8"; style.stroke-dash: 2}
+  seans_2026_11_21_jarvis -> is163: açtı {style.stroke: "#7048e8"; style.stroke-dash: 2}
+  seans_2026_11_21_jarvis -> is164: açtı {style.stroke: "#7048e8"; style.stroke-dash: 2}
+  seans_2026_11_21_jarvis -> is165: açtı {style.stroke: "#7048e8"; style.stroke-dash: 2}
+  seans_2026_11_21_jarvis -> is166: açtı {style.stroke: "#7048e8"; style.stroke-dash: 2}
 }

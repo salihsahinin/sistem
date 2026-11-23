@@ -1,10 +1,30 @@
-# Sistem özeti (Salih için) · AS-OF 2026-11-21 · üretici `durum ozet` (Karar 122; kaynak `ortak/durum-olay.jsonl` + seans kayıtları)
+# Sistem özeti (Salih için) · AS-OF 2026-11-23 · üretici `durum ozet` (Karar 122; kaynak `ortak/durum-olay.jsonl` + seans kayıtları)
 
 Bu dosya her seans kapanışında yeniden üretilir. Elle düzenlenmez. Görsel: `ortak/graf/akis-<alan>.svg`.
 
 ## jarvis
 
-**Konum:** seans `oda-202611210225-sistem-tan-t-m-filmi-v1-` (açık).
+**Konum:** seans `2026-11-21-jarvis` (kapandı 2026-11-23). Hedef: sorf demosu: gerçekçilik yerine Minecraft / sandbox / uygun oyun motoru evreninde yaptırmak (Salih beyanı 2026-11-21). Hedef tutuldu.
+
+**Son seansta ne değişti**
+- Salih sorf demosunun yönünü değiştirdi: gerçekçi kampüs yerine blok evren. Evren seçimi Godot blok evren oldu.
+- sorf'a blok evren modu eklendi: kampüs OpenStreetMap bina ve yol verisinden 1 m bloklara çevrildi (commit 9c1d78c).
+- Salih 10 kampüs fotoğrafı verdi. Fotoğraflar depo dışında durur: C:\sistem\sorf-veri\itu-fotograflar.
+- Blok paleti fotoğraflardan k-means ile çıkarıldı (veri/blok-palet.json). Üç renk gözle okundu ve dosyada işaretlendi.
+- Bayır modu eklendi: Arı Kapı'dan Merkezi Derslik'e 956 m, 40 m iniş, bunnyhop (commit ccdb080).
+- Bayır modu sınırlı evrene çevrildi: yolun 45 m çevresi, 0,5 m blok, basamaklı arazi, fotoğraf ayrıntıları (commit 5242be1).
+- sorf testleri altı modda geçti. Bayır testinde bot yalnız 19 m yürür.
+- Hafızada sorf kaydı yön değişikliğiyle güncellendi.
+
+**Senin kararını bekleyen**
+- Push beyanı: jarvis main origin'in önünde; sorf blok-evren dalı yerelde, push ve PR yok.
+- Sınırlı evren demosu için geri bildirim.
+- Karar masası 20: M2 ve M3 hâlâ cevap bekliyor.
+- Sistem tanıtım filmi ve CatBoost filmi için izleme hükmü.
+
+**Sapma:** Seans 2026-11-21'de açıldı, Salih durdurdu; kapanış ritüeli 2026-11-23'te koştu. İş jarvis deposu dışında, sorf ürün deposunda yapıldı.
+
+Kayıt: `jarvis/raporlar/seans/seans-teslim-2026-11-23-sorf-blok-evren.json`
 
 **Sırada (girdileri tamam)**
 - #20 Python araçlarının Rust'a taşınması (Karar 117 EK-3, 5b): 59 araç, 7 parti. Sonraki adım: parti 1 omp'de (worktree omp-rust-p1); sonra parti 2-7 sırayla.
@@ -28,6 +48,10 @@ Bu dosya her seans kapanışında yeniden üretilir. Elle düzenlenmez. Görsel:
 - #128 Karar 130 kalanları: A3 anahtarı (Salih debug denetimi) · C16 (Salih eli) · C17 dev-mods (yazma teli kesti) · D28 hafıza indeksi · E31 no-mistakes · B11 izolasyon hükmünün Lean ve kilit eşlemesi · alan ajanı SessionStart hook'u (Ö2) · K51 ogrenme yol satırları. Sonraki adım: D28 sınıflandırma tablosu Salih'e; Izolasyon.lean + okuma kilidi B11 cümlesine eşlenir; Salih 'A3'ü aç' derse kök settings env JARVIS_DISPATCH_DENY=1.
 - #129 Oda modu 0.9 canlı deneme: yeni pano ve ajan etiketleri Salih gözüyle; felsefe alt-odası için ikinci karakter (Salih seçer) + ilk münazara. Sonraki adım: mod yeniden yüklenir; Salih panoyu okur, fark listesi verir; ikinci karakter karakter-ajani şablonu + ajan kaydıyla kurulur; oda_altoda_ac ile ilk soru.
 - #130 Sokrates birikim ayrımı canlı sınanmadı: örnek konuşmalar artık her oturumda yüklenmiyor. Sonraki adım: Salih Sokrates'le konuşur; üslup zayıfsa iki örnek çekirdeğe geri alınır (162 kelime yer var).
+- #162 Durak 2: Salih geri bildirimi blok evrene uygulanır. Sonraki adım: Salih'in fark listesini bekle.
+- #163 Durak 3: rampalar blok diline çevrilir (şimdi pürüzsüz pastel prizma, evrenle uyumsuz). Sonraki adım: rampa yüzüne blok malzemesi + basamaklı siluet dene.
+- #164 Durak 4: fotoğraflardaki yapıların model eliyle yazımı (heykel, MED cephesi, lamba, baba) veri/blok-yapilar.json. Sonraki adım: fotoğraf konumu yok; yerleşimi Salih söyler ya da OSM adlı binaya bağlanır.
+- #166 Durak 1c: sınırlı evren (yol çevresi 45 m, 0,5 m blok, basamaklı arazi, fotoğraf ayrıntıları); Salih beyanı: dinamik haritada yüksek doğruluk olmuyor, sınırlı evrende detay artır. Sonraki adım: Salih oynar, geri bildirim verir; sonraki detay turu o listeyle.
 
 **Bekler (girdisi açık)**
 - #35 Karar 118 M1: atlas-kosum doğrudan kodlu akışa geçer (pilot şartı kalktı): emir şeması JSON/Lean + Workflow + Rust V26/done + JSON teslim bekler: #21.

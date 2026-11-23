@@ -33,4 +33,5 @@
 - [Ders tempo: cevap başına tek fikir](feedback-ders-tempo-tek-fikir.md) — Salih 11-08: kutu 8 üç denetleyici tek cevapta anlaşılmadı; bir cevap = tek denklem, her sembol tanımlı, kutu alt adımlara bölünür
 - [Demo çıktısını her iterasyonda göster](feedback-demo-ciktisini-her-iterasyonda-goster.md) — Salih 11-21 sorf: her tur galeri SendUserFile + oyun önde yeniden açılır; arka planda sessiz iterasyon yok
 - [Ürün önce, öğretim istekle](feedback-urun-once-ogretim-istekle.md) — Salih 11-21: ürün işinde öğretim planlama, bilgi düzeyi varsayma; soruya kısa doğrudan cevap
+- [sorf ürünü](project-sorf.md) — C:\sistem\sorf, salihsahinin/sorf; ana hedef gerçekçi world model demosu, modeller araç; darboğaz gerçek görsel veri
 - [Ders kitabı formatı](feedback-ders-kitabi-formati.md) — Salih 11-11: kutu kutu yerine sıfırdan, sayfa sayfa kitap anlatımı; taban mat. müh. lisans; soru Salih'in yan kanalında

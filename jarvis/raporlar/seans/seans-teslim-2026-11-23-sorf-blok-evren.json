@@ -1,0 +1,110 @@
+{
+  "hedef": "sorf demosu: gerçekçilik yerine Minecraft / sandbox / uygun oyun motoru evreninde yaptırmak (Salih beyanı 2026-11-21)",
+  "hedef_tutuldu": true,
+  "sapma": "Seans 2026-11-21'de açıldı, Salih durdurdu; kapanış ritüeli 2026-11-23'te koştu. İş jarvis deposu dışında, sorf ürün deposunda yapıldı.",
+  "ne_degisti": [
+    "Salih sorf demosunun yönünü değiştirdi: gerçekçi kampüs yerine blok evren. Evren seçimi Godot blok evren oldu.",
+    "sorf'a blok evren modu eklendi: kampüs OpenStreetMap bina ve yol verisinden 1 m bloklara çevrildi (commit 9c1d78c).",
+    "Salih 10 kampüs fotoğrafı verdi. Fotoğraflar depo dışında durur: C:\\sistem\\sorf-veri\\itu-fotograflar.",
+    "Blok paleti fotoğraflardan k-means ile çıkarıldı (veri/blok-palet.json). Üç renk gözle okundu ve dosyada işaretlendi.",
+    "Bayır modu eklendi: Arı Kapı'dan Merkezi Derslik'e 956 m, 40 m iniş, bunnyhop (commit ccdb080).",
+    "Bayır modu sınırlı evrene çevrildi: yolun 45 m çevresi, 0,5 m blok, basamaklı arazi, fotoğraf ayrıntıları (commit 5242be1).",
+    "sorf testleri altı modda geçti. Bayır testinde bot yalnız 19 m yürür.",
+    "Hafızada sorf kaydı yön değişikliğiyle güncellendi."
+  ],
+  "kararlar": [],
+  "adaylar": [
+    "Derleme hatası olan Godot testi çıkmaz, 300 sn zaman aşımına kadar asılı kalır. Aday: her Godot test koşumu timeout ile sarılır ve önce SCRIPT ERROR aranır.",
+    "Tek tırnak içeren Bash heredoc yine komutu düşürdü (hafıza kuralı vardı). Uzun yama betiği Write ile dosyaya yazılır."
+  ],
+  "sonraki_ilk_is": [
+    "kuyruk/devam-notu-2026-11-21-sorf-blok.md dosyasını oku.",
+    "Salih'in sınırlı evren demosu için geri bildirimini al ve uygula (iş #166, #162).",
+    "Önceki devir borçları: sistem tanıtım filmi kare denetimi (#149), sorf shap_ayar.py commit'i."
+  ],
+  "yeniden_acma": [
+    "Arı Kapı konumu çıkarımdır: OSM'de ad etiketi yok, batıdaki çift bariyerli giriş alındı.",
+    "40 m kot farkı seçilmiş sayıdır; gerçek arazi verisi yok.",
+    "Heykel ve meydan gerçek yerlerinde değil; fotoğraflarda konum etiketi yok.",
+    "Bayır parkurunun baştan sona bitirilebildiği sınanmadı."
+  ],
+  "salih_karar": [
+    "Push beyanı: jarvis main origin'in önünde; sorf blok-evren dalı yerelde, push ve PR yok.",
+    "Sınırlı evren demosu için geri bildirim.",
+    "Karar masası 20: M2 ve M3 hâlâ cevap bekliyor.",
+    "Sistem tanıtım filmi ve CatBoost filmi için izleme hükmü."
+  ],
+  "baglar": {
+    "karar": [],
+    "pr": [],
+    "durum": [
+      160,
+      161,
+      162,
+      163,
+      164,
+      165,
+      166
+    ]
+  },
+  "sayaclar": {
+    "model": "Fable 5.2",
+    "kutu": 0,
+    "soru_dogru": 0,
+    "soru_yanlis": 0,
+    "pratik_salih_beyani": "yok"
+  },
+  "hasat": {
+    "ozutler": [
+      "Dinamik üretilen haritada yüksek doğruluk kurulamadı; evren sınırlanınca aynı sürede detay arttı (Salih gözlemi).",
+      "Konum etiketi olmayan fotoğraf yerleşim vermez; yalnız renk, desen ve nesne sözlüğü verir.",
+      "Her durakta oyunu açıp galeri göndermek Salih'in yönü üç kez düzeltmesini sağladı."
+    ],
+    "olcum": "yok: bu seans için kütük süre ölçümü çıkarılmadı"
+  },
+  "kapanis": {
+    "silver_saglik": "cikis 0; WARN 3 tur (yetim 639, format 5, koken 1)",
+    "skill_esik": "7 cift, yeni sapma 0",
+    "kural_sayaci": "18, OK",
+    "hafiza_ayna": "48 dosya, yeni 1, degisen 1",
+    "test_kapisi": "cargo build + lake build + 2 hook testi gecti; FAIL 0",
+    "bayat_cekim": "kuyruk 18, cekilen 0/3",
+    "atlanan": [
+      "bayat canli cekim",
+      "ingest turu",
+      "baglam seyri satiri",
+      "sicak katman FIFO onerisi (kapsul dondu)"
+    ]
+  },
+  "sema": "seans-teslim v1 (Karar 121/122)",
+  "alan": "jarvis",
+  "oturum": "2026-11-21-jarvis",
+  "tarih": "2026-11-23",
+  "etiket": "sorf-blok-evren",
+  "olcum": {
+    "ac_ts": "2026-11-21T02:38:25Z",
+    "kapat_ts": "2026-11-23T00:06:57Z",
+    "git": {
+      "head": "8952b426",
+      "dal": "main",
+      "since": "2026-11-21T02:38:25Z",
+      "commit_sayisi": 0,
+      "commitler": [],
+      "degisen_dosya_sayisi": 0
+    },
+    "durum": {
+      "acilan": [
+        160,
+        161,
+        162,
+        163,
+        164,
+        165,
+        166
+      ],
+      "alinan": [],
+      "bitirilen": [],
+      "acik_kalan": 32
+    }
+  }
+}

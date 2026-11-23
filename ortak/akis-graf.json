@@ -2,10 +2,10 @@
   "meta": {
     "sema": "akis-graf v1 (Karar 122)",
     "uretici": "durum graf",
-    "tarih": "2026-11-21",
+    "tarih": "2026-11-23",
     "alan": null,
-    "dugum_sayisi": 180,
-    "kenar_sayisi": 299,
+    "dugum_sayisi": 188,
+    "kenar_sayisi": 313,
     "not": "türetilmiş görünüm; kaynak ortak/durum-olay.jsonl; gövde deterministik"
   },
   "dugumler": [
@@ -472,6 +472,27 @@
         157,
         158,
         159
+      ]
+    },
+    {
+      "id": "seans:2026-11-21-jarvis",
+      "tur": "seans",
+      "alan": "jarvis",
+      "etiket": "2026-11-21-jarvis",
+      "ac_ts": "2026-11-21T02:38:25Z",
+      "kapat_ts": "2026-11-23T00:06:57Z",
+      "hedef": "sorf demosu: gerçekçilik yerine Minecraft / sandbox / uygun oyun motoru evreninde yaptırmak (Salih beyanı 2026-11-21)",
+      "hedef_tutuldu": true,
+      "kayit": "jarvis/raporlar/seans/seans-teslim-2026-11-23-sorf-blok-evren.json",
+      "ortuk": false,
+      "dokunulan": [
+        160,
+        161,
+        162,
+        163,
+        164,
+        165,
+        166
       ]
     },
     {
@@ -2844,6 +2865,111 @@
       "sirada": false
     },
     {
+      "id": "is:160",
+      "tur": "hedef",
+      "alan": "jarvis",
+      "durum": "acik",
+      "etiket": "sorf demo hedefi: evren gerçekçi kampüs yerine blok/sandbox evreninde kurulur (Minecraft, sandbox oyun ya da buna izin veren motor); Salih 2026-11-21",
+      "sonraki_eylem": "Salih evreni seçer (Godot blok · Minecraft · Source sandbox); seçilen evrende ilk oynanır demo",
+      "acilis_ts": "2026-11-21T02:38:25Z",
+      "al_ts": null,
+      "bitir_ts": null,
+      "oturumlar": [
+        "2026-11-21-jarvis"
+      ],
+      "sirada": false
+    },
+    {
+      "id": "is:161",
+      "tur": "is",
+      "alan": "jarvis",
+      "durum": "tamam",
+      "etiket": "Durak 1: blok kampüs v1 (OSM bina+yol bloklara, fotoğraf paleti, kapı yapısı, B tuşu, blok.bat); 5 test geçti",
+      "sonraki_eylem": "Salih oynar, geri bildirim verir",
+      "acilis_ts": "2026-11-21T02:50:42Z",
+      "al_ts": "2026-11-21T02:50:47Z",
+      "bitir_ts": "2026-11-21T02:50:47Z",
+      "oturumlar": [
+        "2026-11-21-jarvis"
+      ],
+      "sirada": false
+    },
+    {
+      "id": "is:162",
+      "tur": "is",
+      "alan": "jarvis",
+      "durum": "acik",
+      "etiket": "Durak 2: Salih geri bildirimi blok evrene uygulanır",
+      "sonraki_eylem": "Salih'in fark listesini bekle",
+      "acilis_ts": "2026-11-21T02:50:42Z",
+      "al_ts": null,
+      "bitir_ts": null,
+      "oturumlar": [
+        "2026-11-21-jarvis"
+      ],
+      "sirada": true
+    },
+    {
+      "id": "is:163",
+      "tur": "is",
+      "alan": "jarvis",
+      "durum": "acik",
+      "etiket": "Durak 3: rampalar blok diline çevrilir (şimdi pürüzsüz pastel prizma, evrenle uyumsuz)",
+      "sonraki_eylem": "rampa yüzüne blok malzemesi + basamaklı siluet dene",
+      "acilis_ts": "2026-11-21T02:50:42Z",
+      "al_ts": null,
+      "bitir_ts": null,
+      "oturumlar": [
+        "2026-11-21-jarvis"
+      ],
+      "sirada": true
+    },
+    {
+      "id": "is:164",
+      "tur": "is",
+      "alan": "jarvis",
+      "durum": "acik",
+      "etiket": "Durak 4: fotoğraflardaki yapıların model eliyle yazımı (heykel, MED cephesi, lamba, baba) veri/blok-yapilar.json",
+      "sonraki_eylem": "fotoğraf konumu yok; yerleşimi Salih söyler ya da OSM adlı binaya bağlanır",
+      "acilis_ts": "2026-11-21T02:50:42Z",
+      "al_ts": null,
+      "bitir_ts": null,
+      "oturumlar": [
+        "2026-11-21-jarvis"
+      ],
+      "sirada": true
+    },
+    {
+      "id": "is:165",
+      "tur": "is",
+      "alan": "jarvis",
+      "durum": "tamam",
+      "etiket": "Durak 1b: bayır modu (Arı Kapı -> Merkezi Derslik blok yaya yolu, 956 m, 40 blok iniş, bunnyhop, 40 m'de bir durak); 5 test geçti",
+      "sonraki_eylem": "Salih oynar, geri bildirim verir",
+      "acilis_ts": "2026-11-21T02:54:56Z",
+      "al_ts": "2026-11-21T03:10:46Z",
+      "bitir_ts": "2026-11-21T03:10:46Z",
+      "oturumlar": [
+        "2026-11-21-jarvis"
+      ],
+      "sirada": false
+    },
+    {
+      "id": "is:166",
+      "tur": "is",
+      "alan": "jarvis",
+      "durum": "acik",
+      "etiket": "Durak 1c: sınırlı evren (yol çevresi 45 m, 0,5 m blok, basamaklı arazi, fotoğraf ayrıntıları); Salih beyanı: dinamik haritada yüksek doğruluk olmuyor, sınırlı evrende detay artır",
+      "sonraki_eylem": "Salih oynar, geri bildirim verir; sonraki detay turu o listeyle",
+      "acilis_ts": "2026-11-21T03:10:46Z",
+      "al_ts": null,
+      "bitir_ts": null,
+      "oturumlar": [
+        "2026-11-21-jarvis"
+      ],
+      "sirada": true
+    },
+    {
       "id": "is:16",
       "tur": "is",
       "alan": "span",
@@ -3918,6 +4044,11 @@
     },
     {
       "k": "seans:oda-202611210225-sistem-tan-t-m-filmi-v1-",
+      "h": "seans:2026-11-21-jarvis",
+      "tur": "sonra"
+    },
+    {
+      "k": "seans:oda-202611210225-sistem-tan-t-m-filmi-v1-",
       "h": "is:150",
       "tur": "aldi"
     },
@@ -3965,6 +4096,41 @@
       "k": "seans:oda-202611210225-sistem-tan-t-m-filmi-v1-",
       "h": "is:159",
       "tur": "aldi"
+    },
+    {
+      "k": "seans:2026-11-21-jarvis",
+      "h": "is:160",
+      "tur": "acti"
+    },
+    {
+      "k": "seans:2026-11-21-jarvis",
+      "h": "is:161",
+      "tur": "acti"
+    },
+    {
+      "k": "seans:2026-11-21-jarvis",
+      "h": "is:162",
+      "tur": "acti"
+    },
+    {
+      "k": "seans:2026-11-21-jarvis",
+      "h": "is:163",
+      "tur": "acti"
+    },
+    {
+      "k": "seans:2026-11-21-jarvis",
+      "h": "is:164",
+      "tur": "acti"
+    },
+    {
+      "k": "seans:2026-11-21-jarvis",
+      "h": "is:165",
+      "tur": "acti"
+    },
+    {
+      "k": "seans:2026-11-21-jarvis",
+      "h": "is:166",
+      "tur": "acti"
     },
     {
       "k": "is:1",
@@ -4379,6 +4545,36 @@
     {
       "k": "is:159",
       "h": "is:149",
+      "tur": "hizmet"
+    },
+    {
+      "k": "is:161",
+      "h": "is:160",
+      "tur": "hizmet"
+    },
+    {
+      "k": "is:162",
+      "h": "is:160",
+      "tur": "hizmet"
+    },
+    {
+      "k": "is:163",
+      "h": "is:160",
+      "tur": "hizmet"
+    },
+    {
+      "k": "is:164",
+      "h": "is:160",
+      "tur": "hizmet"
+    },
+    {
+      "k": "is:165",
+      "h": "is:160",
+      "tur": "hizmet"
+    },
+    {
+      "k": "is:166",
+      "h": "is:160",
       "tur": "hizmet"
     }
   ]

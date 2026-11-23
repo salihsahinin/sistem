@@ -1,16 +1,16 @@
 {
  "anahtar": "C--sistem-sistem",
  "kaynak": "C:\\Users\\sasah/.claude/projects/C--sistem-sistem/memory",
- "uretim": "2026-11-21",
+ "uretim": "2026-11-23",
  "karar": "Karar 104 M3 (2026-09-20)",
- "dosya_sayisi": 47,
+ "dosya_sayisi": 48,
  "kaynakta_yok": [],
  "dosyalar": [
   {
    "ad": "MEMORY.md",
-   "sha256": "18e47ddacfd23819b8c84647c843c5f3ec3a5eef5540d54737d473b1c57d78b1",
-   "bayt": 7315,
-   "kaynak_mtime": "2026-11-21T05:20:28",
+   "sha256": "b5eb469a7720cc8050d3f9c82e9a43bf76155db3fa2ea05c2e79f3b62c79ed9d",
+   "bayt": 7478,
+   "kaynak_mtime": "2026-11-21T05:34:30",
    "durum": "ayna"
   },
   {
@@ -312,6 +312,13 @@
    "sha256": "7c38f25bbf2ff4036eaa94877318caa8a3deca8c320e100fa4bb9b5e896a9d45",
    "bayt": 2326,
    "kaynak_mtime": "2026-10-29T19:11:26",
+   "durum": "ayna"
+  },
+  {
+   "ad": "project-sorf.md",
+   "sha256": "98e47efb98ec14a86909538b7b405e2c6c23e02b0f94e6d16d37726314071f1e",
+   "bayt": 2036,
+   "kaynak_mtime": "2026-11-21T05:38:28",
    "durum": "ayna"
   },
   {

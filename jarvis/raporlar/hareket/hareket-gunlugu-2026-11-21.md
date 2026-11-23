@@ -1,9 +1,9 @@
-# Hareket günlüğü — 2026-11-21 (Jarvis'in araç çağrıları; kaynak transkript → `tools/hareket-tablo.py`; HEAD `d7eadd78`)
+# Hareket günlüğü — 2026-11-21 (Jarvis'in araç çağrıları; kaynak transkript → `tools/hareket-tablo.py`; HEAD `8952b426`)
 
-*Okunabilirlik ilkesi (Salih 08-17): Jarvis'in o gün YAPTIĞI her şey — dosya yazma/düzenleme, komut, okuma, arama, ajan/skill/workflow çağrısı — burada düz satır. Hedef gösterilir, içerik gösterilmez (içerik dosyanın kendisinde ya da git log'da). Makine-yüzü: silver `hareket` (`veri/baglam.sqlite`), gold `veri/gorunum/v_hareket_gunluk.csv` · `v_son_hareketler.csv`; bronz `veri/bronz/hareket-olay.jsonl`. Toplam bugün: 232 çağrı, 1 oturum.*
+*Okunabilirlik ilkesi (Salih 08-17): Jarvis'in o gün YAPTIĞI her şey — dosya yazma/düzenleme, komut, okuma, arama, ajan/skill/workflow çağrısı — burada düz satır. Hedef gösterilir, içerik gösterilmez (içerik dosyanın kendisinde ya da git log'da). Makine-yüzü: silver `hareket` (`veri/baglam.sqlite`), gold `veri/gorunum/v_hareket_gunluk.csv` · `v_son_hareketler.csv`; bronz `veri/bronz/hareket-olay.jsonl`. Toplam bugün: 243 çağrı, 2 oturum.*
 
-## Oturum `4c7939a1` — 00:02:41→05:32:25 · 232 çağrı · model fable-5-2 · hata 6
-**Özet:** koştu 127 · MCP aracı 30 · yazdı 30 · okudu 17 · araç 10 · düzenledi 5 · skill çağırdı 3 · ajan gönderdi 3 · araç aradı 2 · görev listesi 2 · web'e baktı 1 · sordu 1 · aradı 1
+## Oturum `4c7939a1` — 00:02:41→05:34:30 · 235 çağrı · model fable-5-2 · hata 6
+**Özet:** koştu 128 · yazdı 31 · MCP aracı 30 · okudu 17 · araç 10 · düzenledi 6 · skill çağırdı 3 · ajan gönderdi 3 · araç aradı 2 · görev listesi 2 · web'e baktı 1 · sordu 1 · aradı 1
 **Yazılan/düzenlenen dosyalar (6):** `cc/film/faz-uzayi-v1/ISCI-ORTAK.md` · `cc/film/faz-uzayi-v1/stil.py` · `kuyruk/devam-notu-2026-11-21-sorf.md` · `kuyruk/masa-spec-20-2026-11-21.json` · `raporlar/seans/girdi/seans-teslim-girdi-2026-11-21-b.json` · `raporlar/seans/girdi/seans-teslim-girdi-2026-11-21.json`
 
 | # | saat | fiil | hedef | sonuç |
@@ -240,4 +240,21 @@
 | 348 | 05:31:25 | araç | {"files": "['C:\\\\sistem\\\\sistem\\\\jarvis\\\\raporlar\\\\2026-11\\\\2026-11-21-", "caption": "Sistem nasıl çalışır, İK sunumu: 10 bölüm, 604 saniye, sessi", "status": "normal"} | tamam |
 | 349 | 05:32:21 | yazdı | raporlar\seans\girdi\seans-teslim-girdi-2026-11-21-b.json | tamam |
 | 350 | 05:32:25 | koştu | Duman testini koş, yarım hedefi kütüğe yaz, seansı kapat, hareket kütüğünü ve hafıza aynasını güncelle ⟨cd /c/sistem/sistem && (cargo build --release 2>&1 ¦ tail -1); (cd jarvis/lean && lake build 2>&1 ¦ tail -1); target/release/durum.exe bitir 149 --otu…⟩ | yok |
+| 351 | 05:32:48 | koştu | Kapanış dosyalarını yol yol sahnele, commit'le ve commit'in oluştuğunu doğrula ⟨git add raporlar/seans/girdi/seans-teslim-girdi-2026-11-21-b.json raporlar/seans/seans-teslim-2026-11-21-sorf-filmler.json kuyruk/devam-notu-2026-11-2…⟩ | tamam |
+| 352 | 05:34:28 | yazdı | ~\.claude\projects\C--sistem-sistem\memory\project-sorf.md | tamam |
+| 353 | 05:34:30 | düzenledi | ~\.claude\projects\C--sistem-sistem\memory\MEMORY.md | tamam |
+
+## Oturum `fc3d677e` — 05:37:42→05:38:05 · 8 çağrı · model fable-5-2 · hata 0
+**Özet:** koştu 7 · skill çağırdı 1
+
+| # | saat | fiil | hedef | sonuç |
+|---|---|---|---|---|
+| 1 | 05:37:42 | skill çağırdı | seans-acilis Salih beyanı: sorf oyunu demosu hedef nodu için: evrenin gerçekçiliğini hedeflemek yerine Minecraft evreninde / sandbox oyunlarda / buna izin veren oyun motorlarında yaptıralım | tamam |
+| 2 | 05:37:44 | koştu | Açılış kapıları, durum kütüğü konumu ve son seans kayıtları ⟨../target/release/acilis-kapilari 2>&1 ¦ head -40; echo ---; ../target/release/durum.exe oturum-basi --alan jarvis 2>&1 ¦ head -60; echo ---; ls -t ra…⟩ | tamam |
+| 3 | 05:37:46 | koştu | Açık PR listesi, sorf alanı durumu ve sorf klasörü ⟨gh-axi pr list 2>&1 ¦ head -20; echo ---; ../target/release/durum.exe oturum-basi --alan sorf 2>&1 ¦ head -40; echo ---; ls /c/sistem/sorf 2>&1 ¦ head…⟩ | tamam |
+| 4 | 05:37:48 | koştu | Bayat silver katmanını tazeler (katman hattı) ⟨../target/release/katman-hatti > "/c/Users/sasah/AppData/Local/Temp/claude/d37de251d0e91747/fc3d677e-360d-4d2b-898c-20fa77b0b99e/scratchpad/katman-hat…⟩ | tamam |
+| 5 | 05:37:51 | koştu | Son seans kaydını ve graftaki sorf demo hedef düğümünü okur ⟨cat raporlar/seans/seans-teslim-2026-11-21-sorf-filmler.json ¦ head -c 5000; echo; echo ---; ../target/release/durum.exe listele --alan jarvis 2>&1 ¦ …⟩ | tamam |
+| 6 | 05:37:52 | koştu | sorf ürününün kanonunu ve son durumunu okur ⟨cd /c/sistem/sorf && head -c 3500 AGENTS.md; echo; echo ---; git log --oneline ¦ head -8; ls veri egitim kayit ¦ head -40⟩ | tamam |
+| 7 | 05:37:55 | koştu | sorf devam notunu ve son açılan graf düğümlerini okur ⟨cat kuyruk/devam-notu-2026-11-21-sorf.md ¦ head -c 4000; echo ---; ../target/release/durum.exe listele --alan jarvis 2>&1 ¦ grep -E "^#(14[5-9]¦15[0-9…⟩ | tamam |
+| 8 | 05:38:05 | koştu | sorf hafıza kaydını ve makinede kurulu oyun/motorları yoklar ⟨cat /c/Users/sasah/.claude/projects/C--sistem-sistem/memory/project-sorf.md; echo ---; ls /c/tools 2>&1; ls "/c/Users/sasah/AppData/Roaming/.minecraft…⟩ | yok |
 
