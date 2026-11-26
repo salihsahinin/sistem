@@ -2,10 +2,10 @@
   "meta": {
     "sema": "akis-graf v1 (Karar 122)",
     "uretici": "durum graf",
-    "tarih": "2026-11-23",
+    "tarih": "2026-11-26",
     "alan": null,
-    "dugum_sayisi": 188,
-    "kenar_sayisi": 313,
+    "dugum_sayisi": 232,
+    "kenar_sayisi": 398,
     "not": "türetilmiş görünüm; kaynak ortak/durum-olay.jsonl; gövde deterministik"
   },
   "dugumler": [
@@ -493,6 +493,76 @@
         164,
         165,
         166
+      ]
+    },
+    {
+      "id": "seans:2026-11-25-jarvis",
+      "tur": "seans",
+      "alan": "jarvis",
+      "etiket": "2026-11-25-jarvis",
+      "ac_ts": "2026-11-25T19:55:54Z",
+      "kapat_ts": "2026-11-26T13:13:05Z",
+      "hedef": "Hedefsiz açıldı. Salih seans içinde görev verdi: MAT 471E finansal matematik dersinin ilk beş haftasını sıfırdan anlatan, sonunda çıkmış soru çözen, 3Blue1Brown tarzı yaklaşık 15 dakikalık Manim filmi (Salih beyanı 2026-11-26).",
+      "hedef_tutuldu": true,
+      "kayit": "jarvis/raporlar/seans/seans-teslim-2026-11-26-finmat-film.json",
+      "ortuk": false,
+      "dokunulan": [
+        208
+      ]
+    },
+    {
+      "id": "seans:oda-202611252339-finansal-matematik-filmi",
+      "tur": "seans",
+      "alan": "jarvis",
+      "etiket": "oda-202611252339-finansal-matematik-filmi",
+      "ac_ts": "2026-11-25T23:39:56Z",
+      "kapat_ts": null,
+      "hedef": null,
+      "hedef_tutuldu": null,
+      "kayit": null,
+      "ortuk": true,
+      "dokunulan": [
+        167,
+        168,
+        169,
+        170,
+        171,
+        172,
+        173,
+        174,
+        175,
+        176,
+        177,
+        178,
+        179,
+        180,
+        181,
+        182,
+        183,
+        184,
+        185,
+        186,
+        187,
+        188,
+        189,
+        190,
+        191,
+        192,
+        193,
+        194,
+        195,
+        196,
+        197,
+        198,
+        199,
+        200,
+        201,
+        202,
+        203,
+        204,
+        205,
+        206,
+        207
       ]
     },
     {
@@ -2970,6 +3040,636 @@
       "sirada": true
     },
     {
+      "id": "is:167",
+      "tur": "is",
+      "alan": "jarvis",
+      "durum": "tamam",
+      "etiket": "oda #1 Bölüm 1: Piyasa ve model",
+      "sonraki_eylem": "media/videos/bolum_1/720p30/bolum_1.mp4 var, süresi hedef ± 8 sn içinde ve kare levhasında taşma ya da üst üste binme yok.",
+      "acilis_ts": "2026-11-25T23:39:56Z",
+      "al_ts": "2026-11-25T23:39:56Z",
+      "bitir_ts": "2026-11-25T23:41:40Z",
+      "oturumlar": [
+        "oda-202611252339-finansal-matematik-filmi"
+      ],
+      "sirada": false
+    },
+    {
+      "id": "is:168",
+      "tur": "is",
+      "alan": "jarvis",
+      "durum": "tamam",
+      "etiket": "oda #2 Bölüm 2: Tek adımlı binom modeli",
+      "sonraki_eylem": "media/videos/bolum_2/720p30/bolum_2.mp4 var, süresi hedef ± 8 sn içinde ve kare levhasında taşma ya da üst üste binme yok.",
+      "acilis_ts": "2026-11-25T23:40:01Z",
+      "al_ts": "2026-11-25T23:40:01Z",
+      "bitir_ts": "2026-11-25T23:42:46Z",
+      "oturumlar": [
+        "oda-202611252339-finansal-matematik-filmi"
+      ],
+      "sirada": false
+    },
+    {
+      "id": "is:169",
+      "tur": "is",
+      "alan": "jarvis",
+      "durum": "tamam",
+      "etiket": "oda #3 Bölüm 3: Portföy, getiri, risk",
+      "sonraki_eylem": "media/videos/bolum_3/720p30/bolum_3.mp4 var, süresi hedef ± 8 sn içinde ve kare levhasında taşma ya da üst üste binme yok.",
+      "acilis_ts": "2026-11-25T23:40:05Z",
+      "al_ts": "2026-11-25T23:40:06Z",
+      "bitir_ts": "2026-11-25T23:47:18Z",
+      "oturumlar": [
+        "oda-202611252339-finansal-matematik-filmi"
+      ],
+      "sirada": false
+    },
+    {
+      "id": "is:170",
+      "tur": "is",
+      "alan": "jarvis",
+      "durum": "tamam",
+      "etiket": "oda #4 Bölüm 4: Forward sözleşmesi",
+      "sonraki_eylem": "media/videos/bolum_4/720p30/bolum_4.mp4 var, süresi hedef ± 8 sn içinde ve kare levhasında taşma ya da üst üste binme yok.",
+      "acilis_ts": "2026-11-25T23:40:10Z",
+      "al_ts": "2026-11-25T23:40:11Z",
+      "bitir_ts": "2026-11-25T23:45:00Z",
+      "oturumlar": [
+        "oda-202611252339-finansal-matematik-filmi"
+      ],
+      "sirada": false
+    },
+    {
+      "id": "is:171",
+      "tur": "is",
+      "alan": "jarvis",
+      "durum": "tamam",
+      "etiket": "oda #5 Bölüm 5: Opsiyon fiyatlama, replikasyon",
+      "sonraki_eylem": "media/videos/bolum_5/720p30/bolum_5.mp4 var, süresi hedef ± 8 sn içinde ve kare levhasında taşma ya da üst üste binme yok.",
+      "acilis_ts": "2026-11-25T23:40:15Z",
+      "al_ts": "2026-11-25T23:40:15Z",
+      "bitir_ts": "2026-11-25T23:45:51Z",
+      "oturumlar": [
+        "oda-202611252339-finansal-matematik-filmi"
+      ],
+      "sirada": false
+    },
+    {
+      "id": "is:172",
+      "tur": "is",
+      "alan": "jarvis",
+      "durum": "tamam",
+      "etiket": "oda #6 Bölüm 6: Getiri ve logaritmik getiri",
+      "sonraki_eylem": "media/videos/bolum_6/720p30/bolum_6.mp4 var, süresi hedef ± 8 sn içinde ve kare levhasında taşma ya da üst üste binme yok.",
+      "acilis_ts": "2026-11-25T23:40:20Z",
+      "al_ts": "2026-11-25T23:41:40Z",
+      "bitir_ts": "2026-11-25T23:44:51Z",
+      "oturumlar": [
+        "oda-202611252339-finansal-matematik-filmi"
+      ],
+      "sirada": false
+    },
+    {
+      "id": "is:173",
+      "tur": "is",
+      "alan": "jarvis",
+      "durum": "tamam",
+      "etiket": "oda #7 Bölüm 7: Binom ağacı modeli",
+      "sonraki_eylem": "media/videos/bolum_7/720p30/bolum_7.mp4 var, süresi hedef ± 8 sn içinde ve kare levhasında taşma ya da üst üste binme yok.",
+      "acilis_ts": "2026-11-25T23:40:25Z",
+      "al_ts": "2026-11-25T23:42:46Z",
+      "bitir_ts": "2026-11-25T23:46:33Z",
+      "oturumlar": [
+        "oda-202611252339-finansal-matematik-filmi"
+      ],
+      "sirada": false
+    },
+    {
+      "id": "is:174",
+      "tur": "is",
+      "alan": "jarvis",
+      "durum": "tamam",
+      "etiket": "oda #8 Bölüm 8: Risk-nötr olasılık",
+      "sonraki_eylem": "media/videos/bolum_8/720p30/bolum_8.mp4 var, süresi hedef ± 8 sn içinde ve kare levhasında taşma ya da üst üste binme yok.",
+      "acilis_ts": "2026-11-25T23:40:30Z",
+      "al_ts": "2026-11-25T23:44:51Z",
+      "bitir_ts": "2026-11-25T23:48:14Z",
+      "oturumlar": [
+        "oda-202611252339-finansal-matematik-filmi"
+      ],
+      "sirada": false
+    },
+    {
+      "id": "is:175",
+      "tur": "is",
+      "alan": "jarvis",
+      "durum": "tamam",
+      "etiket": "oda #9 Bölüm 9: Martingale özelliği",
+      "sonraki_eylem": "media/videos/bolum_9/720p30/bolum_9.mp4 var, süresi hedef ± 8 sn içinde ve kare levhasında taşma ya da üst üste binme yok.",
+      "acilis_ts": "2026-11-25T23:40:35Z",
+      "al_ts": "2026-11-25T23:45:01Z",
+      "bitir_ts": "2026-11-25T23:47:39Z",
+      "oturumlar": [
+        "oda-202611252339-finansal-matematik-filmi"
+      ],
+      "sirada": false
+    },
+    {
+      "id": "is:176",
+      "tur": "is",
+      "alan": "jarvis",
+      "durum": "tamam",
+      "etiket": "oda #10 Bölüm 10: Sürekli zaman limiti",
+      "sonraki_eylem": "media/videos/bolum_10/720p30/bolum_10.mp4 var, süresi hedef ± 8 sn içinde ve kare levhasında taşma ya da üst üste binme yok.",
+      "acilis_ts": "2026-11-25T23:40:40Z",
+      "al_ts": "2026-11-25T23:45:51Z",
+      "bitir_ts": "2026-11-25T23:49:32Z",
+      "oturumlar": [
+        "oda-202611252339-finansal-matematik-filmi"
+      ],
+      "sirada": false
+    },
+    {
+      "id": "is:177",
+      "tur": "is",
+      "alan": "jarvis",
+      "durum": "tamam",
+      "etiket": "oda #11 Bölüm 11: Wiener süreci",
+      "sonraki_eylem": "media/videos/bolum_11/720p30/bolum_11.mp4 var, süresi hedef ± 8 sn içinde ve kare levhasında taşma ya da üst üste binme yok.",
+      "acilis_ts": "2026-11-25T23:40:46Z",
+      "al_ts": "2026-11-25T23:46:33Z",
+      "bitir_ts": "2026-11-25T23:52:04Z",
+      "oturumlar": [
+        "oda-202611252339-finansal-matematik-filmi"
+      ],
+      "sirada": false
+    },
+    {
+      "id": "is:178",
+      "tur": "is",
+      "alan": "jarvis",
+      "durum": "tamam",
+      "etiket": "oda #12 Bölüm 12: Stokastik diferansiyel denklem",
+      "sonraki_eylem": "media/videos/bolum_12/720p30/bolum_12.mp4 var, süresi hedef ± 8 sn içinde ve kare levhasında taşma ya da üst üste binme yok.",
+      "acilis_ts": "2026-11-25T23:40:52Z",
+      "al_ts": "2026-11-25T23:47:18Z",
+      "bitir_ts": "2026-11-25T23:50:38Z",
+      "oturumlar": [
+        "oda-202611252339-finansal-matematik-filmi"
+      ],
+      "sirada": false
+    },
+    {
+      "id": "is:179",
+      "tur": "is",
+      "alan": "jarvis",
+      "durum": "tamam",
+      "etiket": "oda #13 Bölüm 13: Çıkmış soru, üç adımlı ağaç",
+      "sonraki_eylem": "media/videos/bolum_13/720p30/bolum_13.mp4 var, süresi hedef ± 8 sn içinde ve kare levhasında taşma ya da üst üste binme yok.",
+      "acilis_ts": "2026-11-25T23:40:57Z",
+      "al_ts": "2026-11-25T23:47:39Z",
+      "bitir_ts": "2026-11-25T23:53:58Z",
+      "oturumlar": [
+        "oda-202611252339-finansal-matematik-filmi"
+      ],
+      "sirada": false
+    },
+    {
+      "id": "is:180",
+      "tur": "is",
+      "alan": "jarvis",
+      "durum": "tamam",
+      "etiket": "oda #14 Bölüm 14: Çıkmış soru, arbitraj avı",
+      "sonraki_eylem": "media/videos/bolum_14/720p30/bolum_14.mp4 var, süresi hedef ± 8 sn içinde ve kare levhasında taşma ya da üst üste binme yok.",
+      "acilis_ts": "2026-11-25T23:41:03Z",
+      "al_ts": "2026-11-25T23:48:14Z",
+      "bitir_ts": "2026-11-25T23:53:45Z",
+      "oturumlar": [
+        "oda-202611252339-finansal-matematik-filmi"
+      ],
+      "sirada": false
+    },
+    {
+      "id": "is:181",
+      "tur": "is",
+      "alan": "jarvis",
+      "durum": "tamam",
+      "etiket": "oda #15 Bölüm 15: Çıkmış soru 3 ve özet",
+      "sonraki_eylem": "media/videos/bolum_15/720p30/bolum_15.mp4 var, süresi hedef ± 8 sn içinde ve kare levhasında taşma ya da üst üste binme yok.",
+      "acilis_ts": "2026-11-25T23:41:08Z",
+      "al_ts": "2026-11-25T23:49:33Z",
+      "bitir_ts": "2026-11-25T23:53:30Z",
+      "oturumlar": [
+        "oda-202611252339-finansal-matematik-filmi"
+      ],
+      "sirada": false
+    },
+    {
+      "id": "is:182",
+      "tur": "is",
+      "alan": "jarvis",
+      "durum": "tamam",
+      "etiket": "oda #16 Bölüm 2 düzeltme: ölçek ve yerleşim",
+      "sonraki_eylem": "bolum_2.mp4 yeniden işlendi, içerik güvenli alanın dikey olarak en az yüzde 70'ini dolduruyor ve son levhada binme ya da taşma yok.",
+      "acilis_ts": "2026-11-25T23:43:11Z",
+      "al_ts": "2026-11-25T23:50:39Z",
+      "bitir_ts": "2026-11-25T23:51:43Z",
+      "oturumlar": [
+        "oda-202611252339-finansal-matematik-filmi"
+      ],
+      "sirada": false
+    },
+    {
+      "id": "is:183",
+      "tur": "is",
+      "alan": "jarvis",
+      "durum": "tamam",
+      "etiket": "oda #17 Bölüm 7 düzeltme: ağaç ölçeği ve histogram ekseni",
+      "sonraki_eylem": "bolum_7.mp4 yeniden işlendi; genel kural ekranında ağaç en az 0,85 ölçekte ve dikeyde ortalı, histogramda yatay eksen sayıları var, son levhada binme yok.",
+      "acilis_ts": "2026-11-25T23:46:56Z",
+      "al_ts": "2026-11-25T23:51:44Z",
+      "bitir_ts": "2026-11-25T23:54:57Z",
+      "oturumlar": [
+        "oda-202611252339-finansal-matematik-filmi"
+      ],
+      "sirada": false
+    },
+    {
+      "id": "is:184",
+      "tur": "is",
+      "alan": "jarvis",
+      "durum": "tamam",
+      "etiket": "oda #18 Bölüm 3 düzeltme: ölçek ve dikey ortalama",
+      "sonraki_eylem": "bolum_3.mp4 yeniden işlendi; her ekranda içerik dikeyde ortalı ve güvenli alanın en az yüzde 70'ini dolduruyor, son levhada binme yok.",
+      "acilis_ts": "2026-11-25T23:47:40Z",
+      "al_ts": "2026-11-25T23:52:04Z",
+      "bitir_ts": "2026-11-25T23:53:22Z",
+      "oturumlar": [
+        "oda-202611252339-finansal-matematik-filmi"
+      ],
+      "sirada": false
+    },
+    {
+      "id": "is:185",
+      "tur": "is",
+      "alan": "jarvis",
+      "durum": "tamam",
+      "etiket": "oda #19 Bölüm 9 düzeltme: ölçek ve dikey ortalama",
+      "sonraki_eylem": "bolum_9.mp4 yeniden işlendi; ağaç boy 40 ve dal etiketleri boy 30, içerik dikeyde ortalı, son levhada binme yok.",
+      "acilis_ts": "2026-11-25T23:48:02Z",
+      "al_ts": "2026-11-25T23:53:23Z",
+      "bitir_ts": "2026-11-25T23:56:38Z",
+      "oturumlar": [
+        "oda-202611252339-finansal-matematik-filmi"
+      ],
+      "sirada": false
+    },
+    {
+      "id": "is:186",
+      "tur": "is",
+      "alan": "jarvis",
+      "durum": "tamam",
+      "etiket": "oda #20 Bölüm 8 düzeltme: ölçek, ortalama, ondalık virgül",
+      "sonraki_eylem": "bolum_8.mp4 yeniden işlendi; sayı doğrusu en az 11 birim ve etiketleri boy 36, p göstergesi virgüllü, içerik dikeyde ortalı, son levhada binme yok.",
+      "acilis_ts": "2026-11-25T23:48:40Z",
+      "al_ts": "2026-11-25T23:53:30Z",
+      "bitir_ts": "2026-11-25T23:56:07Z",
+      "oturumlar": [
+        "oda-202611252339-finansal-matematik-filmi"
+      ],
+      "sirada": false
+    },
+    {
+      "id": "is:187",
+      "tur": "is",
+      "alan": "jarvis",
+      "durum": "tamam",
+      "etiket": "oda #21 Bölüm 10 düzeltme: formül ölçeği ve yürüyüş boyutu",
+      "sonraki_eylem": "bolum_10.mp4 yeniden işlendi; formül sahnelerinde ana formül boy 44 ve üstü, içerik dikeyde ortalı, 11 adımlı yürüyüş grafiği ekranı dolduruyor, son levhada binme yok.",
+      "acilis_ts": "2026-11-25T23:49:55Z",
+      "al_ts": "2026-11-25T23:53:45Z",
+      "bitir_ts": "2026-11-25T23:57:01Z",
+      "oturumlar": [
+        "oda-202611252339-finansal-matematik-filmi"
+      ],
+      "sirada": false
+    },
+    {
+      "id": "is:188",
+      "tur": "is",
+      "alan": "jarvis",
+      "durum": "tamam",
+      "etiket": "oda #22 Bölüm 12 düzeltme: formül ölçeği ve dikey ortalama",
+      "sonraki_eylem": "bolum_12.mp4 yeniden işlendi; formüller boy 44 ve üstü, satırlar dikeyde ortalı, dS denklemi boy 56, son levhada binme yok.",
+      "acilis_ts": "2026-11-25T23:50:59Z",
+      "al_ts": "2026-11-25T23:53:58Z",
+      "bitir_ts": "2026-11-25T23:57:14Z",
+      "oturumlar": [
+        "oda-202611252339-finansal-matematik-filmi"
+      ],
+      "sirada": false
+    },
+    {
+      "id": "is:189",
+      "tur": "is",
+      "alan": "jarvis",
+      "durum": "tamam",
+      "etiket": "oda #23 Bölüm 11 düzeltme: formül ve tablo ölçeği",
+      "sonraki_eylem": "bolum_11.mp4 yeniden işlendi; tablo ekranı dikeyde dolduruyor ve hücreler boy 38 / yazi 26, formül sahneleri boy 44 ve üstü, son levhada binme yok.",
+      "acilis_ts": "2026-11-25T23:52:26Z",
+      "al_ts": "2026-11-25T23:54:58Z",
+      "bitir_ts": "2026-11-25T23:57:40Z",
+      "oturumlar": [
+        "oda-202611252339-finansal-matematik-filmi"
+      ],
+      "sirada": false
+    },
+    {
+      "id": "is:190",
+      "tur": "is",
+      "alan": "jarvis",
+      "durum": "tamam",
+      "etiket": "oda #24 Bölüm 15 düzeltme: ölçek ve kapanış ekranı",
+      "sonraki_eylem": "bolum_15.mp4 yeniden işlendi; kapanış ekranında dört durak yazi 28 ile üst sırada, dS denklemi boy 46 ile ortada, ağaç ve yol altta okunaklı; son levhada binme ve boş ekran yok.",
+      "acilis_ts": "2026-11-25T23:53:59Z",
+      "al_ts": "2026-11-25T23:56:08Z",
+      "bitir_ts": "2026-11-25T23:59:04Z",
+      "oturumlar": [
+        "oda-202611252339-finansal-matematik-filmi"
+      ],
+      "sirada": false
+    },
+    {
+      "id": "is:191",
+      "tur": "is",
+      "alan": "jarvis",
+      "durum": "tamam",
+      "etiket": "oda #25 Bölüm 13 düzeltme: ölçek",
+      "sonraki_eylem": "bolum_13.mp4 yeniden işlendi; ağaç düğümleri boy 34, sağ panel formülleri boy 36 ve üstü, son levhada binme yok.",
+      "acilis_ts": "2026-11-25T23:54:24Z",
+      "al_ts": "2026-11-25T23:56:38Z",
+      "bitir_ts": "2026-11-26T00:00:30Z",
+      "oturumlar": [
+        "oda-202611252339-finansal-matematik-filmi"
+      ],
+      "sirada": false
+    },
+    {
+      "id": "is:192",
+      "tur": "is",
+      "alan": "jarvis",
+      "durum": "tamam",
+      "etiket": "oda #26 Bölüm 14 düzeltme: ölçek",
+      "sonraki_eylem": "bolum_14.mp4 yeniden işlendi; ağaç düğümleri boy 38, dal etiketleri boy 30, denklemler boy 36 ve üstü, son levhada binme yok.",
+      "acilis_ts": "2026-11-25T23:54:36Z",
+      "al_ts": "2026-11-25T23:57:01Z",
+      "bitir_ts": "2026-11-26T00:03:10Z",
+      "oturumlar": [
+        "oda-202611252339-finansal-matematik-filmi"
+      ],
+      "sirada": false
+    },
+    {
+      "id": "is:193",
+      "tur": "is",
+      "alan": "jarvis",
+      "durum": "tamam",
+      "etiket": "oda #27 Anlatım v2: bölüm 1",
+      "sonraki_eylem": "bolum_1.mp4 yeni anlatım satırlarının tamamıyla yeniden işlendi, süre anlatim-v2.md başlığındaki süre ± 5 sn, levhada binme yok.",
+      "acilis_ts": "2026-11-26T00:18:34Z",
+      "al_ts": "2026-11-26T00:18:34Z",
+      "bitir_ts": "2026-11-26T00:22:33Z",
+      "oturumlar": [
+        "oda-202611252339-finansal-matematik-filmi"
+      ],
+      "sirada": false
+    },
+    {
+      "id": "is:194",
+      "tur": "is",
+      "alan": "jarvis",
+      "durum": "tamam",
+      "etiket": "oda #28 Anlatım v2: bölüm 2",
+      "sonraki_eylem": "bolum_2.mp4 yeni anlatım satırlarının tamamıyla yeniden işlendi, süre anlatim-v2.md başlığındaki süre ± 5 sn, levhada binme yok.",
+      "acilis_ts": "2026-11-26T00:18:38Z",
+      "al_ts": "2026-11-26T00:18:39Z",
+      "bitir_ts": "2026-11-26T00:21:45Z",
+      "oturumlar": [
+        "oda-202611252339-finansal-matematik-filmi"
+      ],
+      "sirada": false
+    },
+    {
+      "id": "is:195",
+      "tur": "is",
+      "alan": "jarvis",
+      "durum": "tamam",
+      "etiket": "oda #29 Anlatım v2: bölüm 3",
+      "sonraki_eylem": "bolum_3.mp4 yeni anlatım satırlarının tamamıyla yeniden işlendi, süre anlatim-v2.md başlığındaki süre ± 5 sn, levhada binme yok.",
+      "acilis_ts": "2026-11-26T00:18:43Z",
+      "al_ts": "2026-11-26T00:18:43Z",
+      "bitir_ts": "2026-11-26T00:21:02Z",
+      "oturumlar": [
+        "oda-202611252339-finansal-matematik-filmi"
+      ],
+      "sirada": false
+    },
+    {
+      "id": "is:196",
+      "tur": "is",
+      "alan": "jarvis",
+      "durum": "tamam",
+      "etiket": "oda #30 Anlatım v2 + türetme: bölüm 4",
+      "sonraki_eylem": "bolum_4.mp4 yeni anlatım satırlarının tamamı ve türetme bloğuyla yeniden işlendi, süre anlatim-v2.md başlığındaki süre ± 5 sn, levhada binme yok.",
+      "acilis_ts": "2026-11-26T00:18:49Z",
+      "al_ts": "2026-11-26T00:18:50Z",
+      "bitir_ts": "2026-11-26T00:21:58Z",
+      "oturumlar": [
+        "oda-202611252339-finansal-matematik-filmi"
+      ],
+      "sirada": false
+    },
+    {
+      "id": "is:197",
+      "tur": "is",
+      "alan": "jarvis",
+      "durum": "tamam",
+      "etiket": "oda #31 Anlatım v2: bölüm 5",
+      "sonraki_eylem": "bolum_5.mp4 yeni anlatım satırlarının tamamıyla yeniden işlendi, süre anlatim-v2.md başlığındaki süre ± 5 sn, levhada binme yok.",
+      "acilis_ts": "2026-11-26T00:18:54Z",
+      "al_ts": "2026-11-26T00:18:54Z",
+      "bitir_ts": "2026-11-26T00:21:47Z",
+      "oturumlar": [
+        "oda-202611252339-finansal-matematik-filmi"
+      ],
+      "sirada": false
+    },
+    {
+      "id": "is:198",
+      "tur": "is",
+      "alan": "jarvis",
+      "durum": "tamam",
+      "etiket": "oda #32 Anlatım v2 + türetme: bölüm 6",
+      "sonraki_eylem": "bolum_6.mp4 yeni anlatım satırlarının tamamı ve türetme bloğuyla yeniden işlendi, süre anlatim-v2.md başlığındaki süre ± 5 sn, levhada binme yok.",
+      "acilis_ts": "2026-11-26T00:19:00Z",
+      "al_ts": "2026-11-26T00:21:02Z",
+      "bitir_ts": "2026-11-26T00:27:30Z",
+      "oturumlar": [
+        "oda-202611252339-finansal-matematik-filmi"
+      ],
+      "sirada": false
+    },
+    {
+      "id": "is:199",
+      "tur": "is",
+      "alan": "jarvis",
+      "durum": "tamam",
+      "etiket": "oda #33 Anlatım v2 + türetme: bölüm 7",
+      "sonraki_eylem": "bolum_7.mp4 yeni anlatım satırlarının tamamı ve türetme bloğuyla yeniden işlendi, süre anlatim-v2.md başlığındaki süre ± 5 sn, levhada binme yok.",
+      "acilis_ts": "2026-11-26T00:19:06Z",
+      "al_ts": "2026-11-26T00:21:45Z",
+      "bitir_ts": "2026-11-26T00:25:15Z",
+      "oturumlar": [
+        "oda-202611252339-finansal-matematik-filmi"
+      ],
+      "sirada": false
+    },
+    {
+      "id": "is:200",
+      "tur": "is",
+      "alan": "jarvis",
+      "durum": "tamam",
+      "etiket": "oda #34 Anlatım v2 + türetme: bölüm 8",
+      "sonraki_eylem": "bolum_8.mp4 yeni anlatım satırlarının tamamı ve iki türetme bloğuyla yeniden işlendi, süre anlatim-v2.md başlığındaki süre ± 5 sn, levhada binme yok.",
+      "acilis_ts": "2026-11-26T00:19:12Z",
+      "al_ts": "2026-11-26T00:21:47Z",
+      "bitir_ts": "2026-11-26T00:26:36Z",
+      "oturumlar": [
+        "oda-202611252339-finansal-matematik-filmi"
+      ],
+      "sirada": false
+    },
+    {
+      "id": "is:201",
+      "tur": "is",
+      "alan": "jarvis",
+      "durum": "tamam",
+      "etiket": "oda #35 Anlatım v2 + türetme: bölüm 9",
+      "sonraki_eylem": "bolum_9.mp4 yeni anlatım satırlarının tamamı ve iki türetme bloğuyla yeniden işlendi, süre anlatim-v2.md başlığındaki süre ± 5 sn, levhada binme yok.",
+      "acilis_ts": "2026-11-26T00:19:18Z",
+      "al_ts": "2026-11-26T00:21:58Z",
+      "bitir_ts": "2026-11-26T00:26:42Z",
+      "oturumlar": [
+        "oda-202611252339-finansal-matematik-filmi"
+      ],
+      "sirada": false
+    },
+    {
+      "id": "is:202",
+      "tur": "is",
+      "alan": "jarvis",
+      "durum": "tamam",
+      "etiket": "oda #36 Anlatım v2 + türetme: bölüm 10",
+      "sonraki_eylem": "bolum_10.mp4 yeni anlatım satırlarının tamamı ve iki türetme bloğuyla yeniden işlendi, süre anlatim-v2.md başlığındaki süre ± 5 sn, levhada binme yok.",
+      "acilis_ts": "2026-11-26T00:19:24Z",
+      "al_ts": "2026-11-26T00:22:33Z",
+      "bitir_ts": "2026-11-26T00:29:04Z",
+      "oturumlar": [
+        "oda-202611252339-finansal-matematik-filmi"
+      ],
+      "sirada": false
+    },
+    {
+      "id": "is:203",
+      "tur": "is",
+      "alan": "jarvis",
+      "durum": "tamam",
+      "etiket": "oda #37 Anlatım v2 + türetme: bölüm 11",
+      "sonraki_eylem": "bolum_11.mp4 yeni anlatım satırlarının tamamı ve iki türetme bloğuyla yeniden işlendi, süre anlatim-v2.md başlığındaki süre ± 5 sn, levhada binme yok.",
+      "acilis_ts": "2026-11-26T00:19:31Z",
+      "al_ts": "2026-11-26T00:25:15Z",
+      "bitir_ts": "2026-11-26T00:29:58Z",
+      "oturumlar": [
+        "oda-202611252339-finansal-matematik-filmi"
+      ],
+      "sirada": false
+    },
+    {
+      "id": "is:204",
+      "tur": "is",
+      "alan": "jarvis",
+      "durum": "tamam",
+      "etiket": "oda #38 Anlatım v2: bölüm 12",
+      "sonraki_eylem": "bolum_12.mp4 yeni anlatım satırlarının tamamıyla yeniden işlendi, süre anlatim-v2.md başlığındaki süre ± 5 sn, levhada binme yok.",
+      "acilis_ts": "2026-11-26T00:19:36Z",
+      "al_ts": "2026-11-26T00:26:36Z",
+      "bitir_ts": "2026-11-26T00:28:59Z",
+      "oturumlar": [
+        "oda-202611252339-finansal-matematik-filmi"
+      ],
+      "sirada": false
+    },
+    {
+      "id": "is:205",
+      "tur": "is",
+      "alan": "jarvis",
+      "durum": "tamam",
+      "etiket": "oda #39 Anlatım v2: bölüm 13",
+      "sonraki_eylem": "bolum_13.mp4 yeni anlatım satırlarının tamamıyla yeniden işlendi, süre anlatim-v2.md başlığındaki süre ± 5 sn, levhada binme yok.",
+      "acilis_ts": "2026-11-26T00:19:41Z",
+      "al_ts": "2026-11-26T00:26:43Z",
+      "bitir_ts": "2026-11-26T00:29:11Z",
+      "oturumlar": [
+        "oda-202611252339-finansal-matematik-filmi"
+      ],
+      "sirada": false
+    },
+    {
+      "id": "is:206",
+      "tur": "is",
+      "alan": "jarvis",
+      "durum": "tamam",
+      "etiket": "oda #40 Anlatım v2: bölüm 14",
+      "sonraki_eylem": "bolum_14.mp4 yeni anlatım satırlarının tamamıyla yeniden işlendi, süre anlatim-v2.md başlığındaki süre ± 5 sn, levhada binme yok.",
+      "acilis_ts": "2026-11-26T00:19:47Z",
+      "al_ts": "2026-11-26T00:27:31Z",
+      "bitir_ts": "2026-11-26T00:30:51Z",
+      "oturumlar": [
+        "oda-202611252339-finansal-matematik-filmi"
+      ],
+      "sirada": false
+    },
+    {
+      "id": "is:207",
+      "tur": "is",
+      "alan": "jarvis",
+      "durum": "tamam",
+      "etiket": "oda #41 Anlatım v2: bölüm 15",
+      "sonraki_eylem": "bolum_15.mp4 yeni anlatım satırlarının tamamıyla yeniden işlendi, süre anlatim-v2.md başlığındaki süre ± 5 sn, levhada binme yok.",
+      "acilis_ts": "2026-11-26T00:19:53Z",
+      "al_ts": "2026-11-26T00:29:00Z",
+      "bitir_ts": "2026-11-26T00:31:32Z",
+      "oturumlar": [
+        "oda-202611252339-finansal-matematik-filmi"
+      ],
+      "sirada": false
+    },
+    {
+      "id": "is:208",
+      "tur": "is",
+      "alan": "jarvis",
+      "durum": "acik",
+      "etiket": "Finansal matematik filmi v2: Salih izleme hükmü ve süre kararı (18 dk kalsın ya da türetme bloklarını 11'den 5'e indirip 15,5 dk)",
+      "sonraki_eylem": "Salih filmi izler; bölüm numaralı fark listesi gelirse yalnız o bölümler yeniden işlenir, film yeniden birleştirilir (cc/film/finmat-v1, son-isle2.sh)",
+      "acilis_ts": "2026-11-26T13:11:35Z",
+      "al_ts": null,
+      "bitir_ts": null,
+      "oturumlar": [
+        "2026-11-25-jarvis"
+      ],
+      "sirada": true
+    },
+    {
       "id": "is:16",
       "tur": "is",
       "alan": "span",
@@ -4099,6 +4799,11 @@
     },
     {
       "k": "seans:2026-11-21-jarvis",
+      "h": "seans:2026-11-25-jarvis",
+      "tur": "sonra"
+    },
+    {
+      "k": "seans:2026-11-21-jarvis",
       "h": "is:160",
       "tur": "acti"
     },
@@ -4131,6 +4836,426 @@
       "k": "seans:2026-11-21-jarvis",
       "h": "is:166",
       "tur": "acti"
+    },
+    {
+      "k": "seans:2026-11-25-jarvis",
+      "h": "seans:oda-202611252339-finansal-matematik-filmi",
+      "tur": "sonra"
+    },
+    {
+      "k": "seans:2026-11-25-jarvis",
+      "h": "is:208",
+      "tur": "acti"
+    },
+    {
+      "k": "seans:oda-202611252339-finansal-matematik-filmi",
+      "h": "is:167",
+      "tur": "acti"
+    },
+    {
+      "k": "seans:oda-202611252339-finansal-matematik-filmi",
+      "h": "is:168",
+      "tur": "acti"
+    },
+    {
+      "k": "seans:oda-202611252339-finansal-matematik-filmi",
+      "h": "is:169",
+      "tur": "acti"
+    },
+    {
+      "k": "seans:oda-202611252339-finansal-matematik-filmi",
+      "h": "is:170",
+      "tur": "acti"
+    },
+    {
+      "k": "seans:oda-202611252339-finansal-matematik-filmi",
+      "h": "is:171",
+      "tur": "acti"
+    },
+    {
+      "k": "seans:oda-202611252339-finansal-matematik-filmi",
+      "h": "is:172",
+      "tur": "acti"
+    },
+    {
+      "k": "seans:oda-202611252339-finansal-matematik-filmi",
+      "h": "is:173",
+      "tur": "acti"
+    },
+    {
+      "k": "seans:oda-202611252339-finansal-matematik-filmi",
+      "h": "is:174",
+      "tur": "acti"
+    },
+    {
+      "k": "seans:oda-202611252339-finansal-matematik-filmi",
+      "h": "is:175",
+      "tur": "acti"
+    },
+    {
+      "k": "seans:oda-202611252339-finansal-matematik-filmi",
+      "h": "is:176",
+      "tur": "acti"
+    },
+    {
+      "k": "seans:oda-202611252339-finansal-matematik-filmi",
+      "h": "is:177",
+      "tur": "acti"
+    },
+    {
+      "k": "seans:oda-202611252339-finansal-matematik-filmi",
+      "h": "is:178",
+      "tur": "acti"
+    },
+    {
+      "k": "seans:oda-202611252339-finansal-matematik-filmi",
+      "h": "is:179",
+      "tur": "acti"
+    },
+    {
+      "k": "seans:oda-202611252339-finansal-matematik-filmi",
+      "h": "is:180",
+      "tur": "acti"
+    },
+    {
+      "k": "seans:oda-202611252339-finansal-matematik-filmi",
+      "h": "is:181",
+      "tur": "acti"
+    },
+    {
+      "k": "seans:oda-202611252339-finansal-matematik-filmi",
+      "h": "is:182",
+      "tur": "acti"
+    },
+    {
+      "k": "seans:oda-202611252339-finansal-matematik-filmi",
+      "h": "is:183",
+      "tur": "acti"
+    },
+    {
+      "k": "seans:oda-202611252339-finansal-matematik-filmi",
+      "h": "is:184",
+      "tur": "acti"
+    },
+    {
+      "k": "seans:oda-202611252339-finansal-matematik-filmi",
+      "h": "is:185",
+      "tur": "acti"
+    },
+    {
+      "k": "seans:oda-202611252339-finansal-matematik-filmi",
+      "h": "is:186",
+      "tur": "acti"
+    },
+    {
+      "k": "seans:oda-202611252339-finansal-matematik-filmi",
+      "h": "is:187",
+      "tur": "acti"
+    },
+    {
+      "k": "seans:oda-202611252339-finansal-matematik-filmi",
+      "h": "is:188",
+      "tur": "acti"
+    },
+    {
+      "k": "seans:oda-202611252339-finansal-matematik-filmi",
+      "h": "is:189",
+      "tur": "acti"
+    },
+    {
+      "k": "seans:oda-202611252339-finansal-matematik-filmi",
+      "h": "is:190",
+      "tur": "acti"
+    },
+    {
+      "k": "seans:oda-202611252339-finansal-matematik-filmi",
+      "h": "is:191",
+      "tur": "acti"
+    },
+    {
+      "k": "seans:oda-202611252339-finansal-matematik-filmi",
+      "h": "is:192",
+      "tur": "acti"
+    },
+    {
+      "k": "seans:oda-202611252339-finansal-matematik-filmi",
+      "h": "is:193",
+      "tur": "acti"
+    },
+    {
+      "k": "seans:oda-202611252339-finansal-matematik-filmi",
+      "h": "is:194",
+      "tur": "acti"
+    },
+    {
+      "k": "seans:oda-202611252339-finansal-matematik-filmi",
+      "h": "is:195",
+      "tur": "acti"
+    },
+    {
+      "k": "seans:oda-202611252339-finansal-matematik-filmi",
+      "h": "is:196",
+      "tur": "acti"
+    },
+    {
+      "k": "seans:oda-202611252339-finansal-matematik-filmi",
+      "h": "is:197",
+      "tur": "acti"
+    },
+    {
+      "k": "seans:oda-202611252339-finansal-matematik-filmi",
+      "h": "is:198",
+      "tur": "acti"
+    },
+    {
+      "k": "seans:oda-202611252339-finansal-matematik-filmi",
+      "h": "is:199",
+      "tur": "acti"
+    },
+    {
+      "k": "seans:oda-202611252339-finansal-matematik-filmi",
+      "h": "is:200",
+      "tur": "acti"
+    },
+    {
+      "k": "seans:oda-202611252339-finansal-matematik-filmi",
+      "h": "is:201",
+      "tur": "acti"
+    },
+    {
+      "k": "seans:oda-202611252339-finansal-matematik-filmi",
+      "h": "is:202",
+      "tur": "acti"
+    },
+    {
+      "k": "seans:oda-202611252339-finansal-matematik-filmi",
+      "h": "is:203",
+      "tur": "acti"
+    },
+    {
+      "k": "seans:oda-202611252339-finansal-matematik-filmi",
+      "h": "is:204",
+      "tur": "acti"
+    },
+    {
+      "k": "seans:oda-202611252339-finansal-matematik-filmi",
+      "h": "is:205",
+      "tur": "acti"
+    },
+    {
+      "k": "seans:oda-202611252339-finansal-matematik-filmi",
+      "h": "is:206",
+      "tur": "acti"
+    },
+    {
+      "k": "seans:oda-202611252339-finansal-matematik-filmi",
+      "h": "is:207",
+      "tur": "acti"
+    },
+    {
+      "k": "seans:oda-202611252339-finansal-matematik-filmi",
+      "h": "is:167",
+      "tur": "aldi"
+    },
+    {
+      "k": "seans:oda-202611252339-finansal-matematik-filmi",
+      "h": "is:168",
+      "tur": "aldi"
+    },
+    {
+      "k": "seans:oda-202611252339-finansal-matematik-filmi",
+      "h": "is:169",
+      "tur": "aldi"
+    },
+    {
+      "k": "seans:oda-202611252339-finansal-matematik-filmi",
+      "h": "is:170",
+      "tur": "aldi"
+    },
+    {
+      "k": "seans:oda-202611252339-finansal-matematik-filmi",
+      "h": "is:171",
+      "tur": "aldi"
+    },
+    {
+      "k": "seans:oda-202611252339-finansal-matematik-filmi",
+      "h": "is:172",
+      "tur": "aldi"
+    },
+    {
+      "k": "seans:oda-202611252339-finansal-matematik-filmi",
+      "h": "is:173",
+      "tur": "aldi"
+    },
+    {
+      "k": "seans:oda-202611252339-finansal-matematik-filmi",
+      "h": "is:174",
+      "tur": "aldi"
+    },
+    {
+      "k": "seans:oda-202611252339-finansal-matematik-filmi",
+      "h": "is:175",
+      "tur": "aldi"
+    },
+    {
+      "k": "seans:oda-202611252339-finansal-matematik-filmi",
+      "h": "is:176",
+      "tur": "aldi"
+    },
+    {
+      "k": "seans:oda-202611252339-finansal-matematik-filmi",
+      "h": "is:177",
+      "tur": "aldi"
+    },
+    {
+      "k": "seans:oda-202611252339-finansal-matematik-filmi",
+      "h": "is:178",
+      "tur": "aldi"
+    },
+    {
+      "k": "seans:oda-202611252339-finansal-matematik-filmi",
+      "h": "is:179",
+      "tur": "aldi"
+    },
+    {
+      "k": "seans:oda-202611252339-finansal-matematik-filmi",
+      "h": "is:180",
+      "tur": "aldi"
+    },
+    {
+      "k": "seans:oda-202611252339-finansal-matematik-filmi",
+      "h": "is:181",
+      "tur": "aldi"
+    },
+    {
+      "k": "seans:oda-202611252339-finansal-matematik-filmi",
+      "h": "is:182",
+      "tur": "aldi"
+    },
+    {
+      "k": "seans:oda-202611252339-finansal-matematik-filmi",
+      "h": "is:183",
+      "tur": "aldi"
+    },
+    {
+      "k": "seans:oda-202611252339-finansal-matematik-filmi",
+      "h": "is:184",
+      "tur": "aldi"
+    },
+    {
+      "k": "seans:oda-202611252339-finansal-matematik-filmi",
+      "h": "is:185",
+      "tur": "aldi"
+    },
+    {
+      "k": "seans:oda-202611252339-finansal-matematik-filmi",
+      "h": "is:186",
+      "tur": "aldi"
+    },
+    {
+      "k": "seans:oda-202611252339-finansal-matematik-filmi",
+      "h": "is:187",
+      "tur": "aldi"
+    },
+    {
+      "k": "seans:oda-202611252339-finansal-matematik-filmi",
+      "h": "is:188",
+      "tur": "aldi"
+    },
+    {
+      "k": "seans:oda-202611252339-finansal-matematik-filmi",
+      "h": "is:189",
+      "tur": "aldi"
+    },
+    {
+      "k": "seans:oda-202611252339-finansal-matematik-filmi",
+      "h": "is:190",
+      "tur": "aldi"
+    },
+    {
+      "k": "seans:oda-202611252339-finansal-matematik-filmi",
+      "h": "is:191",
+      "tur": "aldi"
+    },
+    {
+      "k": "seans:oda-202611252339-finansal-matematik-filmi",
+      "h": "is:192",
+      "tur": "aldi"
+    },
+    {
+      "k": "seans:oda-202611252339-finansal-matematik-filmi",
+      "h": "is:193",
+      "tur": "aldi"
+    },
+    {
+      "k": "seans:oda-202611252339-finansal-matematik-filmi",
+      "h": "is:194",
+      "tur": "aldi"
+    },
+    {
+      "k": "seans:oda-202611252339-finansal-matematik-filmi",
+      "h": "is:195",
+      "tur": "aldi"
+    },
+    {
+      "k": "seans:oda-202611252339-finansal-matematik-filmi",
+      "h": "is:196",
+      "tur": "aldi"
+    },
+    {
+      "k": "seans:oda-202611252339-finansal-matematik-filmi",
+      "h": "is:197",
+      "tur": "aldi"
+    },
+    {
+      "k": "seans:oda-202611252339-finansal-matematik-filmi",
+      "h": "is:198",
+      "tur": "aldi"
+    },
+    {
+      "k": "seans:oda-202611252339-finansal-matematik-filmi",
+      "h": "is:199",
+      "tur": "aldi"
+    },
+    {
+      "k": "seans:oda-202611252339-finansal-matematik-filmi",
+      "h": "is:200",
+      "tur": "aldi"
+    },
+    {
+      "k": "seans:oda-202611252339-finansal-matematik-filmi",
+      "h": "is:201",
+      "tur": "aldi"
+    },
+    {
+      "k": "seans:oda-202611252339-finansal-matematik-filmi",
+      "h": "is:202",
+      "tur": "aldi"
+    },
+    {
+      "k": "seans:oda-202611252339-finansal-matematik-filmi",
+      "h": "is:203",
+      "tur": "aldi"
+    },
+    {
+      "k": "seans:oda-202611252339-finansal-matematik-filmi",
+      "h": "is:204",
+      "tur": "aldi"
+    },
+    {
+      "k": "seans:oda-202611252339-finansal-matematik-filmi",
+      "h": "is:205",
+      "tur": "aldi"
+    },
+    {
+      "k": "seans:oda-202611252339-finansal-matematik-filmi",
+      "h": "is:206",
+      "tur": "aldi"
+    },
+    {
+      "k": "seans:oda-202611252339-finansal-matematik-filmi",
+      "h": "is:207",
+      "tur": "aldi"
     },
     {
       "k": "is:1",

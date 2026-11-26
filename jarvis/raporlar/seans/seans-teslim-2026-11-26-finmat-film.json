@@ -1,0 +1,107 @@
+{
+  "hedef": "Hedefsiz açıldı. Salih seans içinde görev verdi: MAT 471E finansal matematik dersinin ilk beş haftasını sıfırdan anlatan, sonunda çıkmış soru çözen, 3Blue1Brown tarzı yaklaşık 15 dakikalık Manim filmi (Salih beyanı 2026-11-26).",
+  "hedef_tutuldu": true,
+  "sapma": "Film v2 18 dakika 0 saniye sürüyor; istenen yaklaşık 15 dakikanın 3 dakika üstünde. Salih'in ikinci turda istediği türetme blokları süreyi uzattı. Süre kararı Salih'te (iş #208).",
+  "ne_degisti": [
+    "Salih ders klasörünü verdi. Dosyalar depo dışında durur: C:\\sistem\\ders-veri\\mat471e.",
+    "Jarvis ders notları 1-5'i (18 sayfa el yazısı tarama) ve 2021 vize sorularını okudu.",
+    "Kısa atlas koşumu Manim kollarını taradı. Manim Community son sürüm 0.22.1 (PyPI, 2026-10-27); kurulu sürüm 0.20.1 ile üretildi.",
+    "Film v1 üretildi: açılış kartı ve 15 bölüm, 931,6 saniye, 1080p (commit 58145533).",
+    "Salih v1 anlatımını fazla sıkışık buldu. Daha hızlı, sadeden ayrıntıya giden anlatım istedi.",
+    "Salih formüllerin nereden geldiğini gösteren ayrı bir ayrıntı türü istedi.",
+    "Film v2 üretildi: 349 kısa anlatım cümlesi ve 11 türetme bloğu, 1080,4 saniye (commit 37293bc9).",
+    "Ortak stil dosyasına Turetme sınıfı eklendi: cc/film/finmat-v1/stil.py.",
+    "Oda 41 görev koşturdu (kütük iş #167-#207): v1 için 26, v2 için 15.",
+    "Ders notunda bir hata bulundu: hafta 1 portföy riski 0,05 yazıyor, aynı girdilerle hesap 0,095 veriyor. Film 0,095 kullanır.",
+    "Hafızaya film anlatımı geri bildirimi yazıldı: feedback-film-anlatim-katmanli-turetme."
+  ],
+  "kararlar": [],
+  "adaylar": [
+    "İşçiler Python ile dosya yazarken LaTeX ters eğik çizgisi denetim karakterine dönüşüyor (\\to sekme, \\big geri silme olur). Aday: film işçi kuralına teslim öncesi denetim karakteri taraması eklenir.",
+    "Paralel Manim işlemesi ortak media/Tex klasöründe dosya kilidi hatası verir. Aday: işçi kuralı baştan bölüm başına ayrı media dizini ister.",
+    "İşçiler ilk turda içeriği küçük ve ekranın üst yarısına yerleştirdi; 15 bölümün 11'i ölçek için geri gitti. Aday: işçi kuralına sayısal ölçek tabanı (ağaç boy 40, ana formül boy 44) baştan yazılır."
+  ],
+  "sonraki_ilk_is": [
+    "Salih film v2'yi izler ve süre kararını verir (iş #208).",
+    "Bölüm numaralı fark listesi gelirse yalnız o bölümler yeniden işlenir ve film yeniden birleştirilir (cc/film/finmat-v1/son-isle2.sh).",
+    "Önceki devir borçları sürer: sorf sınırlı evren geri bildirimi (#166, #162), sistem tanıtım filmi kare denetimi (#149)."
+  ],
+  "yeniden_acma": [
+    "Çıkmış soru çözümleri Jarvis'in çözümüdür. Resmi cevap anahtarı gelirse üç soru bölümü yeniden denetlenir.",
+    "Film baştan sona gerçek zamanlı izlenmedi; kare levhalarıyla denetlendi. Salih akış ya da tempo kusuru bildirirse ilgili bölüm yeniden açılır.",
+    "Ders notlarındaki el yazısı Jarvis tarafından okundu. Yanlış okunan formül bildirilirse ilgili bölüm düzeltilir."
+  ],
+  "salih_karar": [
+    "Film v2 süresi: 18 dakikada kalsın mı, türetme blokları 11'den 5'e inip 15,5 dakikaya mı dönsün (iş #208).",
+    "Push beyanı: jarvis main origin'in önünde.",
+    "Önceki seanslardan bekleyenler sürer: sorf sınırlı evren geri bildirimi, karar masası 20 M2 ve M3, sistem tanıtım ve CatBoost filmleri izleme hükmü."
+  ],
+  "baglar": {
+    "karar": [],
+    "pr": [],
+    "durum": [
+      208
+    ]
+  },
+  "sayaclar": {
+    "model": "Fable 5.2",
+    "kutu": 0,
+    "soru_dogru": 0,
+    "soru_yanlis": 0,
+    "pratik_salih_beyani": "yok"
+  },
+  "hasat": {
+    "ozutler": [
+      "Animasyon başına tek yoğun cümle anlaşılmadı; aynı görselde 2-4 kısa cümle (sade fikir, terim, ayrıntı) Salih'in istediği akışı verdi.",
+      "Formülün ara adımlarını gösteren ayrı blok süreyi uzatır: 11 blok 2,5 dakika ekledi.",
+      "Anlatım metnini Jarvis yazıp işçiye yalnız zamanlama bırakınca v2'de hiçbir bölüm geri gitmedi; v1'de 15 bölümün 11'i geri gitmişti.",
+      "Kare levhası yerleşim kusurunu yakalar, tempo kusurunu yakalamaz; çok hızlı geçen sonuç ekranları ancak yarım saniye aralıklı karelerle görüldü."
+    ],
+    "olcum": "atlas alt-ajanı: 55339 token, 11 araç çağrısı, 90 sn (harness bildirimi). Oda işçileri için toplam token ölçümü çıkarılmadı."
+  },
+  "kapanis": {
+    "hareket_tablo": "PASS",
+    "silver_saglik": "cikis 0; WARN 3 tur (yetim 639, format 5, koken 1)",
+    "skill_esik": "7 cift, yeni sapma 0",
+    "kural_sayaci": "18, OK",
+    "baglam_seyri": "bu oturum (1b9d13f7) statik onek 96111 > 60000 uyarisi",
+    "hafiza_ayna": "49 dosya, yeni 1, degisen 1",
+    "test_kapisi": "cargo build + lake build + 2 hook testi gecti; FAIL 0",
+    "bayat_cekim": "kuyruk 19, cekilen 0/3",
+    "hasat_kontrol": "1 aday kurallar bu kayitta (ingest'e girmedi) · 2 acik pipeline yok · 3 oda kosumlarinin tahmin-gercek kaydi yok · 4 paralel oturum var, dosyalarina dokunulmadi",
+    "atlanan": [
+      "bayat canli cekim",
+      "ingest turu",
+      "sicak katman FIFO onerisi (kapsul dondu)",
+      "kosum-sonuc.jsonl satirlari (oda gorevleri icin yazilmadi)"
+    ]
+  },
+  "sema": "seans-teslim v1 (Karar 121/122)",
+  "alan": "jarvis",
+  "oturum": "2026-11-25-jarvis",
+  "tarih": "2026-11-26",
+  "etiket": "finmat-film",
+  "olcum": {
+    "ac_ts": "2026-11-25T19:55:54Z",
+    "kapat_ts": "2026-11-26T13:13:05Z",
+    "git": {
+      "head": "37293bc9",
+      "dal": "main",
+      "since": "2026-11-25T19:55:54Z",
+      "commit_sayisi": 2,
+      "commitler": [
+        "37293bc9 [icra] Financial math film v2: faster layered narration (349 short lines), 11 derivation blocks, v1 sources kept under v1-kaynak",
+        "58145533 [icra] Financial math explainer film v1 sources (MAT 471E weeks 1-5 + past exam questions): 16 Manim sections, shared style, script, worker rules, receipt, poster"
+      ],
+      "degisen_dosya_sayisi": 46
+    },
+    "durum": {
+      "acilan": [
+        208
+      ],
+      "alinan": [],
+      "bitirilen": [],
+      "acik_kalan": 33
+    }
+  }
+}

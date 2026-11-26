@@ -1,13 +1,13 @@
 yol,yol_bicimi,sayi,dosya_sayisi,ilk_dosya,ilk_kayit
-tools/hareket-tablo.py,yol,144,80,arsiv/kuyruk-arsiv/senaryo-defteri-arsiv-2026-08-21.md,arsiv/kuyruk-arsiv/senaryo-defteri-arsiv-2026-08-21.md#14-27#8cc35c63
+tools/hareket-tablo.py,yol,146,82,arsiv/kuyruk-arsiv/senaryo-defteri-arsiv-2026-08-21.md,arsiv/kuyruk-arsiv/senaryo-defteri-arsiv-2026-08-21.md#14-27#8cc35c63
+veri/bronz/hareket-olay.jsonl,yol,101,81,AGENTS.md,AGENTS.md#14-14#a3e75978
 tools/ambar-tablo.py,yol,99,19,cc/gorev/2026-08/gorev-2026-08-21-1.md,cc/gorev/2026-08/gorev-2026-08-21-1.md#51-68#47da1de8
-veri/bronz/hareket-olay.jsonl,yol,99,79,AGENTS.md,AGENTS.md#14-14#a3e75978
 tools/atlas-derle.py,yol,70,43,arsiv/kuyruk-arsiv/fikir-kutusu-arsivi-2026-09-09.md,arsiv/kuyruk-arsiv/fikir-kutusu-arsivi-2026-09-09.md#9-9#85be9226
 tools/silver-saglik.py,yol,69,37,cc/devir/devir-2026-09-09-opus-parti34.md,cc/devir/devir-2026-09-09-opus-parti34.md#83-83#bf1b2d94
 tools/paralel-kapi.py,yol,53,31,cc/devir/devir-2026-08-31-opus-icra.md,cc/devir/devir-2026-08-31-opus-icra.md#107-107#8a4cfc3b
 tools/anakronizm-denetim.py,yol,51,16,arsiv/kuyruk-arsiv/senaryo-defteri-arsiv-2026-08-29.md,arsiv/kuyruk-arsiv/senaryo-defteri-arsiv-2026-08-29.md#33-36#7801731c
+veri/bronz/prompt-olay.jsonl,yol,51,51,arsiv/worktree-kalinti-2026-11-10/omp-rust-p1/takipsiz/jarvis/raporlar/2026-10-17-son-50-prompt.md,arsiv/worktree-kalinti-2026-11-10/omp-rust-p1/takipsiz/jarvis/raporlar/2026-10-17-son-50-prompt.md#3-3#e8e3510a
 tools/acilis-kapilari.py,yol,50,16,arsiv/kuyruk-arsiv/senaryo-defteri-arsivi-2026-09-21.md,arsiv/kuyruk-arsiv/senaryo-defteri-arsivi-2026-09-21.md#58-58#4aa6ea78
-veri/bronz/prompt-olay.jsonl,yol,50,50,arsiv/worktree-kalinti-2026-11-10/omp-rust-p1/takipsiz/jarvis/raporlar/2026-10-17-son-50-prompt.md,arsiv/worktree-kalinti-2026-11-10/omp-rust-p1/takipsiz/jarvis/raporlar/2026-10-17-son-50-prompt.md#3-3#e8e3510a
 tools/d2-eval.py,yol,48,18,cc/denetci-kalibrasyon/paket-5.md,cc/denetci-kalibrasyon/paket-5.md#3-4#6bb1132e
 .claude/CLAUDE.md,yol,47,30,arsiv/kuyruk-arsiv/senaryo-defteri-arsivi-2026-09-21.md,arsiv/kuyruk-arsiv/senaryo-defteri-arsivi-2026-09-21.md#55-55#3fdb2fee
 silver-saglik.py,ciplak_ad,44,25,arsiv/kuyruk-arsiv/senaryo-defteri-arsiv-2026-09-04.md,arsiv/kuyruk-arsiv/senaryo-defteri-arsiv-2026-09-04.md#38-44#837685b5
@@ -142,6 +142,7 @@ tools/pano-akis.py,yol,12,7,cc/rapor/2026-08/rapor-2026-08-29-ib39-atlas-derleme
 Desktop/repo/data-company-vehicle-scoring/src/features.py,yol,11,2,raporlar/hareket/hareket-gunlugu-2026-09-03.md,raporlar/hareket/hareket-gunlugu-2026-09-03.md#37-37#9aa2d274
 agent-view.md,ciplak_ad,11,5,raporlar/2026-07/2026-07-26-LOJIK-onerme-formu.md,raporlar/2026-07/2026-07-26-LOJIK-onerme-formu.md#493-497#bce86ee8
 başlangıç/gunluk/2026-08-17.md,yol,11,2,raporlar/hareket/hareket-gunlugu-2026-08-17.md,raporlar/hareket/hareket-gunlugu-2026-08-17.md#257-257#9f34eb1f
+bolum_N.py,ciplak_ad,11,5,cc/film/catboost-v1/ISCI-ORTAK.md,cc/film/catboost-v1/ISCI-ORTAK.md#3-3#14eee9a6
 cc/gorev-2026-08-17-3.md,yol,11,4,cc/rapor/2026-08/rapor-2026-08-17-3.md,cc/rapor/2026-08/rapor-2026-08-17-3.md#3-3#37d21f1d
 cc/gorev-2026-08-18-2.md,yol,11,4,cc/pipeline/pipeline-2026-08-18-kolon-katmani.md,cc/pipeline/pipeline-2026-08-18-kolon-katmani.md#18-18#b9bf011a
 cc/gorev-2026-08-30-ib07-description-eval.md,yol,11,6,cc/gorev/2026-08/gorev-2026-08-30-ib07-description-eval.md,cc/gorev/2026-08/gorev-2026-08-30-ib07-description-eval.md#13-13#128e90b6
@@ -327,7 +328,6 @@ INSAN-pasif-ogrenme.md,ciplak_ad,6,5,cc/gorev/2026-07/gorev-2026-07-26-1.md,cc/g
 arsiv/kapsul-YYYY-MM-DD.md,yol,6,5,.claude/skills/seans-kapanis/SKILL.md,.claude/skills/seans-kapanis/SKILL.md#60-60#b31b5756
 audit.jsonl,ciplak_ad,6,4,arsiv/kuyruk-arsiv/senaryo-defteri-arsiv-2026-08-17.md,arsiv/kuyruk-arsiv/senaryo-defteri-arsiv-2026-08-17.md#405-405#40d574d6
 başlangıç/ingest-semasi.md,yol,6,5,cc/pipeline/pipeline-2026-08-14-ingest-semasi.md,cc/pipeline/pipeline-2026-08-14-ingest-semasi.md#12-12#aa360f33
-bolum_N.py,ciplak_ad,6,3,cc/film/catboost-v1/ISCI-ORTAK.md,cc/film/catboost-v1/ISCI-ORTAK.md#3-3#14eee9a6
 cc/gorev-2026-07-22-1.md,yol,6,6,cc/gorev/2026-08/gorev-2026-08-21-arastirma-borclari.md,cc/gorev/2026-08/gorev-2026-08-21-arastirma-borclari.md#78-78#9281ff47
 cc/gorev-2026-07-30-10.md,yol,6,6,cc/defter.md,cc/defter.md#34-34#790f60db
 cc/gorev-2026-08-03-2.md,yol,6,5,cc/gorev/2026-08/gorev-2026-08-03-2.md,cc/gorev/2026-08/gorev-2026-08-03-2.md#4-4#fb882eac
@@ -1420,6 +1420,7 @@ bronz/prompt-olay.jsonl,yol,1,1,veri/README.md,veri/README.md#89-89#9052af89
 bu_dosya.py,ciplak_ad,1,1,cc/rapor/2026-07/rapor-2026-07-30-11.md,cc/rapor/2026-07/rapor-2026-07-30-11.md#334-363#59c9e4aa
 bugunku_ihale_degerlendirme.py,ciplak_ad,1,1,kuyruk/build-tartisma-notlari.md,kuyruk/build-tartisma-notlari.md#166-166#4f15703e
 c/Users/sasah/.claude/projects/C--sistem-sistem/memory/MEMORY.md,yol,1,1,raporlar/hareket/hareket-gunlugu-2026-10-14.md,raporlar/hareket/hareket-gunlugu-2026-10-14.md#85-85#3641544b
+c/Users/sasah/.claude/projects/C--sistem-sistem/memory/project-sorf.md,yol,1,1,raporlar/hareket/hareket-gunlugu-2026-11-21.md,raporlar/hareket/hareket-gunlugu-2026-11-21.md#259-259#6c69c7ac
 c/Users/sasah/AppData/Local/Temp/claude/d37de251d0e91747/bf8369c3-f2c4-4402-9814-e87f2e8e8283/scratchpad/karar-130.md,yol,1,1,raporlar/hareket/hareket-gunlugu-2026-11-11.md,raporlar/hareket/hareket-gunlugu-2026-11-11.md#145-145#91bff955
 c/gunluk/.claude/settings.json,yol,1,1,raporlar/hareket/hareket-gunlugu-2026-10-14.md,raporlar/hareket/hareket-gunlugu-2026-10-14.md#17-17#5c5bc7d8
 c/sistem/sistem/KURULUM.md,yol,1,1,raporlar/hareket/hareket-gunlugu-2026-10-16.md,raporlar/hareket/hareket-gunlugu-2026-10-16.md#16-16#c790702e

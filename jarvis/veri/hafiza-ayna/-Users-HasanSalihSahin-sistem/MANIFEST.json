@@ -1,16 +1,16 @@
 {
  "anahtar": "C--sistem-sistem",
  "kaynak": "C:\\Users\\sasah/.claude/projects/C--sistem-sistem/memory",
- "uretim": "2026-11-25",
+ "uretim": "2026-11-26",
  "karar": "Karar 104 M3 (2026-09-20)",
- "dosya_sayisi": 48,
+ "dosya_sayisi": 49,
  "kaynakta_yok": [],
  "dosyalar": [
   {
    "ad": "MEMORY.md",
-   "sha256": "b5eb469a7720cc8050d3f9c82e9a43bf76155db3fa2ea05c2e79f3b62c79ed9d",
-   "bayt": 7478,
-   "kaynak_mtime": "2026-11-21T05:34:30",
+   "sha256": "d9b5a2892fa2a41386c2e162e540c03088c41dfaf937361315f068685a543057",
+   "bayt": 7736,
+   "kaynak_mtime": "2026-11-26T16:12:12",
    "durum": "ayna"
   },
   {
@@ -74,6 +74,13 @@
    "sha256": "e77e41d2f48625aadde1ae8c84bf9d2aec4bb8ecf50476c9a0a2a1166b289d2a",
    "bayt": 2629,
    "kaynak_mtime": "2026-09-22T18:41:43",
+   "durum": "ayna"
+  },
+  {
+   "ad": "feedback-film-anlatim-katmanli-turetme.md",
+   "sha256": "3409ca94c51e4f20d1d0d410236809f6828a3edb37e3a7a9fa6bda19f1b92a29",
+   "bayt": 1795,
+   "kaynak_mtime": "2026-11-26T16:12:07",
    "durum": "ayna"
   },
   {

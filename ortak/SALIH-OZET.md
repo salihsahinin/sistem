@@ -1,30 +1,10 @@
-# Sistem özeti (Salih için) · AS-OF 2026-11-23 · üretici `durum ozet` (Karar 122; kaynak `ortak/durum-olay.jsonl` + seans kayıtları)
+# Sistem özeti (Salih için) · AS-OF 2026-11-26 · üretici `durum ozet` (Karar 122; kaynak `ortak/durum-olay.jsonl` + seans kayıtları)
 
 Bu dosya her seans kapanışında yeniden üretilir. Elle düzenlenmez. Görsel: `ortak/graf/akis-<alan>.svg`.
 
 ## jarvis
 
-**Konum:** seans `2026-11-21-jarvis` (kapandı 2026-11-23). Hedef: sorf demosu: gerçekçilik yerine Minecraft / sandbox / uygun oyun motoru evreninde yaptırmak (Salih beyanı 2026-11-21). Hedef tutuldu.
-
-**Son seansta ne değişti**
-- Salih sorf demosunun yönünü değiştirdi: gerçekçi kampüs yerine blok evren. Evren seçimi Godot blok evren oldu.
-- sorf'a blok evren modu eklendi: kampüs OpenStreetMap bina ve yol verisinden 1 m bloklara çevrildi (commit 9c1d78c).
-- Salih 10 kampüs fotoğrafı verdi. Fotoğraflar depo dışında durur: C:\sistem\sorf-veri\itu-fotograflar.
-- Blok paleti fotoğraflardan k-means ile çıkarıldı (veri/blok-palet.json). Üç renk gözle okundu ve dosyada işaretlendi.
-- Bayır modu eklendi: Arı Kapı'dan Merkezi Derslik'e 956 m, 40 m iniş, bunnyhop (commit ccdb080).
-- Bayır modu sınırlı evrene çevrildi: yolun 45 m çevresi, 0,5 m blok, basamaklı arazi, fotoğraf ayrıntıları (commit 5242be1).
-- sorf testleri altı modda geçti. Bayır testinde bot yalnız 19 m yürür.
-- Hafızada sorf kaydı yön değişikliğiyle güncellendi.
-
-**Senin kararını bekleyen**
-- Push beyanı: jarvis main origin'in önünde; sorf blok-evren dalı yerelde, push ve PR yok.
-- Sınırlı evren demosu için geri bildirim.
-- Karar masası 20: M2 ve M3 hâlâ cevap bekliyor.
-- Sistem tanıtım filmi ve CatBoost filmi için izleme hükmü.
-
-**Sapma:** Seans 2026-11-21'de açıldı, Salih durdurdu; kapanış ritüeli 2026-11-23'te koştu. İş jarvis deposu dışında, sorf ürün deposunda yapıldı.
-
-Kayıt: `jarvis/raporlar/seans/seans-teslim-2026-11-23-sorf-blok-evren.json`
+**Konum:** seans `oda-202611252339-finansal-matematik-filmi` (açık).
 
 **Sırada (girdileri tamam)**
 - #20 Python araçlarının Rust'a taşınması (Karar 117 EK-3, 5b): 59 araç, 7 parti. Sonraki adım: parti 1 omp'de (worktree omp-rust-p1); sonra parti 2-7 sırayla.
@@ -52,6 +32,7 @@ Kayıt: `jarvis/raporlar/seans/seans-teslim-2026-11-23-sorf-blok-evren.json`
 - #163 Durak 3: rampalar blok diline çevrilir (şimdi pürüzsüz pastel prizma, evrenle uyumsuz). Sonraki adım: rampa yüzüne blok malzemesi + basamaklı siluet dene.
 - #164 Durak 4: fotoğraflardaki yapıların model eliyle yazımı (heykel, MED cephesi, lamba, baba) veri/blok-yapilar.json. Sonraki adım: fotoğraf konumu yok; yerleşimi Salih söyler ya da OSM adlı binaya bağlanır.
 - #166 Durak 1c: sınırlı evren (yol çevresi 45 m, 0,5 m blok, basamaklı arazi, fotoğraf ayrıntıları); Salih beyanı: dinamik haritada yüksek doğruluk olmuyor, sınırlı evrende detay artır. Sonraki adım: Salih oynar, geri bildirim verir; sonraki detay turu o listeyle.
+- #208 Finansal matematik filmi v2: Salih izleme hükmü ve süre kararı (18 dk kalsın ya da türetme bloklarını 11'den 5'e indirip 15,5 dk). Sonraki adım: Salih filmi izler; bölüm numaralı fark listesi gelirse yalnız o bölümler yeniden işlenir, film yeniden birleştirilir (cc/film/finmat-v1, son-isle2.sh).
 
 **Bekler (girdisi açık)**
 - #35 Karar 118 M1: atlas-kosum doğrudan kodlu akışa geçer (pilot şartı kalktı): emir şeması JSON/Lean + Workflow + Rust V26/done + JSON teslim bekler: #21.
