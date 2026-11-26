@@ -41,6 +41,7 @@ jarvis: {
   seans_2026_11_21_jarvis: {label: "seans 2026-11-21-jarvis\n2026-11-23\nhedef: sorf demosu: gerçekçilik yerine Minecraft / sandbox / uygun … ✓"; class: seans}
   seans_2026_11_25_jarvis: {label: "seans 2026-11-25-jarvis\n2026-11-26\nhedef: Hedefsiz açıldı. Salih seans içinde görev verdi: MAT 471E fi… ✓"; class: seans}
   seans_oda_202611252339_finansal_matematik_filmi: {label: "seans oda-202611252339-finansal-matematik-filmi\nörtük · 2026-11-25"; class: seans}
+  seans_2026_11_26_jarvis: {label: "seans 2026-11-26-jarvis\n2026-11-26\nhedef: MAT 471E sınavı öncesi çıkmış soru filmi: hafta 1-4 kapsamın… ✓"; class: seans}
   is1: {label: "#1 hook geçişi Rust'a"; class: [tamam]}
   is3: {label: "#3 Rust taşıma parti 2 (OMP)"; class: [tamam]}
   is4: {label: "#4 md→Lean kalan kural dosyaları"; class: [tamam]}
@@ -247,6 +248,8 @@ jarvis: {
   is206: {label: "#206 oda #40 Anlatım v2: bölüm 14"; class: [tamam]}
   is207: {label: "#207 oda #41 Anlatım v2: bölüm 15"; class: [tamam]}
   is208: {label: "#208 Finansal matematik filmi v2: Salih izleme hükmü …\nSalih filmi izler; bölüm numaralı fark listesi gelirse y…"; class: [acik; sirada]}
+  is209: {label: "#209 MAT 471E cikmis soru filmi: 4 soru (uc adimli ag…"; class: [tamam]}
+  is210: {label: "#210 Finansal matematik bilgi tabani: ogrenme/finansa…"; class: [tamam]}
   is1 -> is11: girdi
   is4 -> is14: girdi
   is3 -> is17: girdi
@@ -539,6 +542,7 @@ jarvis: {
   seans_2026_11_21_jarvis -> is166: açtı {style.stroke: "#7048e8"; style.stroke-dash: 2}
   seans_2026_11_25_jarvis -> seans_oda_202611252339_finansal_matematik_filmi: sonra {style.stroke: "#7048e8"; style.bold: true}
   seans_2026_11_25_jarvis -> is208: açtı {style.stroke: "#7048e8"; style.stroke-dash: 2}
+  seans_oda_202611252339_finansal_matematik_filmi -> seans_2026_11_26_jarvis: sonra {style.stroke: "#7048e8"; style.bold: true}
   seans_oda_202611252339_finansal_matematik_filmi -> is167: açtı {style.stroke: "#7048e8"; style.stroke-dash: 2}
   seans_oda_202611252339_finansal_matematik_filmi -> is168: açtı {style.stroke: "#7048e8"; style.stroke-dash: 2}
   seans_oda_202611252339_finansal_matematik_filmi -> is169: açtı {style.stroke: "#7048e8"; style.stroke-dash: 2}
@@ -580,4 +584,8 @@ jarvis: {
   seans_oda_202611252339_finansal_matematik_filmi -> is205: açtı {style.stroke: "#7048e8"; style.stroke-dash: 2}
   seans_oda_202611252339_finansal_matematik_filmi -> is206: açtı {style.stroke: "#7048e8"; style.stroke-dash: 2}
   seans_oda_202611252339_finansal_matematik_filmi -> is207: açtı {style.stroke: "#7048e8"; style.stroke-dash: 2}
+  seans_2026_11_26_jarvis -> is209: açtı {style.stroke: "#7048e8"; style.stroke-dash: 2}
+  seans_2026_11_26_jarvis -> is210: açtı {style.stroke: "#7048e8"; style.stroke-dash: 2}
+  seans_2026_11_26_jarvis -> is209: bitirdi {style.stroke: "#2f9e44"; style.stroke-dash: 2}
+  seans_2026_11_26_jarvis -> is210: bitirdi {style.stroke: "#2f9e44"; style.stroke-dash: 2}
 }

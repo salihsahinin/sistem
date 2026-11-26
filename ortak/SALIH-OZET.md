@@ -4,7 +4,29 @@ Bu dosya her seans kapanışında yeniden üretilir. Elle düzenlenmez. Görsel:
 
 ## jarvis
 
-**Konum:** seans `oda-202611252339-finansal-matematik-filmi` (açık).
+**Konum:** seans `2026-11-26-jarvis` (kapandı 2026-11-26). Hedef: MAT 471E sınavı öncesi çıkmış soru filmi: hafta 1-4 kapsamında 4 çıkmış soru, tüm işlemler ayrıntılı (Salih beyanı 2026-11-26).. Hedef tutuldu.
+
+**Son seansta ne değişti**
+- Salih sınava bir buçuk saat kala çıkmış soru filmi istedi ve sınıftan gelen üç tahmini iletti.
+- Jarvis çıkmış sorular klasörünü taradı: 2021 vize (4 soru), 2021 final, ödev 1-2 ve bir öğrenci çözümü.
+- Dört soru seçildi: üç adımlı ağaç, d < r < u ispatı, senaryo ağacında arbitraj, Wiener ile rastgele yürüyüş.
+- Jarvis dört Manim sahnesini kendisi yazdı; ortak yardımcı dosya yardim.py adım adım çözüm kalıbını taşır.
+- Film üretildi: dört soru, 856,9 saniye, 720p; tek dosya 6,0 MB, soru başına dosyalar 1,1-1,8 MB (commit f15b3a2e).
+- Salih süre ve internet kısıtı bildirdi; Jarvis denetim turlarını atladı ve her soruyu biter bitmez ayrı gönderdi.
+- Salih sınavdan çıktı ve çalışma durumunu beyan etti: kitaptan call opsiyonlara kadar, kalanı filmlerden; martingale ve sonrası anlaşılmadı sayılır.
+- Finansal matematik bilgi tabanı kuruldu: ogrenme/finansal-matematik (12 bölüm, 4 soru ve 23 kavram sayfası; şema, index, kütük; commit 85945e9f).
+- Bilgi tabanı sayfaları Salih'in beyanına göre durum alanı taşır; sonraki öğretim martingale özelliğinden başlar.
+- Hafızaya bilgi tabanı ve çalışma durumu kaydı yazıldı: project-finmat-bilgi-tabani-durum.
+
+**Senin kararını bekleyen**
+- Push beyanı: jarvis main origin'in önünde.
+- Film v2 süresi: 18 dakikada kalsın mı, 15,5 dakikaya mı insin (iş #208).
+- Bilgi tabanı şemalarında durum alanı ortak kural olsun mu (bu seansın üçüncü adayı).
+- Önceki seanslardan bekleyenler sürer: sorf sınırlı evren geri bildirimi, karar masası 20 M2 ve M3, sistem tanıtım ve CatBoost filmleri izleme hükmü.
+
+**Sapma:** Dört sorudan biri (d < r < u ispatı) çıkmış sorularda doğrudan yok; sınıfın sınav tahminidir ve Salih'in ilettiği geri bildirimle seçildi. Film kare levhalarıyla bir kez denetlendi, baştan sona gerçek zamanlı izlenmedi (Salih süre kısıtı nedeniyle denetim turlarını atlattı).
+
+Kayıt: `jarvis/raporlar/seans/seans-teslim-2026-11-26-finmat-cikmis.json`
 
 **Sırada (girdileri tamam)**
 - #20 Python araçlarının Rust'a taşınması (Karar 117 EK-3, 5b): 59 araç, 7 parti. Sonraki adım: parti 1 omp'de (worktree omp-rust-p1); sonra parti 2-7 sırayla.

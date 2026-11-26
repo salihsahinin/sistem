@@ -1,0 +1,117 @@
+{
+  "hedef": "MAT 471E sınavı öncesi çıkmış soru filmi: hafta 1-4 kapsamında 4 çıkmış soru, tüm işlemler ayrıntılı (Salih beyanı 2026-11-26).",
+  "hedef_tutuldu": true,
+  "sapma": "Dört sorudan biri (d < r < u ispatı) çıkmış sorularda doğrudan yok; sınıfın sınav tahminidir ve Salih'in ilettiği geri bildirimle seçildi. Film kare levhalarıyla bir kez denetlendi, baştan sona gerçek zamanlı izlenmedi (Salih süre kısıtı nedeniyle denetim turlarını atlattı).",
+  "ne_degisti": [
+    "Salih sınava bir buçuk saat kala çıkmış soru filmi istedi ve sınıftan gelen üç tahmini iletti.",
+    "Jarvis çıkmış sorular klasörünü taradı: 2021 vize (4 soru), 2021 final, ödev 1-2 ve bir öğrenci çözümü.",
+    "Dört soru seçildi: üç adımlı ağaç, d < r < u ispatı, senaryo ağacında arbitraj, Wiener ile rastgele yürüyüş.",
+    "Jarvis dört Manim sahnesini kendisi yazdı; ortak yardımcı dosya yardim.py adım adım çözüm kalıbını taşır.",
+    "Film üretildi: dört soru, 856,9 saniye, 720p; tek dosya 6,0 MB, soru başına dosyalar 1,1-1,8 MB (commit f15b3a2e).",
+    "Salih süre ve internet kısıtı bildirdi; Jarvis denetim turlarını atladı ve her soruyu biter bitmez ayrı gönderdi.",
+    "Salih sınavdan çıktı ve çalışma durumunu beyan etti: kitaptan call opsiyonlara kadar, kalanı filmlerden; martingale ve sonrası anlaşılmadı sayılır.",
+    "Finansal matematik bilgi tabanı kuruldu: ogrenme/finansal-matematik (12 bölüm, 4 soru ve 23 kavram sayfası; şema, index, kütük; commit 85945e9f).",
+    "Bilgi tabanı sayfaları Salih'in beyanına göre durum alanı taşır; sonraki öğretim martingale özelliğinden başlar.",
+    "Hafızaya bilgi tabanı ve çalışma durumu kaydı yazıldı: project-finmat-bilgi-tabani-durum."
+  ],
+  "kararlar": [],
+  "adaylar": [
+    "Süre baskılı film işinde Jarvis'in sahneleri kendisi yazması ve her bölümü yazılır yazılmaz arka planda işletmesi dört sahneyi tek turda çalıştırdı. Aday: acil film işi için bu akış işçi kuralının yanına ikinci yol olarak yazılır.",
+    "Film sahnelerinde içerik yine ekranın üst yarısında ve küçük kaldı (önceki seansın üçüncü adayıyla aynı kusur). Aday: stil.py içine sayısal ölçek tabanı ve dikey ortalama yardımcısı eklenir.",
+    "Finansal matematik bilgi tabanı sayfaları durum alanı taşıyor; lineer cebir tabanı taşımıyor. Aday: bilgi tabanı şemalarında durum alanı ortak kural olur mu, Salih karar verir."
+  ],
+  "sonraki_ilk_is": [
+    "Sınav sonucu ya da yeni beyan gelince bilgi tabanındaki durum tablosu güncellenir (ogrenme/finansal-matematik/README.md).",
+    "Finansal matematik öğretimi sürerse başlangıç noktası martingale özelliğidir: bölüm 09, sonra 10, 11, 12.",
+    "Salih film v2'nin süre kararını verir (iş #208).",
+    "Önceki devir borçları sürer: sorf sınırlı evren geri bildirimi (#166, #162), sistem tanıtım filmi kare denetimi (#149)."
+  ],
+  "yeniden_acma": [
+    "Çıkmış soru çözümleri Jarvis'in çözümüdür. Resmi cevap anahtarı ya da sınav kâğıdı gelirse dört soru sayfası yeniden denetlenir.",
+    "Bilgi tabanı sayfaları kitaptan değil film senaryosundan özütlendi. Kitap metni eklenirse sayfalar ikinci kaynakla teyit edilir.",
+    "Durum alanı ölçüm değil beyandır. Salih bir konuyu anladığını ya da anlamadığını bildirirse ilgili sayfalar güncellenir.",
+    "Soru 3 b şıkkında öğrenci puanının neden kırıldığı Jarvis'in çıkarımıdır; kaynak yalnız puan notu ve öğrenci çözümüdür."
+  ],
+  "salih_karar": [
+    "Push beyanı: jarvis main origin'in önünde.",
+    "Film v2 süresi: 18 dakikada kalsın mı, 15,5 dakikaya mı insin (iş #208).",
+    "Bilgi tabanı şemalarında durum alanı ortak kural olsun mu (bu seansın üçüncü adayı).",
+    "Önceki seanslardan bekleyenler sürer: sorf sınırlı evren geri bildirimi, karar masası 20 M2 ve M3, sistem tanıtım ve CatBoost filmleri izleme hükmü."
+  ],
+  "baglar": {
+    "karar": [],
+    "pr": [],
+    "durum": [
+      209,
+      210
+    ]
+  },
+  "sayaclar": {
+    "model": "Fable 5.2",
+    "kutu": 0,
+    "soru_dogru": 0,
+    "soru_yanlis": 0,
+    "pratik_salih_beyani": "yok"
+  },
+  "hasat": {
+    "ozutler": [
+      "Sınav öncesi dar sürede dört soruluk film, yazım ve işleme boru hattı gibi akıtılınca tek turda çıktı; soru başına ayrı dosya göndermek Salih'in beklemesini kısalttı.",
+      "Öğrenci çözümündeki puan notu hangi şıkta puan kırıldığını gösterdi; çıkmış soru taramasında çözüm kâğıtları da okunmalı.",
+      "Salih'in çalışma durumu beyanı bilgi tabanına sayfa düzeyinde işlenince sonraki öğretimin başlangıç noktası tek satırla bulunur oldu.",
+      "Levhaya tek bakış bozuk kareyi yakalar; küçük yazı ve üst yarı yerleşimi ancak ölçek kuralıyla önlenir."
+    ],
+    "olcum": "Uc Sonnet alt-ajani bilgi tabani sayfalarini yazdi: toplam 400288 token, 69 arac cagrisi, sureler 130 + 161 + 155 sn (harness bildirimi)."
+  },
+  "kapanis": {
+    "hareket_tablo": "PASS",
+    "silver_saglik": "cikis 0; WARN 4 tur (C6 2, yetim 639, format 5, koken 1)",
+    "skill_esik": "7 cift, yeni sapma 0",
+    "kural_sayaci": "18, OK",
+    "baglam_seyri": "bu oturum (ba49fedd) max baglam 315435, 107 tur 128K ustunde; statik onek 95857 > 60000 uyarisi",
+    "hafiza_ayna": "50 dosya, yeni 1, degisen 1",
+    "test_kapisi": "cargo build + lake build + 2 hook testi gecti; FAIL 0",
+    "bayat_cekim": "kuyruk 19, cekilen 0/3",
+    "hasat_kontrol": "1 aday kurallar bu kayitta (ingest'e girmedi) · 2 acik pipeline yok · 3 alt-ajan kosumlarinin tahmin-gercek kaydi yok · 4 paralel oturum varsayildi, dosyalarina dokunulmadi",
+    "atlanan": [
+      "bayat canli cekim",
+      "ingest turu",
+      "film makbuzu (makbuz.json) yazilmadi",
+      "kosum-sonuc.jsonl satirlari (alt-ajan gorevleri icin yazilmadi)"
+    ]
+  },
+  "sema": "seans-teslim v1 (Karar 121/122)",
+  "alan": "jarvis",
+  "oturum": "2026-11-26-jarvis",
+  "tarih": "2026-11-26",
+  "etiket": "finmat-cikmis",
+  "olcum": {
+    "ac_ts": "2026-11-26T13:16:44Z",
+    "kapat_ts": "2026-11-26T19:18:46Z",
+    "git": {
+      "head": "85945e9f",
+      "dal": "main",
+      "since": "2026-11-26T13:16:44Z",
+      "commit_sayisi": 2,
+      "commitler": [
+        "85945e9f [icra] Financial math knowledge base: ogrenme/finansal-matematik (12 chapter pages, 4 past-exam question pages, 23 concept pages, index, schema, log); per-page study status from Salih's statement of 2026-11-26",
+        "f15b3a2e [icra] Financial math past-exam film: 4 worked questions (3-step tree, d<r<u proof, scenario tree arbitrage, Wiener vs random walk), 720p sources"
+      ],
+      "degisen_dosya_sayisi": 50
+    },
+    "durum": {
+      "acilan": [
+        209,
+        210
+      ],
+      "alinan": [
+        209,
+        210
+      ],
+      "bitirilen": [
+        209,
+        210
+      ],
+      "acik_kalan": 33
+    }
+  }
+}

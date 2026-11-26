@@ -1,30 +1,30 @@
 anahtar_id,tur,deger,durum,replaced_by,gecerli_bas,gecerli_bitis,referans_sayisi,sicak_referans_sayisi,ilk_gorulme,son_gorulme
-anahtar_terim:ana-sira,anahtar_terim,ana-sira,gozlenen,,,,1199,42,2026-09-18T14:46:54+03:00,2026-11-23T03:07:06+03:00
+anahtar_terim:ana-sira,anahtar_terim,ana-sira,gozlenen,,,,1199,42,2026-09-18T14:46:54+03:00,2026-11-26T16:14:07+03:00
 anahtar_terim:antitez,anahtar_terim,antitez,gozlenen,,,,3956,29,2026-09-18T14:46:54+03:00,2026-11-11T15:44:42+03:00
-anahtar_terim:atlas,anahtar_terim,atlas,gozlenen,,,,2925,34,2026-09-18T14:46:54+03:00,2026-11-23T03:07:06+03:00
+anahtar_terim:atlas,anahtar_terim,atlas,gozlenen,,,,2926,34,2026-09-18T14:46:54+03:00,2026-11-26T16:14:07+03:00
 anahtar_terim:celiski,anahtar_terim,celiski,gozlenen,,,,2207,84,2026-09-18T14:46:54+03:00,2026-11-11T15:44:42+03:00
 anahtar_terim:cowork,anahtar_terim,cowork,gozlenen,,,,750,37,2026-09-18T14:46:54+03:00,2026-11-11T15:08:09+03:00
 anahtar_terim:damitma,anahtar_terim,damitma,gozlenen,,,,961,52,2026-09-18T14:46:54+03:00,2026-11-11T15:10:45+03:00
-anahtar_terim:gunaydin,anahtar_terim,gunaydin,gozlenen,,,,461,48,2026-09-18T14:46:54+03:00,2026-11-23T03:07:06+03:00
-anahtar_terim:hakem,anahtar_terim,hakem,gozlenen,,,,3873,72,2026-09-18T14:46:54+03:00,2026-11-23T03:07:06+03:00
+anahtar_terim:gunaydin,anahtar_terim,gunaydin,gozlenen,,,,461,48,2026-09-18T14:46:54+03:00,2026-11-26T16:14:07+03:00
+anahtar_terim:hakem,anahtar_terim,hakem,gozlenen,,,,3873,72,2026-09-18T14:46:54+03:00,2026-11-26T16:14:07+03:00
 anahtar_terim:halusinasyon,anahtar_terim,halusinasyon,gozlenen,,,,862,42,2026-09-18T14:46:54+03:00,2026-11-11T15:08:09+03:00
 anahtar_terim:ingest,anahtar_terim,ingest,gozlenen,,,,1513,76,2026-09-18T14:46:54+03:00,2026-11-11T15:10:45+03:00
 anahtar_terim:kapsul,anahtar_terim,kapsul,gozlenen,,,,2361,67,2026-09-18T14:46:54+03:00,2026-11-16T14:52:44+03:00
 anahtar_terim:katman-1,anahtar_terim,katman-1,gozlenen,,,,1496,73,2026-09-18T14:46:54+03:00,2026-11-11T15:44:42+03:00
 anahtar_terim:katman-2,anahtar_terim,katman-2,gozlenen,,,,405,12,2026-09-18T14:46:54+03:00,2026-11-11T15:10:45+03:00
 anahtar_terim:pano,anahtar_terim,pano,gozlenen,,,,1145,38,2026-09-18T14:46:54+03:00,2026-11-11T15:44:42+03:00
-anahtar_terim:pipeline,anahtar_terim,pipeline,gozlenen,,,,1282,31,2026-09-18T14:46:54+03:00,2026-11-23T03:07:06+03:00
-anahtar_terim:seans basi,anahtar_terim,seans basi,gozlenen,,,,244,23,2026-09-18T14:46:54+03:00,2026-11-23T03:07:06+03:00
+anahtar_terim:pipeline,anahtar_terim,pipeline,gozlenen,,,,1282,31,2026-09-18T14:46:54+03:00,2026-11-26T16:14:07+03:00
+anahtar_terim:seans basi,anahtar_terim,seans basi,gozlenen,,,,244,23,2026-09-18T14:46:54+03:00,2026-11-26T16:14:07+03:00
 anahtar_terim:seans bitimi,anahtar_terim,seans bitimi,gozlenen,,,,150,7,2026-09-18T14:46:54+03:00,2026-11-23T03:07:06+03:00
-anahtar_terim:sema,anahtar_terim,sema,gozlenen,,,,3931,135,2026-09-18T14:46:54+03:00,2026-11-21T05:32:50+03:00
-anahtar_terim:skill,anahtar_terim,skill,gozlenen,,,,9804,311,2026-09-18T14:46:54+03:00,2026-11-25T22:54:49+03:00
-anahtar_terim:staj,anahtar_terim,staj,gozlenen,,,,791,57,2026-09-18T14:46:54+03:00,2026-11-23T03:07:06+03:00
-anahtar_terim:terminal,anahtar_terim,terminal,gozlenen,,,,408,15,2026-09-18T14:46:54+03:00,2026-11-23T03:07:06+03:00
+anahtar_terim:sema,anahtar_terim,sema,gozlenen,,,,3937,135,2026-09-18T14:46:54+03:00,2026-11-26T16:14:07+03:00
+anahtar_terim:skill,anahtar_terim,skill,gozlenen,,,,9814,311,2026-09-18T14:46:54+03:00,2026-11-26T16:14:07+03:00
+anahtar_terim:staj,anahtar_terim,staj,gozlenen,,,,791,57,2026-09-18T14:46:54+03:00,2026-11-26T16:14:07+03:00
+anahtar_terim:terminal,anahtar_terim,terminal,gozlenen,,,,408,15,2026-09-18T14:46:54+03:00,2026-11-26T16:14:07+03:00
 anahtar_terim:tuzuk,anahtar_terim,tuzuk,gozlenen,,,,1174,66,2026-09-18T14:46:54+03:00,2026-11-11T15:08:09+03:00
 anahtar_terim:uyucam,anahtar_terim,uyucam,gozlenen,,,,52,5,2026-09-18T14:46:54+03:00,2026-11-11T14:48:05+03:00
 anahtar_terim:vardiya,anahtar_terim,vardiya,gozlenen,,,,1314,88,2026-09-18T14:46:54+03:00,2026-11-11T15:05:22+03:00
-anahtar_terim:workflow,anahtar_terim,workflow,gozlenen,,,,1167,15,2026-09-18T14:46:54+03:00,2026-11-25T22:54:49+03:00
-anahtar_terim:yan-oturum,anahtar_terim,yan-oturum,gozlenen,,,,513,10,2026-09-18T14:46:54+03:00,2026-11-23T03:07:06+03:00
+anahtar_terim:workflow,anahtar_terim,workflow,gozlenen,,,,1168,15,2026-09-18T14:46:54+03:00,2026-11-26T16:14:07+03:00
+anahtar_terim:yan-oturum,anahtar_terim,yan-oturum,gozlenen,,,,513,10,2026-09-18T14:46:54+03:00,2026-11-26T16:14:07+03:00
 anahtar_terim:zarf,anahtar_terim,zarf,gozlenen,,,,189,18,2026-09-18T14:46:54+03:00,2026-11-11T15:10:45+03:00
 kart:K-002,kart,K-002,gozlenen,,,,61,1,2026-09-18T14:46:54+03:00,2026-11-11T15:05:22+03:00
 kart:K-003,kart,K-003,gozlenen,,,,6,1,2026-09-18T14:46:54+03:00,2026-11-11T15:05:20+03:00
@@ -60,13 +60,13 @@ skill:karar-kaydet,skill,karar-kaydet,gozlenen,,,,70,7,2026-09-18T14:46:54+03:00
 skill:karar-masasi,skill,karar-masasi,gozlenen,,,,111,4,2026-09-18T14:46:54+03:00,2026-11-23T03:07:06+03:00
 skill:karar-modeli,skill,karar-modeli,gozlenen,,,,229,10,2026-09-18T14:46:54+03:00,2026-11-11T15:10:45+03:00
 skill:lojik-ceviri,skill,lojik-ceviri,gozlenen,,,,34,2,2026-09-18T14:46:54+03:00,2026-11-11T15:05:20+03:00
-skill:ogren,skill,ogren,gozlenen,,,,205,7,2026-09-18T14:46:54+03:00,2026-11-23T03:07:06+03:00
+skill:ogren,skill,ogren,gozlenen,,,,205,7,2026-09-18T14:46:54+03:00,2026-11-26T16:14:07+03:00
 skill:pipeline-kosum,skill,pipeline-kosum,gozlenen,,,,95,3,2026-09-18T14:46:54+03:00,2026-11-11T15:05:20+03:00
-skill:seans-acilis,skill,seans-acilis,gozlenen,,,,546,10,2026-09-18T14:46:54+03:00,2026-11-25T22:54:49+03:00
-skill:seans-kapanis,skill,seans-kapanis,gozlenen,,,,542,14,2026-09-18T14:46:54+03:00,2026-11-23T03:07:06+03:00
+skill:seans-acilis,skill,seans-acilis,gozlenen,,,,547,10,2026-09-18T14:46:54+03:00,2026-11-26T16:14:07+03:00
+skill:seans-kapanis,skill,seans-kapanis,gozlenen,,,,544,14,2026-09-18T14:46:54+03:00,2026-11-26T16:14:07+03:00
 skill:sinav-grill,skill,sinav-grill,gozlenen,,,,49,5,2026-09-18T14:46:54+03:00,2026-11-11T15:08:09+03:00
 skill:skill-kapisi,skill,skill-kapisi,gozlenen,,,,208,10,2026-09-18T14:46:54+03:00,2026-11-11T15:08:09+03:00
-skill:sokrates,skill,sokrates,gozlenen,,,,368,45,2026-10-29T17:04:49+03:00,2026-11-23T03:07:06+03:00
+skill:sokrates,skill,sokrates,gozlenen,,,,368,45,2026-10-29T17:04:49+03:00,2026-11-26T16:14:07+03:00
 skill:wiki-sayfa-yaz,skill,wiki-sayfa-yaz,gozlenen,,,,58,1,2026-09-18T14:46:54+03:00,2026-11-11T15:08:09+03:00
 skill:yol-planla,skill,yol-planla,gozlenen,,,,63,2,2026-09-18T14:46:54+03:00,2026-11-11T15:05:20+03:00
 tuzuk_madde:m.1,tuzuk_madde,m.1,gozlenen,,,,25,2,2026-09-18T14:46:54+03:00,2026-11-11T14:48:06+03:00
@@ -315,6 +315,7 @@ wiki_sayfa:T1,wiki_sayfa,T1,gozlenen,,,,3,0,2026-09-18T14:46:54+03:00,2026-09-18
 wiki_sayfa:T2,wiki_sayfa,T2,gozlenen,,,,3,0,2026-09-18T14:46:54+03:00,2026-09-18T14:46:54+03:00
 wiki_sayfa:[cog ...,wiki_sayfa,[cog ...,gozlenen,,,,1,0,2026-09-18T14:46:54+03:00,2026-09-18T14:46:54+03:00
 wiki_sayfa:[end,wiki_sayfa,[end,gozlenen,,,,1,0,2026-09-18T14:46:54+03:00,2026-09-18T14:46:54+03:00
+wiki_sayfa:^,wiki_sayfa,^,gozlenen,,,,1,0,2026-11-26T16:14:07+03:00,2026-11-26T16:14:07+03:00
 wiki_sayfa:ad,wiki_sayfa,ad,gozlenen,,,,1,1,2026-09-18T14:46:54+03:00,2026-09-18T14:46:54+03:00
 wiki_sayfa:adversarial-hayatta-kalma,wiki_sayfa,adversarial-hayatta-kalma,gozlenen,,,,13,0,2026-09-18T14:46:54+03:00,2026-11-11T15:05:22+03:00
 wiki_sayfa:ai2ai-rapor-formati,wiki_sayfa,ai2ai-rapor-formati,gozlenen,,,,7,0,2026-09-18T14:46:54+03:00,2026-11-11T14:49:10+03:00
@@ -333,10 +334,10 @@ wiki_sayfa:dosya,wiki_sayfa,dosya,gozlenen,,,,1,0,2026-09-18T14:46:54+03:00,2026
 wiki_sayfa:feedback-anlatim-bicimi-dogrudan,wiki_sayfa,feedback-anlatim-bicimi-dogrudan,gozlenen,,,,5,0,2026-09-20T17:10:04+03:00,2026-09-20T17:10:04+03:00
 wiki_sayfa:feedback-bash-heredoc-tek-tirnak,wiki_sayfa,feedback-bash-heredoc-tek-tirnak,gozlenen,,,,1,0,2026-10-26T23:35:18+03:00,2026-10-26T23:35:18+03:00
 wiki_sayfa:feedback-claude-md-kisa-tut,wiki_sayfa,feedback-claude-md-kisa-tut,gozlenen,,,,3,0,2026-09-20T17:10:04+03:00,2026-09-20T17:10:04+03:00
-wiki_sayfa:feedback-demo-ciktisini-her-iterasyonda-goster,wiki_sayfa,feedback-demo-ciktisini-her-iterasyonda-goster,gozlenen,,,,2,0,2026-11-21T05:32:50+03:00,2026-11-23T03:07:06+03:00
+wiki_sayfa:feedback-demo-ciktisini-her-iterasyonda-goster,wiki_sayfa,feedback-demo-ciktisini-her-iterasyonda-goster,gozlenen,,,,3,0,2026-11-21T05:32:50+03:00,2026-11-26T16:14:07+03:00
 wiki_sayfa:feedback-ders-elle-pratik-adimi,wiki_sayfa,feedback-ders-elle-pratik-adimi,gozlenen,,,,2,0,2026-09-20T17:10:04+03:00,2026-09-20T17:10:04+03:00
 wiki_sayfa:feedback-ders-kitabi-formati,wiki_sayfa,feedback-ders-kitabi-formati,gozlenen,,,,1,0,2026-11-21T05:32:50+03:00,2026-11-21T05:32:50+03:00
-wiki_sayfa:feedback-ders-tempo-tek-fikir,wiki_sayfa,feedback-ders-tempo-tek-fikir,gozlenen,,,,1,0,2026-11-11T11:04:24+03:00,2026-11-11T11:04:24+03:00
+wiki_sayfa:feedback-ders-tempo-tek-fikir,wiki_sayfa,feedback-ders-tempo-tek-fikir,gozlenen,,,,2,0,2026-11-11T11:04:24+03:00,2026-11-26T16:14:07+03:00
 wiki_sayfa:feedback-dogrulama-butcesi-hedefleme,wiki_sayfa,feedback-dogrulama-butcesi-hedefleme,gozlenen,,,,1,0,2026-09-22T21:41:49+03:00,2026-09-22T21:41:49+03:00
 wiki_sayfa:feedback-dosya-teslimi-finder,wiki_sayfa,feedback-dosya-teslimi-finder,gozlenen,,,,6,0,2026-09-20T17:10:04+03:00,2026-10-25T21:16:42+03:00
 wiki_sayfa:feedback-gorsel-anlatim-atifli,wiki_sayfa,feedback-gorsel-anlatim-atifli,gozlenen,,,,3,0,2026-09-20T17:10:04+03:00,2026-10-25T21:16:42+03:00

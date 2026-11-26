@@ -4,8 +4,8 @@
     "uretici": "durum graf",
     "tarih": "2026-11-26",
     "alan": null,
-    "dugum_sayisi": 232,
-    "kenar_sayisi": 398,
+    "dugum_sayisi": 235,
+    "kenar_sayisi": 403,
     "not": "türetilmiş görünüm; kaynak ortak/durum-olay.jsonl; gövde deterministik"
   },
   "dugumler": [
@@ -563,6 +563,22 @@
         205,
         206,
         207
+      ]
+    },
+    {
+      "id": "seans:2026-11-26-jarvis",
+      "tur": "seans",
+      "alan": "jarvis",
+      "etiket": "2026-11-26-jarvis",
+      "ac_ts": "2026-11-26T13:16:44Z",
+      "kapat_ts": "2026-11-26T19:18:46Z",
+      "hedef": "MAT 471E sınavı öncesi çıkmış soru filmi: hafta 1-4 kapsamında 4 çıkmış soru, tüm işlemler ayrıntılı (Salih beyanı 2026-11-26).",
+      "hedef_tutuldu": true,
+      "kayit": "jarvis/raporlar/seans/seans-teslim-2026-11-26-finmat-cikmis.json",
+      "ortuk": false,
+      "dokunulan": [
+        209,
+        210
       ]
     },
     {
@@ -3670,6 +3686,36 @@
       "sirada": true
     },
     {
+      "id": "is:209",
+      "tur": "is",
+      "alan": "jarvis",
+      "durum": "tamam",
+      "etiket": "MAT 471E cikmis soru filmi: 4 soru (uc adimli agac, d<r<u ispati, senaryo agaci arbitraj, Wiener ve rastgele yuruyus), 14 dk 17 sn, 720p",
+      "sonraki_eylem": "Salih fark listesi verirse ilgili soru yeniden islenir (cc/film/finmat-cikmis/isle.sh N)",
+      "acilis_ts": "2026-11-26T19:15:05Z",
+      "al_ts": "2026-11-26T19:15:08Z",
+      "bitir_ts": "2026-11-26T19:15:08Z",
+      "oturumlar": [
+        "2026-11-26-jarvis"
+      ],
+      "sirada": false
+    },
+    {
+      "id": "is:210",
+      "tur": "is",
+      "alan": "jarvis",
+      "durum": "tamam",
+      "etiket": "Finansal matematik bilgi tabani: ogrenme/finansal-matematik (12 bolum + 4 soru + 23 kavram sayfasi, durum alani Salih beyaniyla)",
+      "sonraki_eylem": "Sonraki finmat ogretimi martingale ozelliginden baslar (README Durum tablosu); kitap metni gelirse ikinci kaynak olarak eklenir",
+      "acilis_ts": "2026-11-26T19:15:05Z",
+      "al_ts": "2026-11-26T19:15:08Z",
+      "bitir_ts": "2026-11-26T19:17:16Z",
+      "oturumlar": [
+        "2026-11-26-jarvis"
+      ],
+      "sirada": false
+    },
+    {
       "id": "is:16",
       "tur": "is",
       "alan": "span",
@@ -4849,6 +4895,11 @@
     },
     {
       "k": "seans:oda-202611252339-finansal-matematik-filmi",
+      "h": "seans:2026-11-26-jarvis",
+      "tur": "sonra"
+    },
+    {
+      "k": "seans:oda-202611252339-finansal-matematik-filmi",
       "h": "is:167",
       "tur": "acti"
     },
@@ -5256,6 +5307,26 @@
       "k": "seans:oda-202611252339-finansal-matematik-filmi",
       "h": "is:207",
       "tur": "aldi"
+    },
+    {
+      "k": "seans:2026-11-26-jarvis",
+      "h": "is:209",
+      "tur": "acti"
+    },
+    {
+      "k": "seans:2026-11-26-jarvis",
+      "h": "is:210",
+      "tur": "acti"
+    },
+    {
+      "k": "seans:2026-11-26-jarvis",
+      "h": "is:209",
+      "tur": "bitirdi"
+    },
+    {
+      "k": "seans:2026-11-26-jarvis",
+      "h": "is:210",
+      "tur": "bitirdi"
     },
     {
       "k": "is:1",

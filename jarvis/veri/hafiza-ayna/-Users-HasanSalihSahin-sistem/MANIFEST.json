@@ -3,14 +3,14 @@
  "kaynak": "C:\\Users\\sasah/.claude/projects/C--sistem-sistem/memory",
  "uretim": "2026-11-26",
  "karar": "Karar 104 M3 (2026-09-20)",
- "dosya_sayisi": 49,
+ "dosya_sayisi": 50,
  "kaynakta_yok": [],
  "dosyalar": [
   {
    "ad": "MEMORY.md",
-   "sha256": "d9b5a2892fa2a41386c2e162e540c03088c41dfaf937361315f068685a543057",
-   "bayt": 7736,
-   "kaynak_mtime": "2026-11-26T16:12:12",
+   "sha256": "e081c6e521d74a6c246f43ef080e926c66b62bd57fd2ad8c0b0b5cf1efa28d9f",
+   "bayt": 7974,
+   "kaynak_mtime": "2026-11-26T22:14:50",
    "durum": "ayna"
   },
   {
@@ -298,6 +298,13 @@
    "sha256": "5c402dec21b66dd6f4171c561ee16f92c120d19e57e84cc1f52136bc8d57f156",
    "bayt": 1422,
    "kaynak_mtime": "2026-09-22T18:41:43",
+   "durum": "ayna"
+  },
+  {
+   "ad": "project-finmat-bilgi-tabani-durum.md",
+   "sha256": "a50a3ff2aa0fabf4ff60d96ec570bb3d8dd557faa3536660b4ce1339b5da30c6",
+   "bayt": 1436,
+   "kaynak_mtime": "2026-11-26T22:14:48",
    "durum": "ayna"
   },
   {

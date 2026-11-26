@@ -36,3 +36,4 @@
 - [sorf ürünü](project-sorf.md) — C:\sistem\sorf, salihsahinin/sorf; ana hedef gerçekçi world model demosu, modeller araç; darboğaz gerçek görsel veri
 - [Ders kitabı formatı](feedback-ders-kitabi-formati.md) — Salih 11-11: kutu kutu yerine sıfırdan, sayfa sayfa kitap anlatımı; taban mat. müh. lisans; soru Salih'in yan kanalında
 - [Film anlatımı katmanlı + türetme bloğu](feedback-film-anlatim-katmanli-turetme.md) — Salih 11-26: animasyon başına tek yoğun cümle yok; hızlı akan sadeden ayrıntıya kısa cümleler + "formül nereden geliyor" blokları; süre uzarsa söyle
+- [Finmat bilgi tabanı + çalışma durumu](project-finmat-bilgi-tabani-durum.md) — 11-26: ogrenme/finansal-matematik; kitaptan call opsiyona kadar, kalan film; martingale ve sonrası anlaşılmadı sayılır, öğretim oradan başlar
