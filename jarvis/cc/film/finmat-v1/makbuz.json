@@ -1,31 +1,33 @@
 {
  "schema": "herakles.film-receipt.v1",
- "film": "finmat-v1",
+ "film": "finmat-v2",
  "tarih": "2026-11-26",
  "konu": "MAT 471E finansal matematik, hafta 1-5 sıfırdan + çıkmış sorular",
- "sure_sn": 931.6,
+ "sure_sn": 1080.4,
  "bolum_sn": [
   9.1,
-  48.5,
-  60.8,
-  57.1,
-  59.3,
-  68.9,
-  61.3,
-  66.4,
-  59.7,
-  62.6,
-  65.9,
+  51.3,
+  59.2,
+  61.7,
+  71.1,
+  71.7,
+  75.4,
+  78.8,
+  83.7,
+  84.5,
+  94.3,
+  87.1,
+  56.3,
   64.4,
-  54.8,
-  66.6,
-  66.9,
-  59.3
+  70.2,
+  61.8
  ],
  "kaynak": [
   "stil.py",
   "isci-ortak.md",
+  "isci-v2.md",
   "senaryo.md",
+  "anlatim-v2.md",
   "bolum_0.py",
   "bolum_1.py",
   "bolum_2.py",
@@ -43,24 +45,37 @@
   "bolum_14.py",
   "bolum_15.py"
  ],
- "source_digest": "408641c3a4a9c4449a77ba2a8c889d02c336f58b906c079344ec0a0d7a1a9f08",
+ "source_digest": "434124c7c1583cdea7f2b6e8d4b90cee34b8b3ed43de5e1f7f2113b4db114079",
  "cikti": {
-  "mp4": "raporlar/2026-11/2026-11-26-finmat-film-v1.mp4",
-  "sha256": "f09a2edef0d0ab6642a699a9061d05a3bb569004367f54c6544a3670fea70f4f",
-  "poster": "raporlar/2026-11/2026-11-26-finmat-film-v1-poster.png",
+  "mp4": "raporlar/2026-11/2026-11-26-finmat-film-v2.mp4",
+  "sha256": "09ad4bcdb05de1bf4b7f025139f055e76d9462e8b0d87f2f8dcebc2335fb2f35",
+  "kucuk_kopya": "raporlar/2026-11/2026-11-26-finmat-film-v2-kucuk.mp4 (aynı film, x264 crf 27)",
+  "poster": "raporlar/2026-11/2026-11-26-finmat-film-v2-poster.png",
   "cozunurluk": "1920x1080, 30 kare/sn, h264"
  },
  "girdi": "ders notları 1-5 (el yazısı tarama) ve 2021 vize/ödev soruları; depo dışı C:\\sistem\\ders-veri\\mat471e",
- "uretim": "jarvis-oda 26 görev (kütük iş #167-#192): 15 ilk yazım + 11 düzeltme, Sonnet 5.5 ve Opus 5.5 işçiler; bölüm 0, 10, 13, 14 son düzeltmeleri Jarvis; Manim Community 0.20.1, ffmpeg concat",
+ "v1": {
+  "mp4": "raporlar/2026-11/2026-11-26-finmat-film-v1.mp4",
+  "sure_sn": 931.6,
+  "kaynak": "cc/film/finmat-v1/v1-kaynak/ ve commit 58145533"
+ },
+ "v2_degisiklik": [
+  "Salih eleştirisi: animasyon başına açıklama fazla sıkışık; daha hızlı metin akışı, sadeden ayrıntıya",
+  "anlatım: 349 kısa cümle (v1: 123 cümle); cümle geçişi 0,34 sn; yazı boyu 25",
+  "11 'nereden geliyor?' türetme bloğu (bölüm 4, 6, 7, 8, 9, 10, 11); stil.Turetme",
+  "süre 931,6 sn -> 1080.4 sn; artış türetme bloklarından"
+ ],
+ "uretim": "jarvis-oda 41 görev (kütük iş #167-#207): v1 için 26, v2 için 15; Sonnet 5.5 ve Opus 5.5 işçiler; son düzeltmeler Jarvis; Manim Community 0.20.1, ffmpeg concat",
  "kapilar": {
-  "sourceParity": "geçti: her bölümün sayıları senaryodaki denetim sayılarıyla tuttu, Python ile hesaplanıyor",
-  "layout": "geçti: 15 bölümün kare levhası Jarvis tarafından denetlendi, 11 bölüm düzeltmeye gitti",
+  "sourceParity": "geçti: sayılar Python ile hesaplanıyor; v2'de sayı değişmedi, türetme bloğu sayıları (0,45; 13,5; 12,50) hesaplanıyor",
+  "layout": "geçti: v2'de 15 bölümün levhası ve 11 türetme bloğunun tam karesi Jarvis tarafından denetlendi",
   "narrative": "açık: film baştan sona gerçek zamanlı izlenmedi, kare levhalarıyla denetlendi",
-  "outsiderRead": "açık: Salih izlemedi"
+  "outsiderRead": "açık: Salih v2'yi izlemedi"
  },
  "bilinen": [
   "ses yok; anlatım alt banttaki cümleyle",
   "hafta 1 portföy örneğinde ders notu risk için 0,05 yazıyor; filmde aynı girdilerle hesaplanan 0,095 kullanıldı",
-  "çıkmış soru çözümleri Jarvis'in çözümüdür; resmi cevap anahtarı yok"
+  "çıkmış soru çözümleri Jarvis'in çözümüdür; resmi cevap anahtarı yok",
+  "süre 18 dakika; istenen 15 dakikanın 3 dakika üstünde (türetme blokları eklendi)"
  ]
 }

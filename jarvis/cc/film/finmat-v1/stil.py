@@ -146,7 +146,7 @@ class Bolum(Scene):
         self.govde()
         self.wait(1.0)
 
-    def anlat(self, metin, bekle=None, renk=INK, boy=23):
+    def anlat(self, metin, bekle=None, renk=INK, boy=25):
         """Alt banttaki anlatım cümlesini değiştirir ve okuma süresi kadar bekler.
 
         metin en çok iki satır olabilir (satır sonu için "\\n"); her satır en çok 78 karakter.
@@ -161,11 +161,11 @@ class Bolum(Scene):
             self.play(FadeIn(yeni, shift=UP * 0.15), run_time=0.4)
         else:
             # sırayla: eski cümle sönmeden yenisi belirmez (üst üste binen iki cümle okunmuyordu)
-            self.play(FadeOut(self._alt), run_time=0.2)
-            self.play(FadeIn(yeni, shift=UP * 0.1), run_time=0.3)
+            self.play(FadeOut(self._alt), run_time=0.12)
+            self.play(FadeIn(yeni, shift=UP * 0.08), run_time=0.22)
         self._alt = yeni
         if bekle is None:
-            bekle = max(2.4, len(metin.replace("\n", " ")) / 15.0)
+            bekle = max(1.8, len(metin.replace("\n", " ")) / 17.0)
         if bekle > 0:
             self.wait(bekle)
         return yeni
@@ -201,3 +201,29 @@ def binom_olasiliklar(p, n):
 
 def risk_notr(u, d, r):
     return (r - d) / (u - d)
+
+
+# ---------- "nereden geliyor?" türetme bloğu (anlatım v2) ----------
+
+class Turetme(VGroup):
+    """Bir formülün nereden geldiğini adım adım gösteren blok.
+
+    Kullanım:
+        t = Turetme(formul(...), formul(...), formul(...))   # satırlar yukarıdan aşağı, sola hizalı
+        t.move_to([0, 0.1, 0])                                # gerekirse t.scale_to_fit_width(12)
+        self.play(FadeIn(t.cubuk), FadeIn(t.etiket))
+        self.play(Write(t.satir[0])); ...                     # satırları anlatımla eşleyerek tek tek getir
+    Görünüm film boyunca sabittir: solda ince turuncu çubuk, üstte eğik "nereden geliyor?" etiketi.
+    Satır olarak yazi(...) da verilebilir (kısa Türkçe not için).
+    """
+
+    def __init__(self, *satirlar, baslik="nereden geliyor?", aralik=0.42, **kw):
+        super().__init__(**kw)
+        self.satir = list(satirlar)
+        govde = VGroup(*self.satir).arrange(DOWN, buff=aralik, aligned_edge=LEFT)
+        self.etiket = yazi(baslik, 24, TURUNCU, egik=True)
+        self.etiket.next_to(govde, UP, buff=0.32, aligned_edge=LEFT)
+        ic = VGroup(self.etiket, govde)
+        self.cubuk = Line(ic.get_corner(UL) + LEFT * 0.28, ic.get_corner(DL) + LEFT * 0.28,
+                          color=TURUNCU, stroke_width=4)
+        self.add(self.cubuk, self.etiket, govde)

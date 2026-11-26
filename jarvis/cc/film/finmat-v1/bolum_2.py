@@ -45,20 +45,24 @@ class Bolum2(Bolum):
         etd = a.dal_etiket(0, 0, "d", "1-p", boy=30)
         su = formul("S^u", boy=36, renk=YESIL).next_to(a.dugum[1][0], RIGHT, buff=0.3)
         sd = formul("S^d", boy=36, renk=KIRMIZI).next_to(a.dugum[1][1], RIGHT, buff=0.3)
-        self.oku("En basit model: tek adım, iki olasılık. Hisse ya yukarı gider ya aşağı.",
-                 FadeIn(a.duzey(0)),
-                 sure=0.8)
+        self.anlat("En basit modelle başlayalım: tek adım, bugün ve yarın.", bekle=0)
+        self.play(FadeIn(a.duzey(0)), run_time=0.8)
+        self.wait(1.8)
+        self.anlat("Hisse bugün 100 dolar. Yarın ya 120 olur ya 104.", bekle=0)
         self.play(Create(a.dal[(0, 0, "u")]), Create(a.dal[(0, 0, "d")]),
                   FadeIn(a.dugum[1][0]), FadeIn(a.dugum[1][1]), run_time=1.2)
+        self.wait(1.5)
+        self.anlat("Yukarı fiyata S üst u, aşağı fiyata S üst d diyoruz;\nolasılıklar p ve 1-p.", bekle=0)
         self.play(FadeIn(etu), FadeIn(etd), FadeIn(su), FadeIn(sd), run_time=0.8)
-        self.wait(2.5)
+        self.wait(2.6)
 
         # ---- 2. tahvil oku ----
         tah = formul(r"100", r"\to", r"A(1)", boy=40, renk=SARI)
         tah.move_to([-3.9, -1.6, 0])
-        self.oku("Tahvil ise tek yoldan gider: A(0) bugünkü, A(1) yarınki fiyatı.",
-                 FadeIn(tah, shift=RIGHT * 0.3), sure=1.2)
-        self.wait(2.5)
+        self.anlat("Tahvil ise tek yoldan gider.", bekle=0)
+        self.play(FadeIn(tah, shift=RIGHT * 0.3), run_time=1.2)
+        self.wait(0.8)
+        self.anlat("A(0) bugünkü fiyatı, A(1) yarınki fiyatı; ikisi de bellidir.", bekle=2.8)
 
         # ---- 3. önerme + eksen ----
         onerme = formul(r"S(0)", r"=", r"A(0)", r"\;\Rightarrow\;", r"S^d", r"<", r"A(1)", r"<", r"S^u", boy=42)
@@ -84,12 +88,15 @@ class Bolum2(Bolum):
         lu.next_to(cu, LEFT, buff=0.2)
         alt_t = formul("100", boy=30, renk=DIM).next_to([AX, Y_ALT, 0], LEFT, buff=0.2)
         ust_t = formul("125", boy=30, renk=DIM).next_to([AX, Y_UST, 0], LEFT, buff=0.2)
-        self.oku("Önerme: bugünkü fiyatlar eşitse, A(1) iki hisse fiyatının arasında olmak zorundadır.",
-                 FadeIn(onerme, shift=DOWN * 0.2),
-                 sure=1.0)
+        self.anlat("Soru: A(1) herhangi bir sayı olabilir mi?", bekle=0)
+        self.play(FadeIn(onerme, shift=DOWN * 0.2), run_time=1.0)
+        self.wait(1.0)
+        self.anlat("Hayır. Bugünkü fiyatlar eşitse,\nA(1) iki hisse fiyatının arasında olmalı.", bekle=0)
         self.play(Create(eksen), FadeIn(alt_t), FadeIn(ust_t), run_time=0.9)
+        self.wait(1.7)
+        self.anlat("Yani 104 ile 120 arasında.", bekle=0)
         self.play(FadeIn(band), Create(cd), Create(cu), FadeIn(ld), FadeIn(lu), run_time=1.2)
-        self.wait(3.0)
+        self.wait(1.2)
 
         # ---- 4. A(1) = 103 ----
         nokta = Dot([AX, ey(110), 0], color=SARI, radius=0.1)
@@ -98,19 +105,23 @@ class Bolum2(Bolum):
         h1 = hesap(SU, 103, SU - 103)
         h2 = hesap(SD, 103, SD - 103)
         hs = VGroup(h1, h2).arrange(DOWN, buff=0.35).move_to([5.0, 0.5, 0])
-        self.anlat("Neden? A(1) = 103 olsaydı: 100 dolar borç al, hisseyi al.", bekle=0)
+        self.anlat("Neden? Aksini deneyelim: A(1) = 103 olsun.", bekle=0)
         self.play(FadeIn(g), run_time=0.6)
         self.play(g.animate.shift(DOWN * (ey(110) - ey(103))), run_time=1.2)
+        self.wait(0.5)
+        self.anlat("Bankadan 100 dolar borç al, hisseyi al. Cebinden para çıkmadı.", bekle=2.8)
+        self.anlat("Yarın borcun 103. Hisse 120 olursa 17 dolar kalır.", bekle=0)
         self.play(FadeIn(h1, shift=LEFT * 0.2), run_time=0.8)
-        self.play(FadeIn(h2, shift=LEFT * 0.2), run_time=0.8)
-        self.wait(3.0)
+        self.wait(2.0)
 
         # ---- 5. arbitraj ----
         arb = yazi("arbitraj", 28, KIRMIZI, True).move_to([5.0, -0.7, 0])
-        self.oku("Hisse düşse bile borcu öder, üstüne para kalır. Sermaye sıfır, kayıp imkânsız: bu arbitrajdır.",
-                 Indicate(h1, color=YESIL), Indicate(h2, color=YESIL), FadeIn(arb),
-                 sure=1.5)
-        self.wait(3.0)
+        self.anlat("Hisse düşse bile 104 eder; borcu öder, 1 dolar kalır.", bekle=0)
+        self.play(FadeIn(h2, shift=LEFT * 0.2), run_time=0.8)
+        self.wait(1.8)
+        self.anlat("Sermaye sıfır, zarar imkânsız, kâr kesin: bu arbitrajdır.", bekle=0)
+        self.play(Indicate(h1, color=YESIL), Indicate(h2, color=YESIL), FadeIn(arb), run_time=1.5)
+        self.wait(1.4)
 
         # ---- 6. A(1) = 125 ----
         h3 = hesap(125, SU, 125 - SU)
@@ -118,15 +129,21 @@ class Bolum2(Bolum):
         hs2 = VGroup(h3, h4).arrange(DOWN, buff=0.35).move_to([5.0, 0.5, 0])
         h3.move_to(h1.get_center())
         h4.move_to(h2.get_center())
-        self.anlat("A(1) = 125 olsaydı tersi: hisseyi açığa sat, parayı tahvile yatır.", bekle=0)
+        self.anlat("Tersini deneyelim: A(1) = 125 olsun.", bekle=0)
         self.play(g.animate.shift(UP * (ey(125) - ey(103))), run_time=1.4)
+        self.wait(0.4)
+        self.anlat("Bu kez hisseyi açığa sat, 100 doları tahvile yatır.", bekle=2.7)
+        self.anlat("Yarın elinde 125 var; hisseyi en kötü 120'ye geri alırsın.", bekle=0)
         self.play(ReplacementTransform(h1, h3), ReplacementTransform(h2, h4), run_time=1.2)
-        self.wait(3.5)
+        self.wait(1.6)
+        self.anlat("Yine kesin kâr: 5 ya da 21 dolar.", bekle=2.0)
 
         # ---- 7. sonuç ----
-        self.anlat("Arbitraj yoksa, risksiz getiri her zaman aşağı ile yukarı arasındadır.", bekle=0)
+        self.anlat("İki durumda da bedava para var; piyasa buna izin vermez.", bekle=0)
         self.play(FadeOut(h3), FadeOut(h4), FadeOut(arb),
                   g.animate.shift(DOWN * (ey(125) - ey(110))), run_time=1.4)
+        self.wait(1.0)
+        self.anlat("Sonuç: arbitraj yoksa risksiz getiri,\naşağı ile yukarının arasındadır.", bekle=0)
         k = kutu(onerme, TURUNCU)
         self.play(Create(k), run_time=1.0)
-        self.wait(5.0)
+        self.wait(4.0)

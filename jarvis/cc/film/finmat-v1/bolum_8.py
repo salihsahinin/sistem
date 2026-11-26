@@ -9,6 +9,17 @@ R = 0.05
 P_YILDIZ = risk_notr(U, D, R)
 P_KESIR = Fraction(P_YILDIZ).limit_denominator(100)
 
+# Sınama girdisi (bölüm 5'teki opsiyon: S0 = 100, Su = 130, Sd = 90, A0 = 100, A1 = 108, X = 100)
+S5, SU5, SD5, X5, A05, A15 = 100, 130, 90, 100, 100, 108
+U5 = SU5 / S5 - 1
+D5 = SD5 / S5 - 1
+R5 = A15 / A05 - 1
+P5 = risk_notr(U5, D5, R5)
+C_UP5 = max(SU5 - X5, 0)
+C_DN5 = max(SD5 - X5, 0)
+PAY5 = P5 * C_UP5 + (1 - P5) * C_DN5
+C05 = PAY5 / (1 + R5)
+
 
 class Bolum8(Bolum):
     NO = 8
@@ -20,9 +31,11 @@ class Bolum8(Bolum):
         f1 = formul(r"E(S(n))", "=", r"\;?", boy=50)
         f1[0].set_color(MAVI)
         f1.move_to([0, 0.4, 0])
-        self.anlat("Hissenin n adım sonraki beklenen fiyatı nedir?", bekle=0)
+        self.anlat("Ağaçta n adım ilerledik. Ortalamada fiyat nereye varır?", bekle=0)
+        self.wait(2.3)
+        self.anlat("Yani beklenen fiyat E(S(n)) nedir?", bekle=0)
         self.play(Write(f1), run_time=1.2)
-        self.wait(2.2)
+        self.wait(0.9)
 
         # ---------- 2. çarpanlara dağılma ----------
         f2 = formul(r"E(S(n))", "=",
@@ -36,29 +49,31 @@ class Bolum8(Bolum):
         f3[2].set_color(MAVI)
         f3[3].set_color(MOR)
         f3.move_to([0, 0.4, 0])
-        self.anlat("Fiyat, 1 + K çarpanlarının çarpımıdır;\n"
-                   "getiriler bağımsız olduğu için beklenen değer çarpanlara dağılır.", bekle=0)
-        self.play(TransformMatchingTex(f1, f2), run_time=1.4)
-        self.wait(2.0)
-        self.play(TransformMatchingTex(f2, f3), run_time=1.4)
+        self.anlat("Fiyat, (1 + K) çarpanlarının çarpımıydı.", bekle=0)
+        self.play(TransformMatchingTex(f1, f2), run_time=1.3)
+        self.wait(0.9)
+        self.anlat("Getiriler bağımsız; beklenen değer çarpanlara dağılır.", bekle=0)
+        self.play(TransformMatchingTex(f2, f3), run_time=1.3)
+        self.wait(1.2)
         k3 = kutu(f3)
+        self.anlat("Sonuç: S(0) çarpı (1 + E(K)) üzeri n.", bekle=0)
         self.play(Create(k3), run_time=0.8)
-        self.wait(2.4)
+        self.wait(1.3)
 
         # ---------- 3. banka ile kıyas ----------
         banka = formul(r"S(0)\,(1+", "r", r")^{n}", boy=50, renk=SARI)
         banka.move_to([0, -0.6, 0])
         banka_et = yazi("banka", 28, DIM).next_to(banka, LEFT, buff=0.5)
         hisse_et = yazi("hisse", 28, DIM).next_to(VGroup(f3, k3).copy().shift(UP * 0.6), LEFT, buff=0.3)
-        self.anlat("Aynı parayı bankaya koysaydık: S(0) çarpı (1+r) üzeri n.\n"
-                   "Demek ki kıyaslanacak iki sayı var: E(K) ve r.", bekle=0)
+        self.anlat("Aynı parayı bankaya koysaydık: S(0) çarpı (1 + r) üzeri n.", bekle=0)
         self.play(VGroup(f3, k3).animate.shift(UP * 0.6),
                   TransformFromCopy(f3[2], banka[0]), FadeIn(banka[1:], shift=UP * 0.2),
-                  FadeIn(banka_et), FadeIn(hisse_et), run_time=1.4)
-        self.wait(2.0)
+                  FadeIn(banka_et), FadeIn(hisse_et), run_time=1.3)
+        self.wait(1.4)
+        self.anlat("İki formül aynı biçimde. Fark tek sayıda: E(K) ile r.", bekle=0)
         self.play(Indicate(f3[3], color=MOR, scale_factor=1.25),
-                  Indicate(banka[1], color=SARI, scale_factor=1.4), run_time=1.4)
-        self.wait(2.0)
+                  Indicate(banka[1], color=SARI, scale_factor=1.4), run_time=1.3)
+        self.wait(1.4)
 
         # ---------- 4. denge noktası ----------
         self.temizle()
@@ -103,42 +118,47 @@ class Bolum8(Bolum):
         p_sayi = always_redraw(lambda: yazi(sayi_d(p.get_value(), 2), 44, MOR).next_to(p_et, RIGHT, buff=0.2))
         p_grup = VGroup(p_et, p_sayi)
 
-        self.anlat("E(K) tek adımda p·u + (1-p)·d.\n"
-                   "Yani d ile u arasında, p ağırlıklı bir denge noktası.", bekle=0)
+        self.anlat("E(K) tek adımda: p·u + (1-p)·d.", bekle=0)
         self.play(Write(ek), run_time=1.2)
+        self.wait(0.6)
+        self.anlat("Bu, d ile u arasında bir denge noktasıdır; ağırlığı p belirler.", bekle=0)
         self.play(Create(dogru), FadeIn(uc_d), FadeIn(uc_u),
                   LaggedStart(FadeIn(et_d), FadeIn(et_0), FadeIn(et_r), FadeIn(et_u), lag_ratio=0.15),
-                  Create(cent_r), run_time=1.4)
-        self.play(FadeIn(nokta), FadeIn(cubuk), FadeIn(nokta_et), FadeIn(p_grup), run_time=0.8)
-        self.play(p.animate.set_value(0.0), run_time=1.2)
-        self.play(p.animate.set_value(1.0), run_time=1.8)
-        self.play(p.animate.set_value(0.5), run_time=1.0)
+                  Create(cent_r), run_time=1.3)
+        self.play(FadeIn(nokta), FadeIn(cubuk), FadeIn(nokta_et), FadeIn(p_grup), run_time=0.7)
+        self.play(p.animate.set_value(0.0), run_time=1.0)
+        self.play(p.animate.set_value(1.0), run_time=1.4)
+        self.play(p.animate.set_value(0.5), run_time=0.8)
 
         # ---------- 5. p büyük / küçük ----------
         buyuk = formul(r"E(K)", ">", "r", boy=44, renk=YESIL).move_to([0, -1.7, 0])
         kucuk = formul(r"E(K)", "<", "r", boy=44, renk=KIRMIZI).move_to([0, -1.7, 0])
-        self.anlat("p büyükse hisse ortalamada bankayı yener; p küçükse banka kazanır.", bekle=0)
-        self.play(p.animate.set_value(0.9), run_time=1.4)
+        self.anlat("p büyükse nokta u'ya yaklaşır: hisse ortalamada bankayı yener.", bekle=0)
+        self.play(p.animate.set_value(0.9), run_time=1.2)
         self.play(FadeIn(buyuk, shift=UP * 0.2), run_time=0.6)
-        self.wait(0.8)
-        self.play(FadeOut(buyuk), p.animate.set_value(0.3), run_time=1.4)
+        self.wait(0.9)
+        self.anlat("p küçükse nokta d'ye kayar: banka kazanır.", bekle=0)
+        self.play(FadeOut(buyuk), p.animate.set_value(0.3), run_time=1.2)
         self.play(FadeIn(kucuk, shift=UP * 0.2), run_time=0.6)
-        self.wait(1.0)
+        self.wait(0.7)
 
         # ---------- 6. sınır durum: p yıldız ----------
         tanim = yazi("risk-nötr olasılık (risk-neutral probability)", 28, MOR).move_to([0, -1.9, 0])
-        self.anlat("Tam ortadaki sınır durumda E(K) = r olur.\n"
-                   "Bu olasılığa risk-nötr olasılık denir, p yıldız ile gösterilir.", bekle=0)
-        self.play(FadeOut(kucuk), p.animate.set_value(P_YILDIZ), run_time=1.6)
+        self.anlat("Arada özel bir p var: nokta tam r'nin üstüne oturur.", bekle=0)
+        self.play(FadeOut(kucuk), p.animate.set_value(P_YILDIZ), run_time=1.5)
+        self.wait(1.1)
         p_et_y = formul(r"p_*", "=", boy=44)
         p_et_y[0].set_color(MOR)
         p_et_y.move_to(p_et, aligned_edge=RIGHT)
+        self.anlat("Orada hissenin beklenen getirisi faize eşittir: E(K) = r.", bekle=0)
         self.play(ReplacementTransform(p_et, p_et_y), Flash(nokta.get_center(), color=SARI, line_length=0.25),
                   cent_r.animate.set_stroke(width=8), run_time=1.0)
         p_et = p_et_y
         p_sayi.clear_updaters()
+        self.wait(1.6)
+        self.anlat("Bu olasılığa risk-nötr olasılık denir; p yıldız ile gösterilir.", bekle=0)
         self.play(FadeIn(tanim, shift=UP * 0.2), Indicate(cent_r, color=SARI), run_time=1.0)
-        self.wait(3.4)
+        self.wait(1.8)
 
         # ---------- 7. denklemi çöz ----------
         self.temizle(sure=0.6)
@@ -157,15 +177,47 @@ class Bolum8(Bolum):
                          "=", r"\dfrac{%d}{%d}" % (P_KESIR.numerator, P_KESIR.denominator), boy=46)
         sayisal[2].set_color(MOR)
         sayisal.move_to([0, -1.0, 0])
-        self.anlat("Denklemi çöz: p yıldız = (r - d) / (u - d).", bekle=0)
+        self.anlat("Bulmak kolay: p·u + (1-p)·d = r denklemini çöz.", bekle=0)
         self.play(Write(d1), run_time=1.0)
-        self.wait(0.6)
-        self.play(TransformMatchingTex(d1, d2), run_time=1.2)
+        self.wait(0.8)
+
+        # ---------- T1. türetme: p yıldız formülü nereden geliyor ----------
+        t0 = formul(r"p_*", r"\,u", "+", "d", "-", r"p_*", r"\,d", "=", "r", boy=44)
+        t1 = formul(r"p_*", r"\,(u - d)", "=", "r - d", boy=44)
+        t2 = formul(r"p_*", "=", r"\dfrac{r - d}{u - d}", boy=44)
+        for m in (t0[0], t0[5], t1[0], t2[0]):
+            m.set_color(MOR)
+        t0[1].set_color(YESIL)
+        t0[3].set_color(KIRMIZI)
+        t0[6].set_color(KIRMIZI)
+        t0[8].set_color(SARI)
+        tb = Turetme(t0, t1, t2)
+        if tb.width > 12.4:
+            tb.scale_to_fit_width(12.4)
+        d1_ust = d1.copy().move_to([0, 2.35, 0])
+        tb.move_to([0, 0, 0])
+        tb.shift(UP * (d1_ust.get_bottom()[1] - 0.35 - tb.get_top()[1]))
+        self.play(d1.animate.move_to(d1_ust), FadeIn(tb.cubuk), FadeIn(tb.etiket), run_time=0.5)
+        self.anlat("Nereden geliyor? Parantezi aç: p·u + d - p·d = r.", bekle=0)
+        self.play(TransformFromCopy(d1, t0), run_time=1.2)
+        self.wait(1.4)
+        self.anlat("p'li terimleri bir araya topla: p çarpı (u - d) = r - d.", bekle=0)
+        self.play(Indicate(t0[0], color=MOR, scale_factor=1.3),
+                  Indicate(t0[5], color=MOR, scale_factor=1.3), run_time=0.7)
+        self.play(TransformMatchingTex(t0.copy(), t1), run_time=1.2)
+        self.wait(1.0)
+        self.anlat("İki yanı (u - d)'ye böl.", bekle=0)
+        self.play(TransformMatchingTex(t1.copy(), t2), run_time=1.2)
+        self.wait(0.9)
+        self.play(FadeOut(d1), FadeOut(tb.cubuk), FadeOut(tb.etiket), FadeOut(t0), FadeOut(t1),
+                  ReplacementTransform(t2, d2), run_time=1.0)
         k7 = kutu(d2)
         self.play(Create(k7), run_time=0.6)
+
+        self.anlat("p yıldız = (r - d) / (u - d). Örnekte 2/3.", bekle=0)
         self.play(FadeIn(sayisal, shift=UP * 0.2), run_time=0.8)
         self.play(Circumscribe(sayisal[2], color=TURUNCU), run_time=1.0)
-        self.wait(1.4)
+        self.wait(0.8)
 
         # ---------- 8. hesap aracı ----------
         sol = VGroup(d2, k7)
@@ -173,11 +225,46 @@ class Bolum8(Bolum):
         fiyat = VGroup(formul(r"p_*", boy=44, renk=MOR), yazi("fiyatlama aracı", 30, MOR)).arrange(RIGHT, buff=0.3)
         gercek.move_to([2.6, 0.65, 0]).align_to(np.array([0.8, 0, 0]), LEFT)
         fiyat.move_to([2.6, -0.25, 0]).align_to(np.array([0.8, 0, 0]), LEFT)
-        self.anlat("Bu gerçek olasılık değildir; fiyatlama için kullanılan bir hesap aracıdır.\n"
-                   "Bölüm 5'te p'nin kaybolmasının sebebi budur.", bekle=0)
+        self.anlat("Dikkat: bu, hissenin gerçek yükselme olasılığı değildir.", bekle=0)
         self.play(FadeOut(sayisal), sol.animate.move_to([-2.6, 0.2, 0]), run_time=1.0)
-        self.play(LaggedStart(FadeIn(gercek, shift=LEFT * 0.2), FadeIn(fiyat, shift=LEFT * 0.2),
-                              lag_ratio=0.3), run_time=1.2)
-        self.wait(2.0)
+        self.play(FadeIn(gercek, shift=LEFT * 0.2), run_time=0.8)
+        self.wait(1.0)
+        self.anlat("Fiyatlama için kullanılan bir hesap aracıdır.", bekle=0)
+        self.play(FadeIn(fiyat, shift=LEFT * 0.2), run_time=0.8)
+        self.wait(1.1)
+        self.anlat("Bölüm 5'te p'nin kaybolmasının sebebi bu: fiyatı p yıldız belirler.", bekle=0)
         self.play(Indicate(fiyat, color=MOR, scale_factor=1.15), run_time=1.2)
-        self.wait(2.6)
+        self.wait(1.7)
+
+        # ---------- T2. sınama: bölüm 5'teki opsiyon ----------
+        self.temizle(sure=0.6)
+        s0 = formul(r"u = %s,\quad d = %s,\quad r = %s" % (sayi(U5), sayi(D5), sayi(R5)), boy=44)
+        s1 = formul(r"p_*", "=", r"\dfrac{%s - (%s)}{%s - (%s)}" % (sayi(R5), sayi(D5), sayi(U5), sayi(D5)),
+                    "=", sayi(P5), boy=44)
+        s2 = formul("C(0)", "=", r"\dfrac{p_*\cdot %d + (1-p_*)\cdot %d}{1 + r}" % (C_UP5, C_DN5),
+                    "=", r"\dfrac{%s}{%s}" % (sayi(PAY5, 1), sayi(1 + R5)), "=", sayi(C05), boy=44)
+        s1[0].set_color(MOR)
+        s1[4].set_color(MOR)
+        s2[0].set_color(TURUNCU)
+        s2[6].set_color(TURUNCU)
+        s2[6].shift(RIGHT * 0.2)  # kutu eşittir işaretine binmesin
+        sb =Turetme(s0, s1, s2, baslik="sınama: bölüm 5'teki opsiyon")
+        if sb.width > 12.4:
+            sb.scale_to_fit_width(12.4)
+        sb.move_to([0, 0.15, 0])
+        self.play(FadeIn(sb.cubuk), FadeIn(sb.etiket), run_time=0.5)
+        self.anlat("Sınayalım. Bölüm 5'teki opsiyonda\nu yüzde 30, d eksi yüzde 10, r yüzde 8.", bekle=0)
+        self.play(Write(s0), run_time=1.2)
+        self.wait(1.7)
+        self.anlat("p yıldız = 0,18 bölü 0,40 = 0,45.", bekle=0)
+        self.play(Write(s1), run_time=1.2)
+        self.play(Indicate(s1[4], color=MOR, scale_factor=1.3), run_time=0.7)
+        self.wait(0.5)
+        k_s = kutu(s2[6])
+        self.anlat("Getiri tablosunun risk-nötr ortalaması 13,5; bugüne indir: 12,50.", bekle=0)
+        self.play(Write(s2), run_time=1.4)
+        self.play(Create(k_s), run_time=0.6)
+        self.wait(1.0)
+        self.anlat("Replikasyonla bulduğumuz fiyatın aynısı. Genel kural budur.", bekle=0)
+        self.play(Indicate(s2[6], color=TURUNCU, scale_factor=1.3), run_time=1.0)
+        self.wait(2.4)  # sonuç bölüm sonuna kadar ekranda kalır
