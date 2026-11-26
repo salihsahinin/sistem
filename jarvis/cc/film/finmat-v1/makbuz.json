@@ -1,0 +1,66 @@
+{
+ "schema": "herakles.film-receipt.v1",
+ "film": "finmat-v1",
+ "tarih": "2026-11-26",
+ "konu": "MAT 471E finansal matematik, hafta 1-5 sıfırdan + çıkmış sorular",
+ "sure_sn": 931.6,
+ "bolum_sn": [
+  9.1,
+  48.5,
+  60.8,
+  57.1,
+  59.3,
+  68.9,
+  61.3,
+  66.4,
+  59.7,
+  62.6,
+  65.9,
+  64.4,
+  54.8,
+  66.6,
+  66.9,
+  59.3
+ ],
+ "kaynak": [
+  "stil.py",
+  "isci-ortak.md",
+  "senaryo.md",
+  "bolum_0.py",
+  "bolum_1.py",
+  "bolum_2.py",
+  "bolum_3.py",
+  "bolum_4.py",
+  "bolum_5.py",
+  "bolum_6.py",
+  "bolum_7.py",
+  "bolum_8.py",
+  "bolum_9.py",
+  "bolum_10.py",
+  "bolum_11.py",
+  "bolum_12.py",
+  "bolum_13.py",
+  "bolum_14.py",
+  "bolum_15.py"
+ ],
+ "source_digest": "408641c3a4a9c4449a77ba2a8c889d02c336f58b906c079344ec0a0d7a1a9f08",
+ "cikti": {
+  "mp4": "raporlar/2026-11/2026-11-26-finmat-film-v1.mp4",
+  "sha256": "f09a2edef0d0ab6642a699a9061d05a3bb569004367f54c6544a3670fea70f4f",
+  "poster": "raporlar/2026-11/2026-11-26-finmat-film-v1-poster.png",
+  "cozunurluk": "1920x1080, 30 kare/sn, h264"
+ },
+ "girdi": "ders notları 1-5 (el yazısı tarama) ve 2021 vize/ödev soruları; depo dışı C:\\sistem\\ders-veri\\mat471e",
+ "uretim": "jarvis-oda 26 görev (kütük iş #167-#192): 15 ilk yazım + 11 düzeltme, Sonnet 5.5 ve Opus 5.5 işçiler; bölüm 0, 10, 13, 14 son düzeltmeleri Jarvis; Manim Community 0.20.1, ffmpeg concat",
+ "kapilar": {
+  "sourceParity": "geçti: her bölümün sayıları senaryodaki denetim sayılarıyla tuttu, Python ile hesaplanıyor",
+  "layout": "geçti: 15 bölümün kare levhası Jarvis tarafından denetlendi, 11 bölüm düzeltmeye gitti",
+  "narrative": "açık: film baştan sona gerçek zamanlı izlenmedi, kare levhalarıyla denetlendi",
+  "outsiderRead": "açık: Salih izlemedi"
+ },
+ "bilinen": [
+  "ses yok; anlatım alt banttaki cümleyle",
+  "hafta 1 portföy örneğinde ders notu risk için 0,05 yazıyor; filmde aynı girdilerle hesaplanan 0,095 kullanıldı",
+  "çıkmış soru çözümleri Jarvis'in çözümüdür; resmi cevap anahtarı yok"
+ ]
+}
