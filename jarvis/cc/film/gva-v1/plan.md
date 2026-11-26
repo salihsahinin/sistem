@@ -32,11 +32,11 @@ Anlatım cümlesi sayısı kılavuzu: bölüm süresi (sn) / 4,2, ± %15. Cümle
 | 02 | Çözünürlük, en-boy oranı, aliasing | h2 s.12-16 | 40 | 1 | çözünürlük ≠ kalite | aynı görüntü 512, 64, 16 piksel; 256 ve 4 ton yan yana |
 | 03 | Renk: gri, RGB, HSV, kanal, bellek | h2 s.19-30 | 60 | 1 | bellek = M·N·C·bit/8 | kanal ayrışımı; HSV üç eksen; bellek hesabı |
 | 04 | Dosya formatları ve temel özellikler | h2 s.31-44 | 55 | 1 | kayıplı ile kayıpsız | tablo (JPEG, PNG, TIFF, BMP); kontrast, histogram okuma, gürültü |
-| 05 | Python'da görüntü bir NumPy dizisidir | h34 s.1-25 | 95 | 1 | BGR-RGB sırası tuzağı | kod ve çıktı: imread, shape, dtype, img[y, x], cvtColor, imwrite, copy |
-| 06 | Geometrik dönüşüm: eşleme ve öteleme | h34 s.27-32 | 70 | 1 | ters eşleme neden gerekir | piksel okları; M = [[1,0,tx],[0,1,ty]]; warpAffine |
-| 07 | Ölçekleme ve interpolasyon | h34 s.33-38 | 75 | 1 | bilineer interpolasyonda tek piksel | 4x4 ızgara büyütme; nearest, linear, cubic, area şeridi |
-| 08 | Döndürme, aynalama, affine, perspektif | h34 s.39-52 | 95 | 1 | affine 3 nokta 2x3, perspektif 4 nokta 3x3 | getRotationMatrix2D, flip kodları, getAffineTransform, getPerspectiveTransform |
-| 09 | Yoğunluk dönüşümleri | h34 s.54-68 | 105 | 1 | uint8 taşması: 250 + 10 | g = αf + β eğrisi; negatif, log, gamma eğrileri ve çıktıları; min-max |
+| 05 | Python'da görüntü bir NumPy dizisidir | h34 s.1-25 | 95 | 2 | BGR-RGB sırası tuzağı | kod ve çıktı: imread, shape, dtype, img[y, x], cvtColor, imwrite, copy |
+| 06 | Geometrik dönüşüm: eşleme ve öteleme | h34 s.27-32 | 70 | 2 | ters eşleme neden gerekir | piksel okları; M = [[1,0,tx],[0,1,ty]]; warpAffine |
+| 07 | Ölçekleme ve interpolasyon | h34 s.33-38 | 75 | 2 | bilineer interpolasyonda tek piksel | 4x4 ızgara büyütme; nearest, linear, cubic, area şeridi |
+| 08 | Döndürme, aynalama, affine, perspektif | h34 s.39-52 | 95 | 2 | affine 3 nokta 2x3, perspektif 4 nokta 3x3 | getRotationMatrix2D, flip kodları, getAffineTransform, getPerspectiveTransform |
+| 09 | Yoğunluk dönüşümleri | h34 s.54-68 | 105 | 2 | uint8 taşması: 250 + 10 | g = αf + β eğrisi; negatif, log, gamma eğrileri ve çıktıları; min-max |
 | 10 | Histogram, eşitleme, CLAHE | h56 s.1-11 | 100 | 1 | eşitleme: 8 tonlu elle örnek | calcHist; kümülatif; equalizeHist; CLAHE global ile yerel |
 | 11 | Görüntü aritmetiği ve maske | h56 s.12-20 | 75 | 1 | NumPy toplaması ile cv2.add farkı | add, subtract, addWeighted, bitwise, dairesel maske |
 | 12 | Renkli görüntü ve HSV segmentasyonu | h56 s.21-26 | 60 | 2 | inRange ile maske | split; BGR2HSV (H 0-179); inRange → bitwise_and |
@@ -51,7 +51,7 @@ Anlatım cümlesi sayısı kılavuzu: bölüm süresi (sn) / 4,2, ± %15. Cümle
 | 21 | LBP | h7 s.36-39 | 80 | 4 | 3x3 komşulukta elle LBP kodu | eşikle → 8 bit → ondalık; P ve R; local_binary_pattern; histogram |
 | 22 | Uygulamalar ve sınav özeti | h7 s.40-45 | 45 | özet | - | birleşik öznitelik vektörü, ölçeklendirme; tek ekran: fonksiyon → ne döner |
 
-Düzey sütunu yasadan hesaplanmış tabandır (bölüm 01 t = 0,9 dk → 1,0; bölüm 13 t = 16,2 dk → 2,2; bölüm 20 t = 26,9 dk → 4,2). Kod içeren kaynak slaytı olan her bölümde, düzey 1'de bile, en az bir kod ve çıktı ikilisi bulunur: sınavda kod sorulabilir.
+Düzey sütunu yasadan hesaplanmış tabandır (bölüm 01 t = 0,9 dk → 1,0; bölüm 13 t = 16,2 dk → 2,2; bölüm 20 t = 26,9 dk → 4,2). **Salih kararı (2026-11-26):** bölüm 05-09 yasadan bağımsız düzey 2'dir (tanım + görsel + 3-8 satır kod ve çıktı, parametreler adıyla); süreleri değişmez, tepe kavramları düzey 3'ten anlatılır. Kod içeren kaynak slaytı olan her bölümde, düzey 1'de bile, en az bir kod ve çıktı ikilisi bulunur: sınavda kod sorulabilir.
 
 ## 4. Anlatım kombinasyonu (Jarvis kararı)
 
