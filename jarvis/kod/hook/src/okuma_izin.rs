@@ -4,12 +4,15 @@
 //! depo kökünün kendisi ve doğrudan altındaki dosyalar serbest; ev ve depo kökü dışındaki sistem yolları serbest; geri kalanı çıkış 2.
 //! v0.6'ya göre üç düzeltme: (a) Git Bash `/c/` ve `/cygdrive/c/` önekleri çözümden önce `C:/` olur (Windows)
 //! (b) fail-closed: stdin JSON nesnesi değilse (boş dahil) çıkış 2 (c) `std::env::temp_dir()` izinli geçici dizinlere eklenir.
+//! v0.8 (2026-11-26, Karar 130 B11, iş #128): kök `ogrenme/` hükmü oturum türüne bakmaz (`Kanon/Izolasyon.lean` `ogrenmeErisir`).
+//! Ana oturum (agent_id yok) kök `ogrenme/` altını okur ve yazar; "Salih istedi mi" yargıdadır, kilit sınamaz. Alt-ajan okuyamaz
+//! ve yazamaz (Read · Grep · Glob · Bash · Edit · Write · NotebookEdit); `okuma-izin-ek` kökleri alt-ajana salt-okur açık kalır.
 use crate::ortak::{Ortam, Sonuc, ev_dizini, ilk_n, oku_py, py_dumps, py_isabs, py_truthy, realpath, sep, ts_yerel};
 use regex::Regex;
 use serde_json::{Map, Value, json};
 use std::path::{Path, PathBuf};
 
-const KAYNAK: &str = "okuma-izin (rust) v0.7";
+const KAYNAK: &str = "okuma-izin (rust) v0.8";
 
 /// Dosya açan komutlar: argümanları yol sayılır. Liste eksik kalabilir (desen 20); yeni okuma komutu buraya eklenir.
 const DOSYA_KOMUT: &[&str] = &[
@@ -69,6 +72,10 @@ struct Kilit {
     kok: PathBuf,
     harness: PathBuf,
     izinli: Vec<String>,
+    /// `okuma-izin-ek` kökleri (salt-okur ortak kaynak).
+    ek: Vec<String>,
+    /// Kök `ogrenme/` (Karar 130 B11).
+    ogrenme: String,
 }
 
 impl Kilit {
@@ -87,15 +94,20 @@ impl Kilit {
             metin(&realpath(&std::env::temp_dir())), // düzeltme (c): Windows geçici dizini ev altında
         ];
         // v0.6: ek salt-okur kökler (depo köküne göreli; ör. ogrenme/kaynaklar); dosya yoksa sessiz
+        let mut ek: Vec<String> = vec![];
         if let Some(govde) = oku_py(&repo.join(".claude").join("okuma-izin-ek")) {
             for satir in govde.lines() {
                 let satir = satir.trim();
                 if !satir.is_empty() && !satir.starts_with('#') {
-                    izinli.push(metin(&coz(satir, &kok)));
+                    ek.push(metin(&coz(satir, &kok)));
                 }
             }
         }
-        Kilit { repo, home, kok, harness, izinli }
+        izinli.extend(ek.iter().cloned());
+        // v0.8 (B11): kök `ogrenme/` izin listesinde; alt-ajan dalı ayrıca keser
+        let ogrenme = metin(&realpath(&kok.join("ogrenme")));
+        izinli.push(ogrenme.clone());
+        Kilit { repo, home, kok, harness, izinli, ek, ogrenme }
     }
 
     fn izinli_mi(&self, r: &Path) -> bool {
@@ -316,6 +328,33 @@ pub fn kos(o: &Ortam) -> Sonuc {
     let k = Kilit::kur(o);
     let test = ["FRIDAY_HOOK_TEST", "JARVIS_HOOK_TEST", "AJAN_HOOK_TEST"].iter().any(|a| o.env(a).is_some_and(|v| !v.is_empty()));
 
+    let agent_id = g.get("agent_id").cloned().unwrap_or(Value::Null);
+    let ogrenme_red = |kotu: Vec<String>| -> String {
+        format!(
+            "OGRENME KİLİDİ (Karar 130 B11): `ogrenme/` Salih'indir; alt-ajan okuyamaz ve yazamaz. Yalnız Salih'in konuştuğu oturum, Salih'in o konuşmadaki isteğiyle erişir. Reddedilen: {}\n",
+            kotu.join(", ")
+        )
+    };
+
+    // ---- yazma araçları (v0.8, B11): yalnız alt-ajanın kök `ogrenme/` yazımı kesilir; izin listesi yazmaya uygulanmaz ----
+    if matches!(arac.as_str(), "Edit" | "Write" | "NotebookEdit") {
+        if py_truthy(&agent_id) {
+            let kotu = sirali_tekil(
+                ["file_path", "notebook_path"]
+                    .iter()
+                    .filter_map(|a| ti.get(*a).and_then(Value::as_str).filter(|y| !y.is_empty()))
+                    .filter(|y| altinda(&metin(&coz(y, &k.repo)), &k.ogrenme))
+                    .map(str::to_string)
+                    .collect(),
+            );
+            if !kotu.is_empty() {
+                s.hata = ogrenme_red(kotu);
+                s.kod = 2;
+            }
+        }
+        return s;
+    }
+
     let adaylar: Vec<(PathBuf, String)> = match arac.as_str() {
         "Read" | "Grep" | "Glob" => ["file_path", "path"]
             .iter()
@@ -338,8 +377,23 @@ pub fn kos(o: &Ortam) -> Sonuc {
     }
 
     // ---- 2. katman: alt-ajan dalı (Karar 99 M2; cc/gelen Karar 100 M3) ----
-    let agent_id = g.get("agent_id").cloned().unwrap_or(Value::Null);
     if py_truthy(&agent_id) {
+        // v0.8 (B11): kök `ogrenme/`; `okuma-izin-ek` kökleri muaf (salt-okur kaynak)
+        let ogr = sirali_tekil(
+            adaylar
+                .iter()
+                .filter(|(p, _)| {
+                    let ps = metin(p);
+                    altinda(&ps, &k.ogrenme) && !k.ek.iter().any(|e| altinda(&ps, e))
+                })
+                .map(|(_, h)| h.clone())
+                .collect(),
+        );
+        if !ogr.is_empty() {
+            s.hata = ogrenme_red(ogr);
+            s.kod = 2;
+            return s;
+        }
         let r = |a: &str, b: &str| metin(&k.repo.join(a).join(b));
         let alt_yasak = [
             r("core", "durum-kapsulu.md"),
@@ -469,6 +523,40 @@ mod testler {
         let repo_msys = PathBuf::from(msys(&repo));
         assert_eq!(kos(&ortam(&repo_msys, &oku(&msys(&repo.join("AGENTS.md"))))).kod, 0);
         assert_eq!(kos(&ortam(&repo_msys, &bash(&format!("cat {jarvis_md}")))).kod, 2);
+    }
+
+    /// Karar 130 B11: kök `ogrenme/` ana oturuma açık, alt-ajana kapalı; ek-izinli kök alt-ajana salt-okur açık.
+    #[test]
+    fn ogrenme_ana_oturuma_acik_alt_ajana_kapali() {
+        let kok = depo_koku();
+        let repo = kok.join("tart");
+        let m = metin(&kok.join("ogrenme").join("mufredat.md"));
+        let kay = metin(&kok.join("ogrenme").join("kaynaklar").join("README.md"));
+        let g = |arac: &str, alan: &str, yol: &str, ajan: bool| {
+            let mut v = json!({"tool_name": arac, "tool_input": {alan: yol}});
+            if ajan {
+                v["agent_id"] = json!("a1");
+            }
+            kos(&ortam(&repo, &v.to_string()))
+        };
+        assert_eq!(g("Read", "file_path", &m, false).kod, 0);
+        assert_eq!(g("Bash", "command", "cat ../ogrenme/mufredat.md", false).kod, 0);
+        assert_eq!(g("Edit", "file_path", &m, false).kod, 0);
+        let s = g("Read", "file_path", &m, true);
+        assert_eq!(s.kod, 2);
+        assert!(s.hata.starts_with("OGRENME KİLİDİ"), "{}", s.hata);
+        assert_eq!(g("Bash", "command", "cat ../ogrenme/mufredat.md", true).kod, 2);
+        assert_eq!(g("Edit", "file_path", &m, true).kod, 2);
+        assert_eq!(g("Write", "file_path", &m, true).kod, 2);
+        assert_eq!(g("NotebookEdit", "notebook_path", &m, true).kod, 2);
+        // ek-izinli kök: alt-ajan okur, yazamaz
+        assert_eq!(g("Read", "file_path", &kay, true).kod, 0);
+        assert_eq!(g("Write", "file_path", &kay, true).kod, 2);
+        // ajanın kendi `ogrenme/` şeridi kök `ogrenme/` değildir; alt-ajan yazımı bu kilitten geçer
+        let serit = metin(&repo.join("ogrenme").join("x.md"));
+        assert_eq!(g("Write", "file_path", &serit, true).kod, 0);
+        // başka ajan dizini yine kapalı
+        assert_eq!(g("Read", "file_path", &metin(&kok.join("jarvis").join("CLAUDE.md")), false).kod, 2);
     }
 
     #[test]

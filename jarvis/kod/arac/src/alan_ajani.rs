@@ -234,7 +234,9 @@ fn hook_v06(y: &Yollar, ad: &str) -> Result<String, String> {
             "\n",
             r##"t "Bash cat ../ogrenme/kaynaklar/x → geçer"       '{"tool_name":"Bash","tool_input":{"command":"cat ../ogrenme/kaynaklar/README.md"}}' 0"##,
             "\n",
-            r##"t "Read ../ogrenme/evals (kaynaklar dışı) → RED"   '{"tool_name":"Read","tool_input":{"file_path":"'"$SISTEM"'/ogrenme/mufredat.md"}}' 2"##,
+            r##"t "Read ogrenme/kaynaklar alt-ajan → geçer"        '{"tool_name":"Read","agent_id":"a1","tool_input":{"file_path":"'"$SISTEM"'/ogrenme/kaynaklar/README.md"}}' 0"##,
+            "\n",
+            r##"t "Read ../ogrenme (kaynaklar dışı) alt-ajan → RED" '{"tool_name":"Read","agent_id":"a1","tool_input":{"file_path":"'"$SISTEM"'/ogrenme/mufredat.md"}}' 2"##,
             "\n",
             "echo \"--------\""
         );

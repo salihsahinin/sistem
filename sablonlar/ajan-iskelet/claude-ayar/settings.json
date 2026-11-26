@@ -4,7 +4,6 @@
     "deny": [
       "Read(//c/sistem/sistem/jarvis/**)",
       "Read(//c/sistem/sistem/friday/**)",
-      "Edit(//c/sistem/sistem/ogrenme/**)",
       "Edit(//c/sistem/sistem/sablonlar/**)",
       "Bash(git push origin main:*)",
       "Bash(git push origin HEAD:main:*)",
@@ -16,7 +15,7 @@
   },
   "hooks": {
     "PreToolUse": [
-      {"matcher": "Read|Grep|Glob|Bash", "hooks": [{"type": "command", "command": "bash \"$CLAUDE_PROJECT_DIR/.claude/hooks/okuma-izin.sh\""}]}
+      {"matcher": "Read|Grep|Glob|Bash|Edit|Write|NotebookEdit", "hooks": [{"type": "command", "command": "bash \"$CLAUDE_PROJECT_DIR/.claude/hooks/okuma-izin.sh\""}]}
     ],
     "PostToolUse": [
       {"hooks": [{"type": "command", "command": "bash \"$CLAUDE_PROJECT_DIR/.claude/hooks/hareket-kutuk.sh\""}]}

@@ -1,5 +1,5 @@
 {
-  "_not": "Karar 130 D22 (a): hook komutları jarvis-hook ikilisini doğrudan çağırır (CLAUDE_PROJECT_DIR/../target/release/jarvis-hook.exe); ikili yoksa .claude/hooks/*.sh sarmalına düşer (worktree'de ana kopyanın ikilisini arar). A5: kilit sarmalları (pretool-core-tel, pretool-altajan-okuma, pretool-ajan-fren) ikilisiz çıkış 2 verir; harness PreToolUse'da yalnız çıkış 2'yi engel sayar, komut-bulunamadı (127) geçer, bu yüzden düşüş yolu sarmalda kalır.",
+  "_not": "Karar 130 D22 (a): hook komutları jarvis-hook ikilisini doğrudan çağırır (CLAUDE_PROJECT_DIR/../target/release/jarvis-hook.exe); ikili yoksa .claude/hooks/*.sh sarmalına düşer (worktree'de ana kopyanın ikilisini arar). A5: kilit sarmalları (pretool-core-tel, pretool-altajan-okuma, pretool-ajan-fren) ikilisiz çıkış 2 verir; harness PreToolUse'da yalnız çıkış 2'yi engel sayar, komut-bulunamadı (127) geçer, bu yüzden düşüş yolu sarmalda kalır. Karar 130 B11 (2026-11-26): pretool-altajan-okuma Edit|Write|NotebookEdit için de koşar; alt-ajan ve oda işçisi kök ogrenme/ altını okuyamaz ve yazamaz.",
   "permissions": {
     "deny": [
       "Edit(wiki/sozluk.md)"
@@ -35,7 +35,7 @@
         ]
       },
       {
-        "matcher": "Read|Grep|Glob|Bash",
+        "matcher": "Read|Grep|Glob|Bash|Edit|Write|NotebookEdit",
         "hooks": [
           {
             "type": "command",
