@@ -1,0 +1,102 @@
+{
+  "hedef": "MTH 416 görsel veri analizi sınavı (2026-11-27) öncesi 30 dakikalık, 720p, sıfırdan anlatan film: plan bu oturumda, icra iki Opus terminalinde (Salih beyanı 2026-11-26).",
+  "hedef_tutuldu": true,
+  "sapma": "Film 1810,9 saniye sürüyor; hedefin 10,9 saniye üstünde. Salih sınavdan önce filmin yalnız ilk 10 dakikasını izledi. Jarvis birleşik filmi baştan sona izlemedi.",
+  "ne_degisti": [
+    "Salih dört ders PDF'ini verdi (hafta 2, 3-4, 5-6, 7; 246 sayfa). Dosyalar depo dışında durur: C:\\sistem\\ders-veri\\mth416.",
+    "Jarvis PDF metnini sayfa sayfa çıkardı ve hafta 5-6'daki kırmızı sayfaları yazı renginden tespit etti (18 sayfa).",
+    "Jarvis film planını yazdı: 22 bölüm ve açılış kartı, 1800 saniye, karesel ayrıntı yasası (cc/film/gva-v1/plan.md, commit 554491c3).",
+    "Ortak stil dosyası yeni anlatım araçları aldı: kod ve gerçek çıktısı, piksel ızgarası, histogram, sınav notu (cc/film/gva-v1/stil.py).",
+    "Manim ortamına OpenCV 4.14.0, matplotlib 3.11.2 ve scikit-image 0.26.0 kuruldu.",
+    "Manim 0.20.1 ile Pillow 13 arasında görüntü çizme uyumsuzluğu bulundu; stil.py başındaki yama giderir.",
+    "Salih bölüm 05-09 için ayrıntı düzeyini 2'ye çıkardı (commit 36bc62e9).",
+    "Salih iki Opus terminali başlattı. Terminal A bölüm 00-12'yi (commit fbf13296), terminal B bölüm 13-22'yi (commit c724af6c) üretti.",
+    "Jarvis filmi birleştirdi: 1810,9 saniye, 1280x720, 104 MB; küçük kopya 21 MB (raporlar/2026-11/2026-11-26-gva-film-v1.mp4).",
+    "Salih sınava girdi ve sınavın iyi geçtiğini bildirdi (beyan 2026-11-29).",
+    "Görsel veri analizi bilgi tabanı kuruldu: ogrenme/gorsel-veri-analizi; durum alanı Salih'in beyanına göre yazıldı."
+  ],
+  "kararlar": [],
+  "adaylar": [
+    "Planı ana oturum yazar, icrayı dosyadan okuyan iki ayrı terminal yapar: ana oturumun bağlamı şişmedi ve iki parça ek düzeltme istemeden birleşti. Aday: uzun film işinin varsayılan akışı bu olur.",
+    "Oda modunun araçları terminal oturumlarında görünmüyor. Aday: oda çekirdeği dosya ve MCP sunucusuna taşınır, masaüstü modu yalnız pano olur (Salih harness-agnostic çalışma isteği, 2026-11-26).",
+    "Kod satırı 44 karakteri geçince 720p'de kod paneli küçük kalıyor. Aday: sınır stil.py içinde denetlenir."
+  ],
+  "sonraki_ilk_is": [
+    "Salih bölüm numaralı kusur bildirirse yalnız o bölüm yeniden işlenir ve film yeniden birleşir (#211; cc/film/gva-v1/birlestir.sh).",
+    "Oda modunun çekirdek ve yüz olarak ikiye bölünmesi Salih'in başla beyanını bekler.",
+    "Önceki devir borçları sürer: film v2 süre kararı (#208), sorf sınırlı evren geri bildirimi (#166, #162), sistem tanıtım filmi kare denetimi (#149)."
+  ],
+  "yeniden_acma": [
+    "Birleşik film baştan sona gerçek zamanlı izlenmedi; bölümler kare levhalarıyla denetlendi. Salih kusur bildirirse ilgili bölüm yeniden açılır.",
+    "Bilgi tabanı sayfaları ders PDF'inden değil film senaryosundan özütlendi. Sınav kâğıdı ya da not gelirse sayfalar yeniden denetlenir.",
+    "Bilgi tabanındaki durum alanı ölçüm değil beyandır; Salih yeni beyan verirse güncellenir."
+  ],
+  "salih_karar": [
+    "Push beyanı: jarvis main origin'in önünde.",
+    "Açık PR #29 (Karar 130 B11 ve D28) birleştirme beyanı bekler.",
+    "Oda modu çekirdek ve yüz ayrımı: başlansın mı.",
+    "Önceki seanslardan bekleyenler sürer: film v2 süresi (#208), bilgi tabanı şemalarında durum alanı ortak kural olsun mu."
+  ],
+  "baglar": {
+    "karar": [],
+    "pr": [
+      "#29"
+    ],
+    "durum": [
+      211
+    ]
+  },
+  "sayaclar": {
+    "model": "Fable 5.2",
+    "kutu": 0,
+    "soru_dogru": 0,
+    "soru_yanlis": 0,
+    "pratik_salih_beyani": "yok"
+  },
+  "hasat": {
+    "ozutler": [
+      "Plan dosyada, icra ayrı terminallerde: ana oturum yalnız yapı ve altyapı üretir, ayrıntılı senaryoyu icra eden oturum kaynaktan yazar.",
+      "Ekrandaki kod sahne içinde gerçekten koşarsa kod ve çıktı tutarsızlığı oluşmaz.",
+      "Karesel ayrıntı yasası kod ağırlıklı erken bölümleri sığ bırakır; Salih o bölümleri elle yükseltti."
+    ],
+    "verilebilir_miydi": "Evet; plan ve altyapı tek oturumda, icra iki terminalde verildi.",
+    "bayat_cekim": "kuyruk 19 · çekilen 0/3 (bu seansta canlı çekim yapılmadı)"
+  },
+  "kapanis": {
+    "test_kapisi": "duman: cargo build tamam · lake build tamam (82 iş) · hook testi 2 PASS · FAIL 0",
+    "hafiza_ayna": "50 dosya · yeni 0 · değişen 0",
+    "silver_saglik": "çıkış 0 · WARN 2 sınıf (T-SA-FORMAT 5, T-SA-KOKEN 1)",
+    "kural_sayaci": "18"
+  },
+  "sema": "seans-teslim v1 (Karar 121/122)",
+  "alan": "jarvis",
+  "oturum": "2026-11-26-jarvis-3",
+  "tarih": "2026-11-29",
+  "etiket": "gva-film",
+  "olcum": {
+    "ac_ts": "2026-11-26T19:53:39Z",
+    "kapat_ts": "2026-11-29T14:19:07Z",
+    "git": {
+      "head": "c724af6c",
+      "dal": "main",
+      "since": "2026-11-26T19:53:39Z",
+      "commit_sayisi": 5,
+      "commitler": [
+        "c724af6c [icra] Visual data analysis film v1, part B: script for sections 13-22 (filtering to LBP and exam summary), 10 Manim scenes, 889 s",
+        "fbf13296 [icra] Visual data analysis film v1, part A: script for sections 00-12 (219 narration lines, 37 verified code blocks) and Manim scenes, 921.8 s",
+        "36bc62e9 [icra] Visual data analysis film plan: sections 05-09 raised to detail level 2 (Salih decision)",
+        "bdaf7d5f [icra] REA repo walkthrough: architecture, request path, design decisions (clone at C:\\sistem\\dis-repolar\\rea)",
+        "554491c3 [icra] Visual data analysis film v1: plan (22 sections, 1800 s, quadratic detail law), shared style with code-output panel and pixel grid, worker rule, render scripts, sample data"
+      ],
+      "degisen_dosya_sayisi": 60
+    },
+    "durum": {
+      "acilan": [
+        211
+      ],
+      "alinan": [],
+      "bitirilen": [],
+      "acik_kalan": 34
+    }
+  }
+}

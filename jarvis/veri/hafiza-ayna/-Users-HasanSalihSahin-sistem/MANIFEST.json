@@ -1,16 +1,16 @@
 {
  "anahtar": "C--sistem-sistem",
  "kaynak": "C:\\Users\\sasah/.claude/projects/C--sistem-sistem/memory",
- "uretim": "2026-11-26",
+ "uretim": "2026-11-29",
  "karar": "Karar 104 M3 (2026-09-20)",
- "dosya_sayisi": 50,
+ "dosya_sayisi": 51,
  "kaynakta_yok": [],
  "dosyalar": [
   {
    "ad": "MEMORY.md",
-   "sha256": "e081c6e521d74a6c246f43ef080e926c66b62bd57fd2ad8c0b0b5cf1efa28d9f",
-   "bayt": 7974,
-   "kaynak_mtime": "2026-11-26T22:14:50",
+   "sha256": "fe0b3f7ec7dc9d6fbefb9e8d34d216cea318ec0b946ff692d79f78ae17946b8a",
+   "bayt": 8220,
+   "kaynak_mtime": "2026-11-29T17:07:05",
    "durum": "ayna"
   },
   {
@@ -312,6 +312,13 @@
    "sha256": "a1a3bcfe7237a15066b51ee259d31cd3a6f73f0437c82a2120ab5e10eb5f2049",
    "bayt": 1919,
    "kaynak_mtime": "2026-10-26T23:06:04",
+   "durum": "ayna"
+  },
+  {
+   "ad": "project-gva-film-bilgi-tabani.md",
+   "sha256": "3487e30edb845278d8492cb96336b87daef98d9085a74d4a292e79dd98819b02",
+   "bayt": 1431,
+   "kaynak_mtime": "2026-11-29T17:07:03",
    "durum": "ayna"
   },
   {

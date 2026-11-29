@@ -2,10 +2,10 @@
   "meta": {
     "sema": "akis-graf v1 (Karar 122)",
     "uretici": "durum graf",
-    "tarih": "2026-11-26",
+    "tarih": "2026-11-29",
     "alan": null,
-    "dugum_sayisi": 235,
-    "kenar_sayisi": 403,
+    "dugum_sayisi": 238,
+    "kenar_sayisi": 406,
     "not": "türetilmiş görünüm; kaynak ortak/durum-olay.jsonl; gövde deterministik"
   },
   "dugumler": [
@@ -579,6 +579,34 @@
       "dokunulan": [
         209,
         210
+      ]
+    },
+    {
+      "id": "seans:2026-11-26-jarvis-2",
+      "tur": "seans",
+      "alan": "jarvis",
+      "etiket": "2026-11-26-jarvis-2",
+      "ac_ts": "2026-11-26T19:53:03Z",
+      "kapat_ts": null,
+      "hedef": "morluto/rea reposunu indir, mimarisini anla, Salih'e anlat (Salih beyanı 2026-11-26)",
+      "hedef_tutuldu": null,
+      "kayit": null,
+      "ortuk": false,
+      "dokunulan": []
+    },
+    {
+      "id": "seans:2026-11-26-jarvis-3",
+      "tur": "seans",
+      "alan": "jarvis",
+      "etiket": "2026-11-26-jarvis-3",
+      "ac_ts": "2026-11-26T19:53:39Z",
+      "kapat_ts": "2026-11-29T14:19:07Z",
+      "hedef": "MTH 416 görsel veri analizi sınavı (2026-11-27) öncesi 30 dakikalık, 720p, sıfırdan anlatan film: plan bu oturumda, icra iki Opus terminalinde (Salih beyanı 2026-11-26).",
+      "hedef_tutuldu": true,
+      "kayit": "jarvis/raporlar/seans/seans-teslim-2026-11-29-gva-film.json",
+      "ortuk": false,
+      "dokunulan": [
+        211
       ]
     },
     {
@@ -3716,6 +3744,21 @@
       "sirada": false
     },
     {
+      "id": "is:211",
+      "tur": "is",
+      "alan": "jarvis",
+      "durum": "acik",
+      "etiket": "MTH 416 görsel veri analizi filmi v1: 30 dk 11 sn, 720p, 23 parça",
+      "sonraki_eylem": "Salih bölüm numaralı kusur bildirirse yalnız o bölüm yeniden işlenir",
+      "acilis_ts": "2026-11-29T14:06:12Z",
+      "al_ts": null,
+      "bitir_ts": null,
+      "oturumlar": [
+        "2026-11-26-jarvis-3"
+      ],
+      "sirada": true
+    },
+    {
       "id": "is:16",
       "tur": "is",
       "alan": "span",
@@ -5310,6 +5353,11 @@
     },
     {
       "k": "seans:2026-11-26-jarvis",
+      "h": "seans:2026-11-26-jarvis-2",
+      "tur": "sonra"
+    },
+    {
+      "k": "seans:2026-11-26-jarvis",
       "h": "is:209",
       "tur": "acti"
     },
@@ -5327,6 +5375,16 @@
       "k": "seans:2026-11-26-jarvis",
       "h": "is:210",
       "tur": "bitirdi"
+    },
+    {
+      "k": "seans:2026-11-26-jarvis-2",
+      "h": "seans:2026-11-26-jarvis-3",
+      "tur": "sonra"
+    },
+    {
+      "k": "seans:2026-11-26-jarvis-3",
+      "h": "is:211",
+      "tur": "acti"
     },
     {
       "k": "is:1",

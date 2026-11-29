@@ -37,3 +37,4 @@
 - [Ders kitabı formatı](feedback-ders-kitabi-formati.md) — Salih 11-11: kutu kutu yerine sıfırdan, sayfa sayfa kitap anlatımı; taban mat. müh. lisans; soru Salih'in yan kanalında
 - [Film anlatımı katmanlı + türetme bloğu](feedback-film-anlatim-katmanli-turetme.md) — Salih 11-26: animasyon başına tek yoğun cümle yok; hızlı akan sadeden ayrıntıya kısa cümleler + "formül nereden geliyor" blokları; süre uzarsa söyle
 - [Finmat bilgi tabanı + çalışma durumu](project-finmat-bilgi-tabani-durum.md) — 11-26: ogrenme/finansal-matematik; kitaptan call opsiyona kadar, kalan film; martingale ve sonrası anlaşılmadı sayılır, öğretim oradan başlar
+- [Görsel veri analizi filmi + bilgi tabanı](project-gva-film-bilgi-tabani.md) — 11-29: MTH 416 sınavı iyi geçti; film jarvis/cc/film/gva-v1, taban ogrenme/gorsel-veri-analizi; uzun film = plan ana oturumda, icra ayrı terminallerde, 720p

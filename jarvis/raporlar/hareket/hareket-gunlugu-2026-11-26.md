@@ -1,6 +1,6 @@
-# Hareket günlüğü — 2026-11-26 (Jarvis'in araç çağrıları; kaynak transkript → `tools/hareket-tablo.py`; HEAD `85945e9f`)
+# Hareket günlüğü — 2026-11-26 (Jarvis'in araç çağrıları; kaynak transkript → `tools/hareket-tablo.py`; HEAD `2f2d3998`)
 
-*Okunabilirlik ilkesi (Salih 08-17): Jarvis'in o gün YAPTIĞI her şey — dosya yazma/düzenleme, komut, okuma, arama, ajan/skill/workflow çağrısı — burada düz satır. Hedef gösterilir, içerik gösterilmez (içerik dosyanın kendisinde ya da git log'da). Makine-yüzü: silver `hareket` (`veri/baglam.sqlite`), gold `veri/gorunum/v_hareket_gunluk.csv` · `v_son_hareketler.csv`; bronz `veri/bronz/hareket-olay.jsonl`. Toplam bugün: 356 çağrı, 2 oturum.*
+*Okunabilirlik ilkesi (Salih 08-17): Jarvis'in o gün YAPTIĞI her şey — dosya yazma/düzenleme, komut, okuma, arama, ajan/skill/workflow çağrısı — burada düz satır. Hedef gösterilir, içerik gösterilmez (içerik dosyanın kendisinde ya da git log'da). Makine-yüzü: silver `hareket` (`veri/baglam.sqlite`), gold `veri/gorunum/v_hareket_gunluk.csv` · `v_son_hareketler.csv`; bronz `veri/bronz/hareket-olay.jsonl`. Toplam bugün: 364 çağrı, 3 oturum.*
 
 ## Oturum `1b9d13f7` — 02:31:12→16:14:06 · 279 çağrı · model fable-5-2 · hata 2
 **Özet:** koştu 106 · okudu 104 · MCP aracı 46 · düzenledi 10 · yazdı 9 · araç 2 · ajan gönderdi 1 · skill çağırdı 1
@@ -288,8 +288,8 @@
 | 283 | 16:13:05 | koştu | Seansı kapat ve kaydı üret; hareket kütüğünü ve silver katmanı tazele; commit'e girecek dosyaları listele ⟨../target/release/durum.exe seans-kapat --alan jarvis --oturum 2026-11-25-jarvis --girdi raporlar/seans/girdi/seans-teslim-girdi-2026-11-26.json --eti…⟩ | yok |
 | 284 | 16:14:06 | koştu | Kapanış dosyalarını yol belirterek commit'le ve dal durumunu göster ⟨git add raporlar/seans/seans-teslim-2026-11-26-finmat-film.json raporlar/seans/girdi/seans-teslim-girdi-2026-11-26.json raporlar/hareket/hareket-gunlu…⟩ | tamam |
 
-## Oturum `ba49fedd` — 16:16:30→22:17:20 · 77 çağrı · model fable-5-2 · hata 1
-**Özet:** koştu 36 · okudu 22 · yazdı 10 · araç 4 · ajan gönderdi 3 · skill çağırdı 2
+## Oturum `ba49fedd` — 16:16:30→22:18:55 · 79 çağrı · model fable-5-2 · hata 1
+**Özet:** koştu 38 · okudu 22 · yazdı 10 · araç 4 · ajan gönderdi 3 · skill çağırdı 2
 **Yazılan/düzenlenen dosyalar (6):** `cc/film/finmat-cikmis/bolum_1.py` · `cc/film/finmat-cikmis/bolum_2.py` · `cc/film/finmat-cikmis/bolum_3.py` · `cc/film/finmat-cikmis/bolum_4.py` · `cc/film/finmat-cikmis/yardim.py` · `raporlar/seans/girdi/seans-teslim-girdi-2026-11-26-finmat-cikmis.json`
 
 | # | saat | fiil | hedef | sonuç |
@@ -371,4 +371,18 @@
 | 75 | 22:16:54 | koştu | Bilgi tabanını yol belirterek commit'le ve kütükteki işi kanıtıyla bitir ⟨cd /c/sistem/sistem && git status --short ogrenme/finansal-matematik ¦ head -5; git add ogrenme/finansal-matematik && git commit -q -m "[icra] Financi…⟩ | hata |
 | 76 | 22:17:08 | koştu | Ders kodunu kod jetonuna al, bilgi tabanını commit'le, kütükteki işi bitir ⟨cd /c/sistem/sistem/ogrenme/finansal-matematik && sed -i 's/MAT 471E/`MAT 471E`/g' README.md log.md sema.md && grep -n "MAT" README.md log.md sema.md …⟩ | tamam |
 | 77 | 22:17:20 | koştu | Kapanış araçlarını sırayla koş: hareket kütüğü, bayatlık ölçümü, katman hattı, silver sağlık, bağlam seyri, hafıza aynası ⟨echo "== hareket-tablo"; ../target/release/hareket-tablo 2>&1 ¦ tail -3; echo "== bayat-cekim olcum"; ../target/release/bayat-cekim --olcum 2>&1 ¦ tai…⟩ | yok |
+| 78 | 22:18:46 | koştu | Teslim girdisine ölçüm sonuçlarını yaz, seansı kütükte kapat ve değişen dosyaları listele ⟨python - <<'PY' import json, io p = "raporlar/seans/girdi/seans-teslim-girdi-2026-11-26-finmat-cikmis.json" d = json.load(io.open(p, encoding="utf-8")…⟩ | tamam |
+| 79 | 22:18:55 | koştu | Kapanış dosyalarını yol belirterek commit'le ve kalan durumu göster ⟨cd /c/sistem/sistem && git add jarvis/raporlar/seans/seans-teslim-2026-11-26-finmat-cikmis.json jarvis/raporlar/seans/girdi/seans-teslim-girdi-2026-11…⟩ | tamam |
+
+## Oturum `871f051c` — 22:38:23→22:38:35 · 6 çağrı · model fable-5-2 · hata 0
+**Özet:** koştu 4 · skill çağırdı 1 · okudu 1
+
+| # | saat | fiil | hedef | sonuç |
+|---|---|---|---|---|
+| 1 | 22:38:23 | skill çağırdı | seans-acilis | tamam |
+| 2 | 22:38:27 | koştu | Açılış kapılarını ve durum kütüğünü oku, son seans kaydını bul ⟨../target/release/acilis-kapilari 2>&1 ¦ head -40; echo ---; ../target/release/durum.exe oturum-basi --alan jarvis 2>&1 ¦ head -30; echo ---; ls -t ra…⟩ | tamam |
+| 3 | 22:38:29 | koştu | Silver katmanını tazele (bayat işaretli) ⟨../target/release/katman-hatti > /c/Users/sasah/AppData/Local/Temp/claude/d37de251d0e91747/871f051c-2396-407e-8195-891723cfce5a/scratchpad/katman-hatt…⟩ | tamam |
+| 4 | 22:38:30 | koştu | Önceki film üretim klasörünün yapısını listele ⟨ls cc/film/ && ls cc/film/finmat-cikmis ¦ head -40 && ls cc/film/* -d && ls ../ogrenme ¦ head -30⟩ | tamam |
+| 5 | 22:38:34 | koştu | Son iki seans kaydını ve finmat film klasörünü oku ⟨python -c " import json,sys for f in ['raporlar/seans/seans-teslim-2026-11-26-finmat-film.json','raporlar/seans/seans-teslim-2026-11-26-finmat-cikmis.…⟩ | tamam |
+| 6 | 22:38:35 | okudu | ~\OneDrive\Masaüstü\google indirilenler\Hafta_2_Dijital_Görüntünün_Temelleri.pdf [bütün] | tamam |
 
