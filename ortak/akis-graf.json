@@ -3747,16 +3747,16 @@
       "id": "is:211",
       "tur": "is",
       "alan": "jarvis",
-      "durum": "acik",
+      "durum": "tamam",
       "etiket": "MTH 416 görsel veri analizi filmi v1: 30 dk 11 sn, 720p, 23 parça",
       "sonraki_eylem": "Salih bölüm numaralı kusur bildirirse yalnız o bölüm yeniden işlenir",
       "acilis_ts": "2026-11-29T14:06:12Z",
-      "al_ts": null,
-      "bitir_ts": null,
+      "al_ts": "2026-11-29T14:21:09Z",
+      "bitir_ts": "2026-11-29T14:21:09Z",
       "oturumlar": [
         "2026-11-26-jarvis-3"
       ],
-      "sirada": true
+      "sirada": false
     },
     {
       "id": "is:16",
