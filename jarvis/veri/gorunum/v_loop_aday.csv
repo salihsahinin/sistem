@@ -1,10 +1,10 @@
 imza_sha8,durum,k_W,n,toplam_tekrar,skill_ici,kapsanan,ilk_tarih,son_tarih,ornek_oturum,imza
 4126aa32,ADAY,15,2,15,1,0,2026-10-24,2026-11-26,1335bea6,Skill:seans-acilis → Bash:acilis-kapilari+1+head
 1b636b21,ADAY,13,2,65,0,0,2026-09-02,2026-10-31,2e46680c,Read:dış → Edit:dış
+9a868b77,ADAY,13,2,20,0,0,2026-09-09,2026-11-26,0e5df1e6,Write:dış → Bash:py:inline
 372eef2d,ADAY,13,2,17,0,0,2026-09-03,2026-11-17,1268ffa1,Write:dış → Edit:dış
 e0578429,ADAY,13,2,16,0,0,2026-08-31,2026-11-25,1268ffa1,Bash:sed → Bash:py:inline
 6621a797,ADAY,12,2,20,0,0,2026-08-31,2026-11-03,14da067d,Bash:cat → Bash:py:inline
-9a868b77,ADAY,12,2,19,0,0,2026-09-09,2026-11-21,0e5df1e6,Write:dış → Bash:py:inline
 c70a0d0c,ADAY,11,2,13,0,0,2026-09-08,2026-11-21,1268ffa1,Bash:py:inline → Write:dış
 0e0d9da5,ADAY,11,2,11,0,0,2026-09-08,2026-11-26,14da067d,Write:dış → Bash:printf
 9ea5a732,ADAY,10,2,15,0,0,2026-08-31,2026-11-03,14da067d,Bash:py:inline → Bash:cat
@@ -16,6 +16,7 @@ f6608bd8,ADAY,9,2,9,1,0,2026-09-15,2026-10-16,2f73aa04,Skill:seans-acilis → Ba
 9abcd002,ADAY,7,2,7,0,0,2026-08-31,2026-11-11,1335bea6,ToolSearch → SendMessage
 777d6446,ADAY,6,2,41,0,0,2026-09-22,2026-10-26,351e6dbd,Read:C: → Edit:C:
 1451e6ad,ADAY,6,2,7,0,0,2026-09-10,2026-11-17,0e5df1e6,Edit:dış → Bash:py:inline
+ff417889,ADAY,6,2,6,0,0,2026-09-18,2026-11-26,1b9d13f7,Bash:cat → Write:dış
 0383bee5,ADAY,6,2,6,0,0,2026-09-02,2026-11-26,351e6dbd,ToolSearch → TaskStop
 45b36755,ADAY,6,2,6,1,0,2026-10-16,2026-11-25,1b9d13f7,Write:raporlar → Bash:durum.exe
 1ae9f1ef,ADAY,5,3,6,0,0,2026-10-26,2026-11-21,2b89f382,Bash:py:inline → Write:dış → Bash:py:inline
@@ -26,7 +27,6 @@ e9e0eb52,ADAY,5,2,7,0,0,2026-08-31,2026-09-18,1268ffa1,Edit:core/durum-kapsulu.m
 a50c8ec3,ADAY,5,2,7,0,0,2026-10-29,2026-11-26,2b89f382,Write:C: → Write:dış
 e77dc6dc,ADAY,5,2,7,0,0,2026-09-02,2026-10-26,3e1fa2e3,mcp__Claude_Browser__navigate → mcp__Claude_Browser__get_page_text
 8b016b83,ADAY,5,2,6,1,0,2026-09-09,2026-10-31,2e46680c,Agent:atlas → Agent:general-purpose
-ff417889,ADAY,5,2,5,0,0,2026-09-18,2026-11-25,1b9d13f7,Bash:cat → Write:dış
 a18a2ef7,ADAY,5,2,5,0,0,2026-08-31,2026-09-22,0e5df1e6,Bash:git:add → Bash:git:add+git:commit
 71353c95,ADAY,5,2,5,0,0,2026-08-31,2026-10-29,1335bea6,Bash:grep → Bash:py:inline
 77364ae6,ADAY,5,2,5,1,0,2026-09-08,2026-09-20,1268ffa1,Bash:lavish-axi → Bash:cat

@@ -1,33 +1,30 @@
-# Sistem özeti (Salih için) · AS-OF 2026-11-29 · üretici `durum ozet` (Karar 122; kaynak `ortak/durum-olay.jsonl` + seans kayıtları)
+# Sistem özeti (Salih için) · AS-OF 2026-11-30 · üretici `durum ozet` (Karar 122; kaynak `ortak/durum-olay.jsonl` + seans kayıtları)
 
 Bu dosya her seans kapanışında yeniden üretilir. Elle düzenlenmez. Görsel: `ortak/graf/akis-<alan>.svg`.
 
 ## jarvis
 
-**Konum:** seans `2026-11-26-jarvis-3` (kapandı 2026-11-29). Hedef: MTH 416 görsel veri analizi sınavı (2026-11-27) öncesi 30 dakikalık, 720p, sıfırdan anlatan film: plan bu oturumda, icra iki Opus terminalinde (Salih beyanı 2026-11-26).. Hedef tutuldu.
+**Konum:** seans `2026-11-29-jarvis-robotik` (kapandı 2026-11-29). Hedef: Robotics (Mihelj, 2. baskı) kitabının 1-5. bölümlerini Salih'e sıfırdan anlat (Salih beyanı 2026-11-29).. Hedef tutmadı.
 
 **Son seansta ne değişti**
-- Salih dört ders PDF'ini verdi (hafta 2, 3-4, 5-6, 7; 246 sayfa). Dosyalar depo dışında durur: C:\sistem\ders-veri\mth416.
-- Jarvis PDF metnini sayfa sayfa çıkardı ve hafta 5-6'daki kırmızı sayfaları yazı renginden tespit etti (18 sayfa).
-- Jarvis film planını yazdı: 22 bölüm ve açılış kartı, 1800 saniye, karesel ayrıntı yasası (cc/film/gva-v1/plan.md, commit 554491c3).
-- Ortak stil dosyası yeni anlatım araçları aldı: kod ve gerçek çıktısı, piksel ızgarası, histogram, sınav notu (cc/film/gva-v1/stil.py).
-- Manim ortamına OpenCV 4.14.0, matplotlib 3.11.2 ve scikit-image 0.26.0 kuruldu.
-- Manim 0.20.1 ile Pillow 13 arasında görüntü çizme uyumsuzluğu bulundu; stil.py başındaki yama giderir.
-- Salih bölüm 05-09 için ayrıntı düzeyini 2'ye çıkardı (commit 36bc62e9).
-- Salih iki Opus terminali başlattı. Terminal A bölüm 00-12'yi (commit fbf13296), terminal B bölüm 13-22'yi (commit c724af6c) üretti.
-- Jarvis filmi birleştirdi: 1810,9 saniye, 1280x720, 104 MB; küçük kopya 21 MB (raporlar/2026-11/2026-11-26-gva-film-v1.mp4).
-- Salih sınava girdi ve sınavın iyi geçtiğini bildirdi (beyan 2026-11-29).
-- Görsel veri analizi bilgi tabanı kuruldu: ogrenme/gorsel-veri-analizi; durum alanı Salih'in beyanına göre yazıldı.
+- Robotik ders: bölüm 1-3.1 sekiz sayfada anlatıldı; dört etkileşimli çizim sohbette üretildi (serbestlik derecesi, iki kol tipi, dönme matrisi sütunları, blok zinciri, SCARA canlı matris).
+- Salih bitirme tezi konusunu beyan etti: üç boyutlu uzayda iki eklemli robot kolunda modelleme ve yörünge takibi (sinir ağı, model tabanlı kontrol, pekiştirmeli öğrenme); sunum fiziksel kit ile, yaklaşık 2027-01 ortası.
+- Pekiştirmeli öğrenme dersi yeni biçimle başladı: parça başına kısa Manim klibi ve Lavish sayfasında ek anlatım ile kontrol sorusu. Kaynak cc/film/rl-kisa/.
+- Sayfa 1-4 için sekiz klip üretildi ve Salih hepsini çalıştı; sekiz kontrol sorusunu cevapladı. Sayfa cc/film/rl-kisa/sayfa/rl-ders.html.
+- Sayfa 5-6 için dört klip işçi ajanla üretildi; Salih henüz izlemedi, Jarvis baştan sona denetlemedi. Sayfa cc/film/rl-kisa/sayfa/rl-ders-2.html.
+- Salih klip üretimini durdurdu; Sayfa 7-8 işçisi dosya yazmadan sonlandırıldı.
+- Harness hafızasına üç kayıt girdi: tez konusu, lineer cebirde geometrik yorum, kısa klip ve Lavish ders biçimi.
+
+**Hangi karar verildi**
+- Ders biçimi: kısa klip + Lavish: Öğretimde parça başına 20-45 saniyelik klip, Lavish sayfasında solda klip sağda ek anlatım, sohbet Lavish panelinde.
+- Lavish oturum eşiği: Bir Lavish oturumu en çok dört sayfa taşır; klip üretimi ana sohbet dışında işçi ajanla yapılır.
 
 **Senin kararını bekleyen**
-- Push beyanı: jarvis main origin'in önünde.
-- Açık PR #29 (Karar 130 B11 ve D28) birleştirme beyanı bekler.
-- Oda modu çekirdek ve yüz ayrımı: başlansın mı.
-- Önceki seanslardan bekleyenler sürer: film v2 süresi (#208), bilgi tabanı şemalarında durum alanı ortak kural olsun mu.
+- PR #29 (Karar 130 B11 + D28) 'birleştir #29' beyanını bekliyor.
 
-**Sapma:** Film 1810,9 saniye sürüyor; hedefin 10,9 saniye üstünde. Salih sınavdan önce filmin yalnız ilk 10 dakikasını izledi. Jarvis birleşik filmi baştan sona izlemedi.
+**Sapma:** Robotik anlatım Sayfa 8'de (bölüm 3.1) durdu; Salih seans içinde pekiştirmeli öğrenmeye geçti. Bölüm 4 ve 5 anlatılmadı.
 
-Kayıt: `jarvis/raporlar/seans/seans-teslim-2026-11-29-gva-film.json`
+Kayıt: `jarvis/raporlar/seans/seans-teslim-2026-11-30-robotik-rl-ders.json`
 
 **Sırada (girdileri tamam)**
 - #20 Python araçlarının Rust'a taşınması (Karar 117 EK-3, 5b): 59 araç, 7 parti. Sonraki adım: parti 1 omp'de (worktree omp-rust-p1); sonra parti 2-7 sırayla.
@@ -56,7 +53,9 @@ Kayıt: `jarvis/raporlar/seans/seans-teslim-2026-11-29-gva-film.json`
 - #164 Durak 4: fotoğraflardaki yapıların model eliyle yazımı (heykel, MED cephesi, lamba, baba) veri/blok-yapilar.json. Sonraki adım: fotoğraf konumu yok; yerleşimi Salih söyler ya da OSM adlı binaya bağlanır.
 - #166 Durak 1c: sınırlı evren (yol çevresi 45 m, 0,5 m blok, basamaklı arazi, fotoğraf ayrıntıları); Salih beyanı: dinamik haritada yüksek doğruluk olmuyor, sınırlı evrende detay artır. Sonraki adım: Salih oynar, geri bildirim verir; sonraki detay turu o listeyle.
 - #208 Finansal matematik filmi v2: Salih izleme hükmü ve süre kararı (18 dk kalsın ya da türetme bloklarını 11'den 5'e indirip 15,5 dk). Sonraki adım: Salih filmi izler; bölüm numaralı fark listesi gelirse yalnız o bölümler yeniden işlenir, film yeniden birleştirilir (cc/film/finmat-v1, son-isle2.sh).
-- #211 MTH 416 görsel veri analizi filmi v1: 30 dk 11 sn, 720p, 23 parça. Sonraki adım: Salih bölüm numaralı kusur bildirirse yalnız o bölüm yeniden işlenir.
+- #212 Oda modunu çekirdek ve yüz olarak böl: mantık (oda aç, görev ver, işçi başlat, rapor, öneri) bağımsız MCP sunucusuna ve dosya durumuna taşınır; masaüstü modu yalnız pano olur (Salih harness-agnostic isteği 2026-11-26). Sonraki adım: Salih başla deyince: jarvis/mods oda modunun araç kayıtlarını envanterle, MCP sunucusu iskeletini kur; en zor parça işçi başlatma (claude -p ya da Agent SDK).
+- #213 Robotik ders (Mihelj Robotics 2. baski b.1-5): Sayfa 1-8 anlatildi; Sayfa 9 ve bolum 4-5 kaldi. Sonraki adım: Sayfa 9'dan (dort adimlik tarif, uzayda iki eklemli kol) surdur; bolum 5 tezin model kismi.
+- #214 Pekistirmeli ogrenme dersi (kisa klip + Lavish): Sayfa 1-4 calisildi; Sayfa 5-6 hazir, izlenmedi; Sayfa 7-12 uretilmedi. Sonraki adım: Salih 'rl devam' deyince .lavish/rl-ders-2.html oturumunu ac (5a'dan); klip uretimi yalniz Salih istegiyle.
 
 **Bekler (girdisi açık)**
 - #35 Karar 118 M1: atlas-kosum doğrudan kodlu akışa geçer (pilot şartı kalktı): emir şeması JSON/Lean + Workflow + Rust V26/done + JSON teslim bekler: #21.

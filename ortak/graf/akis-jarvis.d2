@@ -1,4 +1,4 @@
-# akış grafı · üretici: durum graf · tarih 2026-11-29 · kaynak ortak/durum-olay.jsonl · render: d2 --layout=elk <bu dosya> <çıktı.svg>
+# akış grafı · üretici: durum graf · tarih 2026-11-30 · kaynak ortak/durum-olay.jsonl · render: d2 --layout=elk <bu dosya> <çıktı.svg>
 direction: right
 classes: {
   acik: {style.fill: "#fff3bf"; style.stroke: "#f08c00"}
@@ -44,6 +44,7 @@ jarvis: {
   seans_2026_11_26_jarvis: {label: "seans 2026-11-26-jarvis\n2026-11-26\nhedef: MAT 471E sınavı öncesi çıkmış soru filmi: hafta 1-4 kapsamın… ✓"; class: seans}
   seans_2026_11_26_jarvis_2: {label: "seans 2026-11-26-jarvis-2\nAÇIK\nhedef: morluto/rea reposunu indir, mimarisini anla, Salih'e anlat (…"; class: seans_acik}
   seans_2026_11_26_jarvis_3: {label: "seans 2026-11-26-jarvis-3\n2026-11-29\nhedef: MTH 416 görsel veri analizi sınavı (2026-11-27) öncesi 30 da… ✓"; class: seans}
+  seans_2026_11_29_jarvis_robotik: {label: "seans 2026-11-29-jarvis-robotik\n2026-11-29\nhedef: Robotics (Mihelj, 2. baskı) kitabının 1-5. bölümlerini Salih… ✗"; class: seans}
   is1: {label: "#1 hook geçişi Rust'a"; class: [tamam]}
   is3: {label: "#3 Rust taşıma parti 2 (OMP)"; class: [tamam]}
   is4: {label: "#4 md→Lean kalan kural dosyaları"; class: [tamam]}
@@ -253,6 +254,9 @@ jarvis: {
   is209: {label: "#209 MAT 471E cikmis soru filmi: 4 soru (uc adimli ag…"; class: [tamam]}
   is210: {label: "#210 Finansal matematik bilgi tabani: ogrenme/finansa…"; class: [tamam]}
   is211: {label: "#211 MTH 416 görsel veri analizi filmi v1: 30 dk 11 s…"; class: [tamam]}
+  is212: {label: "#212 Oda modunu çekirdek ve yüz olarak böl: mantık (o…\nSalih başla deyince: jarvis/mods oda modunun araç kayıtl…"; class: [acik; sirada]}
+  is213: {label: "#213 Robotik ders (Mihelj Robotics 2. baski b.1-5): S…\nSayfa 9'dan (dort adimlik tarif, uzayda iki eklemli kol)…"; class: [acik; sirada]}
+  is214: {label: "#214 Pekistirmeli ogrenme dersi (kisa klip + Lavish):…\nSalih 'rl devam' deyince .lavish/rl-ders-2.html oturumun…"; class: [acik; sirada]}
   is1 -> is11: girdi
   is4 -> is14: girdi
   is3 -> is17: girdi
@@ -593,5 +597,8 @@ jarvis: {
   seans_2026_11_26_jarvis -> is209: bitirdi {style.stroke: "#2f9e44"; style.stroke-dash: 2}
   seans_2026_11_26_jarvis -> is210: bitirdi {style.stroke: "#2f9e44"; style.stroke-dash: 2}
   seans_2026_11_26_jarvis_2 -> seans_2026_11_26_jarvis_3: sonra {style.stroke: "#7048e8"; style.bold: true}
+  seans_2026_11_26_jarvis_3 -> seans_2026_11_29_jarvis_robotik: sonra {style.stroke: "#7048e8"; style.bold: true}
   seans_2026_11_26_jarvis_3 -> is211: açtı {style.stroke: "#7048e8"; style.stroke-dash: 2}
+  seans_2026_11_29_jarvis_robotik -> is213: açtı {style.stroke: "#7048e8"; style.stroke-dash: 2}
+  seans_2026_11_29_jarvis_robotik -> is214: açtı {style.stroke: "#7048e8"; style.stroke-dash: 2}
 }

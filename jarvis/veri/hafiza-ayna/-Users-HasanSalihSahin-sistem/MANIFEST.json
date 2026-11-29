@@ -1,16 +1,16 @@
 {
  "anahtar": "C--sistem-sistem",
  "kaynak": "C:\\Users\\sasah/.claude/projects/C--sistem-sistem/memory",
- "uretim": "2026-11-29",
+ "uretim": "2026-11-30",
  "karar": "Karar 104 M3 (2026-09-20)",
- "dosya_sayisi": 51,
+ "dosya_sayisi": 53,
  "kaynakta_yok": [],
  "dosyalar": [
   {
    "ad": "MEMORY.md",
-   "sha256": "fe0b3f7ec7dc9d6fbefb9e8d34d216cea318ec0b946ff692d79f78ae17946b8a",
-   "bayt": 8220,
-   "kaynak_mtime": "2026-11-29T17:07:05",
+   "sha256": "3647d63348232abd92615175f0be80ec32dd35bea9369c7b5280bb3a864ea785",
+   "bayt": 8706,
+   "kaynak_mtime": "2026-11-29T23:48:27",
    "durum": "ayna"
   },
   {
@@ -130,6 +130,20 @@
    "sha256": "bc673c02ce8a66b85af64490c99fa336a6cb4cf0588e64a52d638084be110768",
    "bayt": 1802,
    "kaynak_mtime": "2026-10-13T01:14:06",
+   "durum": "ayna"
+  },
+  {
+   "ad": "feedback-kisa-film-lavish-ders.md",
+   "sha256": "084b2869e6c252b851c219c9f2fee7d7b1d9849c80d1ac3ac9f33c9433e92337",
+   "bayt": 1858,
+   "kaynak_mtime": "2026-11-29T23:48:25",
+   "durum": "ayna"
+  },
+  {
+   "ad": "feedback-lineer-cebir-geometrik-yorum.md",
+   "sha256": "edd5b7d330c4746342b9ffe72a4ded01b0792b1b653ed8d5b3b276a56e0993f7",
+   "bayt": 1599,
+   "kaynak_mtime": "2026-11-29T18:46:14",
    "durum": "ayna"
   },
   {
@@ -344,9 +358,9 @@
   },
   {
    "ad": "user-bitirme-tezi-matematik-muhendisligi.md",
-   "sha256": "9ce116d6333b3d4ecc0e2f5c5e80551fa7f1f4b2f4a7c34a47d37c1a76f77ee9",
-   "bayt": 6000,
-   "kaynak_mtime": "2026-10-19T22:45:07",
+   "sha256": "4776ce941dc950f3637b63a6e808cf61a76725bee863a31bc512d6dd92e3c0a7",
+   "bayt": 6678,
+   "kaynak_mtime": "2026-11-29T18:26:08",
    "durum": "ayna"
   },
   {

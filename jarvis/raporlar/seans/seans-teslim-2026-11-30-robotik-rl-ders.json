@@ -1,0 +1,111 @@
+{
+  "hedef": "Robotics (Mihelj, 2. baskı) kitabının 1-5. bölümlerini Salih'e sıfırdan anlat (Salih beyanı 2026-11-29).",
+  "hedef_tutuldu": false,
+  "sapma": "Robotik anlatım Sayfa 8'de (bölüm 3.1) durdu; Salih seans içinde pekiştirmeli öğrenmeye geçti. Bölüm 4 ve 5 anlatılmadı.",
+  "ne_degisti": [
+    "Robotik ders: bölüm 1-3.1 sekiz sayfada anlatıldı; dört etkileşimli çizim sohbette üretildi (serbestlik derecesi, iki kol tipi, dönme matrisi sütunları, blok zinciri, SCARA canlı matris).",
+    "Salih bitirme tezi konusunu beyan etti: üç boyutlu uzayda iki eklemli robot kolunda modelleme ve yörünge takibi (sinir ağı, model tabanlı kontrol, pekiştirmeli öğrenme); sunum fiziksel kit ile, yaklaşık 2027-01 ortası.",
+    "Pekiştirmeli öğrenme dersi yeni biçimle başladı: parça başına kısa Manim klibi ve Lavish sayfasında ek anlatım ile kontrol sorusu. Kaynak cc/film/rl-kisa/.",
+    "Sayfa 1-4 için sekiz klip üretildi ve Salih hepsini çalıştı; sekiz kontrol sorusunu cevapladı. Sayfa cc/film/rl-kisa/sayfa/rl-ders.html.",
+    "Sayfa 5-6 için dört klip işçi ajanla üretildi; Salih henüz izlemedi, Jarvis baştan sona denetlemedi. Sayfa cc/film/rl-kisa/sayfa/rl-ders-2.html.",
+    "Salih klip üretimini durdurdu; Sayfa 7-8 işçisi dosya yazmadan sonlandırıldı.",
+    "Harness hafızasına üç kayıt girdi: tez konusu, lineer cebirde geometrik yorum, kısa klip ve Lavish ders biçimi."
+  ],
+  "kararlar": [
+    {
+      "ad": "Ders biçimi: kısa klip + Lavish",
+      "ozet": "Öğretimde parça başına 20-45 saniyelik klip, Lavish sayfasında solda klip sağda ek anlatım, sohbet Lavish panelinde.",
+      "kaynak": "Salih beyanı 2026-11-29 (üç ardışık mesaj)",
+      "gerekce": "Videolu kursta düzgün altyazı yok; yalnız metin yetmiyor; uzun tek film takvime uymuyor.",
+      "geri_acma": "Salih biçimi değiştirirse."
+    },
+    {
+      "ad": "Lavish oturum eşiği",
+      "ozet": "Bir Lavish oturumu en çok dört sayfa taşır; klip üretimi ana sohbet dışında işçi ajanla yapılır.",
+      "kaynak": "Salih beyanı 2026-11-30 (Lavish paneli)",
+      "gerekce": "Klip üretimi ana sohbetin bağlamını dolduruyor.",
+      "geri_acma": "Eşik az ya da çok gelirse Salih yeniden koyar."
+    }
+  ],
+  "adaylar": [
+    "Klip 1a 'bölüm' kavramını göstermiyor; kısa bir 1c klibi eklenebilir.",
+    "Klip 4a'da eksen ve tork yönü adları gevşek; klip yeniden işlenirse eksen etiketleri kesin tanımla yazılmalı.",
+    "Lavish sayfaları .gitignore altında; ders sayfalarının kalıcı kopyası şimdilik cc/film/rl-kisa/sayfa/ altında, klipler yalnız yerelde."
+  ],
+  "sonraki_ilk_is": [
+    "#214: Salih 'rl devam' deyince .lavish/rl-ders-2.html oturumunu aç, 5a'dan sürdür. Klip üretimi yalnız Salih isteğiyle.",
+    "#213: Robotik derse dönülünce Sayfa 9'dan sürdür; bölüm 5 tezin model kısmı."
+  ],
+  "yeniden_acma": [
+    "Sayfa 7-12 klip üretimi Salih'in açık isteğiyle yeniden başlar."
+  ],
+  "salih_karar": [
+    "PR #29 (Karar 130 B11 + D28) 'birleştir #29' beyanını bekliyor."
+  ],
+  "baglar": {
+    "karar": [],
+    "pr": [
+      "#29"
+    ],
+    "durum": [
+      213,
+      214
+    ]
+  },
+  "sayaclar": {
+    "model": "Fable 5.2",
+    "kutu": 12,
+    "soru_dogru": 6,
+    "soru_yanlis": 2,
+    "pratik_salih_beyani": "KALAN"
+  },
+  "hasat": {
+    "ozutler": [
+      "Salih eksen, renk ve yön sözcüğünde belirsizliğe takılıyor; her birinin tam tanımı klipte ya da sayfada açıkça verilmeli.",
+      "Matris özelliği hücre hesabıyla anlatılınca 'ezber' sayılıyor; geometrik resim oturuyor.",
+      "Kitaptaki şekle atıf yapıp şekli vermemek anlatımı kırıyor; atıf yapılan her şekil sohbette çizilmeli.",
+      "always_redraw nesnesine FadeIn verilen Manim işlemi hata verip süreci asılı bıraktı; asılı süreç saatlerce açık kaldı."
+    ],
+    "wiki_delta": [],
+    "verilebilir_miydi": "Klip üretimi baştan işçi ajana verilebilirdi; ilk sekiz klip ana sohbette üretildi ve bağlamı doldurdu.",
+    "token_zaman": "Alt-ajan koşumu: Sayfa 5-6 işçisi 159188 token, 25 araç çağrısı, yaklaşık 8 dakika (görev bildirimi). Sayfa 7-8 işçisi durduruldu, ölçüm yok."
+  },
+  "kapanis": {
+    "hareket_tablo": "PASS",
+    "skill_esik": "7 çift tarandı, yeni-pencere sapması 0",
+    "silver_saglik": "çıkış 0; WARN T-SA-FORMAT 5, T-SA-KOKEN 1",
+    "kural_sayaci": "18, eşik altı",
+    "baglam_seyri": "uzun-koşum: oturum 31b8560c ilk-tur bağlamı 97615 (eşik 60000 üstü); kaynak baglam-seyir",
+    "bayat_cekim": "kuyruk 23, çekilen 0/3; atlandı (Salih seansı kapatmak istedi, canlı çekim yapılmadı)",
+    "test_kapisi": "duman: cargo build tamam, lake build tamam (82 iş), hook testi 2, FAIL 0",
+    "hafiza_ayna": "53 dosya, yeni 2, değişen 2",
+    "sicak_katman_fifo": "OK",
+    "hasat_kontrol": "(1) kural adayları harness hafızasına ve bu kayda girdi (2) açık pipeline yok (3) alt-ajan ölçümü bu kayıtta (4) paralel oturum: başka oturumların dosyalarına dokunulmadı, commit yalnız git add <yol>"
+  },
+  "sema": "seans-teslim v1 (Karar 121/122)",
+  "alan": "jarvis",
+  "oturum": "2026-11-29-jarvis-robotik",
+  "tarih": "2026-11-30",
+  "etiket": "robotik-rl-ders",
+  "olcum": {
+    "ac_ts": "2026-11-29T14:29:49Z",
+    "kapat_ts": "2026-11-29T23:21:45Z",
+    "git": {
+      "head": "45bb68f2",
+      "dal": "main",
+      "since": "2026-11-29T14:29:49Z",
+      "commit_sayisi": 0,
+      "commitler": [],
+      "degisen_dosya_sayisi": 0
+    },
+    "durum": {
+      "acilan": [
+        213,
+        214
+      ],
+      "alinan": [],
+      "bitirilen": [],
+      "acik_kalan": 36
+    }
+  }
+}

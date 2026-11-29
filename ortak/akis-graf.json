@@ -2,10 +2,10 @@
   "meta": {
     "sema": "akis-graf v1 (Karar 122)",
     "uretici": "durum graf",
-    "tarih": "2026-11-29",
+    "tarih": "2026-11-30",
     "alan": null,
-    "dugum_sayisi": 238,
-    "kenar_sayisi": 406,
+    "dugum_sayisi": 242,
+    "kenar_sayisi": 409,
     "not": "türetilmiş görünüm; kaynak ortak/durum-olay.jsonl; gövde deterministik"
   },
   "dugumler": [
@@ -607,6 +607,22 @@
       "ortuk": false,
       "dokunulan": [
         211
+      ]
+    },
+    {
+      "id": "seans:2026-11-29-jarvis-robotik",
+      "tur": "seans",
+      "alan": "jarvis",
+      "etiket": "2026-11-29-jarvis-robotik",
+      "ac_ts": "2026-11-29T14:29:49Z",
+      "kapat_ts": "2026-11-29T23:21:45Z",
+      "hedef": "Robotics (Mihelj, 2. baskı) kitabının 1-5. bölümlerini Salih'e sıfırdan anlat (Salih beyanı 2026-11-29).",
+      "hedef_tutuldu": false,
+      "kayit": "jarvis/raporlar/seans/seans-teslim-2026-11-30-robotik-rl-ders.json",
+      "ortuk": false,
+      "dokunulan": [
+        213,
+        214
       ]
     },
     {
@@ -3759,6 +3775,49 @@
       "sirada": false
     },
     {
+      "id": "is:212",
+      "tur": "is",
+      "alan": "jarvis",
+      "durum": "acik",
+      "etiket": "Oda modunu çekirdek ve yüz olarak böl: mantık (oda aç, görev ver, işçi başlat, rapor, öneri) bağımsız MCP sunucusuna ve dosya durumuna taşınır; masaüstü modu yalnız pano olur (Salih harness-agnostic isteği 2026-11-26)",
+      "sonraki_eylem": "Salih başla deyince: jarvis/mods oda modunun araç kayıtlarını envanterle, MCP sunucusu iskeletini kur; en zor parça işçi başlatma (claude -p ya da Agent SDK)",
+      "acilis_ts": "2026-11-29T14:26:28Z",
+      "al_ts": null,
+      "bitir_ts": null,
+      "oturumlar": [],
+      "sirada": true
+    },
+    {
+      "id": "is:213",
+      "tur": "is",
+      "alan": "jarvis",
+      "durum": "acik",
+      "etiket": "Robotik ders (Mihelj Robotics 2. baski b.1-5): Sayfa 1-8 anlatildi; Sayfa 9 ve bolum 4-5 kaldi",
+      "sonraki_eylem": "Sayfa 9'dan (dort adimlik tarif, uzayda iki eklemli kol) surdur; bolum 5 tezin model kismi",
+      "acilis_ts": "2026-11-29T23:20:34Z",
+      "al_ts": null,
+      "bitir_ts": null,
+      "oturumlar": [
+        "2026-11-29-jarvis-robotik"
+      ],
+      "sirada": true
+    },
+    {
+      "id": "is:214",
+      "tur": "is",
+      "alan": "jarvis",
+      "durum": "acik",
+      "etiket": "Pekistirmeli ogrenme dersi (kisa klip + Lavish): Sayfa 1-4 calisildi; Sayfa 5-6 hazir, izlenmedi; Sayfa 7-12 uretilmedi",
+      "sonraki_eylem": "Salih 'rl devam' deyince .lavish/rl-ders-2.html oturumunu ac (5a'dan); klip uretimi yalniz Salih istegiyle",
+      "acilis_ts": "2026-11-29T23:20:34Z",
+      "al_ts": null,
+      "bitir_ts": null,
+      "oturumlar": [
+        "2026-11-29-jarvis-robotik"
+      ],
+      "sirada": true
+    },
+    {
       "id": "is:16",
       "tur": "is",
       "alan": "span",
@@ -5383,7 +5442,22 @@
     },
     {
       "k": "seans:2026-11-26-jarvis-3",
+      "h": "seans:2026-11-29-jarvis-robotik",
+      "tur": "sonra"
+    },
+    {
+      "k": "seans:2026-11-26-jarvis-3",
       "h": "is:211",
+      "tur": "acti"
+    },
+    {
+      "k": "seans:2026-11-29-jarvis-robotik",
+      "h": "is:213",
+      "tur": "acti"
+    },
+    {
+      "k": "seans:2026-11-29-jarvis-robotik",
+      "h": "is:214",
       "tur": "acti"
     },
     {

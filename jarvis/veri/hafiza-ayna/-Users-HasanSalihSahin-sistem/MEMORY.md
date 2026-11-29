@@ -12,7 +12,7 @@
 - [Öğretim iskeleti ogren + sektör başlığı](feedback-ogretim-iskeleti-ogren-sektor-basligi.md) — Salih 09-14: `PROBE`→`PLAN` DAG→`TEACH`→`CLOSE`; kutu başına İngilizce sektör başlığı; görsel yalnız istekle
 - [Pratik = Salih'in eli](feedback-pratik-salih-eli.md) — Salih 09-15: Jarvis'in kendi koşumu pratik sayılmaz (referans koşum); `DONE` yalnız Salih beyanıyla; G1 arızası
 - [Oturum açma talimatında worktree beyanı](feedback-oturum-acma-worktree-beyani.md) — Salih 09-18: her açılış talimatında worktree AÇIK/KAPALI + sebep; Jarvis Fable ana-sıra `KAPALI`, ~/jarvis yan oturum **açık**, Friday/staj `KAPALI` (tek oturum)
-- [Bitirme tezi: AI×matematik, mat. müh. son sınıf](user-bitirme-tezi-matematik-muhendisligi.md) — Salih 09-21: 2026-27 bitirme; İTÜ [?] ama küresel emsal; ilk atlas raporu raporlar/2026-09/2026-09-21-bitirme-tezi-ai-matematik-atlas.md
+- [Bitirme tezi: iki eklemli robot kol, NN + MPC + RL](user-bitirme-tezi-matematik-muhendisligi.md) — güncel konu Salih 11-29: 3 kişi, 3B iki eklemli kolda modelleme + yörünge takibi, fiziksel kit, sunum ~2027-01 ortası; kaynak Mihelj Robotics b.1-5; "sınav" çerçevesi yok
 - [İngilizce konuşma pratiği](feedback-ingilizce-konusma-pratigi.md) — Salih 10-12: sohbet sade İngilizce; yeni kavram Türkçe + terim İngilizce + geri-anlatım İngilizce; sonda ≤3 Language note + Words
 - [Rust = icra kodu, test kodu değil](feedback-rust-icra-kodu-test-degil.md) — Salih 10-16: md/Lean görevini yapan Rust kodu; gereksiz test yazılmaz
 - [PR özeti ASD-STE100 Türkçe](feedback-pr-ozeti-ste.md) — Salih 10-16: her PR birleştirme öncesi kısa, etken, tek fikirli cümlelerle Türkçe özetlenir
@@ -34,6 +34,8 @@
 - [Demo çıktısını her iterasyonda göster](feedback-demo-ciktisini-her-iterasyonda-goster.md) — Salih 11-21 sorf: her tur galeri SendUserFile + oyun önde yeniden açılır; arka planda sessiz iterasyon yok
 - [Ürün önce, öğretim istekle](feedback-urun-once-ogretim-istekle.md) — Salih 11-21: ürün işinde öğretim planlama, bilgi düzeyi varsayma; soruya kısa doğrudan cevap
 - [sorf ürünü](project-sorf.md) — C:\sistem\sorf, salihsahinin/sorf; ana hedef gerçekçi world model demosu, modeller araç; darboğaz gerçek görsel veri
+- [Lineer cebirde geometrik yorum](feedback-lineer-cebir-geometrik-yorum.md) — Salih 11-29: matris özelliği hücre hesabıyla değil, uzay dönüşümü olarak (3b1b tarzı) gösterilir; sayısal çarpım yalnız sağlama
+- [Kısa klip + Lavish ders biçimi](feedback-kisa-film-lavish-ders.md) — Salih 11-29: parça başına ~20-40 sn Manim klibi, Lavish'te solda klip sağda ek anlatım, sohbet panelde; altyapı jarvis/cc/film/rl-kisa
 - [Ders kitabı formatı](feedback-ders-kitabi-formati.md) — Salih 11-11: kutu kutu yerine sıfırdan, sayfa sayfa kitap anlatımı; taban mat. müh. lisans; soru Salih'in yan kanalında
 - [Film anlatımı katmanlı + türetme bloğu](feedback-film-anlatim-katmanli-turetme.md) — Salih 11-26: animasyon başına tek yoğun cümle yok; hızlı akan sadeden ayrıntıya kısa cümleler + "formül nereden geliyor" blokları; süre uzarsa söyle
 - [Finmat bilgi tabanı + çalışma durumu](project-finmat-bilgi-tabani-durum.md) — 11-26: ogrenme/finansal-matematik; kitaptan call opsiyona kadar, kalan film; martingale ve sonrası anlaşılmadı sayılır, öğretim oradan başlar

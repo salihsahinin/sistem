@@ -1,5 +1,5 @@
 ref_turu,ref_deger,toplam,sicak,ilik,soguk,dosya_sayisi
-anahtar_terim,skill,9818,311,585,8922,718
+anahtar_terim,skill,9822,311,585,8926,719
 anahtar_terim,antitez,3956,29,167,3760,464
 anahtar_terim,sema,3942,135,332,3475,508
 anahtar_terim,hakem,3873,72,265,3536,498
@@ -17,7 +17,7 @@ anahtar_terim,pipeline,1282,31,147,1104,303
 dosya_pointer,CLAUDE.md,1261,25,120,1116,362
 anahtar_terim,ana-sira,1199,42,138,1019,407
 anahtar_terim,tuzuk,1174,66,128,980,353
-anahtar_terim,workflow,1168,15,74,1079,298
+anahtar_terim,workflow,1169,15,74,1080,299
 anahtar_terim,pano,1145,38,91,1016,373
 anahtar_terim,damitma,961,52,107,802,298
 anahtar_terim,halusinasyon,862,42,43,777,176
@@ -32,7 +32,7 @@ tuzuk_madde,m.8,590,41,86,463,317
 tuzuk_madde,m.16,553,31,87,435,261
 skill_adi,seans-acilis,548,10,15,523,142
 kart,K-009,545,10,39,496,173
-skill_adi,seans-kapanis,544,14,23,507,152
+skill_adi,seans-kapanis,545,14,23,508,153
 etiket,ARANAMADI,520,0,5,515,136
 tuzuk_madde,m.29,519,37,70,412,296
 etiket,X,518,1,4,513,109
@@ -42,7 +42,7 @@ dosya_pointer,AGENTS.md,498,8,73,417,122
 dosya_pointer,kuyruk/senaryo-defteri.md,491,14,26,451,168
 tuzuk_madde,m.39,474,15,56,403,266
 anahtar_terim,gunaydin,461,48,63,350,143
-anahtar_terim,terminal,417,15,57,345,178
+anahtar_terim,terminal,421,15,57,349,179
 anahtar_terim,katman-2,405,12,61,332,191
 tarih,2026-09-18,405,4,19,382,51
 tuzuk_madde,m.43,374,21,50,303,117
@@ -91,7 +91,7 @@ kart,K-015,152,3,17,132,65
 tuzuk_madde,m.35,152,5,13,134,83
 anahtar_terim,seans bitimi,150,7,11,132,84
 tarih,2026-10-29,150,9,1,140,25
-dosya_pointer,tools/hareket-tablo.py,147,0,0,147,83
+dosya_pointer,tools/hareket-tablo.py,148,0,0,148,84
 tuzuk_madde,m.34,147,6,18,123,67
 dosya_pointer,MEMORY.md,146,0,10,136,72
 tuzuk_madde,m.25,145,14,16,115,86
@@ -120,8 +120,8 @@ skill_adi,karar-masasi,111,4,4,103,28
 tarih,2026-08-01,110,3,10,97,69
 tuzuk_madde,m.22,110,4,9,97,50
 tuzuk_madde,m.40,109,6,13,90,74
-dosya_pointer,veri/bronz/hareket-olay.jsonl,102,1,2,99,82
-dosya_pointer,README.md,101,1,10,90,47
+dosya_pointer,veri/bronz/hareket-olay.jsonl,103,1,2,100,83
+dosya_pointer,README.md,102,1,10,91,48
 sha,563ea60e,101,0,0,101,7
 dosya_pointer,core/skill-uretim-semasi.md,99,7,13,79,47
 dosya_pointer,tools/ambar-tablo.py,99,0,1,98,19
@@ -359,6 +359,7 @@ dosya_pointer,atlas-derle.py,27,0,6,21,18
 dosya_pointer,core/sablonlar/seans-teslim.md,27,3,2,22,25
 dosya_pointer,gnhf-izle.py,27,0,0,27,12
 dosya_pointer,raporlar/2026-09-09-ib75-baglam-devri-ekip-lideri.md,27,0,0,27,9
+dosya_pointer,stil.py,27,0,0,27,10
 dosya_pointer,tools/tarama-plan.py,27,0,7,20,16
 sha,239c2df3,27,0,0,27,4
 tuzuk_madde,m.24,27,0,2,25,12
@@ -372,7 +373,6 @@ dosya_pointer,config.json,26,0,0,26,4
 dosya_pointer,core/desenler.md,26,0,1,25,14
 dosya_pointer,kod-envanter.py,26,0,6,20,14
 dosya_pointer,ogrenme/loop-eng-yol-haritasi.md,26,0,0,26,21
-dosya_pointer,stil.py,26,0,0,26,9
 dosya_pointer,tools/ad-esitligi-denetim.py,26,1,0,25,14
 dosya_pointer,tools/pointer-kayma.py,26,1,1,24,12
 kart,K-018,26,1,3,22,19
@@ -676,6 +676,7 @@ dosya_pointer,kod-orani-olcum.py,12,0,5,7,8
 dosya_pointer,kuyruk/devir-2026-08-29-yan-icra-fable.md,12,0,0,12,3
 dosya_pointer,mufredat.md,12,0,2,10,9
 dosya_pointer,obsidian-harita.py,12,0,0,12,10
+dosya_pointer,ortak/sablon/seans-teslim-girdi.json,12,2,1,9,11
 dosya_pointer,paralel-kapi.py,12,0,1,11,10
 dosya_pointer,raporlar/jarvis-genel-bakis-archify-2026-08-29.architecture.json,12,0,0,12,1
 dosya_pointer,raporlar/kaynak-L8-agentic-workflow-transkript.md,12,0,0,12,10
@@ -740,7 +741,6 @@ dosya_pointer,kuyruk/sistem-monorepo-plani-2026-09-18.md,11,0,1,10,4
 dosya_pointer,kuyruk/taslak-f1/hook-dispatch.sh,11,0,1,10,4
 dosya_pointer,memory.md,11,0,0,11,3
 dosya_pointer,olcum-dortlu.py,11,0,1,10,10
-dosya_pointer,ortak/sablon/seans-teslim-girdi.json,11,2,1,8,10
 dosya_pointer,pano-akis.py,11,0,0,11,8
 dosya_pointer,pointer-kayma.py,11,0,3,8,8
 dosya_pointer,raporlar/2026-07-26-antitez-hakemlik.md,11,0,0,11,11
@@ -1709,6 +1709,7 @@ dosya_pointer,ogrenme/evals/h3-eval-seti/elle-puanlama.md,4,0,0,4,1
 dosya_pointer,ogrenme/mit-6006/ilerleme.md,4,0,0,4,2
 dosya_pointer,ogrenme/mit-6042j/dersler/2026-08-29-L01-giris-ve-ispatlar.md,4,0,0,4,2
 dosya_pointer,overfit_kontrol.py,4,0,0,4,2
+dosya_pointer,plan.md,4,0,0,4,3
 dosya_pointer,plugin.json,4,0,0,4,3
 dosya_pointer,private/tmp/claude-501/-Users-HasanSalihSahin-jarvis/d547519c-eb1b-45ae-af54-8c832be38a0c/scratchpad/damit.py,4,0,0,4,2
 dosya_pointer,private/tmp/claude-501/-Users-HasanSalihSahin-jarvis/d547519c-eb1b-45ae-af54-8c832be38a0c/scratchpad/ib75-kayit.py,4,0,0,4,2
@@ -2400,6 +2401,8 @@ tarih,2026-09-05,3,0,0,3,2
 tarih,2026-10-12,3,0,1,2,2
 tarih,2026-11-07,3,0,0,3,1
 tarih,2026-11-16,3,0,0,3,2
+tarih,2026-11-27,3,0,0,3,3
+tarih,2026-11-29,3,0,0,3,2
 tarih,2038-01-19,3,0,0,3,1
 tuzuk_madde,m.11,3,0,0,3,3
 tuzuk_madde,m.19,3,0,0,3,3
@@ -3145,7 +3148,6 @@ dosya_pointer,parkur_ayarla.py,2,0,2,0,1
 dosya_pointer,pasif-ogrenme-atlas.md,2,0,0,2,2
 dosya_pointer,path/to/file.md,2,0,0,2,1
 dosya_pointer,perfect-math-class.leni.sh,2,0,0,2,2
-dosya_pointer,plan.md,2,0,0,2,2
 dosya_pointer,plugin.py,2,0,0,2,1
 dosya_pointer,pointer-sistemi-v0-uretim.json,2,0,0,2,1
 dosya_pointer,pretool-altajan-okuma.sh,2,0,0,2,2
@@ -3421,6 +3423,7 @@ sha,7da3ac9,2,0,0,2,1
 sha,7fd039d,2,0,0,2,2
 sha,80ca7e31d03d7d6ca32ccf0dcba9467d,2,0,0,2,1
 sha,866dee8,2,0,0,2,2
+sha,871f051c,2,0,0,2,2
 sha,90bb53d,2,0,0,2,1
 sha,9265db61,2,0,0,2,2
 sha,938d0ba,2,0,0,2,2
@@ -3559,7 +3562,6 @@ tarih,2026-07-05,2,0,0,2,2
 tarih,2026-07-18,2,0,0,2,2
 tarih,2026-10-01,2,0,0,2,2
 tarih,2026-11-23,2,0,0,2,1
-tarih,2026-11-27,2,0,0,2,2
 tuzuk_madde,m.114,2,0,0,2,1
 tuzuk_madde,m.30d,2,0,2,0,1
 tuzuk_madde,m.37b,2,0,0,2,2
@@ -4233,6 +4235,7 @@ v_no,V91,2,0,2,0,1
 v_no,V96,2,0,1,1,2
 wiki_link,...,2,0,0,2,2
 wiki_link,feedback-ders-elle-pratik-adimi,2,0,0,2,2
+wiki_link,feedback-film-anlatim-katmanli-turetme,2,0,0,2,2
 wiki_link,feedback-icra-listesi-onaysiz-devam,2,0,0,2,2
 wiki_link,loop-engineering,2,0,2,0,2
 wiki_link,not,2,0,0,2,1
@@ -4996,7 +4999,4 @@ dosya_pointer,grill-me/SKILL.md,1,0,0,1,1
 dosya_pointer,grilling/SKILL.md,1,0,0,1,1
 dosya_pointer,gunluk/2026-08-14.md,1,0,0,1,1
 dosya_pointer,gunluk/2026-08-18.md,1,0,0,1,1
-dosya_pointer,gunluk/YYYY-MM-DD.md,1,0,1,0,1
-dosya_pointer,hafiza/cekirdek.md,1,0,0,1,1
-dosya_pointer,hakem-a/rapor-1.md,1,0,0,1,1
-# UYARI: 8217 satırın ilk 5000'i yazıldı; tam küme veri/baglam.sqlite v_referans_sayim,,,,,,
+# UYARI: 8222 satırın ilk 5000'i yazıldı; tam küme veri/baglam.sqlite v_referans_sayim,,,,,,
