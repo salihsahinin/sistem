@@ -1,0 +1,351 @@
+<!doctype html>
+<html lang="tr" data-theme="luxury">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>rl-ders: pekiştirmeli öğrenme, kısa film + anlatım</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/daisyui@5.5.19/daisyui.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/daisyui@5.5.19/themes.css">
+<script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4.2.4/dist/index.global.js"></script>
+<style>
+  *, *::before, *::after { box-sizing: border-box; }
+  :where(.grid, .flex) > * { min-width: 0; }
+  :where(p, h1, h2, h3, li, td, th, .badge) { overflow-wrap: anywhere; }
+  body { background: var(--color-base-200); }
+  .parca { display: none; }
+  .parca.acik { display: grid; }
+  .anlatim p { line-height: 1.65; }
+  .anlatim .zaman { font-variant-numeric: tabular-nums; }
+  video { width: 100%; border-radius: 0.75rem; background: #101418; display: block; }
+  .terim { border-left: 3px solid var(--color-primary); }
+</style>
+</head>
+<body class="min-h-screen text-base-content">
+<div class="max-w-7xl mx-auto p-4 sm:p-6 space-y-4">
+
+  <header class="flex flex-wrap items-center gap-3">
+    <h1 class="text-xl font-semibold">Pekiştirmeli öğrenme: kısa film + anlatım</h1>
+    <span class="badge badge-primary">sayfa 1-4 / 12</span>
+    <span class="text-sm opacity-70">Örnek her yerde aynı: iki eklemli kol. Solda klip, sağda klibin anlatmadığı ayrıntı. Soru ve itiraz için sağdaki sohbet panelini ya da metni seçip not bırakmayı kullan.</span>
+  </header>
+
+  <ul class="steps steps-horizontal w-full text-xs sm:text-sm" id="akis">
+    <li class="step step-primary">Klibi izle (önce, okumadan)</li>
+    <li class="step step-primary">Sağdaki anlatımı oku</li>
+    <li class="step step-primary">Klibi bir kez daha izle</li>
+    <li class="step step-primary">Kontrol sorusunu panelden cevapla</li>
+    <li class="step">"devam" yaz</li>
+  </ul>
+
+  <nav class="flex flex-wrap items-center gap-2" id="gezinti">
+    <button class="btn btn-sm" id="geri">Önceki</button>
+    <div class="join" id="sekmeler"></div>
+    <button class="btn btn-sm btn-primary" id="ileri">Sonraki</button>
+  </nav>
+
+  <section class="parca grid-cols-1 lg:grid-cols-5 gap-4" data-ad="1a · döngü">
+    <div class="lg:col-span-3 space-y-2">
+      <video controls preload="metadata" src="rl-ders/01a.mp4"></video>
+      <p class="text-xs opacity-60">Klip 1a · 28 sn · kaynak <code>jarvis/cc/film/rl-kisa/bolum_01.py</code> (sınıf Bolum01a), benzetim <code>sim.py</code></p>
+    </div>
+    <div class="lg:col-span-2 card bg-base-100 shadow-md">
+      <div class="card-body anlatim space-y-3">
+        <h2 class="card-title">1a · Ajan-ortam döngüsü</h2>
+        <p><strong>Klibin söylediği tek şey:</strong> pekiştirmeli öğrenme, dört adımlık bir döngünün sürekli yinelenmesidir: durumu gör, eylem seç, ortam ilerlesin, ödül al.</p>
+
+        <div class="terim pl-3 space-y-1">
+          <p><strong>Durum</strong> (state, S): ajanın karar verirken baktığı sayılar. Klipte mavi ok. Kolda: iki eklem açısı, iki eklem hızı, hedefin yeri.</p>
+          <p><strong>Eylem</strong> (action, A): ajanın seçtiği şey. Klipte yeşil ok. Kolda: iki motora verilen tork.</p>
+          <p><strong>Ödül</strong> (reward, R): ortamın eylemden sonra gönderdiği tek sayı. Klipte sarı ok ve sarı çubuk. Burada: eksi uzaklık.</p>
+        </div>
+
+        <p><strong>Klipte görünmeyen ayrıntı 1: hızlar neden durumun içinde?</strong> Yalnız açıları bilen ajan, kolun durduğunu mu yoksa hedefe doğru hızla savrulduğunu mu ayırt edemez. İki durumda doğru tork farklıdır: duruyorsa itmek, savruluyorsa frenlemek gerekir. Durum, doğru kararı vermeye yetecek kadar bilgi taşımalıdır.</p>
+
+        <p><strong>Ayrıntı 2: ödülü ortam değil, biz tanımlarız.</strong> Fiziksel kol "ödül" diye bir şey üretmez. "Eksi uzaklık" sizin yazacağınız bir formüldür. Ajan neyi öğrenecekse bu formülden öğrenir; formül yanlış kurulursa ajan istenmeyen bir davranışı kusursuz öğrenir. Tezde yörünge takibi için ödül tasarımı ayrı bir iş kalemidir.</p>
+
+        <p><strong>Ayrıntı 3: neden eksi?</strong> Ajan ödülü büyütmeye çalışır. Biz uzaklığı küçültmek istiyoruz. Eksi işareti ikisini aynı yöne çevirir: uzaklık 1,63 iken ödül −1,63; uzaklık sıfıra inince ödül sıfır, yani alınabilecek en büyük değer.</p>
+
+        <p><strong>Eylem tam olarak nedir?</strong> Eylem "hedefe git" değildir. Eylem, <em>tek bir adım boyunca</em> motorlara verilen iki tork sayısıdır; klipte bir adım 0,12 saniye. Tek eylem kolu yalnız birazcık oynatır (1a'da açı 1: 10° → 9°). Hedefe varmak, art arda seçilen onlarca eylemin sonucudur.</p>
+
+        <p><strong>Bölüm (episode).</strong> Döngü sonsuza dek sürmez: önceden konmuş bir bitiş koşuluna kadar sürer. Klipte koşul "30 adım doldu". Başlangıçtan bitişe kadarki adımların tamamına <strong>bölüm</strong> denir. Bölüm bitince ortam başa sarılır ve yeni bölüm başlar; öğrenen ajan binlerce bölüm yaşar ve her yeni bölümde biraz farklı eylemler dener.</p>
+
+        <p><strong>Hedefe varınca ne olur?</strong> Tasarıma bağlı, iki yaygın seçenek var. (1) Varınca bölüm biter, ortam sıfırlanır, çoğu zaman yeni bir başlangıç pozu ve yeni bir hedefle yeniden başlanır; böylece ajan tek hedefi değil, her hedefe gitmeyi öğrenir. (2) Bölüm bitmez, ajan süre dolana kadar hedefte <em>kalmak</em> zorundadır; her adımda ödül almayı sürdürür. Yörünge takibinde hedef zaten her adımda kayar, o yüzden ikinci türe benzer.</p>
+
+        <p><strong>Öğretmenli öğrenmeden farkı.</strong> Yeşil okta ajana "doğru tork şuydu" diyen kimse yok. Ajan yalnız sarı oktaki sayıyı görür: seçtiği tork iyi miydi kötü müydü. Doğrusunu deneyerek bulmak zorundadır.</p>
+
+        <div class="alert alert-soft alert-info"><span><strong>Kontrol sorusu:</strong> ödülü "eksi uzaklık" yerine "artı uzaklık" yazsaydık, iyi öğrenen bir ajan kola ne yaptırırdı? Tek cümleyle panele yaz.</span></div>
+        <p class="text-sm opacity-70"><strong>Dürüstlük notu:</strong> klipteki kol sade bir benzetimdir (eklemler birbirinden bağımsız, yerçekimi yok). Gerçek dinamik denklem kitabın 5.4 bölümündedir; ilerideki bir klipte o kullanılacak.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="parca grid-cols-1 lg:grid-cols-5 gap-4" data-ad="1b · toplam ödül">
+    <div class="lg:col-span-3 space-y-2">
+      <video controls preload="metadata" src="rl-ders/01b.mp4"></video>
+      <p class="text-xs opacity-60">Klip 1b · 36 sn · kaynak <code>jarvis/cc/film/rl-kisa/bolum_01.py</code> (sınıf Bolum01b)</p>
+    </div>
+    <div class="lg:col-span-2 card bg-base-100 shadow-md">
+      <div class="card-body anlatim space-y-3">
+        <h2 class="card-title">1b · Üç ajan, tek ölçüt: toplam ödül</h2>
+        <p><strong>Klibin söylediği tek şey:</strong> bir ajanın iyi olup olmadığına tek adımın ödülüne bakarak değil, bütün adımların ödül toplamına bakarak karar verilir.</p>
+
+        <div class="overflow-x-auto">
+          <table class="table table-sm">
+            <thead><tr><th>Ajan</th><th>Kuralı</th><th>Toplam (30 adım)</th></tr></thead>
+            <tbody>
+              <tr><td>rastgele</td><td>her adımda rastgele tork</td><td>−44,33</td></tr>
+              <tr><td>aceleci</td><td>hedefe doğru çok sert it, az frenle</td><td>−9,35</td></tr>
+              <tr><td>dengeli</td><td>hedefe doğru it, yaklaşırken frenle</td><td>−6,06</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="text-xs opacity-60">Sayılar <code>sim.py</code> koşumundan (2026-11-29); sade benzetim, deneysel.</p>
+
+        <p><strong>Çubuklara bak: aceleci ajan.</strong> Üçüncü çubuk çok kısa: uç hedefe neredeyse değmiş (ödül −0,21). Dördüncü ve beşinci çubuk yeniden uzuyor (−0,47, −0,73): kol hızını kesemedi, hedefi geçti. Sonra sağa sola sallanarak sönüyor.</p>
+
+        <p><strong>Buradan çıkan kavram: gecikmiş sonuç.</strong> Aceleci ajanın ilk adımlardaki sert torku o an için iyi ödül getirdi. Bedeli üç adım sonra geldi. Bir eylemin iyi olup olmadığı yalnız hemen ardından gelen ödülle ölçülemez; ardından gelen <strong>bütün</strong> ödüllere bakmak gerekir.</p>
+
+        <p><strong>Dengeli ajan neden kazandı?</strong> İlk adımlarda aceleciden daha kötü (çubukları daha uzun: −1,41, −1,14, −0,88). Ama hiç sallanmadı ve son adımlarda ödülü sıfıra oturdu. Toplamda öne geçti.</p>
+
+        <p><strong>Öğrenme bunun neresinde?</strong> Bu üç ajanı elle yazdık; hiçbiri öğrenmiyor. Pekiştirmeli öğrenmede ajan rastgele gibi başlar, döngüyü binlerce kez yaşar ve toplam ödülü yükselten davranışa doğru kendini değiştirir. Başarılı olursa sonunda dengeli ajana benzer bir şeye, onu kimse yazmadan ulaşır.</p>
+
+        <div class="alert alert-soft alert-info"><span><strong>Kontrol sorusu:</strong> yalnız ilk üç adımın ödülüne baksaydık üç ajandan hangisini en iyi sayardık, ve bu neden yanlış olurdu? Panele yaz.</span></div>
+        <p><strong>Sıradaki sayfa.</strong> "Toplam ödül" şimdilik düz bir toplamdı. Sayfa 2 bunu tam tanımlar: <em>getiri</em> (return) ve uzak ödüllerin neden daha az sayıldığı, yani <em>iskonto</em> (discount).</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="parca grid-cols-1 lg:grid-cols-5 gap-4" data-ad="2a · getiri">
+    <div class="lg:col-span-3 space-y-2">
+      <video controls preload="metadata" src="rl-ders/02a.mp4"></video>
+      <p class="text-xs opacity-60">Klip 2a · 26 sn · kaynak <code>jarvis/cc/film/rl-kisa/bolum_02.py</code> (sınıf Bolum02a)</p>
+    </div>
+    <div class="lg:col-span-2 card bg-base-100 shadow-md">
+      <div class="card-body anlatim space-y-3">
+        <h2 class="card-title">2a · Getiri (return)</h2>
+        <p><strong>Klibin söylediği tek şey:</strong> bir andaki durumun ne kadar iyi olduğu, o anın ödülüyle değil, o andan sonra gelecek ödüllerin toplamıyla ölçülür. Bu toplamın adı <strong>getiri</strong>, simgesi G.</p>
+
+        <div class="terim pl-3 space-y-1">
+          <p><strong>Tanım:</strong> G<sub>t</sub> = R<sub>t+1</sub> + R<sub>t+2</sub> + R<sub>t+3</sub> + ...</p>
+          <p>t: şu anki adım. R<sub>t+1</sub>: şimdi seçilen eylemin ardından gelen ilk ödül. Toplam bölümün sonuna kadar sürer.</p>
+        </div>
+
+        <p><strong>İndis neden t+1'den başlıyor?</strong> t anında ajan durumu görür ve eylemi seçer; ödül ortam bir adım ilerledikten <em>sonra</em> gelir. O yüzden t anındaki kararın ilk meyvesi R<sub>t+1</sub>'dir. t anına kadar alınmış ödüller (klipteki gri çubuklar) geçmiştir; artık değiştirilemez, getiriye girmez.</p>
+
+        <p><strong>Klipteki sayılar (adım 3).</strong> Turuncu çubuk o adımın ödülü: aceleci −0,21, dengeli −0,88. Sarı çubukların toplamı getiri: aceleci −6,96, dengeli −2,64. Anlık ödüle bakan aceleciyi seçer, getiriye bakan dengeliyi.</p>
+
+        <p><strong>Getiri her adımda yeniden hesaplanır.</strong> G tek bir sayı değil, zamanın fonksiyonudur: G<sub>0</sub> bütün çubukların toplamı (Sayfa 1'deki "toplam ödül"), G<sub>3</sub> dördüncü çubuktan sonrası, G<sub>29</sub> yalnız son çubuk. Kesikli imleci sağa kaydırdıkça sarı bölge daralır.</p>
+
+        <p><strong>Getiri önceden bilinmez.</strong> Klipte sarı çubukları görebiliyoruz çünkü benzetimi sonuna kadar koşturduk. Ajan adım 3'teyken gelecek çubukları göremez. Pekiştirmeli öğrenmenin bütün algoritmaları bu sorunun etrafında döner: görülmemiş getiriyi <em>tahmin etmek</em>. O tahminin adı değer fonksiyonu (Sayfa 4).</p>
+
+        <div class="alert alert-soft alert-info"><span><strong>Kontrol sorusu:</strong> bir bölümde ödüller sırasıyla R<sub>1</sub> = −2, R<sub>2</sub> = −1, R<sub>3</sub> = 0, R<sub>4</sub> = 0 ve bölüm bitiyor. G<sub>0</sub>, G<sub>1</sub> ve G<sub>3</sub> kaçtır? Panele yaz.</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="parca grid-cols-1 lg:grid-cols-5 gap-4" data-ad="2b · iskonto">
+    <div class="lg:col-span-3 space-y-2">
+      <video controls preload="metadata" src="rl-ders/02b.mp4"></video>
+      <p class="text-xs opacity-60">Klip 2b · 32 sn · kaynak <code>jarvis/cc/film/rl-kisa/bolum_02.py</code> (sınıf Bolum02b)</p>
+    </div>
+    <div class="lg:col-span-2 card bg-base-100 shadow-md">
+      <div class="card-body anlatim space-y-3">
+        <h2 class="card-title">2b · İskonto (discount), γ</h2>
+        <p><strong>Klibin söylediği tek şey:</strong> getiride uzak ödüller, 0 ile 1 arasında bir γ (gama) sayısının kuvvetleriyle küçültülerek toplanır.</p>
+
+        <div class="terim pl-3 space-y-1">
+          <p><strong>Tanım:</strong> G<sub>t</sub> = R<sub>t+1</sub> + γ·R<sub>t+2</sub> + γ²·R<sub>t+3</sub> + γ³·R<sub>t+4</sub> + ...</p>
+          <p>k adım ötedeki ödülün ağırlığı γ<sup>k</sup>. Klipte çubukların üstündeki turuncu "×" sayıları bu ağırlıklar; boş çerçeve ödülün kendisi, sarı dolgu ağırlıklı hâli.</p>
+        </div>
+
+        <p><strong>Neden iskonto? Üç gerekçe.</strong></p>
+        <p>1. <strong>Matematik:</strong> bölüm hiç bitmiyorsa (kol sürekli bir yörüngeyi izliyorsa) düz toplam sonsuza gidebilir ve iki davranış karşılaştırılamaz. γ &lt; 1 iken ödüller sınırlıysa toplam sonludur (geometrik seri: en çok R<sub>max</sub> / (1 − γ)).</p>
+        <p>2. <strong>Belirsizlik:</strong> uzak gelecek hakkındaki tahmin daha az güvenilirdir; ona daha az ağırlık vermek makuldür.</p>
+        <p>3. <strong>Öğrenme kolaylığı:</strong> γ küçüldükçe ajanın sorumlu tutulduğu ufuk kısalır, öğrenme sinyali daha az gürültülü olur. Bedeli: uzun vadeli sonuçları görmez.</p>
+
+        <p><strong>Etkin ufuk.</strong> Kabaca 1 / (1 − γ) adım. γ = 0,9 → 10 adım; γ = 0,99 → 100 adım; γ = 0,5 → 2 adım. Klipte γ = 0,5 iken yalnız ilk iki üç çubuk dolu kalıyor.</p>
+
+        <p><strong>Kola dönersek.</strong> γ çok küçük seçilirse ajan aceleci davranışa kayar: sert itmenin anlık kazancını görür, birkaç adım sonraki sallanmanın bedelini görmez. Robot kontrolünde yaygın seçim 0,95 ile 0,99 arasıdır <code>[?]</code> (model hafızası, AS-OF ≤ 2026-01; deney ortamı kurulurken doğrulanacak). Karar adımı ne kadar kısaysa γ o kadar 1'e yakın tutulur, çünkü aynı fiziksel süre daha çok adım demektir.</p>
+
+        <p><strong>İki uç.</strong> γ = 0: ajan yalnız bir sonraki ödüle bakar (tam miyop). γ = 1: iskonto yok, düz toplam; yalnız sonu olan bölümlerde kullanılabilir.</p>
+
+        <div class="alert alert-soft alert-info"><span><strong>Kontrol sorusu:</strong> γ = 0,5 ve ödüller R<sub>1</sub> = −2, R<sub>2</sub> = −1, R<sub>3</sub> = −4, sonra bölüm bitiyor. G<sub>0</sub> kaçtır? Panele yaz.</span></div>
+
+        <p><strong>Sıradaki sayfa.</strong> Durum, eylem, ödül ve γ artık tanımlı. Sayfa 3 bunları tek bir matematik nesnesinde toplar: Markov karar süreci.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="parca grid-cols-1 lg:grid-cols-5 gap-4" data-ad="3a · Markov özelliği">
+    <div class="lg:col-span-3 space-y-2">
+      <video controls preload="metadata" src="rl-ders/03a.mp4"></video>
+      <p class="text-xs opacity-60">Klip 3a · 32 sn · kaynak <code>jarvis/cc/film/rl-kisa/bolum_03.py</code> (sınıf Bolum03a)</p>
+    </div>
+    <div class="lg:col-span-2 card bg-base-100 shadow-md">
+      <div class="card-body anlatim space-y-3">
+        <h2 class="card-title">3a · Markov özelliği</h2>
+        <p><strong>Klibin söylediği tek şey:</strong> "durum" diye seçtiğin sayılar, geleceği belirlemeye tek başına yetmelidir. Yetiyorsa durum <strong>Markov</strong>'dur.</p>
+
+        <div class="terim pl-3 space-y-1">
+          <p><strong>Tanım:</strong> sonraki durumun olasılığı yalnız şimdiki duruma ve eyleme bağlıdır; ondan önceki durumların ve eylemlerin tamamı bilinse bile tahmin iyileşmez.</p>
+          <p>P(S<sub>t+1</sub> | S<sub>t</sub>, A<sub>t</sub>) = P(S<sub>t+1</sub> | S<sub>t</sub>, A<sub>t</sub>, S<sub>t−1</sub>, A<sub>t−1</sub>, ..., S<sub>0</sub>)</p>
+        </div>
+
+        <p><strong>Klipteki deney.</strong> Aynı fotoğraf (açı 1 = 40°, açı 2 = 50°), aynı eylem (tork yok). Mavi kol duruyordu, yerinde kaldı. Turuncu kol hareket hâlindeydi, savrulmayı sürdürdü. Fotoğraf aynı, gelecek farklı: demek ki "yalnız açılar" Markov bir durum değil. Hangi geleceğin geleceğini bilmek için <em>geçmişe</em> (kol bir önceki an neredeydi) bakmak gerekiyor.</p>
+
+        <p><strong>Çare geçmişi saklamak değil, durumu büyütmek.</strong> Hızları duruma ekleyince geçmişin gelecekle ilgili taşıdığı bütün bilgi şimdiki durumun içine girmiş olur. Mekanikten bildiğin şeyin aynısı: ikinci mertebe bir diferansiyel denklemin çözümü için başlangıç konumu <em>ve</em> başlangıç hızı gerekir.</p>
+
+        <p><strong>Markov özelliği dünyanın değil, senin seçiminin özelliğidir.</strong> Aynı kol, durumu nasıl tanımladığına göre Markov olur ya da olmaz. Tezde durum vektörünü yazarken sorulacak soru: "bu sayılar verilince, kolun bir adım sonrasını geçmişe bakmadan söyleyebilir miyim?"</p>
+
+        <p><strong>Fiziksel kitte bunu bozan şeyler.</strong> (1) Eklem hızı ölçülmüyorsa: son iki açı ölçümünü birlikte duruma koymak hızı dolaylı verir. (2) Motor komutu gecikmeyle uygulanıyorsa: bir önceki eylemi de duruma eklemek gerekir. (3) Yörünge takibinde hedef hareket ediyorsa: hedefin yeri ve hızı (ya da yörüngedeki zaman) durumun parçası olmalı. Bunlar atlanırsa ajan "aynı" durumda farklı sonuçlar görür ve öğrenme bulanıklaşır.</p>
+
+        <p><strong>Neden önemli?</strong> Bundan sonraki bütün denklemler (değer fonksiyonu, Bellman) "gelecek yalnız şimdiki duruma bağlı" varsayımıyla yazılır. Varsayım tutmuyorsa denklemler yanlış soruyu çözer.</p>
+
+        <div class="alert alert-soft alert-info"><span><strong>Kontrol sorusu:</strong> kolun durumu "açılar + hızlar" olsun ama hedef nokta her bölümde başka bir yerde ve duruma yazılmamış. Bu durum tanımı ödül açısından Markov mudur, neden? Panele yaz.</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="parca grid-cols-1 lg:grid-cols-5 gap-4" data-ad="3b · geçiş ve beş parça">
+    <div class="lg:col-span-3 space-y-2">
+      <video controls preload="metadata" src="rl-ders/03b.mp4"></video>
+      <p class="text-xs opacity-60">Klip 3b · 25 sn · kaynak <code>jarvis/cc/film/rl-kisa/bolum_03.py</code> (sınıf Bolum03b)</p>
+    </div>
+    <div class="lg:col-span-2 card bg-base-100 shadow-md">
+      <div class="card-body anlatim space-y-3">
+        <h2 class="card-title">3b · Geçiş olasılığı ve Markov karar süreci</h2>
+        <p><strong>Klibin söylediği tek şey:</strong> aynı durumda aynı eylem her seferinde aynı sonucu vermeyebilir; ortam bir <em>olasılık dağılımıyla</em> tarif edilir. Bu dağılım ve dört parça daha birlikte <strong>Markov karar süreci</strong>ni (Markov decision process) oluşturur.</p>
+
+        <div class="overflow-x-auto">
+          <table class="table table-sm">
+            <thead><tr><th>Parça</th><th>Ne</th><th>İki eklemli kolda</th></tr></thead>
+            <tbody>
+              <tr><td>S</td><td>durumlar kümesi</td><td>bütün (açı 1, açı 2, hız 1, hız 2, hedef) değerleri</td></tr>
+              <tr><td>A</td><td>eylemler kümesi</td><td>bütün (tork 1, tork 2) çiftleri, motor sınırları içinde</td></tr>
+              <tr><td>P</td><td>geçiş olasılığı P(s′ | s, a)</td><td>kolun dinamiği + gürültü</td></tr>
+              <tr><td>R</td><td>ödül fonksiyonu</td><td>eksi uzaklık (sizin yazdığınız formül)</td></tr>
+              <tr><td>γ</td><td>iskonto</td><td>sizin seçtiğiniz sayı</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <p><strong>Sarı noktalar P'nin resmi.</strong> 30 denemenin hepsinde durum ve eylem aynı; motora binen rastgele sapma yüzünden uç her seferinde başka yere vardı. Nokta bulutunun yoğun olduğu yer olası, seyrek olduğu yer az olası sonraki durumdur. P(s′ | s, a) bu bulutun yoğunluğudur.</p>
+
+        <p><strong>Gürültü yoksa?</strong> Bulut tek noktaya iner: s′ = f(s, a). Bu <em>belirlenimci</em> (deterministic) özel durumdur. Benzetimde çoğu zaman böyledir; fiziksel kolda sürtünme, dişli boşluğu, ölçüm hatası ve gecikme yüzünden asla tam böyle değildir. Benzetimde eğitilen ajanın gerçek kolda bozulmasının (sim-to-real açığı) kaynağı, iki ortamın P'lerinin farklı olmasıdır.</p>
+
+        <p><strong>Tezinizin üç yöntemi P'ye göre ayrışır.</strong></p>
+        <p>· <strong>Model tabanlı kontrol (MPC):</strong> P'yi bilir sayar (dinamik denklem, kitap 5.4) ve her adımda o modelle ileriye doğru plan yapar.</p>
+        <p>· <strong>Sinir ağı ile modelleme:</strong> P'yi denklemden değil, kolun verisinden <em>öğrenir</em>.</p>
+        <p>· <strong>Modelsiz pekiştirmeli öğrenme:</strong> P'yi hiç yazmaz; yalnız döngüyü yaşayarak iyi davranışı bulur.</p>
+        <p class="text-sm opacity-70">Bu eşleme tez başlığınızdan benim çıkarımım; yöntemlerin sizin planınızdaki rolü farklıysa düzelt.</p>
+
+        <p><strong>İki sayfada ne kuruldu?</strong> Problemin tam tanımı: (S, A, P, R, γ). Eksik olan tek şey ajanın kendisi: durumu görünce eylemi <em>hangi kuralla</em> seçiyor? O kuralın adı politika; Sayfa 4 oradan başlıyor.</p>
+
+        <div class="alert alert-soft alert-info"><span><strong>Kontrol sorusu:</strong> beş parçadan hangilerini doğa (kol ve fizik) belirler, hangilerini siz tasarlarsınız? Panele yaz.</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="parca grid-cols-1 lg:grid-cols-5 gap-4" data-ad="4a · politika">
+    <div class="lg:col-span-3 space-y-2">
+      <video controls preload="metadata" src="rl-ders/04a.mp4"></video>
+      <p class="text-xs opacity-60">Klip 4a · 43 sn · kaynak <code>jarvis/cc/film/rl-kisa/bolum_04.py</code> (sınıf Bolum04a)</p>
+    </div>
+    <div class="lg:col-span-2 card bg-base-100 shadow-md">
+      <div class="card-body anlatim space-y-3">
+        <h2 class="card-title">4a · Politika (policy), π</h2>
+        <p><strong>Klibin söylediği tek şey:</strong> ajan = politika. Politika, her duruma bir eylem atayan kuraldır; resmi bir <em>haritadır</em>.</p>
+
+        <div class="terim pl-3 space-y-1">
+          <p><strong>Belirlenimci politika:</strong> a = π(s). Durum girer, tek bir eylem çıkar. Klipteki haritalar böyle: her karenin tek bir rengi var.</p>
+          <p><strong>Olasılıksal politika:</strong> π(a | s). Durum girer, eylemler üzerinde bir olasılık dağılımı çıkar; eylem o dağılımdan çekilir.</p>
+        </div>
+
+        <div class="terim pl-3 space-y-1">
+          <p><strong>Yatay eksen: açı hatası</strong> e = ϑ₁* − ϑ₁. ϑ₁: 1. eklemin o anki açısı. ϑ₁*: ucun hedefe değdiği pozda 1. eklemin açısı (bu hedef için 27°; ters kinematikten). Yani iki açının farkı; uç ile hedef arasındaki uzaklık ya da açı değil. Aralık −0,4 … +0,4 radyan (yaklaşık ±23°). Sağ yarı (e &gt; 0): eklem hedef açısına henüz varmadı. Sol yarı (e &lt; 0): hedef açısını geçti. Ortadaki dikey çizgi: tam hedef açısında.</p>
+          <p><strong>Dikey eksen: 1. eklemin açısal hızı</strong> ϑ̇₁ (radyan/saniye). Üst yarı: açı artıyor (saat yönünün tersine dönüyor). Alt yarı: açı azalıyor. Ortadaki yatay çizgi: eklem duruyor. Aralık −2 … +2.</p>
+          <p><strong>Renkler: torkun işareti.</strong> Yeşil ("ileri it") = pozitif tork: eklemi açıyı <em>artıran</em> yönde (saat yönünün tersine) döndürmeye çalışır. Kırmızı ("geri it") = negatif tork: açıyı <em>azaltan</em> yönde (saat yönünde) döndürmeye çalışır. "İleri" ve "geri" hedefe göre değil, açının artış yönüne göre adlandırılmıştır. Renk koyulaştıkça tork büyür; en koyu ton motor sınırıdır.</p>
+          <p><strong>Örnek:</strong> başlangıçta ϑ₁ = 10°, hız 0. e = 27° − 10° = 17° = 0,30 radyan. Mavi nokta bu yüzden yatay orta çizginin üstünde, sağ tarafta başlıyor.</p>
+        </div>
+
+        <p><strong>Haritayı okuma.</strong> Yatay eksen 1. eklemin hedefe kalan açısı, dikey eksen hızı. Sarı nokta "hedefte ve duruyor". Kolun o anki durumu mavi nokta; beyaz çizgi geçtiği yol. Mavi nokta hangi karedeyse ajan o karenin rengindeki torku verir, tork kolu oynatır, mavi nokta başka kareye geçer. Sayfa 1'deki döngünün aynısı, bu kez durum uzayında çizilmiş hâli.</p>
+
+        <p><strong>İki politikanın farkı tek bir çizgide.</strong> Yeşil ile kırmızının sınırı "tork sıfır" çizgisidir. Dengeli politikada bu sınır eğik: sağ üst bölgede (hedefe henüz varmamış ama hızlı) kırmızı var, yani varmadan frenliyor. Aceleci politikada sınır neredeyse dik: hedefi geçene kadar hep yeşil. Sonuç beyaz çizgide görünüyor: biri merkeze iniyor, öbürü etrafında sarmal çiziyor.</p>
+
+        <p><strong>Olasılıksal politika neden var?</strong> Öğrenen ajan hep aynı eylemi seçerse başka eylemlerin daha iyi olup olmadığını hiç göremez. Dağılımdan çekmek, <em>keşfi</em> (exploration) politikanın içine yerleştirir. Tezde kullanacağınız sürekli eylemli yöntemlerde politika genelde bir sinir ağıdır: durum girer, torkun ortalaması (ve çoğu zaman yayılımı) çıkar.</p>
+
+        <p><strong>Dikkat: harita yalnız 1. eklemi gösteriyor.</strong> Gerçek durum en az dört sayı (iki açı, iki hız); dört boyutlu harita çizilemez. Sade benzetimde eklemler bağımsız olduğu için tek eklemin iki boyutlu kesiti yeterli. Gerçek kolda eklemler birbirini etkiler ve politika dört sayının hepsine birlikte bakar.</p>
+
+        <p><strong>"Öğrenmek" artık somut.</strong> Elle yazdığımız iki politikada haritayı iki sayı belirliyordu (itme ve fren katsayısı). Pekiştirmeli öğrenmede haritayı binlerce ağ ağırlığı belirler ve bu ağırlıklar getiriyi yükseltecek yönde adım adım değiştirilir.</p>
+
+        <div class="alert alert-soft alert-info"><span><strong>Kontrol sorusu:</strong> haritanın sol üst köşesindeki durum fiziksel olarak ne demek (kol hedefin neresinde, hangi yöne gidiyor) ve iyi bir politika orada hangi rengi vermeli? Panele yaz.</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="parca grid-cols-1 lg:grid-cols-5 gap-4" data-ad="4b · değer fonksiyonu">
+    <div class="lg:col-span-3 space-y-2">
+      <video controls preload="metadata" src="rl-ders/04b.mp4"></video>
+      <p class="text-xs opacity-60">Klip 4b · 42 sn · kaynak <code>jarvis/cc/film/rl-kisa/bolum_04.py</code> (sınıf Bolum04b) · iskonto γ = 0,9, 30 adım</p>
+    </div>
+    <div class="lg:col-span-2 card bg-base-100 shadow-md">
+      <div class="card-body anlatim space-y-3">
+        <h2 class="card-title">4b · Değer fonksiyonu, V</h2>
+        <p><strong>Klibin söylediği tek şey:</strong> değer fonksiyonu her duruma bir sayı yazar: "buradan başlayıp bu politikayı izlersem getirim ne olur?"</p>
+
+        <div class="terim pl-3 space-y-1">
+          <p><strong>Tanım:</strong> V<sup>π</sup>(s) = E<sub>π</sub>[ G<sub>t</sub> | S<sub>t</sub> = s ]</p>
+          <p>V: değer. π üst simgesi: hangi politikanın değeri. s: başlanan durum. E: beklenen değer (ortam ya da politika rastgeleyse birçok denemenin ortalaması). G<sub>t</sub>: Sayfa 2'deki iskontolu getiri.</p>
+        </div>
+
+        <p><strong>Klipteki üç deneme (dengeli politika, γ = 0,9).</strong> Her zamanki başlangıç (10°, 20°): getiri −4,62. Hedeften uzak (140°, 100°): −13,88. Hedefe yakın (30°, 70°): −0,50. Sonra aynı iş 272 karenin hepsi için yapıldı; parlak bölgenin ortası hedefin açıları (27°, 66°).</p>
+        <p class="text-xs opacity-60">Sayılar <code>sim.py</code> koşumundan (2026-11-30); sade benzetim, deneysel.</p>
+
+        <p><strong>Politika haritası ile değer haritasının farkı.</strong> 4a'daki harita "burada <em>ne yap</em>" der (eylem). Bu harita "burası <em>ne kadar iyi</em>" der (sayı). Biri karar, öbürü karne.</p>
+
+        <p><strong>Beklenen değer burada neden yok gibi?</strong> Benzetim gürültüsüz ve politikalar belirlenimci olduğu için her kareden tek bir gelecek çıkıyor; ortalama almaya gerek kalmadı. 3b'deki gibi motor gürültüsü olsaydı her kareyi birçok kez koşturup ortalamasını yazmak gerekirdi.</p>
+
+        <p><strong>Değer politikaya bağlıdır.</strong> Klibin sonundaki yeşil-mavi harita iki politikanın değerlerinin farkı. Çoğu karede dengeli daha yüksek; sağ ortadaki bir bölgede (hedeften uzak başlangıçlar) aceleci daha yüksek, çünkü oradan hızlı yaklaşmanın kazancı sonraki sallanmanın bedelini aşıyor. İkisinden hiçbiri <em>her</em> durumda en iyi değil.</p>
+
+        <p><strong>Bu neden işe yarar?</strong> Değer haritası elindeyse iyi karar vermek kolaydır: seni daha parlak kareye götüren eylemi seç. Ayrıca iki politikayı durum durum karşılaştırabilirsin. Her durumda değeri en yüksek olan politikaya <strong>en iyi politika</strong> (optimal policy, π*) denir; pekiştirmeli öğrenmenin aradığı şey odur.</p>
+
+        <p><strong>Sorun.</strong> Klipte haritayı her kareden benzetimi sonuna kadar koşturarak doldurduk: 272 kare × 30 adım. Gerçek durum uzayı süreklidir ve dört boyutludur; her durumdan sonuna kadar koşmak mümkün değildir. Sayfa 5'in konusu olan Bellman denklemi, bir karenin değerini <em>komşu karenin değerinden</em> hesaplamanın yolunu verir.</p>
+
+        <div class="alert alert-soft alert-info"><span><strong>Kontrol sorusu:</strong> ödül "eksi uzaklık" iken bir durumun değeri en fazla kaç olabilir, ve bu en yüksek değere sahip durum hangisidir (konum ve hız olarak)? Panele yaz.</span></div>
+      </div>
+    </div>
+  </section>
+
+</div>
+<script>
+(function () {
+  var parcalar = Array.prototype.slice.call(document.querySelectorAll('.parca'));
+  var sekmeler = document.getElementById('sekmeler');
+  var simdi = 0;
+  function goster(i) {
+    simdi = Math.max(0, Math.min(parcalar.length - 1, i));
+    parcalar.forEach(function (p, k) {
+      p.classList.toggle('acik', k === simdi);
+      var v = p.querySelector('video');
+      if (k !== simdi && v) { v.pause(); }
+    });
+    Array.prototype.forEach.call(sekmeler.children, function (b, k) {
+      b.classList.toggle('btn-active', k === simdi);
+    });
+    document.getElementById('geri').disabled = simdi === 0;
+    document.getElementById('ileri').disabled = simdi === parcalar.length - 1;
+  }
+  parcalar.forEach(function (p, k) {
+    var b = document.createElement('button');
+    b.className = 'btn btn-sm join-item';
+    b.textContent = p.getAttribute('data-ad');
+    b.addEventListener('click', function () { goster(k); });
+    sekmeler.appendChild(b);
+  });
+  document.getElementById('geri').addEventListener('click', function () { goster(simdi - 1); });
+  document.getElementById('ileri').addEventListener('click', function () { goster(simdi + 1); });
+  goster(0);
+})();
+</script>
+</body>
+</html>
