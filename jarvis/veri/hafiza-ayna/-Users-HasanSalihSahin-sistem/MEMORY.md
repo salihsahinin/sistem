@@ -36,6 +36,7 @@
 - [sorf ürünü](project-sorf.md) — C:\sistem\sorf, salihsahinin/sorf; ana hedef gerçekçi world model demosu, modeller araç; darboğaz gerçek görsel veri
 - [Lineer cebirde geometrik yorum](feedback-lineer-cebir-geometrik-yorum.md) — Salih 11-29: matris özelliği hücre hesabıyla değil, uzay dönüşümü olarak (3b1b tarzı) gösterilir; sayısal çarpım yalnız sağlama
 - [Kısa klip + Lavish ders biçimi](feedback-kisa-film-lavish-ders.md) — Salih 11-29: parça başına ~20-40 sn Manim klibi, Lavish'te solda klip sağda ek anlatım, sohbet panelde; altyapı jarvis/cc/film/rl-kisa
+- [Ders metni kompakt olmasın](feedback-ders-metni-kompakt-olmasin.md) — Salih 11-30: klip yanı anlatım sıkıştırılmaz; paragraf başına tek fikir, uzarsa parça ikiye bölünür
 - [Ders kitabı formatı](feedback-ders-kitabi-formati.md) — Salih 11-11: kutu kutu yerine sıfırdan, sayfa sayfa kitap anlatımı; taban mat. müh. lisans; soru Salih'in yan kanalında
 - [Film anlatımı katmanlı + türetme bloğu](feedback-film-anlatim-katmanli-turetme.md) — Salih 11-26: animasyon başına tek yoğun cümle yok; hızlı akan sadeden ayrıntıya kısa cümleler + "formül nereden geliyor" blokları; süre uzarsa söyle
 - [Finmat bilgi tabanı + çalışma durumu](project-finmat-bilgi-tabani-durum.md) — 11-26: ogrenme/finansal-matematik; kitaptan call opsiyona kadar, kalan film; martingale ve sonrası anlaşılmadı sayılır, öğretim oradan başlar
