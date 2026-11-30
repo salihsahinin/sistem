@@ -7,14 +7,13 @@
       "Bash(git push -f:*)",
       "Bash(git add -A:*)",
       "Bash(git add .:*)",
-      "Read(//c/sistem/sistem/jarvis/**)",
-      "Edit(//c/sistem/sistem/ogrenme/**)"
+      "Read(//c/sistem/sistem/jarvis/**)"
     ]
   },
   "hooks": {
     "PreToolUse": [
       {
-        "matcher": "Read|Grep|Glob|Bash",
+        "matcher": "Read|Grep|Glob|Bash|Edit|Write|NotebookEdit",
         "hooks": [{"type": "command", "command": "bash \"$CLAUDE_PROJECT_DIR/.claude/hooks/okuma-izin.sh\""}]
       }
     ],

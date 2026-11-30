@@ -27,7 +27,10 @@ t "Read friday kendi dosyası"                 '{"tool_name":"Read","tool_input"
 t "Grep jarvis/core → RED (Karar 101)"        '{"tool_name":"Grep","tool_input":{"pattern":"m.8","path":"'"$SISTEM"'/jarvis/core"}}' 2
 t "Read kök kanon /Users/…/sistem/CLAUDE.md"  '{"tool_name":"Read","tool_input":{"file_path":"'"$SISTEM"'/CLAUDE.md"}}' 0
 t "Read kök sablonlar/ (F4 ortak şablon)"     '{"tool_name":"Read","tool_input":{"file_path":"'"$SISTEM"'/sablonlar/geri-donus-v0.md"}}' 0
-t "Read kök ogrenme/ → RED (Salih'in)"         '{"tool_name":"Read","tool_input":{"file_path":"'"$SISTEM"'/ogrenme/evals/README.md"}}' 2
+t "Read kök ogrenme/ ana oturum → geçer (B11)"  '{"tool_name":"Read","tool_input":{"file_path":"'"$SISTEM"'/ogrenme/evals/README.md"}}' 0
+t "Read kök ogrenme/ alt-ajan → RED (B11)"      '{"tool_name":"Read","agent_id":"a1","tool_input":{"file_path":"'"$SISTEM"'/ogrenme/evals/README.md"}}' 2
+t "Edit kök ogrenme/ alt-ajan → RED (B11)"      '{"tool_name":"Edit","agent_id":"a1","tool_input":{"file_path":"'"$SISTEM"'/ogrenme/evals/README.md"}}' 2
+t "Edit kök ogrenme/ ana oturum → geçer (B11)"  '{"tool_name":"Edit","tool_input":{"file_path":"'"$SISTEM"'/ogrenme/evals/README.md"}}' 0
 
 echo "-- v0.3 onarımları (tur-3 C2: Z1-Z2) --"
 t "Z1 Bash ile repo dışı ev yolu (staj)"      '{"tool_name":"Bash","tool_input":{"command":"cat ~/staj/rapor.md"}}' 2
@@ -62,7 +65,8 @@ t "Read ../friday/core → RED (başka ajan)"        '{"tool_name":"Read","tool_
 t "Read başka alan ajanı core → RED"              '{"tool_name":"Read","tool_input":{"file_path":"'"$SISTEM"'/tart/core/durum-kapsulu.md"}}' 2
 t "Read ogrenme/kaynaklar (okuma-izin-ek) → geçer" '{"tool_name":"Read","tool_input":{"file_path":"'"$SISTEM"'/ogrenme/kaynaklar/README.md"}}' 0
 t "Bash cat ../ogrenme/kaynaklar/x → geçer"       '{"tool_name":"Bash","tool_input":{"command":"cat ../ogrenme/kaynaklar/README.md"}}' 0
-t "Read ../ogrenme/evals (kaynaklar dışı) → RED"   '{"tool_name":"Read","tool_input":{"file_path":"'"$SISTEM"'/ogrenme/mufredat.md"}}' 2
+t "Read ogrenme/kaynaklar alt-ajan → geçer"        '{"tool_name":"Read","agent_id":"a1","tool_input":{"file_path":"'"$SISTEM"'/ogrenme/kaynaklar/README.md"}}' 0
+t "Read ../ogrenme (kaynaklar dışı) alt-ajan → RED" '{"tool_name":"Read","agent_id":"a1","tool_input":{"file_path":"'"$SISTEM"'/ogrenme/mufredat.md"}}' 2
 echo "--------"
 echo "PASS $GECEN · FAIL $KALAN"
 [ "$KALAN" = 0 ] || exit 1

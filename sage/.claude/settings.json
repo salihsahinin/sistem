@@ -1,10 +1,9 @@
 {
-  "_not": "Alan ajanı ayarı (Karar 105, 2026-09-21; target/release/alan-ajani-dogur sablonlar/ajan-iskelet/claude-ayar/ → .claude/ kopyalar). Okuma kilidi hook'ta; deny = yazma ve push frenleri.",
+  "_not": "Alan ajanı ayarı (Karar 105, 2026-09-21; target/release/alan-ajani-dogur sablonlar/ajan-iskelet/claude-ayar/ → .claude/ kopyalar). Okuma kilidi hook'ta; deny = yazma ve push frenleri. Karar 130 B11 (2026-11-26): kök ogrenme/ deny satırı kalktı; alt-ajanın ogrenme/ okuması ve yazması okuma-izin hook'unda kesilir (matcher Edit|Write|NotebookEdit eklendi), ana oturumda Salih'in isteği yargıdadır.",
   "permissions": {
     "deny": [
       "Read(//c/sistem/sistem/jarvis/**)",
       "Read(//c/sistem/sistem/friday/**)",
-      "Edit(//c/sistem/sistem/ogrenme/**)",
       "Edit(//c/sistem/sistem/sablonlar/**)",
       "Bash(git push origin main:*)",
       "Bash(git push origin HEAD:main:*)",
@@ -16,7 +15,7 @@
   },
   "hooks": {
     "PreToolUse": [
-      {"matcher": "Read|Grep|Glob|Bash", "hooks": [{"type": "command", "command": "bash \"$CLAUDE_PROJECT_DIR/.claude/hooks/okuma-izin.sh\""}]}
+      {"matcher": "Read|Grep|Glob|Bash|Edit|Write|NotebookEdit", "hooks": [{"type": "command", "command": "bash \"$CLAUDE_PROJECT_DIR/.claude/hooks/okuma-izin.sh\""}]}
     ],
     "PostToolUse": [
       {"hooks": [{"type": "command", "command": "bash \"$CLAUDE_PROJECT_DIR/.claude/hooks/hareket-kutuk.sh\""}]}

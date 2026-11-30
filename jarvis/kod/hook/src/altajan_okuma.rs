@@ -1,4 +1,7 @@
 //! `pretool-altajan-okuma.sh` karşılığı: alt-ajan (agent_id var) başka bağlam pencerelerini okuyamaz (çıkış 2).
+//! Karar 130 B11 (2026-11-26, iş #128): alt-ajan ve oda işçisi kök `ogrenme/` altını okuyamaz ve yazamaz
+//! (`Kanon/Izolasyon.lean` `ogrenmeKilidiKeser`); `ogrenme/kaynaklar` salt-okur açık kalır. Yazma araçları
+//! (Edit · Write · NotebookEdit) yalnız bu satır için denetlenir; ana oturum (agent_id yok) etkilenmez.
 use crate::ortak::{Ortam, Sonuc, ev_dizini, ilk_n, json_oku, py_dumps, py_isabs, py_truthy, realpath, sep, ts_yerel};
 use serde_json::{Value, json};
 use std::path::{Path, PathBuf};
@@ -186,25 +189,45 @@ pub fn kos(o: &Ortam) -> Sonuc {
     ];
     let proj = format!("{}{}", home.join(".claude").join("projects").to_string_lossy(), sep());
     let tr = format!("{0}tool-results{0}", sep());
+    let gercek = |yol: &str| -> String {
+        let cevrik = if cfg!(windows) { surucu_onek_cevir(yol) } else { yol.to_string() };
+        let yol = cevrik.as_str();
+        let tam = if py_isabs(yol) { PathBuf::from(yol) } else { repo.join(yol) };
+        realpath(&tam).to_string_lossy().into_owned()
+    };
+    let altinda = |rs: &str, y: &Path| -> bool {
+        let ys = y.to_string_lossy();
+        rs == ys.as_ref() || rs.starts_with(&format!("{ys}{}", sep()))
+    };
     let yasak_mi = |yol: &str| -> bool {
         if yol.is_empty() {
             return false;
         }
-        let cevrik = if cfg!(windows) { surucu_onek_cevir(yol) } else { yol.to_string() };
-        let yol = cevrik.as_str();
-        let tam = if py_isabs(yol) { PathBuf::from(yol) } else { repo.join(yol) };
-        let rp = realpath(&tam);
-        let rs = rp.to_string_lossy().into_owned();
+        let rs = gercek(yol);
         if rs.contains(&tr) && rs.starts_with(&proj) {
             return false;
         }
-        yasak.iter().any(|y| {
-            let ys = y.to_string_lossy();
-            rs == *ys || rs.starts_with(&format!("{ys}{}", sep()))
-        })
+        yasak.iter().any(|y| altinda(&rs, y))
     };
+    // Karar 130 B11: kök `ogrenme/`; `yazma` doğruysa salt-okur kaynak arşivi (`ogrenme/kaynaklar`) de kapalıdır.
+    let ogrenme = realpath(&kok.join("ogrenme"));
+    let kaynaklar = ogrenme.join("kaynaklar");
+    let ogrenme_mi = |yol: &str, yazma: bool| -> bool {
+        if yol.is_empty() {
+            return false;
+        }
+        let rs = gercek(yol);
+        altinda(&rs, &ogrenme) && (yazma || !altinda(&rs, &kaynaklar))
+    };
+    let yazma_araci = matches!(arac.as_str(), "Edit" | "Write" | "NotebookEdit");
     let mut adaylar: Vec<String> = vec![];
-    if matches!(arac.as_str(), "Read" | "Grep" | "Glob") {
+    if yazma_araci {
+        for k in ["file_path", "notebook_path"] {
+            if let Some(Value::String(x)) = ti.get(k) {
+                adaylar.push(x.clone());
+            }
+        }
+    } else if matches!(arac.as_str(), "Read" | "Grep" | "Glob") {
         for k in ["file_path", "path"] {
             if let Some(Value::String(x)) = ti.get(k) {
                 adaylar.push(x.clone());
@@ -217,7 +240,12 @@ pub fn kos(o: &Ortam) -> Sonuc {
         let cmd = cmd.replace('~', &ev).replace("$HOME", &ev).replace("${HOME}", &ev);
         adaylar = yol_adaylari(&cmd);
     }
-    let mut kotu: Vec<String> = adaylar.into_iter().filter(|a| !a.is_empty() && yasak_mi(a)).collect();
+    let mut ogr: Vec<String> = adaylar.iter().filter(|a| ogrenme_mi(a, yazma_araci)).cloned().collect();
+    ogr.sort();
+    ogr.dedup();
+    let mut kotu: Vec<String> =
+        if yazma_araci { vec![] } else { adaylar.into_iter().filter(|a| !a.is_empty() && yasak_mi(a)).collect() };
+    kotu.extend(ogr.iter().cloned());
     kotu.sort();
     kotu.dedup();
     if !kotu.is_empty() {
@@ -228,7 +256,11 @@ pub fn kos(o: &Ortam) -> Sonuc {
                 "reddedilen": kotu, "kaynak": "pretool-altajan-okuma.sh"});
             let _ = crate::ortak::bronz_ekle(&o.repo, "altajan-okuma-olay", &py_dumps(&satir));
         }
-        s.hata = format!("ALT-AJAN OKUMA KİLİDİ (İB-83): alt-ajan başka bağlam penceresini okuyamaz (transkript · kapsül/pano/defter/kutu · kütükler · Friday · dış projeler). Reddedilen: {}\n", kotu.join(", "));
+        s.hata = if ogr.len() == kotu.len() {
+            format!("OGRENME KİLİDİ (Karar 130 B11): `ogrenme/` Salih'indir; alt-ajan ve oda işçisi okuyamaz ve yazamaz. Yalnız Salih'in konuştuğu oturum, Salih'in o konuşmadaki isteğiyle erişir. Reddedilen: {}\n", kotu.join(", "))
+        } else {
+            format!("ALT-AJAN OKUMA KİLİDİ (İB-83): alt-ajan başka bağlam penceresini okuyamaz (transkript · kapsül/pano/defter/kutu · kütükler · Friday · dış projeler). Reddedilen: {}\n", kotu.join(", "))
+        };
         s.kod = 2;
     }
     s
@@ -237,6 +269,54 @@ pub fn kos(o: &Ortam) -> Sonuc {
 #[cfg(test)]
 mod testler {
     use super::*;
+    use std::collections::HashMap;
+
+    fn kos_json(g: Value) -> Sonuc {
+        let kok = realpath(&PathBuf::from(env!("CARGO_MANIFEST_DIR")).join("..").join("..").join(".."));
+        let mut env = HashMap::new();
+        env.insert("JARVIS_HOOK_TEST".to_string(), "1".to_string());
+        kos(&Ortam { stdin: g.to_string().into_bytes(), repo: kok.join("jarvis"), env })
+    }
+    fn kok_yol(alt: &str) -> String {
+        let kok = realpath(&PathBuf::from(env!("CARGO_MANIFEST_DIR")).join("..").join("..").join(".."));
+        kok.join(alt).to_string_lossy().into_owned()
+    }
+
+    /// Karar 130 B11: alt-ajan kök `ogrenme/` altını okuyamaz ve yazamaz; ana oturum etkilenmez.
+    #[test]
+    fn ogrenme_alt_ajana_kapali_ana_oturuma_acik() {
+        let m = kok_yol("ogrenme/mufredat.md");
+        let oku = |ajan: bool| {
+            let mut g = json!({"tool_name": "Read", "tool_input": {"file_path": m}});
+            if ajan {
+                g["agent_id"] = json!("a1");
+            }
+            kos_json(g)
+        };
+        assert_eq!(oku(false).kod, 0);
+        let s = oku(true);
+        assert_eq!(s.kod, 2);
+        assert!(s.hata.starts_with("OGRENME KİLİDİ"), "{}", s.hata);
+        for arac in ["Edit", "Write"] {
+            assert_eq!(kos_json(json!({"tool_name": arac, "agent_id": "a1", "tool_input": {"file_path": m}})).kod, 2);
+            assert_eq!(kos_json(json!({"tool_name": arac, "tool_input": {"file_path": m}})).kod, 0);
+        }
+        assert_eq!(kos_json(json!({"tool_name": "Bash", "agent_id": "a1", "tool_input": {"command": "cat ../ogrenme/mufredat.md"}})).kod, 2);
+        assert_eq!(kos_json(json!({"tool_name": "Bash", "agent_id": "a1", "tool_input": {"command": "echo x >> ../ogrenme/dersler/a.md"}})).kod, 2);
+    }
+
+    /// `ogrenme/kaynaklar` alt-ajana salt-okur açık; yazma kapalı. Yazma araçları başka yolda bu kilitten geçer.
+    #[test]
+    fn ogrenme_kaynaklar_salt_okur_ve_yazma_kapsami() {
+        let k = kok_yol("ogrenme/kaynaklar/README.md");
+        assert_eq!(kos_json(json!({"tool_name": "Read", "agent_id": "a1", "tool_input": {"file_path": k}})).kod, 0);
+        assert_eq!(kos_json(json!({"tool_name": "Write", "agent_id": "a1", "tool_input": {"file_path": k}})).kod, 2);
+        let r = kok_yol("jarvis/raporlar/x.md");
+        assert_eq!(kos_json(json!({"tool_name": "Write", "agent_id": "a1", "tool_input": {"file_path": r}})).kod, 0);
+        // kendi dizinindeki `ogrenme/` (ör. alan ajanı şeridi) kök `ogrenme/` değildir
+        let j = kok_yol("jarvis/ogrenme/x.md");
+        assert_eq!(kos_json(json!({"tool_name": "Write", "agent_id": "a1", "tool_input": {"file_path": j}})).kod, 0);
+    }
 
     #[test]
     fn git_bash_onek_windows_bicimine_cevrilir() {
