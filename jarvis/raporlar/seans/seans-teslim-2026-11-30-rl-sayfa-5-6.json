@@ -1,0 +1,149 @@
+{
+  "hedef": "Pekiştirmeli öğrenme dersine Sayfa 5'ten (klip 5a) devam (Salih beyanı 2026-11-30).",
+  "hedef_tutuldu": true,
+  "sapma": "Sayfa 5-6 çalışıldı. '6a devam · ızgara ve model' parçası atlandı. Seansın son bölümü depo sorularına ve dört bekleyen karara gitti.",
+  "ne_degisti": [
+    "Salih Sayfa 5-6'yı çalıştı: 5a, 5b, 6a, 6b ve '6b devam' parçaları. Beş kontrol sorusu cevaplandı (2 doğru, 3 yarı doğru).",
+    "6a parçasına adım adım süpürme çizimi eklendi: çerçeveli kare üzerinde on adım, sayılar sim.py koşumundan.",
+    "6a ve 6b anlatımları yeniden yazıldı ve ikişer parçaya bölündü. Sayfa altı parça oldu.",
+    "Sayfa tek dosya HTML olarak dışa aktarıldı; sık sorulanlar ve kontrol sorusu cevapları eklendi. Dosya raporlar/2026-11/rl-ders-sayfa-5-6-pekistirmeli-ogrenme.html.",
+    "PR #29 birleştirildi (Karar 130 B11 ve D28). Birleştirme sonrası derleme, hook testleri ve sekiz kilit betiği geçti.",
+    "İş #208 kapandı: finansal matematik filmi 18 dakika kalır.",
+    "Altı iş açıldı: #215 öğrenilenlerin tek dosyada dökümü, #216 üç boyutlu pointer grafı, #217 core ve wiki kırık pointer listesi, #218 tarayıcı kör noktaları, #219 bilgi tabanı kapsam eki, #220 dersin kalan sayfaları.",
+    "Harness hafızasına bir kayıt girdi: ders metni sıkıştırılmaz."
+  ],
+  "kararlar": [
+    {
+      "ad": "Ders metni sıkıştırılmaz",
+      "ozet": "Klip yanındaki anlatım kompakt yazılmaz. İçerik fazlaysa açıklama uzatılır; sığmazsa parça ikiye bölünür.",
+      "kaynak": "Salih beyanı 2026-11-30",
+      "gerekce": "6a ve 6b metinleri fazla sıkışık ve anlaşılması zor bulundu.",
+      "geri_acma": "Salih biçimi değiştirirse."
+    },
+    {
+      "ad": "PR #29 birleştirme",
+      "ozet": "ogrenme/ erişim hükmü Lean'de ve kilitlerde; hafıza indeksi sınıflandırma tablosu eklendi.",
+      "kaynak": "Salih beyanı 2026-11-30: '1 birleştir'",
+      "gerekce": "Karar 130 kalanları; çakışma yoktu.",
+      "geri_acma": "Arıza görülürse revert."
+    },
+    {
+      "ad": "Finansal matematik filmi süresi",
+      "ozet": "Film 18 dakika kalır; iş kapandı.",
+      "kaynak": "Salih beyanı 2026-11-30",
+      "gerekce": "Sınav geçti; konu gündemde değil.",
+      "geri_acma": "Salih fark listesi verirse."
+    },
+    {
+      "ad": "Tüketilen içerik bilgi tabanı girdisidir",
+      "ozet": "Yapay zekâyla konuşarak ve onun hazırladığı HTML'leri inceleyerek öğrenilen içerik de bilgi tabanına girer.",
+      "kaynak": "Salih beyanı 2026-11-30",
+      "gerekce": "Salih bu içeriği okuyarak öğreniyor.",
+      "geri_acma": "İş #215 başlarken kapsam yeniden konuşulursa."
+    }
+  ],
+  "adaylar": [
+    "Sayfa 7-12 başlık listesi depoda yazılı değil; Jarvis'in önerdiği sıra Salih onayı bekliyor.",
+    "Depo için pointer grafı veritabanındaki referans tablosundan üretilir; elle düğüm tasarımı gerekmez. Anlamayı süzgeçler sağlar, boyut değil.",
+    "Kırık pointer sayısı şişik: atıfların yüzde doksanı tarihli raporlarda ve ajan raporlarında; canlı kanondaki sayı 88.",
+    "Paylaşım dosyası için Lavish sayfasından ayrı bir kopya üretildi; üretici betik geçici klasörde kaldı, depoya girmedi."
+  ],
+  "sonraki_ilk_is": [
+    "#220: Salih 'rl devam' deyince Sayfa 7-12 başlık listesini onaya sun, sonra Sayfa 7-8 kliplerini işçi ajanla üret.",
+    "#213: Robotik derse dönülünce Sayfa 9'dan sürdür.",
+    "#217: core ve wiki kırık pointer listesini çıkar."
+  ],
+  "yeniden_acma": [
+    "'6a devam · ızgara ve model' parçasının kontrol sorusu cevapsız.",
+    "Eski seans 2026-11-26-jarvis-2 Salih kararıyla açık kalıyor."
+  ],
+  "salih_karar": [
+    "Sayfa 7-12 başlık listesi onayı.",
+    "core/ içindeki kırık pointer düzeltmeleri liste çıkınca imza bekleyecek."
+  ],
+  "baglar": {
+    "karar": [
+      130
+    ],
+    "pr": [
+      "#29"
+    ],
+    "durum": [
+      208,
+      214,
+      215,
+      216,
+      217,
+      218,
+      219,
+      220
+    ]
+  },
+  "sayaclar": {
+    "model": "Fable 5.2",
+    "kutu": 5,
+    "soru_dogru": 2,
+    "soru_yanlis": 0,
+    "soru_yari_dogru": 3,
+    "pratik_salih_beyani": "KALAN"
+  },
+  "hasat": {
+    "ozutler": [
+      "Salih bir sayının nereden geldiğini zincir olarak görmek istiyor: durum, tork, yeni durum, ödül. Tek satır formül yetmiyor.",
+      "Kontrol sorusunun 'neden' kısmı çoğu kez cevapsız kalıyor; eşleştirme doğru geliyor.",
+      "Tek kart üç-dört başlıktan fazlasını taşıyınca okunmuyor; 'devam' parçası gerekiyor.",
+      "Öneri sunmadan önce mevcut durumu denetlemek gerekir: ortak/oda zaten gitignore'daydı, kırık pointer sayısı için ilk tahmin yanlıştı."
+    ],
+    "wiki_delta": [],
+    "verilebilir_miydi": "6a ve 6b metinlerinin yeniden yazımı işçi ajana verilebilirdi; ana sohbette yapıldı.",
+    "token_zaman": "Bu seansta alt-ajan koşumu yok."
+  },
+  "kapanis": {
+    "hareket_tablo": "PASS",
+    "skill_esik": "7 çift tarandı, yeni-pencere sapması 0",
+    "silver_saglik": "çıkış 0; WARN T-B-YETIM-UYARI 639, T-SA-FORMAT 5, T-SA-KOKEN 1",
+    "kural_sayaci": "18, eşik altı",
+    "baglam_seyri": "oturum d3e52f6a ilk-tur bağlamı 96916 (eşik 60000 üstü); kaynak baglam-seyir",
+    "bayat_cekim": "kuyruk 23, çekilen 0/3; atlandı (canlı çekim yapılmadı)",
+    "test_kapisi": "duman: cargo build tamam, lake build 82 iş tamam, jarvis-hook testi 35 geçti, hook betikleri 2, kilit betikleri 8/8, FAIL 0",
+    "hafiza_ayna": "54 dosya, yeni 1, değişen 2",
+    "sicak_katman_fifo": "OK",
+    "hasat_kontrol": "(1) kural adayı harness hafızasına ve bu kayda girdi (2) açık pipeline yok (3) alt-ajan koşumu yok (4) başka oturumların dosyalarına dokunulmadı, commit yalnız git add <yol>"
+  },
+  "sema": "seans-teslim v1 (Karar 121/122)",
+  "alan": "jarvis",
+  "oturum": "2026-11-30-jarvis",
+  "tarih": "2026-11-30",
+  "etiket": "rl-sayfa-5-6",
+  "olcum": {
+    "ac_ts": "2026-11-30T11:11:29Z",
+    "kapat_ts": "2026-11-30T13:56:53Z",
+    "git": {
+      "head": "051276a0",
+      "dal": "main",
+      "since": "2026-11-30T11:11:29Z",
+      "commit_sayisi": 0,
+      "commitler": [],
+      "degisen_dosya_sayisi": 0
+    },
+    "durum": {
+      "acilan": [
+        215,
+        216,
+        217,
+        218,
+        219,
+        220
+      ],
+      "alinan": [
+        208,
+        214
+      ],
+      "bitirilen": [
+        208,
+        214
+      ],
+      "acik_kalan": 40
+    }
+  }
+}
