@@ -1,7 +1,7 @@
 {
  "anahtar": "C--sistem-sistem",
  "kaynak": "C:\\Users\\sasah/.claude/projects/C--sistem-sistem/memory",
- "uretim": "2026-11-30",
+ "uretim": "2026-12-02",
  "karar": "Karar 104 M3 (2026-09-20)",
  "dosya_sayisi": 54,
  "kaynakta_yok": [],
@@ -141,9 +141,9 @@
   },
   {
    "ad": "feedback-kisa-film-lavish-ders.md",
-   "sha256": "084b2869e6c252b851c219c9f2fee7d7b1d9849c80d1ac3ac9f33c9433e92337",
-   "bayt": 1858,
-   "kaynak_mtime": "2026-11-29T23:48:25",
+   "sha256": "f04a35ab0dcea761ad7490b9f0be71231c8f68b29bfe6bff4407f4df8ebadac4",
+   "bayt": 2973,
+   "kaynak_mtime": "2026-12-02T02:21:32",
    "durum": "ayna"
   },
   {
