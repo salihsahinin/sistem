@@ -269,3 +269,133 @@ def iz_politika(p):
         i, j = iz_kare(e, w)
         return p[i][j]
     return pol
+
+
+# ---------- sayfa 7-8: modelsiz öğrenme (Monte Carlo, zamansal fark, Q-öğrenme) ----------
+# Aynı tek eklemli düzlem. Fark: ajan tek_adim'i (modeli) görmez, yalnız yaşadığı (s, a, R, s') dörtlüsünü görür.
+# Geçişe motor gürültüsü eklenir: uygulanan tork = istenen tork + N(0, gurultu); bir karar adımı boyunca sabit.
+gurultu = 1.5
+
+
+def tek_adim_gurultu(e, w, m, r, sigma=None):
+    """tek_adim + motor gürültüsü. r: random.Random. Dönen: (e', w')."""
+    sigma = gurultu if sigma is None else sigma
+    return tek_adim(e, w, m + r.gauss(0.0, sigma))
+
+
+def mc_getiri(pol, e, w, gama, r, ufuk=200):
+    """(e, w) durumundan gürültülü geçişle bir koşu; dönen: iskontolu getiri (Monte Carlo örneği)."""
+    g, c = 0.0, 1.0
+    for _ in range(ufuk):
+        e, w = tek_adim_gurultu(e, w, pol(e, w), r)
+        g += c * tek_odul(e)
+        c *= gama
+    return g
+
+
+def rastgele_durum(r):
+    """Izgaranın kapladığı bölgeden düzgün dağılımlı bir başlangıç durumu."""
+    return (r.uniform(-iz_e, iz_e), r.uniform(-iz_w, iz_w))
+
+
+def td_degerlendir(pol, gama, alfa, bolum, tohum=7, uzunluk=30, kayit=(), izle=(), gozcu=None):
+    """Tablolu TD(0): kare başına tek sayı (durum, düştüğü kareyle temsil edilir).
+
+    Her bölüm rastgele durumdan başlar, uzunluk adım sürer. Her adımda
+    V[kare(s)] += alfa * (R + gama * V[kare(s')] - V[kare(s)]).
+    Dönen: (son tablo, anlık görüntüler {bölüm sayısı: tablo kopyası}, döküm). Döküm: ilk 400 güncelleme
+    ve izle listesindeki karelerin bütün güncellemeleri.
+    """
+    r = random.Random(tohum)
+    v = [[0.0] * iz_sat for _ in range(iz_sut)]
+    goruntu, dokum = {0: [s[:] for s in v]}, []
+    for b in range(1, bolum + 1):
+        e, w = rastgele_durum(r)
+        for _ in range(uzunluk):
+            m = pol(e, w)
+            e2, w2 = tek_adim_gurultu(e, w, m, r)
+            R = tek_odul(e2)
+            i, j = iz_kare(e, w)
+            i2, j2 = iz_kare(e2, w2)
+            fark = R + gama * v[i2][j2] - v[i][j]
+            if gozcu is not None:          # isteğe bağlı gözlemci: güncellemeden önceki tablo ve adım (sayfa 7 klibi)
+                gozcu(b, {"e": e, "w": w, "m": m, "e2": e2, "w2": w2, "R": R, "k": (i, j), "k2": (i2, j2),
+                          "eski": v[i][j], "v2": v[i2][j2], "fark": fark}, v)
+            if len(dokum) < 400 or (i, j) in izle:
+                dokum.append({"b": b, "e": e, "w": w, "m": m, "e2": e2, "w2": w2, "R": R, "k": (i, j), "k2": (i2, j2),
+                              "eski": v[i][j], "v2": v[i2][j2], "fark": fark, "yeni": v[i][j] + alfa * fark})
+            v[i][j] += alfa * fark
+            e, w = e2, w2
+        if b in kayit:
+            goruntu[b] = [s[:] for s in v]
+    return v, goruntu, dokum
+
+
+def q_ogren(gama, alfa, eps, bolum, tohum=11, uzunluk=30, secenek=tork_secenek, kayit=(), izle=(), bas_q=0.0,
+            gozcu=None):
+    """Tablolu Q-öğrenme, epsilon-açgözlü keşifle. q[i][j][a]: kare (i, j), secenek[a] torku.
+
+    Her adımda: eps olasılıkla rastgele tork, yoksa q'su en büyük tork (eşitlikte küçük mutlak tork).
+    q[s][a] += alfa * (R + gama * max_a' q[s'][a'] - q[s][a]).
+    Dönen: (son tablo, anlık görüntüler, döküm: ilk 400 güncelleme ve izle listesindeki karelerinkiler).
+    """
+    r = random.Random(tohum)
+    sira = sorted(range(len(secenek)), key=lambda a: abs(secenek[a]))
+    q = [[[bas_q] * len(secenek) for _ in range(iz_sat)] for _ in range(iz_sut)]   # bas_q: başlangıç değeri
+    goruntu, dokum = {0: [[x[:] for x in s] for s in q]}, []
+
+    def en_iyi(satir):
+        en = sira[0]
+        for a in sira:
+            if satir[a] > satir[en] + 1e-12:
+                en = a
+        return en
+
+    for b in range(1, bolum + 1):
+        e, w = rastgele_durum(r)
+        for _ in range(uzunluk):
+            i, j = iz_kare(e, w)
+            kesif = r.random() < eps
+            a = r.randrange(len(secenek)) if kesif else en_iyi(q[i][j])
+            e2, w2 = tek_adim_gurultu(e, w, secenek[a], r)
+            R = tek_odul(e2)
+            i2, j2 = iz_kare(e2, w2)
+            hedef_q = R + gama * max(q[i2][j2])
+            fark = hedef_q - q[i][j][a]
+            if gozcu is not None:          # isteğe bağlı gözlemci: güncellemeden önceki tablo ve adım (sayfa 8 klibi)
+                gozcu(b, {"e": e, "w": w, "a": a, "m": secenek[a], "kesif": kesif, "e2": e2, "w2": w2, "R": R,
+                          "k": (i, j), "k2": (i2, j2), "eski": q[i][j][a], "maks2": max(q[i2][j2]), "fark": fark}, q)
+            if len(dokum) < 400 or (i, j) in izle:
+                dokum.append({"b": b, "e": e, "w": w, "a": a, "m": secenek[a], "kesif": kesif, "e2": e2, "w2": w2,
+                              "R": R, "k": (i, j), "k2": (i2, j2), "eski": q[i][j][a], "maks2": max(q[i2][j2]),
+                              "fark": fark, "yeni": q[i][j][a] + alfa * fark})
+            q[i][j][a] += alfa * fark
+            e, w = e2, w2
+        if b in kayit:
+            goruntu[b] = [[x[:] for x in s] for s in q]
+    return q, goruntu, dokum
+
+
+def q_politika(q, secenek=tork_secenek):
+    """Q tablosundan açgözlü politika: durumun düştüğü karede q'su en büyük tork (eşitlikte küçük mutlak tork)."""
+    sira = sorted(range(len(secenek)), key=lambda a: abs(secenek[a]))
+
+    def pol(e, w):
+        i, j = iz_kare(e, w)
+        en = sira[0]
+        for a in sira:
+            if q[i][j][a] > q[i][j][en] + 1e-12:
+                en = a
+        return secenek[en]
+    return pol
+
+
+def mc_kosu(pol, e, w, gama, r, ufuk=200):
+    """mc_getiri ile aynı koşu (aynı rastgele sayı tüketimi); ek olarak yolu da döner. Dönen: (getiri, [(e, w), ...])."""
+    g, c, yol = 0.0, 1.0, [(e, w)]
+    for _ in range(ufuk):
+        e, w = tek_adim_gurultu(e, w, pol(e, w), r)
+        yol.append((e, w))
+        g += c * tek_odul(e)
+        c *= gama
+    return g, yol
