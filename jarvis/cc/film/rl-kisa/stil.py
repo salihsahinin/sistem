@@ -82,3 +82,51 @@ class Kisa(Scene):
         if bekle > 0:
             self.wait(bekle)
         return yeni
+
+
+class Kisa3B(ThreeDScene):
+    """Üç boyutlu sahneler için Kisa'nın eşi: başlık, damga ve alt bant ekrana sabitlenir (kamera dönse de kımıldamaz).
+
+    no, baslik alanlarını doldur ve govde() yaz. Kamerayı govde() içinde set_camera_orientation ile kur.
+    """
+    no = 0
+    baslik = ""
+    dizi = "Pekiştirmeli öğrenme"
+
+    def construct(self):
+        self.camera.background_color = zemin_rengi
+        self._alt = None
+        ust = yazi("%s · sayfa %d · %s" % (self.dizi, self.no, self.baslik), 24, dim, True).move_to([0, 3.45, 0])
+        damga = yazi("kısa film · iki eklemli kol üzerinde · sade benzetim", 13, "#5F6B78").move_to([0, -3.75, 0])
+        self.add_fixed_in_frame_mobjects(damga, ust)
+        self.remove(ust)
+        self.play(FadeIn(ust), run_time=0.6)
+        self.govde()
+        self.wait(1.5)
+
+    def sabit(self, *mobs):
+        """Ekrana sabit (kameradan bağımsız) nesne ekler; FadeIn ile göstermek için önce bunu çağır, sonra remove."""
+        self.add_fixed_in_frame_mobjects(*mobs)
+        self.remove(*mobs)
+        return mobs[0] if len(mobs) == 1 else VGroup(*mobs)
+
+    def anlat(self, metin, bekle=None, renk=ink, boy=25):
+        """Kisa.anlat ile aynı davranış, ekrana sabit."""
+        metin = sar(metin)
+        yeni = VGroup(*[yazi(satir, boy, renk) for satir in metin.split("\n")]).arrange(DOWN, buff=0.13)
+        if yeni.width > 12.6:
+            yeni.scale_to_fit_width(12.6)
+        yeni.move_to([0, -3.05, 0])
+        yeni.add_to_back(BackgroundRectangle(yeni, color=zemin_rengi, fill_opacity=0.85, buff=0.08))
+        self.sabit(yeni)
+        if self._alt is None:
+            self.play(FadeIn(yeni), run_time=0.4)
+        else:
+            self.play(FadeOut(self._alt), run_time=0.12)
+            self.play(FadeIn(yeni), run_time=0.22)
+        self._alt = yeni
+        if bekle is None:
+            bekle = max(1.8, len(metin.replace("\n", " ")) / 17.0)
+        if bekle > 0:
+            self.wait(bekle)
+        return yeni

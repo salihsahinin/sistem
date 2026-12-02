@@ -1,0 +1,96 @@
+{
+  "hedef": "Hedef beyan edilmedi (seans hedefsiz açıldı). Fiilî iş: pekiştirmeli öğrenme dersine kaldığı yerden devam (Salih beyanı 2026-12-01).",
+  "hedef_tutuldu": true,
+  "sapma": "Salih Sayfa 7'ye başlamadan ders iş akışını değiştirdi. Seansın büyük bölümü Sayfa 7-8 üretimine, yeni akışa göre yeniden işlenmesine ve Sokratik tutor panelinin kurulmasına gitti. Salih 7a parçasına geldi; Sayfa 7-8 henüz çalışılmadı.",
+  "ne_degisti": [
+    "Ders iş akışı değişti: klip, sonra metin, metnin gönderdiği yerde klibin altındaki adım adım çizim, sonra kontrol sorusu. Klibe geri dönüş isteğe bağlı. Kılavuz cc/film/rl-kisa/isci-ortak.md v2.",
+    "Sayfa 7-8 üretildi: dört klip (7a 36,5 sn, 7b 43,4 sn, 8a 43,5 sn, 8b 44,9 sn; ffprobe ölçümü), sekiz adım adım çizim, yedi parça metin. Kaynak cc/film/rl-kisa/bolum_07.py ve bolum_08.py.",
+    "7b ve 8a klipleri üç boyutlu sahne kullanır. stil.py dosyasına Kisa3B sınıfı girdi.",
+    "sim.py dosyasına Monte Carlo, zamansal fark ve Q-öğrenme işlevleri girdi. Sayfadaki sayılar bu koşumlardan gelir (sade benzetim, deneysel).",
+    "İki defter özeti yazıldı: Sayfa 1-4 ve Sayfa 5-8. Biçim kitap bölüm sonu özeti: tek bütün metin, sayfa başlığı yok.",
+    "Sokratik tutor paneli kuruldu. Panel ders sayfasının sağında ayrı bir sohbettir. Mesajlar yerel aktarıcıdan (127.0.0.1:4391) ayrı bir Claude oturumuna gider; Jarvis bu trafiği okumaz. Kural cc/film/rl-kisa/sokrates-kural.md.",
+    "Tutor oturumu Jarvis oturumundan ayrıldı (Salih: 'ayır'). Tutorun tabanı kurulu socratic-tutor skill'i oldu.",
+    "Sayfa 7-8 için tutor notu yazıldı: cc/film/rl-kisa/sokrates/notlar/sayfa-07-08.md.",
+    "Kliplere 'Büyüt' ve 'Yeni sekmede aç' düğmeleri eklendi. Tutor panelinde Enter mesajı gönderir. Ortak betik cc/film/rl-kisa/sayfa/rl-ortak.js.",
+    "Lavish'in kendi sohbet paneli sürüklenerek genişletilip daraltılabilir oldu. Yama betiği cc/film/rl-kisa/lavish-yama.py; kurulu lavish-axi paketine uygulandı, paket güncellenince yeniden koşulur.",
+    "İş #220 kapandı; kalan Sayfa 9-12 için iş #223 açıldı. İş #221 (klip kusurları) ve iş #222 (tutor eksikleri) açıldı.",
+    "Harness hafızasında ders biçimi kaydı güncellendi (feedback-kisa-film-lavish-ders)."
+  ],
+  "kararlar": [
+    {
+      "ad": "Ders akışı: klip, metin, adım adım çizim, kontrol sorusu",
+      "ozet": "Klip tek başına yeter. Klibe geri dönüş adımı kalktı. Adım adım çizimler klibin altına dizilir ve metne bağlanır.",
+      "kaynak": "Salih beyanı 2026-12-01",
+      "gerekce": "Okuma ve izleme verimli, akılda kalıcılık eksik.",
+      "geri_acma": "Salih akışı değiştirirse."
+    },
+    {
+      "ad": "Klip görsel tasvirdir, işlem değil",
+      "ozet": "Okuyarak öğrenilebilecek şey klipte vurgulanmaz. Gerekirse üç boyut. Araç seçimi Jarvis'in; gereken program sorulmadan kurulur.",
+      "kaynak": "Salih beyanı 2026-12-01",
+      "gerekce": "Görsel ve geometrik tasviri metinle izah etmektense göstermek daha iyi.",
+      "geri_acma": "Salih biçimi değiştirirse."
+    },
+    {
+      "ad": "Revizyon Sayfa 7'den başlar",
+      "ozet": "Sayfa 1-6 klipleri yeniden üretilmez.",
+      "kaynak": "Salih beyanı 2026-12-01",
+      "gerekce": "Mevcut klipler beğenildi; değişiklik ekleme niteliğinde.",
+      "geri_acma": "Salih eski sayfalar için revizyon isterse."
+    },
+    {
+      "ad": "Her dört sayfada defter özeti, kitap biçiminde",
+      "ozet": "Özet dört sayfanın tek bütün özetidir. Sayfa sayfa başlıklı biçim reddedildi.",
+      "kaynak": "Salih beyanı 2026-12-02",
+      "gerekce": "Salih özeti kalemle deftere yazacak.",
+      "geri_acma": "Salih biçimi değiştirirse."
+    },
+    {
+      "ad": "Sokratik tutor ayrı oturum, ayrı bağlam",
+      "ozet": "Tutor parça bazlıdır, kontrol sorusunu sormaz, isteğe bağlıdır. Jarvis tutor mesajlarını ne cevaplar ne yönlendirir.",
+      "kaynak": "Salih beyanı 2026-12-02",
+      "gerekce": "Salih tek bağlam penceresinden her şeyin idare edilmesini istemedi.",
+      "geri_acma": "Salih kanalı değiştirirse."
+    }
+  ],
+  "adaylar": [
+    "Tutor notu her sayfa üretiminde işçi ajan tarafından yazılır; kural kılavuza girdi, ilk uygulaması Sayfa 9-12 olacak.",
+    "Lavish yaması kurulu pakete yazılır; paket güncellemesi yamayı siler. Kalıcı çözüm Lavish'e özellik isteği ya da kendi sayfa kabuğu olabilir.",
+    "Aktarıcı sunucusu bir kez kendiliğinden kapandı; dinleme betiği kapalı bulunca yeniden başlatır."
+  ],
+  "sonraki_ilk_is": [
+    "Salih Sayfa 7-8'i çalışır (7a parçasında kaldı).",
+    "#223: Salih başlık listesini onaylayınca Sayfa 9-12'yi kılavuz v2 ile üret.",
+    "#221: Salih isterse Sayfa 7-8 klip kusurlarını düzelt."
+  ],
+  "yeniden_acma": [
+    "'6a devam · ızgara ve model' parçası Salih kararıyla atlandı; kontrol sorusu Lavish panelinde açıklanıp cevaplandı.",
+    "Klipler baştan sona izlenerek ve çizimler tıklanarak Jarvis tarafından doğrulanmadı; doğrulama kare örnekleriyle ve işçi raporuyla yapıldı.",
+    "'Yeni sekmede aç' düğmesi Lavish içinde denenmedi."
+  ],
+  "salih_karar": [
+    "Sayfa 9-12 başlık listesi onayı (iş #223).",
+    "PR #30 (2026-11-30 kapanışı) açık; bu seansın dalı o dalın üstünde.",
+    "Sayfa 1-4 Lavish oturumu bağlı değil: açık kalsın mı, sonlansın mı."
+  ],
+  "baglar": {"karar": [], "pr": ["#30"], "durum": [220, 221, 222, 223]},
+  "sayaclar": {"model": "Fable 5.2", "kutu": 0, "soru_dogru": 0, "soru_yanlis": 0, "pratik_salih_beyani": "KALAN"},
+  "hasat": {
+    "ozutler": [
+      "Lavish sayfası kum havuzlu iframe içinde çalışır; tam ekran ve yerel depolama yok, ikinci sohbet kanalı ancak CORS açık yerel sunucuyla kurulur.",
+      "İş akışı değişikliği üretimden hemen sonra gelince Sayfa 7-8 iki kez işlendi; ikinci tur ilkinden pahalıydı.",
+      "Başka oturumun tur sonu notları ana oturum bağlamına sızar; ayırma (detach) bunu keser ve geri alınmaz."
+    ],
+    "alt_ajan_kosumlari": [
+      "Sayfa 7-8 ilk üretim: 230 341 token, 61 araç çağrısı (görev bildirimi).",
+      "Sayfa 7-8 yeni akışa göre yeniden işleme: 321 021 token, 94 araç çağrısı (görev bildirimi).",
+      "Sayfa 1-4 özeti: 97 983 token, 5 araç çağrısı (görev bildirimi)."
+    ],
+    "kontrol_listesi": {
+      "kalici_aday_ingest": "Kararlar bu kayıtta ve harness hafızasında; deftere giren ölçek üstü karar yok.",
+      "acik_pipeline": "Yok.",
+      "tahmin_gercek": "Alt ajan koşumları bu kayıtta; tahmin yazılmadı.",
+      "paralel_oturum": "Sokratik tutor oturumu ayrı ve canlı; yalnız cc/film/rl-kisa/sokrates/ altına yazar."
+    }
+  }
+}

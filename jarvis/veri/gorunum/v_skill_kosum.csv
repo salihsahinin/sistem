@@ -12,6 +12,7 @@ ajan-kosum-vekil,,<synthetic>,8,0,0.1,0,0
 ajan-kosum-vekil,,claude-haiku-5-5,6,80618,5.3,0,0
 ajan-kosum-vekil,,"<synthetic>,claude-opus-5",3,28256,21.5,0,0
 ajan-kosum-vekil,atlas-kosum,"<synthetic>,claude-opus-5",3,51794,23.5,0,0
+ajan-kosum-vekil,,claude-fable-5-2,2,152811,9.4,0,0
 ajan-kosum-vekil,,claude-fable-5-1,2,110402,20.5,0,0
 ajan-kosum-vekil,atlas-kosum,<synthetic>,2,0,0.0,0,0
 ajan-kosum-vekil,,"claude-fable-5,claude-opus-5",1,44606,17.9,0,0
@@ -23,9 +24,9 @@ ana-sira-prompt,seans-acilis,claude-fable-5-1,25,,,,
 ana-sira-prompt,seans-kapanis,claude-fable-5-1,25,,,,
 ana-sira-prompt,seans-acilis,claude-fable-5,21,,,,
 ana-sira-prompt,seans-kapanis,claude-fable-5,16,,,,
-ana-sira-prompt,seans-kapanis,claude-fable-5-2,8,,,,
+ana-sira-prompt,seans-kapanis,claude-fable-5-2,10,,,,
+ana-sira-prompt,seans-acilis,claude-fable-5-2,9,,,,
 ana-sira-prompt,gunaydin-vardiya,claude-fable-5,7,,,,
-ana-sira-prompt,seans-acilis,claude-fable-5-2,7,,,,
 ana-sira-prompt,atlas-kosum,claude-fable-5,6,,,,
 ana-sira-prompt,gorev-emri-derleme,claude-fable-5,6,,,,
 ana-sira-prompt,pipeline-kosum,claude-fable-5,6,,,,
@@ -60,6 +61,7 @@ ana-sira-prompt,karar-kaydet,claude-fable-5-1,1,,,,
 ana-sira-prompt,karar-masasi,claude-opus-5-5,1,,,,
 ana-sira-prompt,karar-masasi,claude-fable-5-2,1,,,,
 ana-sira-prompt,karar-modeli,claude-opus-5,1,,,,
+ana-sira-prompt,lavish,claude-fable-5-2,1,,,,
 ana-sira-prompt,lavish,claude-fable-5-1,1,,,,
 ana-sira-prompt,lavish,claude-fable-5,1,,,,
 ana-sira-prompt,loop,claude-fable-5,1,,,,

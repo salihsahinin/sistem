@@ -1,51 +1,51 @@
 n,tarih_tr,saat_tr,oturum_kisa,sira,tur,sonraki_skill,sonraki_model,uzunluk_kar,metin_kisa,prompt_id
-1,2026-11-29,17:29,31b8560c,1,diger,seans-acilis,claude-fable-5-2,215,"@""C:\Users\sasah\OneDrive\Masaüstü\google indirilenler\Untitled-19 - 2019_Book_Robotics (1).pdf"" seans başı,pdfdeki kitapta 5. chapterın son",fed6f597-0c46-414c-91fe-d189213b2183
-2,2026-11-29,17:26,871f051c,10,emir,,claude-fable-5-2,47,oda bölünmesini kütüğe yaz şu an uğraşmıcam ama,a9b39f0f-e95e-4596-b5a2-425166c217c4
-3,2026-11-29,17:23,871f051c,9,emir,,claude-fable-5-2,98,pushla pr aç birleştir oda modunun bölünmesi derken ne demek istedin bunu açıkla sonra clear atcam,b57276fb-ded4-4575-8339-ce2dcfdb3e7b
-4,2026-11-29,17:21,871f051c,8,emir,,claude-fable-5-2,449,Stop hook feedback: Büyük-harf vurgu freni (Salih 09-15; v0.3 09-17 araç girdileri dahil): son turda (cevap ya da widget/dosya içeriği) tama,dd04ec36-3b18-47d7-a618-914c06e4206e
-5,2026-11-29,17:05,871f051c,7,emir,seans-kapanis,claude-fable-5-2,127,tamamdır videonun ilk 10 dakikasını izledim sınava girdim sınav iyi geçti bu bağlamda knowledge base'e ekle seansı da bitirelim,7d95fed6-fd30-4df6-8c70-1fa06d369429
-6,2026-11-26,23:57,871f051c,6,diger,,claude-fable-5-2,38,"iki terminal de bitti, filmi birleştir",6e0518a4-6089-4e13-aefd-cd6762da2dfe
-7,2026-11-26,23:56,b8f7c8d0,18,emir,,claude-opus-5-5,454,Stop hook feedback: Büyük-harf vurgu freni (Salih 09-15; v0.3 09-17 araç girdileri dahil): son turda (cevap ya da widget/dosya içeriği) tama,f77f0d8b-a852-46d7-8a21-bad127130ef6
-8,2026-11-26,23:55,b8f7c8d0,17,diger,,claude-opus-5-5,107,"[Image: original 3200x1800, displayed at 2000x1125. Multiply coordinates by 1.60 to map to original image.]",0c37264c-399c-4139-be7d-3dda089e06ef
-9,2026-11-26,23:55,b8f7c8d0,16,diger,,claude-opus-5-5,107,"[Image: original 3200x1800, displayed at 2000x1125. Multiply coordinates by 1.60 to map to original image.]",e8574870-51e0-4f16-84d6-5c61d01faa74
-10,2026-11-26,23:53,b8f7c8d0,15,soru,,claude-opus-5-5,14,bitti mi noldu,bd41b31e-e0f5-4a27-aff8-40fc21907f9b
-11,2026-11-26,23:53,235a8c0f,18,soru,,claude-opus-5-5,8,bitti mi,53cb22a4-c043-417b-acbd-9b228638f480
-12,2026-11-26,23:41,235a8c0f,17,emir,,claude-opus-5-5,450,Stop hook feedback: Büyük-harf vurgu freni (Salih 09-15; v0.3 09-17 araç girdileri dahil): son turda (cevap ya da widget/dosya içeriği) tama,3317fdd3-bba5-4fec-8b54-68bd682546f6
-13,2026-11-26,23:38,235a8c0f,16,diger,,claude-opus-5-5,107,"[Image: original 3200x1800, displayed at 2000x1125. Multiply coordinates by 1.60 to map to original image.]",fb00b137-96cd-4363-9af6-4c619802e081
-14,2026-11-26,23:37,b8f7c8d0,14,diger,,claude-opus-5-5,107,"[Image: original 3200x1800, displayed at 2000x1125. Multiply coordinates by 1.60 to map to original image.]",33f9bfdd-6ea2-4bdd-bdc3-692b791999ed
-15,2026-11-26,23:37,235a8c0f,15,diger,,claude-opus-5-5,107,"[Image: original 3200x1800, displayed at 2000x1125. Multiply coordinates by 1.60 to map to original image.]",00b3b78d-4695-464d-9dfa-3b387970a42f
-16,2026-11-26,23:36,235a8c0f,14,diger,,claude-opus-5-5,107,"[Image: original 3200x1800, displayed at 2000x1125. Multiply coordinates by 1.60 to map to original image.]",4f6538fc-849e-474c-8a4d-7391a7890cb3
-17,2026-11-26,23:35,b8f7c8d0,13,diger,,claude-opus-5-5,107,"[Image: original 3200x1800, displayed at 2000x1125. Multiply coordinates by 1.60 to map to original image.]",ded32096-05a8-43e7-bf92-398680632f77
-18,2026-11-26,23:35,b8f7c8d0,12,diger,,claude-opus-5-5,107,"[Image: original 3200x1800, displayed at 2000x1125. Multiply coordinates by 1.60 to map to original image.]",26a4204e-5d9c-481e-a856-7ac3f410cfe5
-19,2026-11-26,23:34,b8f7c8d0,11,diger,,claude-opus-5-5,107,"[Image: original 3200x1800, displayed at 2000x1125. Multiply coordinates by 1.60 to map to original image.]",f927ed4d-830c-4ea3-a66e-6ce32945d7e1
-20,2026-11-26,23:34,b8f7c8d0,10,diger,,claude-opus-5-5,107,"[Image: original 3200x1800, displayed at 2000x1125. Multiply coordinates by 1.60 to map to original image.]",20682509-05f6-4f2b-ac9c-e9b2d70c6536
-21,2026-11-26,23:32,235a8c0f,13,diger,,claude-opus-5-5,107,"[Image: original 3200x1800, displayed at 2000x1125. Multiply coordinates by 1.60 to map to original image.]",6c475edb-3970-43a1-a619-9100b455281e
-22,2026-11-26,23:31,b8f7c8d0,9,diger,,claude-opus-5-5,107,"[Image: original 3200x1800, displayed at 2000x1125. Multiply coordinates by 1.60 to map to original image.]",3e03aca4-d344-4929-a5cd-3ee2862f9c90
-23,2026-11-26,23:31,235a8c0f,12,diger,,claude-opus-5-5,107,"[Image: original 3200x1800, displayed at 2000x1125. Multiply coordinates by 1.60 to map to original image.]",d4980400-a67b-4151-8992-1a65a67d5e01
-24,2026-11-26,23:29,b8f7c8d0,8,diger,,claude-opus-5-5,107,"[Image: original 3200x1800, displayed at 2000x1125. Multiply coordinates by 1.60 to map to original image.]",16582443-5449-41d7-aa33-ae7438a7912a
-25,2026-11-26,23:28,b8f7c8d0,7,diger,,claude-opus-5-5,107,"[Image: original 3200x1800, displayed at 2000x1125. Multiply coordinates by 1.60 to map to original image.]",5616a921-87dd-4f59-a228-50370043a45f
-26,2026-11-26,23:28,235a8c0f,11,diger,,claude-opus-5-5,107,"[Image: original 3200x1800, displayed at 2000x1125. Multiply coordinates by 1.60 to map to original image.]",44d53767-7a1a-49ff-b8e7-39b7100ab837
-27,2026-11-26,23:26,b8f7c8d0,6,diger,,claude-opus-5-5,107,"[Image: original 3200x1800, displayed at 2000x1125. Multiply coordinates by 1.60 to map to original image.]",1a98e702-e399-416b-ab2e-d694899b6268
-28,2026-11-26,23:24,235a8c0f,10,diger,,claude-opus-5-5,107,"[Image: original 3200x1800, displayed at 2000x1125. Multiply coordinates by 1.60 to map to original image.]",b671e281-1cbd-4531-b244-072faf8504f5
-29,2026-11-26,23:23,b8f7c8d0,5,diger,,claude-opus-5-5,107,"[Image: original 3200x1800, displayed at 2000x1125. Multiply coordinates by 1.60 to map to original image.]",32407406-8d12-4229-ae10-ae2c75c744d8
-30,2026-11-26,23:20,235a8c0f,9,diger,,claude-opus-5-5,107,"[Image: original 3200x1800, displayed at 2000x1125. Multiply coordinates by 1.60 to map to original image.]",de48f0be-8ca8-455c-82e6-91e391147aa6
-31,2026-11-26,23:20,b8f7c8d0,4,diger,,claude-opus-5-5,107,"[Image: original 3200x1800, displayed at 2000x1125. Multiply coordinates by 1.60 to map to original image.]",1949dabc-10cc-4ab4-a181-1c2481efc1cc
-32,2026-11-26,23:17,b8f7c8d0,3,diger,,claude-opus-5-5,107,"[Image: original 3200x1800, displayed at 2000x1125. Multiply coordinates by 1.60 to map to original image.]",6022523f-15ae-4944-98b2-63e974fbae1c
-33,2026-11-26,23:16,235a8c0f,8,diger,,claude-opus-5-5,107,"[Image: original 3200x1800, displayed at 2000x1125. Multiply coordinates by 1.60 to map to original image.]",9bb449f9-444b-441e-8ab4-91860bb1d891
-34,2026-11-26,23:15,235a8c0f,7,diger,,claude-opus-5-5,107,"[Image: original 3200x1800, displayed at 2000x1125. Multiply coordinates by 1.60 to map to original image.]",4b2c9259-8ef4-4ecd-b4e1-0a2ea174ae2f
-35,2026-11-26,23:15,b8f7c8d0,2,diger,,claude-opus-5-5,107,"[Image: original 3200x1800, displayed at 2000x1125. Multiply coordinates by 1.60 to map to original image.]",cc1bec5a-9038-4091-8538-4cc7f3978697
-36,2026-11-26,23:12,235a8c0f,6,diger,,claude-opus-5-5,107,"[Image: original 3200x1800, displayed at 2000x1125. Multiply coordinates by 1.60 to map to original image.]",4609a7a3-2bcd-40e0-8b0a-9c0a6d6a1df1
-37,2026-11-26,23:12,235a8c0f,5,diger,,claude-opus-5-5,107,"[Image: original 3200x1800, displayed at 2000x1125. Multiply coordinates by 1.60 to map to original image.]",54099979-1422-468d-af94-5c74cd411156
-38,2026-11-26,23:11,235a8c0f,4,diger,,claude-opus-5-5,107,"[Image: original 3200x1800, displayed at 2000x1125. Multiply coordinates by 1.60 to map to original image.]",48652c2a-3124-4482-93fa-d8e5590c36b2
-39,2026-11-26,23:10,235a8c0f,3,diger,,claude-opus-5-5,107,"[Image: original 3200x1800, displayed at 2000x1125. Multiply coordinates by 1.60 to map to original image.]",a5faefe3-8dd5-45b2-be1c-cefa7a77472c
-40,2026-11-26,23:09,235a8c0f,2,diger,,claude-opus-5-5,107,"[Image: original 3200x1800, displayed at 2000x1125. Multiply coordinates by 1.60 to map to original image.]",55217c38-2d61-43df-bdbd-0ca3a5b1a7e7
-41,2026-11-26,23:01,871f051c,5,soru,,claude-fable-5-2,150,"iki terminali başlattım, bitince haber veririm,bu arada terminalde modlardan nasıl faydalanabiliriz yani ya ben harness agnostic çalışmak is",1bdad2e1-dfcd-429f-9541-8a49e14c2853
-42,2026-11-26,23:00,b8f7c8d0,1,emir,,<synthetic>,601,"Görsel veri analizi filmi v1, terminal B. C:\sistem\sistem\jarvis\cc\film\gva-v1\plan.md dosyasını oku ve §5'teki akışı terminal B için başt",a9d1b583-d3ae-4bfc-a6fe-768de11f5f6c
-43,2026-11-26,23:00,235a8c0f,1,emir,,<synthetic>,601,"Görsel veri analizi filmi v1, terminal A. C:\sistem\sistem\jarvis\cc\film\gva-v1\plan.md dosyasını oku ve §5'teki akışı terminal A için başt",c7a7eec3-26ab-4a42-9835-c04b83e40b12
-44,2026-11-26,22:59,871f051c,4,diger,,claude-fable-5-2,19,bölüm 05-09 düzey 2,7ca5f266-e253-4c23-90e1-7ca459aafd02
-45,2026-11-26,22:55,62e7ce12,2,emir,,claude-opus-5-5,458,Stop hook feedback: Büyük-harf vurgu freni (Salih 09-15; v0.3 09-17 araç girdileri dahil): son turda (cevap ya da widget/dosya içeriği) tama,77124d9e-fa38-4d60-841a-7794bb1b2ebf
-46,2026-11-26,22:54,871f051c,3,emir,,claude-fable-5-2,443,Stop hook feedback: Büyük-harf vurgu freni (Salih 09-15; v0.3 09-17 araç girdileri dahil): son turda (cevap ya da widget/dosya içeriği) tama,52849bd5-db08-42da-b24e-47265f5a1d9a
-47,2026-11-26,22:52,62e7ce12,1,seans-acilis,seans-acilis,claude-opus-5-5,92,"seans başı,fork jarvis https://github.com/morluto/rea.git bu repoyu indir anla bana da anlat",95d9cd74-e75e-403a-a867-964c9da5dad3
-48,2026-11-26,22:52,871f051c,2,diger,,claude-fable-5-2,107,"[Image: original 3200x1800, displayed at 2000x1125. Multiply coordinates by 1.60 to map to original image.]",161e1980-55a7-4f57-b169-909401b1305c
-49,2026-11-26,22:52,98a4f71d,1,diger,,,404,"@""C:\Users\sasah\OneDrive\Masaüstü\google indirilenler\Hafta 5-6 (1).pdf"" @""C:\Users\sasah\OneDrive\Masaüstü\google indirilenler\Hafta 3 ve ",955977b3-e51b-4a9a-94bf-1391dda0475f
-50,2026-11-26,22:38,871f051c,1,soru,seans-acilis,claude-fable-5-2,1566,"@""C:\Users\sasah\OneDrive\Masaüstü\google indirilenler\Hafta 5-6 (1).pdf"" @""C:\Users\sasah\OneDrive\Masaüstü\google indirilenler\Hafta 3 ve ",7077d527-d10e-4b75-ae09-53e1e48ae79b
+1,2026-12-01,16:51,f111bda5,1,seans-acilis,seans-acilis,claude-fable-5-2,45,"seans başı,rl eğitimi son lavish oturumunu aç",be177bb6-5b4e-48ea-bdaa-1c11bf05cc7e
+2,2026-11-30,16:55,d3e52f6a,20,emir,seans-kapanis,claude-fable-5-2,391,"ikisini de yapılacaklara ekle,seansı bitir push onay commitleri pr aç,şu anda hedefim clear atıp yeni seans açıp rl eğitimime devam etmek(ay",b65f16a3-0d4e-41bb-b717-5cbb783436d3
+3,2026-11-30,16:50,d3e52f6a,19,soru,,claude-fable-5-2,353,sistemdeki pointer mantığını tam anlamıyla tasvir edebilmek için obsidian dışında bir şeye ihtiyaç duyuyoruz obsidian yeterli olmuyor bu kes,8fab15b4-5719-4140-a635-3a5f8dda4b5a
+4,2026-11-30,16:46,d3e52f6a,18,emir,,claude-fable-5-2,981,"-sistem reposu kurulduğu andan itibaren öğrendiğim her şeyi düzenli ve toplu bir şekilde(buna staj sürecinde yaptığım softmax,catboostu öğre",071071ef-6703-4b04-b57a-8fd4e1c8da93
+5,2026-11-30,16:39,d3e52f6a,17,emir,,claude-fable-5-2,443,Stop hook feedback: Büyük-harf vurgu freni (Salih 09-15; v0.3 09-17 araç girdileri dahil): son turda (cevap ya da widget/dosya içeriği) tama,f1bd2e8c-b083-4e44-b982-b4df3e3db8ed
+6,2026-11-30,16:38,d3e52f6a,16,emir,,claude-fable-5-2,70,"ogrenme klasörü benim knowledge base'imi mi gösteriyor yani,dosyayı aç",50f92aa7-0311-4f0e-b334-f01908390576
+7,2026-11-30,16:37,d3e52f6a,15,soru,,claude-fable-5-2,49,jarvis şu an benim için second brain temasında mı,8ae56690-b62a-4625-9d22-e31eedf76143
+8,2026-11-30,16:35,d3e52f6a,14,emir,,claude-fable-5-2,19,codebase'i aç bi de,fc07d788-5b13-4577-a4a3-9f829dfd101c
+9,2026-11-30,16:34,d3e52f6a,13,emir,,claude-fable-5-2,34,yok benim ekranımda aç vs code ile,1386c17c-aa1b-45b3-844a-053910e6b39e
+10,2026-11-30,16:33,d3e52f6a,12,emir,,claude-fable-5-2,28,json_kayit: 682 047 satır aç,cd90ec1b-96f6-4c45-9541-1ffcec3d3932
+11,2026-11-30,16:31,d3e52f6a,11,soru,,claude-fable-5-2,82,boyut çok fazla büyüyünce parquet formatına geçmemiz gerekebilir bunun eşiği nedir,10d5164f-dbca-4dda-8aa8-941081853799
+12,2026-11-30,16:28,d3e52f6a,10,soru,,claude-fable-5-2,97,400 mb büyük olduğu için ücretsiz eklenti versiyonu vs code'da açtırmıyor db browser mı indireyim,e86c12d8-ce84-43fc-b55a-4aaf2b0eb2b2
+13,2026-11-30,16:23,d3e52f6a,9,emir,,claude-fable-5-2,44,sistemin database'inin dosya konumunu göster,8348eba6-a8bc-4336-a908-a8de083d88ed
+14,2026-11-30,15:46,d3e52f6a,8,diger,,claude-fable-5-2,124,"1 birleştir, 2 kalsın, 3 kalsın şu an hiçbir önemi yok onun çünkü sınavını oldum zaten ve gündemimde değil şu an, 4 girmesin",0239c7f3-62fb-4998-b2df-16df7d2b58f2
+15,2026-11-30,15:42,d3e52f6a,7,diger,,claude-fable-5-2,134,tamam şimdi molaya çıkmadan önce bitirme tezi dışında hızlıca kararı verilebilecek şeyler varsa onları açıkla aradan o işler de çıksın,8150bd1f-da4e-4645-8572-bf77d660b781
+16,2026-11-30,15:39,d3e52f6a,6,emir,,claude-fable-5-2,18,ilk ikisini düzelt,adef57fc-0029-4bde-aaf6-c833a7405440
+17,2026-11-30,15:37,d3e52f6a,5,emir,,claude-fable-5-2,85,tamam şimdi bu lavish oturumumu da html'e çevir tez çalıştığım arkadaşlarıma atacağım,6a2af831-9154-4889-b9b6-a98dd07fcf19
+18,2026-11-30,15:27,d3e52f6a,4,diger,,claude-fable-5-2,517,"""Tezde üçünün (sinir ağı, model tabanlı kontrol, pekiştirmeli öğrenme) hangisinin kurulacağı tezin kapsam kararı; bu dersin sonucu değil. Bu",2bc47949-4516-480f-8f38-47c168a4890c
+19,2026-11-30,15:22,d3e52f6a,3,emir,,claude-fable-5-2,443,Stop hook feedback: Büyük-harf vurgu freni (Salih 09-15; v0.3 09-17 araç girdileri dahil): son turda (cevap ya da widget/dosya içeriği) tama,31af4bec-92d3-4ff6-af41-95ee0d652b26
+20,2026-11-30,15:12,d3e52f6a,2,diger,,claude-fable-5-2,328,özellikle sonlara doğru 6a ve 6b de açıklama yazılarının fazla compact ve anlaşılması zor olduğunu düşünüyorum.kompaktlık oranını arttırma v,edf87dfd-71f8-4594-82d0-d4e7e8d9c79d
+21,2026-11-30,14:11,d3e52f6a,1,seans-acilis,seans-acilis,claude-fable-5-2,29,"seans başı,rl eğitimine devam",e11c28e4-c424-494b-888a-4dfe4256e093
+22,2026-11-30,02:30,31b8560c,19,onay/devam,,claude-fable-5-2,40,"tamam olduğu gibi kalsın,clear atıyorum?",ff22dda2-171f-4434-a147-0e0c591948eb
+23,2026-11-30,02:26,31b8560c,18,emir,,claude-fable-5-2,252,"şimdi push onay ve pr aç,mergeler başka oturumda yapılır.bi de ben bu workflowu beğendim ilk 4 sayfayı hazırlanmış versiyonunu tez için çalı",1069e95e-77d1-4d8a-b2dd-b23988832c0b
+24,2026-11-30,02:20,31b8560c,17,diger,seans-kapanis,claude-fable-5-2,73,5'te kaldık en son 5'e hiç bakmadım sonra devam edeceğiz seansı bitirelim,87514502-1db9-4019-b93b-3231b26eae8c
+25,2026-11-30,02:19,31b8560c,16,durdur,,claude-fable-5-2,15,dur klip üretme,19857c32-be26-4c20-8482-67e1295a8724
+26,2026-11-29,23:29,31b8560c,15,diger,lavish,claude-fable-5-2,288,-1 ve 2 'yi harmanlayalım.yani tek seferde uzun bir film çıkarmaktansa belirli parçalar için açıklama yaptıktan sonra görsel anlatım da önem,cb4957b8-b7c9-4ff6-9454-893418a94a9b
+27,2026-11-29,23:22,31b8560c,14,diger,,claude-fable-5-2,157,şöyle bi problem var silverın kursta ingilizce altyazı yok yani ai çeiviri var onlar da video izlerken anlaşılır akıcılıkta olmuyo farklı bi,60ecb203-425a-4644-9853-34fedb4ecc04
+28,2026-11-29,23:16,31b8560c,13,soru,,claude-fable-5-2,27,cs224r neden daha iyi değil,15f1bfb3-7ea6-46b4-a164-38181ea42e29
+29,2026-11-29,23:14,31b8560c,12,diger,,claude-fable-5-2,124,[Image: source: C:\Users\sasah\AppData\Local\Temp\claude\d37de251d0e91747\31b8560c-e1a7-4804-b9e5-a8aebc55a9fc\images\1.png],6039a15f-3327-419f-b041-b50b4889098d
+30,2026-11-29,19:07,31b8560c,11,onay/devam,,claude-fable-5-2,14,tamamdır devam,cd6b5c5f-4a0f-4696-9837-7551fca674bc
+31,2026-11-29,18:46,31b8560c,10,diger,,claude-fable-5-2,472,"tamamdır devam,ama şu an vaktim az olduğu için bunu geçiyoruz ama ileriki zamanlar için bu konuşmadan belirtmem gereken şey senin bunun ispa",7ce45dc6-469f-4808-9940-b88914f7ab57
+32,2026-11-29,18:38,31b8560c,9,emir,,claude-fable-5-2,71,soldan ve sağdan çarpımı detaylıca yazarak çözümlerini de detaylıca yaz,b1bbf406-d64a-45df-a120-5cc979050140
+33,2026-11-29,18:05,31b8560c,8,onay/devam,,claude-fable-5-2,14,tamamdır devam,13572333-b193-4f62-b3d9-d2885e4350c3
+34,2026-11-29,17:58,31b8560c,7,soru,,claude-fable-5-2,277,yani şimdi rotasyon matrisini verilen bilgiye göre benim yazabiliyor olmam mı gerekiyor.bunun için mantığını anlamam lazım yani matrisin ned,1abaaef1-ba11-4f40-9c7d-e86363851edd
+35,2026-11-29,17:53,31b8560c,6,onay/devam,,claude-fable-5-2,14,tamamdır devam,d057748f-becb-458d-90b3-3c78078a57ef
+36,2026-11-29,17:39,31b8560c,5,onay/devam,,claude-fable-5-2,14,"anladım, devam",77f3404e-9761-43fb-94e2-133508ab6d20
+37,2026-11-29,17:37,31b8560c,4,diger,,claude-fable-5-2,60,2 sayı ve 1 sayı kısmını kalem örneğinde görsel olarak anlat,b9158cc4-f063-4887-b632-5cda66548ee1
+38,2026-11-29,17:33,31b8560c,3,diger,,claude-fable-5-2,37,serbestlik derecesi kısmını anlamadım,b3c480cb-e1a9-43d4-b353-9afb01303d9c
+39,2026-11-29,17:30,31b8560c,2,emir,,claude-fable-5-2,450,Stop hook feedback: Büyük-harf vurgu freni (Salih 09-15; v0.3 09-17 araç girdileri dahil): son turda (cevap ya da widget/dosya içeriği) tama,7f9ca5ed-61db-4fde-8c8b-bf0c309bbfba
+40,2026-11-29,17:29,31b8560c,1,diger,seans-acilis,claude-fable-5-2,215,"@""C:\Users\sasah\OneDrive\Masaüstü\google indirilenler\Untitled-19 - 2019_Book_Robotics (1).pdf"" seans başı,pdfdeki kitapta 5. chapterın son",fed6f597-0c46-414c-91fe-d189213b2183
+41,2026-11-29,17:26,871f051c,10,emir,,claude-fable-5-2,47,oda bölünmesini kütüğe yaz şu an uğraşmıcam ama,a9b39f0f-e95e-4596-b5a2-425166c217c4
+42,2026-11-29,17:23,871f051c,9,emir,,claude-fable-5-2,98,pushla pr aç birleştir oda modunun bölünmesi derken ne demek istedin bunu açıkla sonra clear atcam,b57276fb-ded4-4575-8339-ce2dcfdb3e7b
+43,2026-11-29,17:21,871f051c,8,emir,,claude-fable-5-2,449,Stop hook feedback: Büyük-harf vurgu freni (Salih 09-15; v0.3 09-17 araç girdileri dahil): son turda (cevap ya da widget/dosya içeriği) tama,dd04ec36-3b18-47d7-a618-914c06e4206e
+44,2026-11-29,17:05,871f051c,7,emir,seans-kapanis,claude-fable-5-2,127,tamamdır videonun ilk 10 dakikasını izledim sınava girdim sınav iyi geçti bu bağlamda knowledge base'e ekle seansı da bitirelim,7d95fed6-fd30-4df6-8c70-1fa06d369429
+45,2026-11-26,23:57,871f051c,6,diger,,claude-fable-5-2,38,"iki terminal de bitti, filmi birleştir",6e0518a4-6089-4e13-aefd-cd6762da2dfe
+46,2026-11-26,23:56,b8f7c8d0,18,emir,,claude-opus-5-5,454,Stop hook feedback: Büyük-harf vurgu freni (Salih 09-15; v0.3 09-17 araç girdileri dahil): son turda (cevap ya da widget/dosya içeriği) tama,f77f0d8b-a852-46d7-8a21-bad127130ef6
+47,2026-11-26,23:55,b8f7c8d0,17,diger,,claude-opus-5-5,107,"[Image: original 3200x1800, displayed at 2000x1125. Multiply coordinates by 1.60 to map to original image.]",0c37264c-399c-4139-be7d-3dda089e06ef
+48,2026-11-26,23:55,b8f7c8d0,16,diger,,claude-opus-5-5,107,"[Image: original 3200x1800, displayed at 2000x1125. Multiply coordinates by 1.60 to map to original image.]",e8574870-51e0-4f16-84d6-5c61d01faa74
+49,2026-11-26,23:53,b8f7c8d0,15,soru,,claude-opus-5-5,14,bitti mi noldu,bd41b31e-e0f5-4a27-aff8-40fc21907f9b
+50,2026-11-26,23:53,235a8c0f,18,soru,,claude-opus-5-5,8,bitti mi,53cb22a4-c043-417b-acbd-9b228638f480

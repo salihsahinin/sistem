@@ -1,30 +1,40 @@
-# Sistem özeti (Salih için) · AS-OF 2026-11-30 · üretici `durum ozet` (Karar 122; kaynak `ortak/durum-olay.jsonl` + seans kayıtları)
+# Sistem özeti (Salih için) · AS-OF 2026-12-02 · üretici `durum ozet` (Karar 122; kaynak `ortak/durum-olay.jsonl` + seans kayıtları)
 
 Bu dosya her seans kapanışında yeniden üretilir. Elle düzenlenmez. Görsel: `ortak/graf/akis-<alan>.svg`.
 
 ## jarvis
 
-**Konum:** seans `2026-11-29-jarvis-robotik` (kapandı 2026-11-29). Hedef: Robotics (Mihelj, 2. baskı) kitabının 1-5. bölümlerini Salih'e sıfırdan anlat (Salih beyanı 2026-11-29).. Hedef tutmadı.
+**Konum:** seans `2026-12-01-jarvis` (kapandı 2026-12-02). Hedef: Hedef beyan edilmedi (seans hedefsiz açıldı). Fiilî iş: pekiştirmeli öğrenme dersine kaldığı yerden devam (Salih beyanı 2026-12-01).. Hedef tutuldu.
 
 **Son seansta ne değişti**
-- Robotik ders: bölüm 1-3.1 sekiz sayfada anlatıldı; dört etkileşimli çizim sohbette üretildi (serbestlik derecesi, iki kol tipi, dönme matrisi sütunları, blok zinciri, SCARA canlı matris).
-- Salih bitirme tezi konusunu beyan etti: üç boyutlu uzayda iki eklemli robot kolunda modelleme ve yörünge takibi (sinir ağı, model tabanlı kontrol, pekiştirmeli öğrenme); sunum fiziksel kit ile, yaklaşık 2027-01 ortası.
-- Pekiştirmeli öğrenme dersi yeni biçimle başladı: parça başına kısa Manim klibi ve Lavish sayfasında ek anlatım ile kontrol sorusu. Kaynak cc/film/rl-kisa/.
-- Sayfa 1-4 için sekiz klip üretildi ve Salih hepsini çalıştı; sekiz kontrol sorusunu cevapladı. Sayfa cc/film/rl-kisa/sayfa/rl-ders.html.
-- Sayfa 5-6 için dört klip işçi ajanla üretildi; Salih henüz izlemedi, Jarvis baştan sona denetlemedi. Sayfa cc/film/rl-kisa/sayfa/rl-ders-2.html.
-- Salih klip üretimini durdurdu; Sayfa 7-8 işçisi dosya yazmadan sonlandırıldı.
-- Harness hafızasına üç kayıt girdi: tez konusu, lineer cebirde geometrik yorum, kısa klip ve Lavish ders biçimi.
+- Ders iş akışı değişti: klip, sonra metin, metnin gönderdiği yerde klibin altındaki adım adım çizim, sonra kontrol sorusu. Klibe geri dönüş isteğe bağlı. Kılavuz cc/film/rl-kisa/isci-ortak.md v2.
+- Sayfa 7-8 üretildi: dört klip (7a 36,5 sn, 7b 43,4 sn, 8a 43,5 sn, 8b 44,9 sn; ffprobe ölçümü), sekiz adım adım çizim, yedi parça metin. Kaynak cc/film/rl-kisa/bolum_07.py ve bolum_08.py.
+- 7b ve 8a klipleri üç boyutlu sahne kullanır. stil.py dosyasına Kisa3B sınıfı girdi.
+- sim.py dosyasına Monte Carlo, zamansal fark ve Q-öğrenme işlevleri girdi. Sayfadaki sayılar bu koşumlardan gelir (sade benzetim, deneysel).
+- İki defter özeti yazıldı: Sayfa 1-4 ve Sayfa 5-8. Biçim kitap bölüm sonu özeti: tek bütün metin, sayfa başlığı yok.
+- Sokratik tutor paneli kuruldu. Panel ders sayfasının sağında ayrı bir sohbettir. Mesajlar yerel aktarıcıdan (127.0.0.1:4391) ayrı bir Claude oturumuna gider; Jarvis bu trafiği okumaz. Kural cc/film/rl-kisa/sokrates-kural.md.
+- Tutor oturumu Jarvis oturumundan ayrıldı (Salih: 'ayır'). Tutorun tabanı kurulu socratic-tutor skill'i oldu.
+- Sayfa 7-8 için tutor notu yazıldı: cc/film/rl-kisa/sokrates/notlar/sayfa-07-08.md.
+- Kliplere 'Büyüt' ve 'Yeni sekmede aç' düğmeleri eklendi. Tutor panelinde Enter mesajı gönderir. Ortak betik cc/film/rl-kisa/sayfa/rl-ortak.js.
+- Lavish'in kendi sohbet paneli sürüklenerek genişletilip daraltılabilir oldu. Yama betiği cc/film/rl-kisa/lavish-yama.py; kurulu lavish-axi paketine uygulandı, paket güncellenince yeniden koşulur.
+- İş #220 kapandı; kalan Sayfa 9-12 için iş #223 açıldı. İş #221 (klip kusurları) ve iş #222 (tutor eksikleri) açıldı.
+- Harness hafızasında ders biçimi kaydı güncellendi (feedback-kisa-film-lavish-ders).
 
 **Hangi karar verildi**
-- Ders biçimi: kısa klip + Lavish: Öğretimde parça başına 20-45 saniyelik klip, Lavish sayfasında solda klip sağda ek anlatım, sohbet Lavish panelinde.
-- Lavish oturum eşiği: Bir Lavish oturumu en çok dört sayfa taşır; klip üretimi ana sohbet dışında işçi ajanla yapılır.
+- Ders akışı: klip, metin, adım adım çizim, kontrol sorusu: Klip tek başına yeter. Klibe geri dönüş adımı kalktı. Adım adım çizimler klibin altına dizilir ve metne bağlanır.
+- Klip görsel tasvirdir, işlem değil: Okuyarak öğrenilebilecek şey klipte vurgulanmaz. Gerekirse üç boyut. Araç seçimi Jarvis'in; gereken program sorulmadan kurulur.
+- Revizyon Sayfa 7'den başlar: Sayfa 1-6 klipleri yeniden üretilmez.
+- Her dört sayfada defter özeti, kitap biçiminde: Özet dört sayfanın tek bütün özetidir. Sayfa sayfa başlıklı biçim reddedildi.
+- Sokratik tutor ayrı oturum, ayrı bağlam: Tutor parça bazlıdır, kontrol sorusunu sormaz, isteğe bağlıdır. Jarvis tutor mesajlarını ne cevaplar ne yönlendirir.
 
 **Senin kararını bekleyen**
-- PR #29 (Karar 130 B11 + D28) 'birleştir #29' beyanını bekliyor.
+- Sayfa 9-12 başlık listesi onayı (iş #223).
+- PR #30 (2026-11-30 kapanışı) açık; bu seansın dalı o dalın üstünde.
+- Sayfa 1-4 Lavish oturumu bağlı değil: açık kalsın mı, sonlansın mı.
 
-**Sapma:** Robotik anlatım Sayfa 8'de (bölüm 3.1) durdu; Salih seans içinde pekiştirmeli öğrenmeye geçti. Bölüm 4 ve 5 anlatılmadı.
+**Sapma:** Salih Sayfa 7'ye başlamadan ders iş akışını değiştirdi. Seansın büyük bölümü Sayfa 7-8 üretimine, yeni akışa göre yeniden işlenmesine ve Sokratik tutor panelinin kurulmasına gitti. Salih 7a parçasına geldi; Sayfa 7-8 henüz çalışılmadı.
 
-Kayıt: `jarvis/raporlar/seans/seans-teslim-2026-11-30-robotik-rl-ders.json`
+Kayıt: `jarvis/raporlar/seans/seans-teslim-2026-12-02-rl-sayfa-7-8.json`
 
 **Sırada (girdileri tamam)**
 - #20 Python araçlarının Rust'a taşınması (Karar 117 EK-3, 5b): 59 araç, 7 parti. Sonraki adım: parti 1 omp'de (worktree omp-rust-p1); sonra parti 2-7 sırayla.
@@ -52,13 +62,19 @@ Kayıt: `jarvis/raporlar/seans/seans-teslim-2026-11-30-robotik-rl-ders.json`
 - #163 Durak 3: rampalar blok diline çevrilir (şimdi pürüzsüz pastel prizma, evrenle uyumsuz). Sonraki adım: rampa yüzüne blok malzemesi + basamaklı siluet dene.
 - #164 Durak 4: fotoğraflardaki yapıların model eliyle yazımı (heykel, MED cephesi, lamba, baba) veri/blok-yapilar.json. Sonraki adım: fotoğraf konumu yok; yerleşimi Salih söyler ya da OSM adlı binaya bağlanır.
 - #166 Durak 1c: sınırlı evren (yol çevresi 45 m, 0,5 m blok, basamaklı arazi, fotoğraf ayrıntıları); Salih beyanı: dinamik haritada yüksek doğruluk olmuyor, sınırlı evrende detay artır. Sonraki adım: Salih oynar, geri bildirim verir; sonraki detay turu o listeyle.
-- #208 Finansal matematik filmi v2: Salih izleme hükmü ve süre kararı (18 dk kalsın ya da türetme bloklarını 11'den 5'e indirip 15,5 dk). Sonraki adım: Salih filmi izler; bölüm numaralı fark listesi gelirse yalnız o bölümler yeniden işlenir, film yeniden birleştirilir (cc/film/finmat-v1, son-isle2.sh).
 - #212 Oda modunu çekirdek ve yüz olarak böl: mantık (oda aç, görev ver, işçi başlat, rapor, öneri) bağımsız MCP sunucusuna ve dosya durumuna taşınır; masaüstü modu yalnız pano olur (Salih harness-agnostic isteği 2026-11-26). Sonraki adım: Salih başla deyince: jarvis/mods oda modunun araç kayıtlarını envanterle, MCP sunucusu iskeletini kur; en zor parça işçi başlatma (claude -p ya da Agent SDK).
 - #213 Robotik ders (Mihelj Robotics 2. baski b.1-5): Sayfa 1-8 anlatildi; Sayfa 9 ve bolum 4-5 kaldi. Sonraki adım: Sayfa 9'dan (dort adimlik tarif, uzayda iki eklemli kol) surdur; bolum 5 tezin model kismi.
-- #214 Pekistirmeli ogrenme dersi (kisa klip + Lavish): Sayfa 1-4 calisildi; Sayfa 5-6 hazir, izlenmedi; Sayfa 7-12 uretilmedi. Sonraki adım: Salih 'rl devam' deyince .lavish/rl-ders-2.html oturumunu ac (5a'dan); klip uretimi yalniz Salih istegiyle.
+- #215 Salih'in depo kuruluşundan beri öğrendiği her şeyin tek dosyada düzenli toplu dökümü (dersler, bilgi tabanları, tez dersleri; staj döneminde öğrenilen konular yalnız genel kavram olarak: softmax, CatBoost; işyeri verisi girmez, md.49). Sonraki adım: Salih başla deyince: kaynak envanteri (ogrenme/, alan ajanı ders kayıtları, cc/film, seans kayıtları, staj tarafı için Salih'in sözlü konu listesi) → konu ağacı → tek dosya; hedef yer Salih kararı (ogrenme/ Karar 130).
+- #216 Depo için üç boyutlu gezilebilir pointer grafı (world model): dosyalar düğüm, pointer'lar kenar, Salih uzayda hareket eder (Obsidian graf görünümünün üç boyutlu, oyun gibi karşılığı). Sonraki adım: Salih başla deyince: ölçek kararı (dosya düzeyi ~3 bin düğüm / ~6 bin+ kenar; ölçüm 2026-11-30 silver referans tablosu, yalnız jarvis/), hazır karşılık taraması (3d-force-graph vb.), veri silver'dan üretilir, elle tasarım yok.
+- #217 core/ ve wiki/ içindeki kırık dosya pointer'larının listesi (88 atıf; ölçüm 2026-11-30 silver referans tablosu). Sonraki adım: Listeyi çıkar (kaynak dosya, satır, kırık yol, önerilen doğru yol); wiki/ Katman-2 düzeltilir, core/ listesi Salih imzasına sunulur.
+- #218 Silver tarayıcının pointer kör noktaları: dış proje yolu, yer tutucu ve depo kökü/diğer ajan dizinleri ayırt edilmiyor; kırık sayısı (2102 tekil) şişik; tarama yalnız jarvis/. Sonraki adım: referans çıkarımında hedef_var hesabını depo köküne göre de dene; yer tutucu ve dış repo yolunu ayrı ref_turu yap; taramayı bütün depoya genişletme kararı (iş #216 girdisi).
+- #221 Sayfa 7-8 kliplerinde bilinen kusurlar: 7a etiketi histogram tepesine değiyor, 8a eksen etiketleri ızgara çizgileriyle çakışıyor, 7b çekme adımı görselde çok küçük, 8b süre sınırında (44,9 sn). Sonraki adım: Salih isterse bolum_07.py ve bolum_08.py düzeltilir, klipler yeniden işlenir.
+- #222 Sokratik tutor paneli: Sayfa 1-6 için tutor notu yok; tutor oturumunun socratic-tutor skill'ini yüklediği doğrulanmadı. Sonraki adım: Salih isterse cc/film/rl-kisa/sokrates/notlar/ altına sayfa-01-06 notu yazılır; skill yüklemesi tutor oturumunda Salih'in ilk sorgusunda gözlenir.
+- #223 Pekiştirmeli öğrenme dersi: Sayfa 9-12 (klip, metin, adım adım çizim, tutor notu, Sayfa 9-12 defter özeti). Sonraki adım: Salih başlık listesini onaylayınca (öneri: 9 fonksiyon yaklaşımı ve derin Q ağı, 10 politika gradyanı, 11 aktör-eleştirmen, 12 sürekli torklu yöntemler ve tez bağı) işçi ajanla üret; kılavuz cc/film/rl-kisa/isci-ortak.md v2.
 
 **Bekler (girdisi açık)**
 - #35 Karar 118 M1: atlas-kosum doğrudan kodlu akışa geçer (pilot şartı kalktı): emir şeması JSON/Lean + Workflow + Rust V26/done + JSON teslim bekler: #21.
+- #219 İş #215 kapsam eki (Salih 2026-11-30): yapay zekâyla konuşarak ve onun hazırladığı HTML'leri inceleyerek öğrenilen içerik de bilgi tabanına girer (CatBoost böyle öğrenildi; pekiştirmeli öğrenme klip + Lavish iş akışıyla); tüketilen içerik = bilgi tabanı girdisi bekler: #215.
 
 Görsel: `ortak/graf/akis-jarvis.svg` · kaynak `ortak/graf/akis-jarvis.d2`
 
