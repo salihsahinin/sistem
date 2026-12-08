@@ -756,7 +756,7 @@
   <section class="parca grid-cols-1 lg:grid-cols-5 gap-4" data-ad="8a · eylem değeri Q">
     <div class="lg:col-span-3 space-y-2">
       <video controls preload="metadata" src="rl-ders-2/08a.mp4"></video>
-      <p class="text-xs opacity-60">Klip 8a · 44 sn · kaynak <code>jarvis/cc/film/rl-kisa/bolum_08.py</code> (sınıf Bolum08a, üç boyutlu sahne) · 6b'deki kare (13, 6), beş tork seçeneği, γ = 0,9; çubuk boyu Q, taban −2; çubuklar modelle hesaplandı</p>
+      <p class="text-xs opacity-60">Klip 8a · 44 sn · kaynak <code>jarvis/cc/film/rl-kisa/bolum_08.py</code> (sınıf Bolum08a, üç boyutlu sahne) · kare (13, 6), beş tork seçeneği, γ = 0,9; çubuk boyu Q, taban −2; çubuklar modelle hesaplandı</p>
 
       <div class="card bg-base-100 shadow-md" id="c8a1-kutu">
         <div class="card-body space-y-2" style="min-width:0">
@@ -775,7 +775,7 @@
             </g>
             <text data-s="2" x="262" y="40" font-size="11" fill="#eab308">R = −0,20</text>
             <text data-s="3" x="262" y="60" font-size="11" fill="#0ea5e9">V(s′) = −0,45</text>
-            <text data-s="3" x="262" y="74" font-size="10" fill="currentColor" opacity=".6">(6a haritasından)</text>
+            <text data-s="3" x="262" y="74" font-size="10" fill="currentColor" opacity=".6">(değer haritasından)</text>
             <text data-s="4" x="262" y="100" font-size="11" fill="#f97316">Q = −0,20 + 0,9 × (−0,45)</text>
             <g font-size="11" text-anchor="middle">
               <text x="104" y="143" fill="#dc2626">−8</text><text x="176" y="143" fill="#dc2626">−4</text><text x="248" y="143" fill="currentColor">0</text><text x="320" y="143" fill="#16a34a">+4</text><text x="392" y="143" fill="#16a34a">+8</text>
@@ -802,46 +802,106 @@
           <div id="c8a1-metin" class="space-y-1" style="min-height:6rem"></div>
         </div>
       </div>
+      <div class="card bg-base-100 shadow-md" id="d8a-kutu">
+        <div class="card-body space-y-2" style="min-width:0">
+          <h3 class="font-bold">Deney 8a · Durumu sen seç, Q satırını oku</h3>
+          <p class="text-sm">Bu deney etkileşimlidir. Düzlem, kolun bütün durumlarını gösterir. Yatay eksen hatadır. Dikey eksen hızdır. Turuncu nokta, seçilen durum s durumudur.</p>
+          <p class="text-sm"><strong>Ne yaparsın:</strong> Düzlemde bir yere tıkla ya da turuncu noktayı sürükle. Deney o durumun beş Q sayısını hemen yeniden hesaplar.</p>
+          <canvas id="d8a-tuval" width="560" height="300" style="width:100%;height:auto;max-width:640px;cursor:crosshair;touch-action:none"></canvas>
+          <p class="text-xs opacity-70">Her ok bir torka aittir. Okun ucu, o torkun kolu götürdüğü yeni durumu gösterir. Renkler: kırmızı tonlar eksi torklar, gri sıfır tork, yeşil tonlar artı torklar.</p>
+          <div class="flex items-center gap-3 flex-wrap">
+            <label class="label cursor-pointer gap-2"><input type="checkbox" class="toggle toggle-sm" id="d8a-model" checked><span class="text-sm">Modelin oklarını göster</span></label>
+            <button class="btn btn-sm" id="d8a-ornek">Dersteki örnek duruma dön</button>
+          </div>
+          <p class="text-sm" id="d8a-durum"></p>
+          <canvas id="d8a-cubuk" width="560" height="150" style="width:100%;height:auto;max-width:640px"></canvas>
+          <p class="text-sm" id="d8a-sonuc"></p>
+          <div class="overflow-x-auto" id="d8a-tablo"></div>
+          <p class="text-sm"><strong>Neye bakarsın:</strong></p>
+          <ul class="list-disc pl-5 text-sm">
+            <li>Noktayı sağa taşı (hata artı). En uzun çubuk hangi torka geçer?</li>
+            <li>Noktayı hedefin soluna taşı (hata eksi). En uzun çubuk hangi torka geçer?</li>
+            <li>Noktayı hedefe yakın ama hızı yüksek bir yere taşı. Kol neden fren torkunu seçer?</li>
+            <li>"Modelin oklarını göster" düğmesini kapat. Çubuklar yerinde kalır. Kol kararı yine verir.</li>
+          </ul>
+          <p class="text-xs opacity-60">Hesap tarayıcıda yapılır. Denklemler <code>sim.py</code> ile aynıdır (<code>tek_adim</code>, <code>iz_ara</code>, <code>iz_degerlendir</code>). Sade benzetim, deneysel. Kaynak <code>jarvis/cc/film/rl-kisa/sayfa/rl-etkilesim-8.js</code>.</p>
+        </div>
+      </div>
     </div>
     <div class="lg:col-span-2 card bg-base-100 shadow-md">
       <div class="card-body anlatim space-y-3">
         <h2 class="card-title">8a · Eylem değeri Q(s, a) (action-value function)</h2>
-        <p><strong>Klibin gösterdiği:</strong> bir durumdan çıkan beş torkun her birine boyu Q olan bir çubuk verilince, model düşse de karar verilebilir: oklar gider, çubuklar durumun kendisinde kalır, en uzun çubuk seçilir.</p>
+        <p><strong>Klibin gösterdiği:</strong> Bir durumdan beş tork çıkar. Klip her torka bir çubuk verir. Çubuğun boyu o torkun Q sayısıdır. Klip sonra modelin çizdiği okları siler. Çubuklar durumun üstünde kalır. Kol en uzun çubuğun torkunu seçer. Kol bu seçim için modele ihtiyaç duymaz.</p>
 
-        <p><strong>Sorun.</strong> Sayfa 7 bir politikanın değerini modelsiz kestirmeyi gösterdi. Ama kestirdiğimiz şey V idi. 6b'de V ile daha iyi politika seçmek için her torku denedik ve şunu sorduk: "bu tork beni nereye götürür?" O sorunun cevabı s′ idi; s′'yi model veriyordu. Klipteki beş ok bu sorunun beş cevabıdır.</p>
-        <p>Model yoksa s′ bilinmez. s′ bilinmezse V(s′) okunamaz. V elimizde olsa bile hangi torkun daha iyi olduğunu söyleyemeyiz.</p>
-
+        <h3 class="font-bold">Kullanılan sözcükler</h3>
         <div class="terim pl-3 space-y-2">
-          <p><strong>Eylem değeri:</strong> Q<sup>π</sup>(s, a) = s durumunda a eylemini bir kez uygula, sonra π politikasıyla devam et; beklenen getiri.</p>
-          <p><strong>s:</strong> durum. <strong>a:</strong> eylem, burada beş torktan biri (−8, −4, 0, +4, +8). <strong>π:</strong> sonraki adımlarda izlenen politika (burada dengeli).</p>
-          <p>Bu belirlenimci ve ızgaralı örnekte bir adım açılınca: Q<sup>π</sup>(s, a) = R + γ V<sup>π</sup>(s′), s′ a torkuyla varılan durum.</p>
-          <p><strong>V ile bağı:</strong> V<sup>π</sup>(s) = Q<sup>π</sup>(s, π(s)). V, Q satırında politikanın seçtiği hücredir.</p>
+          <p><strong>Durum (s):</strong> Kolun o andaki halidir. Durum iki sayıdan oluşur: hata ve hız. Hata, kolun hedefe uzaklığıdır.</p>
+          <p><strong>Tork (a):</strong> Kolun motora verdiği komuttur. Beş seçenek vardır: −8, −4, 0, +4, +8. Genel kuramda bu seçime eylem (action) denir.</p>
+          <p><strong>s′ (s üssü):</strong> Kolun bir torku uyguladıktan sonra vardığı yeni durumdur.</p>
+          <p><strong>Model:</strong> s durumundan ve a torkundan yeni durum s′ durumunu hesaplayan formüldür.</p>
+          <p><strong>R:</strong> Kolun bir adımda aldığı ödüldür. Ödül, yeni durumdaki hatanın eksi işaretlisidir.</p>
+          <p><strong>γ (gama):</strong> İndirim katsayısıdır. γ, gelecekteki ödülün bugünkü ağırlığını belirler. Burada γ = 0,9.</p>
+          <p><strong>Getiri:</strong> Kolun bir adımdan sonra topladığı bütün ödüllerin indirimli toplamıdır.</p>
+          <p><strong>Politika (π):</strong> Her durumda hangi torkun seçileceğini söyleyen kuraldır. Bu parçadaki politika dengeli politikadır. Dengeli politika, elle yazılmış sabit bir kuraldır.</p>
+          <p><strong>Durum değeri, V<sup>π</sup>(s):</strong> Kol s durumundan başlar ve π politikasını izler. V<sup>π</sup>(s), kolun bu yolda toplamayı beklediği getiridir.</p>
+          <p><strong>Kare:</strong> Durum düzlemi 192 kareye bölünmüştür. Tablo her kare için ayrı sayı tutar.</p>
         </div>
 
-        <p><strong>Çubuk boyu neden "taban −2"?</strong> Bütün Q değerleri eksi (ödül hep eksi). Klipte çubuklar −2 düzeyinden başlatıldı: boy = Q − (−2). Böylece daha az ceza daha uzun çubuk demek olur. Çubukların sırası tabandan bağımsızdır; yalnız boyların oranı tabana bağlıdır.</p>
+        <h3 class="font-bold">Sorun: V tablosu modelsiz karar veremez</h3>
+        <p>Monte Carlo yöntemi ve zamansal fark yöntemi, V tablosunu model kullanmadan kestirir. Bu iki yöntem modelsiz çalışır. Ama V tablosuyla karar vermek model ister.</p>
+        <p>Sebebini görelim. Daha iyi bir politika seçmek için her torku şu soruyla sınarız: "Bu tork kolu hangi duruma götürür?" Bu sorunun cevabı yeni durum s′ durumudur. Yeni durumu yalnız model hesaplar. Klipteki beş ok, beş torkun götürdüğü beş yeni durumu gösterir.</p>
+        <p>Model yoksa yeni durum s′ bilinmez. Yeni durum bilinmezse tablo V(s′) sayısını okuyamaz. Bu durumda V tablosu, hangi torkun daha iyi olduğunu söyleyemez.</p>
+
+        <h3 class="font-bold">Çözüm: değeri durum ile torkun çiftine ver</h3>
+        <div class="terim pl-3 space-y-2">
+          <p><strong>Eylem değeri, Q<sup>π</sup>(s, a):</strong> Kol s durumunda a torkunu bir kez uygular. Kol sonra π politikasıyla devam eder. Q<sup>π</sup>(s, a), kolun bu yolda toplamayı beklediği getiridir.</p>
+          <p><strong>Hesap formülü:</strong> Q<sup>π</sup>(s, a) = R + γ V<sup>π</sup>(s′). Burada s′, a torkunun götürdüğü yeni durumdur. Bu formül yalnız bu örnekte bu kadar kısadır. Sebep şudur: bu örnekte aynı tork her zaman aynı yeni duruma götürür.</p>
+          <p><strong>V ile Q arasındaki bağ:</strong> V<sup>π</sup>(s) = Q<sup>π</sup>(s, π(s)). π(s), politikanın s durumunda seçtiği torktur. V sayısı, Q satırında politikanın seçtiği torkun hücresine eşittir.</p>
+          <p><strong>Satır ve hücre:</strong> Bir karenin beş Q sayısına satır diyoruz. Satırın her sayısına hücre diyoruz. Her tork için bir hücre vardır.</p>
+        </div>
+
+        <h3 class="font-bold">Klipteki çubukların boyu</h3>
+        <p>Bütün Q sayıları eksidir, çünkü ödül her zaman eksidir. Eksi sayıyı çubuk olarak çizmek zordur. Klip bu nedenle çubukları −2 düzeyinden başlatır. Çubuğun boyu = Q − (−2) olur.</p>
+        <p>Örnek: Q = −0,60 ise çubuğun boyu 1,40 olur. Q = −1,45 ise çubuğun boyu 0,55 olur. Sonuç: az ceza alan tork uzun çubuk alır.</p>
+        <p>Taban düzeyi çubukların sırasını değiştirmez. En uzun çubuk her taban düzeyinde aynı torka aittir.</p>
 
         <h3 class="font-bold">Tek hücre, adım adım</h3>
-        <p>Kare (13, 6): durum s = (hata 0,275; hız 0,17). Eylem a = +8.</p>
+        <p>Örnek kare (13, 6) numaralı karedir. Kol s durumundadır: hata 0,275 ve hız 0,17. Dolduracağımız hücre +8 torkunun hücresidir.</p>
         <p class="cizim-bag">Şimdi soldaki Çizim 8a-1'i adım adım incele, sonra buradan sürdür.</p>
-        <p>1. Durum s'de tork +8 uygulanır.</p>
-        <p>2. Kol <strong>s′ = (hata 0,195; hız 1,06)</strong> durumuna varır.</p>
-        <p>3. Ödül <strong>R = −0,20</strong>.</p>
-        <p>4. s′'den sonra dengeli politikayla devam edilir; bunun değeri 6a haritasından <strong>V(s′) = −0,45</strong>.</p>
-        <p>5. Hücreye yazılan: Q(s, +8) = −0,20 + 0,9 × (−0,45) = <strong>−0,60</strong>.</p>
-        <p>Beş hücrenin hepsi aynı yolla dolar. Satır: −1,45 · −1,17 · −0,97 · −0,78 · −0,60. Bu, 6b tablosunun son sütunudur.</p>
+        <p>1. Kol s durumunda +8 torkunu uygular.</p>
+        <p>2. Model yeni durumu hesaplar. Yeni durum s′ durumunda hata 0,195 ve hız 1,06'dır.</p>
+        <p>3. Kol ödülü alır. Ödül, yeni hatanın eksi işaretlisidir: R = −0,195. İki basamağa yuvarlanmış değer <strong>−0,20</strong> olur.</p>
+        <p>4. Kol yeni durumdan sonra dengeli politikayla devam eder. Dengeli politikanın değer haritası bu yeni durum için şu sayıyı verir: <strong>V(s′) = −0,45</strong>.</p>
+        <p>5. Hücreye yazılan sayıyı hesaplarız. Q(s, +8) = ödül + γ × yeni durumun değeri = −0,20 + 0,9 × (−0,45) = <strong>−0,60</strong>.</p>
+        <p>Öbür dört hücre aynı beş adımla dolar. Satırın tamamı şöyledir:</p>
+        <ul class="list-disc pl-5">
+          <li>Tork −8: Q = −1,45.</li>
+          <li>Tork −4: Q = −1,17.</li>
+          <li>Tork 0: Q = −0,97.</li>
+          <li>Tork +4: Q = −0,78.</li>
+          <li>Tork +8: Q = −0,60.</li>
+        </ul>
+        <p>Politika iyileştirme hesabında her tork için "R + 0,9 × V(s′)" sayısını hesaplamıştık. Bu satır o beş sayının aynısıdır.</p>
         <p class="text-xs opacity-60">Sayılar <code>sim.py</code> koşumundan (<code>tek_adim</code>, <code>iz_ara</code>, <code>iz_degerlendir</code>, 2026-12-02); sade benzetim, deneysel.</p>
 
-        <h3 class="font-bold">Karar artık bir okuma</h3>
-        <p>En iyi eylem: a* = argmax<sub>a</sub> Q(s, a). Satırın en büyük sayısı −0,60; o hücrenin torku +8. Bunun için kolun nereye varacağını bilmek gerekmedi.</p>
-        <p><strong>Bedeli.</strong> V tablosu kare başına bir sayı tutuyordu: 192 sayı. Q tablosu kare başına beş: 192 × 5 = 960 sayı. Klibin sonunda komşu karelerde de beşer çubuk çıkması bunu gösterir.</p>
-        <p><strong>Dikkat:</strong> klipte çubukları modelle hesapladık; amaç Q'nun ne olduğunu 6b'nin tanıdık sayılarıyla göstermekti. Modelsiz doldurmak 8b'nin konusu.</p>
+        <h3 class="font-bold">Karar artık bir okumadır</h3>
+        <p>En iyi torkun simgesi a* olur. Kural şudur: a* = argmax<sub>a</sub> Q(s, a). "argmax" şu anlama gelir: "Q sayısını en büyük yapan torku bul."</p>
+        <p>Örnek satırda en büyük sayı −0,60'tır. Bu sayı +8 torkunun hücresindedir. Bu nedenle a* = +8 olur.</p>
+        <p>Kol bu kararı yalnız satırı okuyarak verdi. Kol hangi duruma varacağını hesaplamadı. Kol bu nedenle modele ihtiyaç duymadı.</p>
 
-        <div class="alert alert-soft alert-info"><span><strong>Kontrol sorusu:</strong> 6b'deki beş satırlık tablonun sütunları tork, s′, R, V(s′), R + 0,9 · V(s′) idi. Q satırı elindeyse en iyi torku seçmek için bu sütunlardan hangilerine artık gerek yok ve neden? Panele yaz.</span></div>
+        <p class="cizim-bag">Şimdi soldaki Deney 8a ile oyna: durumu değiştir ve en uzun çubuğun hangi torka geçtiğini izle. Sonra buradan sürdür.</p>
+
+        <h3 class="font-bold">Q tablosunun bedeli</h3>
+        <p>V tablosu her kare için bir sayı tutar. 192 kare vardır. V tablosu 192 sayı tutar.</p>
+        <p>Q tablosu her kare için beş sayı tutar. Q tablosu 192 × 5 = 960 sayı tutar. Klibin sonunda komşu karelerde de beşer çubuk görünür. Bu görüntü, tablonun beş kat büyüdüğünü gösterir.</p>
+
+        <h3 class="font-bold">Dikkat: bu parçada çubukları model hesapladı</h3>
+        <p>Bu parçanın amacı, Q sayısının ne olduğunu göstermektir. Bu nedenle çubukları tanıdık sayılarla, modelle hesapladık. Q tablosunu modelsiz doldurmak sıradaki parçanın konusudur. Sıradaki parçanın yöntemi Q-öğrenmedir.</p>
+
+        <div class="alert alert-soft alert-info"><span><strong>Kontrol sorusu:</strong> Politika iyileştirme hesabında beş satırlık bir tablo kullanmıştık. Tablonun her satırı bir torka aitti. Tablonun sütunları şunlardı: tork, yeni durum s′, ödül R, yeni durumun değeri V(s′), toplam R + 0,9 × V(s′).<br><br>Soru: Q satırı elindeyse, en iyi torku seçmek için bu sütunlardan hangilerine artık ihtiyaç yoktur? Sebebi nedir? Cevabını panele yaz.</span></div>
       </div>
     </div>
-  </section>
-
-  <section class="parca grid-cols-1 lg:grid-cols-5 gap-4" data-ad="8b · Q-öğrenme">
+  </section>  <section class="parca grid-cols-1 lg:grid-cols-5 gap-4" data-ad="8b · Q-öğrenme">
     <div class="lg:col-span-3 space-y-2">
       <video controls preload="metadata" src="rl-ders-2/08b.mp4"></video>
       <p class="text-xs opacity-60">Klip 8b · 45 sn · kaynak <code>jarvis/cc/film/rl-kisa/bolum_08.py</code> (sınıf Bolum08b) · α = 0,1, ε = 0,1, γ = 0,9, 20 000 bölüm × 30 adım; son bölümde tablo −5'ten başlatıldı (ε = 0 ile ε = 0,1)</p>
@@ -895,47 +955,161 @@
           <div id="c8b1-metin" class="space-y-1" style="min-height:6rem"></div>
         </div>
       </div>
+      <div class="card bg-base-100 shadow-md" id="d8b-kutu">
+        <div class="card-body space-y-2" style="min-width:0">
+          <h3 class="font-bold">Deney 8b · Q-öğrenmeyi adım adım sen yürüt</h3>
+          <p class="text-sm">Bu deney etkileşimlidir. Tablo 0 sayılarıyla başlar. Sen düğmeye her bastığında kol bir adım atar. Deney o adımın bütün hesabını gösterir.</p>
+          <p class="text-sm"><strong>Ne yaparsın:</strong> "1 adım at" düğmesine bas. Kol torku ε-açgözlü seçimle seçer. Torku kendin seçmek istersen alttaki satırda bir hücreye tıkla.</p>
+          <div class="flex items-center gap-2 flex-wrap">
+            <button class="btn btn-sm btn-primary" id="d8b-bir">1 adım at</button>
+            <button class="btn btn-sm" id="d8b-bolum">30 adım at (1 bölüm)</button>
+            <button class="btn btn-sm" id="d8b-bin">1000 bölüm öğren</button>
+            <button class="btn btn-sm btn-ghost" id="d8b-sifir">Tabloyu sıfırla</button>
+          </div>
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-2 text-sm">
+            <label>Öğrenme oranı α = <b id="d8b-alfa-yazi"></b><input type="range" class="range range-xs" id="d8b-alfa" min="0.05" max="1" step="0.05" value="0.1"></label>
+            <label>Keşif olasılığı ε = <b id="d8b-eps-yazi"></b><input type="range" class="range range-xs" id="d8b-eps" min="0" max="1" step="0.05" value="0.1"></label>
+          </div>
+          <canvas id="d8b-tuval" width="560" height="260" style="width:100%;height:auto;max-width:640px"></canvas>
+          <p class="text-xs opacity-70">Turuncu nokta ve turuncu çerçeve, kolun adımdan önceki durumunu ve karesini gösterir. Mavi nokta ve mavi çerçeve, kolun vardığı yeni durumu ve karesini gösterir. Okun rengi uygulanan torku gösterir.</p>
+          <p class="text-sm" id="d8b-sayac"></p>
+          <div id="d8b-dokum" class="space-y-2 text-sm"></div>
+          <p class="text-sm"><strong>Neye bakarsın:</strong></p>
+          <ul class="list-disc pl-5 text-sm">
+            <li>Birkaç kez "1 adım at" düğmesine bas. Her adımda yalnız bir hücrenin değiştiğini doğrula.</li>
+            <li>α kaydırıcısını 1 yap ve bir adım at. Yeni Q sayısı hedefe eşit olur. α = 0,1 ile yeni Q sayısı hedefe yalnız biraz yaklaşır.</li>
+            <li>"1000 bölüm öğren" düğmesine birkaç kez bas. "Aynı torku seçen kare" sayısının arttığını izle.</li>
+            <li>ε kaydırıcısını 1 yap. Kol her adımda rastgele tork seçer. Tablo yine öğrenir, çünkü hedef max kullanır.</li>
+          </ul>
+          <p class="text-xs opacity-60">Hesap tarayıcıda yapılır. Kural <code>sim.py</code> içindeki <code>q_ogren</code> ile aynıdır. Rastgele sayılar farklıdır. Bu nedenle sayılar dersteki sayılara yakındır ama birebir aynı değildir. Sade benzetim, deneysel.</p>
+        </div>
+      </div>
     </div>
     <div class="lg:col-span-2 card bg-base-100 shadow-md">
       <div class="card-body anlatim space-y-3">
         <h2 class="card-title">8b · Q-öğrenme ve ε-açgözlü keşif (Q-learning, epsilon-greedy)</h2>
-        <p><strong>Klibin gösterdiği:</strong> her adımda yalnız denenen torkun çubuğu hedefe doğru çekilir; adımlar biriktikçe tablonun bütün hücreleri yanar, politika bölgeler hâlinde oturur ve model kullanılarak bulunmuş en iyi politikanın haritasına yaklaşır.</p>
+        <p><strong>Klibin gösterdiği:</strong> Kol her adımda bir tork dener. Tablo yalnız denenen torkun sayısını değiştirir. Adımlar birikince tablonun bütün sayıları dolar. Dolan tablonun seçtiği torklar, modelle bulunan en iyi politikanın seçtiği torklara yaklaşır.</p>
 
+        <h3 class="font-bold">Bu parçanın amacı</h3>
+        <p>Amaç, Q tablosunu model kullanmadan doldurmaktır.</p>
+        <p>Model, "kol bu durumda bu torku alırsa hangi duruma varır" sorusunu cevaplayan formüldür. Bu parçada kol o formülü bilmez. Kol yalnız dener ve sonucu ölçer.</p>
+
+        <h3 class="font-bold">Kullanılan sözcükler</h3>
+        <div class="terim pl-3 space-y-2">
+          <p><strong>Durum (s):</strong> Kolun o andaki hali. Durum iki sayıdan oluşur: hata ve hız. Hata, kolun hedefe uzaklığıdır.</p>
+          <p><strong>Kare:</strong> Durum düzlemi 192 kareye bölünmüştür. Her durum bir karenin içine düşer. Tablo her kare için ayrı sayılar tutar.</p>
+          <p><strong>Tork (a):</strong> Kolun motora verdiği komuttur. Beş seçenek vardır: −8, −4, 0, +4, +8. Genel kuramda bu seçime eylem (action) denir. Bu örnekte eylem ile tork aynı şeydir.</p>
+          <p><strong>Hücre, Q(s, a):</strong> Tablonun tek bir sayısıdır. Q(s, a), s durumunun karesinde a torkuna ait sayıdır. Q(s, a) şu soruya cevap verir: "Kol s durumunda a torkunu uygularsa, toplamda ne kadar ödül toplar?"</p>
+          <p><strong>Satır:</strong> Bir karenin beş hücresidir. Her tork için bir hücre vardır.</p>
+          <p>Tablo 192 kare × 5 tork = 960 hücre tutar.</p>
+        </div>
+
+        <h3 class="font-bold">Kolun bir adımı</h3>
+        <p>Kol her adımda dört iş yapar.</p>
+        <p>1. Kol bulunduğu durumun satırına bakar ve bir tork seçer.</p>
+        <p>2. Kol seçtiği torku uygular. Kol yeni bir duruma varır.</p>
+        <p>3. Kol bir ödül alır.</p>
+        <p>4. Kol, denediği torkun hücresini günceller.</p>
+        <p>Bu adımda üç yeni simge ortaya çıkar.</p>
+        <div class="terim pl-3 space-y-2">
+          <p><strong>s′ (s üssü):</strong> Kolun torku uyguladıktan sonra vardığı yeni durumdur.</p>
+          <p><strong>R:</strong> Kolun bu adımda aldığı ödüldür. Ödül, yeni durumdaki hatanın eksi işaretlisidir. Örnek: yeni hata 0,247 ise R = −0,247 olur. Ödül her zaman eksidir. Sıfıra yakın ödül, hedefe yakın kol demektir.</p>
+          <p><strong>Getiri:</strong> Kolun bir adımdan sonra topladığı bütün ödüllerin indirimli toplamıdır. Q(s, a) bu toplamın tahminidir.</p>
+        </div>
+
+        <h3 class="font-bold">Güncelleme kuralı</h3>
         <div class="terim pl-3 space-y-2">
           <p><strong>Kural:</strong> Q(s, a) ← Q(s, a) + α [ R + γ max<sub>a′</sub> Q(s′, a′) − Q(s, a) ]</p>
-          <p><strong>Q(s, a):</strong> s'nin karesinde, a torkunun hücresindeki sayı. <strong>R, s′, γ, α:</strong> 7b'deki anlamlarıyla.</p>
-          <p><strong>max<sub>a′</sub> Q(s′, a′):</strong> s′'nin karesindeki satırın en büyük sayısı (klipte mavi çerçeveli çubuk). a′, s′'de seçilebilecek torkları dolaşan değişkendir. Anlamı: "s′'den sonra en iyi torkla devam edersem".</p>
-          <p>7b ile tek fark bu terimdir: orada V(s′), burada s′ satırının en büyüğü.</p>
+          <p>Ok işareti (←) "sol taraftaki hücreye sağ taraftaki sayıyı yaz" demektir.</p>
         </div>
+        <p>Kural üç parçadan oluşur. Her parçayı ayrı okuyalım.</p>
+        <p><strong>Parça 1, hedef:</strong> hedef = R + γ max<sub>a′</sub> Q(s′, a′).</p>
+        <p>Hedef, kolun bu adımda gördüğü bilgiyle yaptığı yeni tahmindir. Hedef iki sayının toplamıdır. Birinci sayı, kolun gerçekten aldığı ödül R'dir. İkinci sayı, yeni durumdan sonrası için tablonun tahminidir.</p>
+        <p><strong>γ (gama):</strong> İndirim katsayısıdır. γ, gelecekteki ödülün bugünkü ağırlığını belirler. Burada γ = 0,9.</p>
+        <p><strong>max<sub>a′</sub> Q(s′, a′):</strong> Yeni durum s′ karesinin satırındaki en büyük sayıdır. a′ simgesi, yeni durumda seçilebilecek beş torku gösterir. "max" bu beş hücreden en büyüğünü alır. Anlamı şudur: "Kol yeni durumdan sonra en iyi torkla devam ederse ne kadar ödül toplar?"</p>
+        <p><strong>Parça 2, fark:</strong> fark = hedef − Q(s, a).</p>
+        <p>Q(s, a) hücredeki eski tahmindir. Fark, yeni tahmin ile eski tahmin arasındaki uzaklıktır. Fark eksi ise tork beklenenden kötü sonuç vermiştir. Fark artı ise tork beklenenden iyi sonuç vermiştir.</p>
+        <p><strong>Parça 3, yazma:</strong> yeni Q(s, a) = eski Q(s, a) + α × fark.</p>
+        <p><strong>α (alfa):</strong> Öğrenme oranıdır. α, farkın ne kadarının hücreye yazılacağını belirler. Burada α = 0,1. Tablo eski tahmini farkın onda biri kadar hedefe yaklaştırır.</p>
+        <p><strong>α neden 1 değil?</strong> Motor gürültülüdür. Aynı tork her denemede biraz farklı bir duruma götürür. Tek bir adımın hedefi bu yüzden şansa bağlıdır. Küçük α, birçok adımın ortalamasını alır.</p>
 
+        <h3 class="font-bold">Zamansal fark kuralıyla karşılaştırma</h3>
+        <p>Zamansal fark kuralı, durum değeri V tablosunu aynı biçimde günceller: V(s) ← V(s) + α [ R + γ V(s′) − V(s) ].</p>
+        <p>V(s), s durumunun tek bir sayısıdır ve belirli bir politikanın getirisini tahmin eder. İki kural arasında iki fark vardır.</p>
+        <p>Birinci fark: Q-öğrenme kare başına bir sayı değil, beş sayı tutar.</p>
+        <p>İkinci fark: Zamansal fark kuralının hedefinde V(s′) vardır. Q-öğrenmenin hedefinde yeni durumun satırındaki en büyük sayı vardır.</p>
+
+        <h3 class="font-bold">Kol torku nasıl seçer: ε-açgözlü seçim</h3>
         <div class="terim pl-3 space-y-2">
-          <p><strong>ε-açgözlü (epsilon-greedy) seçim:</strong> her adımda bir zar at. ε olasılıkla beş torktan birini rastgele seç (<strong>keşif</strong>, exploration). Kalan 1 − ε olasılıkla satırın en büyüğünü seç (<strong>sömürü</strong>, exploitation). Klipte ε = 0,1.</p>
+          <p><strong>ε (epsilon):</strong> Keşif olasılığıdır. Burada ε = 0,1.</p>
+          <p><strong>Keşif (exploration):</strong> Kol beş torktan birini rastgele seçer. Kol keşfi ε olasılıkla yapar. Bu örnekte kol yaklaşık her on adımın birinde keşif yapar.</p>
+          <p><strong>Sömürü (exploitation):</strong> Kol, bulunduğu satırdaki en büyük sayının torkunu seçer. Kol sömürüyü 1 − ε olasılıkla yapar. Bu örnekte kol yaklaşık her on adımın dokuzunda sömürü yapar.</p>
+          <p><strong>ε-açgözlü seçim (epsilon-greedy):</strong> Keşif ile sömürüyü bu olasılıklarla karıştıran seçim kuralının adıdır. "Açgözlü" sözcüğü, en büyük sayıyı seçmek anlamına gelir.</p>
         </div>
+        <p>Klipte "zar" sözcüğü bu rastgele seçimi gösterir. Kol her adımda zar atar. Zar keşif ya da sömürü sonucunu verir.</p>
 
         <h3 class="font-bold">Tek güncelleme, adım adım</h3>
-        <p>Klibin başındaki iki çubuk grubu, 3430. bölümden bir adımdır; kare (13, 6)'da.</p>
+        <p>Klibin başında iki çubuk grubu görünür. Bu iki grup, öğrenmenin 3430. bölümünden alınmış tek bir adımı gösterir.</p>
+        <p>Bölüm (episode), kolun rastgele bir durumdan başlayıp 30 adım attığı bir denemedir.</p>
         <p class="cizim-bag">Şimdi soldaki Çizim 8b-1'i adım adım incele, sonra buradan sürdür.</p>
-        <p>1. Durum s = (hata 0,289; hız 0,07). Kare (13, 6).</p>
-        <p>2. Zar sömürü dedi. Satırın en büyüğü <strong>+8</strong> hücresinde: <strong>Q(s, +8) = −0,406</strong>.</p>
-        <p>3. Motor +8'i gürültüyle uygular. Kol <strong>s′ = (hata 0,247; hız 0,57)</strong> durumuna varır. Kare (12, 7).</p>
-        <p>4. Ödül <strong>R = −0,247</strong>. s′ satırının en büyüğü <strong>−0,312</strong>.</p>
-        <p>5. Hedef: −0,247 + 0,9 × (−0,312) = <strong>−0,527</strong>. Fark: −0,527 − (−0,406) = <strong>−0,122</strong> (dört basamakla −0,1215; üç basamağa yuvarlanmış sayılarla −0,121 görünür).</p>
-        <p>6. Yaz: Q(s, +8) ← −0,406 + 0,1 × (−0,122) = <strong>−0,418</strong>. Satırın öbür dört hücresi değişmez; o adımda denenmediler.</p>
-        <p><strong>Neden yalnız bir hücre?</strong> Kol o adımda yalnız bir tork uyguladı ve yalnız onun sonucunu gördü. Öbür dört torkun bu durumda ne yapacağı hakkında hiçbir yeni bilgi yok. Model olsaydı beşini de hesaplayabilirdik (8a); modelsizken her hücre ancak denendiğinde öğrenir.</p>
+        <p>1. Kol s durumundadır. Hata 0,289 ve hız 0,07'dir. Bu durum (13, 6) numaralı karenin içindedir.</p>
+        <p>2. Kol zar atar. Zar sömürü sonucunu verir. Kol satırdaki en büyük sayıyı arar. En büyük sayı +8 torkunun hücresindedir: Q(s, +8) = −0,406.</p>
+        <p>3. Kol +8 torkunu uygular. Motor torka gürültü ekler. Kol yeni duruma varır: s′ durumunda hata 0,247 ve hız 0,57'dir. Yeni durum (12, 7) numaralı karenin içindedir.</p>
+        <p>4. Kol ödülü alır: R = −0,247.</p>
+        <p>5. Tablo, (12, 7) karesinin satırındaki en büyük sayıyı okur. En büyük sayı −0,312'dir.</p>
+        <p>6. Tablo hedefi hesaplar. Hedef = R + γ × yeni satırın en büyüğü = −0,247 + 0,9 × (−0,312) = <strong>−0,527</strong>.</p>
+        <p>7. Tablo farkı hesaplar. Fark = hedef − eski tahmin = −0,527 − (−0,406) = <strong>−0,1215</strong>. Fark eksidir. +8 torku bu adımda tablonun beklediğinden kötü sonuç vermiştir.</p>
+        <p>8. Tablo yeni sayıyı yazar. Yeni Q(s, +8) = eski tahmin + α × fark = −0,406 + 0,1 × (−0,1215) = <strong>−0,418</strong>.</p>
+        <p>Satırdaki öbür dört hücre değişmez.</p>
+        <p><strong>Tablo neden yalnız bir hücreyi değiştirir?</strong> Kol bu adımda yalnız +8 torkunu uyguladı. Kol yalnız +8 torkunun sonucunu gördü. Kol öbür dört tork hakkında yeni bilgi almadı. Model olsaydı tablo beş torkun sonucunu da hesaplayabilirdi. Model yokken bir hücre yalnız kol o torku denediğinde öğrenir.</p>
 
-        <h3 class="font-bold">Sonuç</h3>
-        <p>Klibin ortasındaki parlak haritada her kare, o karede kaç farklı torkun en az bir kez denendiğini gösterir. 960 hücrenin denenen sayısı: 10. bölümde 189 · 50'de 533 · 200'de 960.</p>
-        <p>20 000 bölüm sonra öğrenilen tablonun açgözlü politikası, 192 karenin <strong>175</strong>'inde modelle bulunan en iyi politikanın seçtiği torku seçiyor. Öğrenme sırasında: 0. bölümde 14 · 500'de 107 · 2000'de 152 · 5000'de 175.</p>
-        <p>Her zamanki başlangıçtan (hata 0,30; hız 0), gürültüsüz 200 adım: dengeli <strong>−0,87</strong> · modelle bulunan en iyi politika <strong>−0,44</strong> · Q-öğrenme, modelsiz <strong>−0,44</strong>.</p>
-        <p>Gürültülü kolda, 1000 koşunun ortalaması: dengeli −0,97 · modelle bulunan en iyi politika −0,49 · Q-öğrenme −0,50.</p>
+        <p class="cizim-bag">Şimdi soldaki Deney 8b ile kuralı kendin yürüt: birkaç adım at ve her adımın hesabını oku. Sonra buradan sürdür.</p>
+
+        <h3 class="font-bold">Sonuç 1: tablo ne kadar hızlı doldu?</h3>
+        <p>Klibin ortasında parlak bir harita görünür. Haritadaki her kare, o karede kaç farklı torkun en az bir kez denendiğini gösterir.</p>
+        <p>Tabloda 960 hücre vardır. Kolun en az bir kez denediği hücre sayısı şöyle arttı:</p>
+        <ul class="list-disc pl-5">
+          <li>10 bölüm sonra: 189 hücre.</li>
+          <li>50 bölüm sonra: 533 hücre.</li>
+          <li>200 bölüm sonra: 960 hücre, yani tablonun tamamı.</li>
+        </ul>
+
+        <h3 class="font-bold">Sonuç 2: öğrenilen politika ne kadar doğru?</h3>
+        <p>Politika, her durumda hangi torkun seçileceğini söyleyen kuraldır. Karşılaştırma için üç politika kullanıyoruz.</p>
+        <ul class="list-disc pl-5">
+          <li><strong>Dengeli politika:</strong> Dersin başından beri kullandığımız, elle yazılmış sabit kuraldır. Dengeli politika öğrenmez.</li>
+          <li><strong>Modelle bulunan en iyi politika:</strong> Model formülünü bilen yöntemin her karede hesapladığı en iyi torktur.</li>
+          <li><strong>Q-öğrenme politikası:</strong> Öğrenilen tablonun her karesinde en büyük sayının torkudur. Q-öğrenme model kullanmaz.</li>
+        </ul>
+        <p>Kol 20 000 bölüm öğrendi. Sonra iki politikayı kare kare karşılaştırdık. Q-öğrenme politikası 192 karenin <strong>175</strong>'inde modelle bulunan en iyi politikayla aynı torku seçti.</p>
+        <p>Aynı torku seçen kare sayısı öğrenme sırasında şöyle arttı:</p>
+        <ul class="list-disc pl-5">
+          <li>Öğrenme başlamadan önce: 14 kare.</li>
+          <li>500 bölüm sonra: 107 kare.</li>
+          <li>2000 bölüm sonra: 152 kare.</li>
+          <li>5000 bölüm sonra: 175 kare.</li>
+        </ul>
+
+        <h3 class="font-bold">Sonuç 3: kol hedefe ne kadar iyi gidiyor?</h3>
+        <p>Kolu her zamanki başlangıç durumundan başlattık: hata 0,30 ve hız 0. Kol gürültüsüz motorla 200 adım attı. Her politikanın getirisini ölçtük. Sıfıra yakın getiri daha iyidir.</p>
+        <ul class="list-disc pl-5">
+          <li>Dengeli politika: <strong>−0,87</strong>.</li>
+          <li>Modelle bulunan en iyi politika: <strong>−0,44</strong>.</li>
+          <li>Q-öğrenme politikası: <strong>−0,44</strong>.</li>
+        </ul>
+        <p>Sonra aynı ölçümü gürültülü motorla yaptık. Her politika için 1000 koşunun ortalamasını aldık.</p>
+        <ul class="list-disc pl-5">
+          <li>Dengeli politika: −0,97.</li>
+          <li>Modelle bulunan en iyi politika: −0,49.</li>
+          <li>Q-öğrenme politikası: −0,50.</li>
+        </ul>
+        <p>Q-öğrenme, modeli bilmeden, modelle bulunan en iyi politikanın getirisine ulaştı.</p>
         <p class="text-xs opacity-60">Sayılar <code>sim.py</code> koşumundan (<code>q_ogren</code>, <code>q_politika</code>, <code>iz_acgozlu</code>, <code>tek_getiri</code>, <code>mc_getiri</code>, 2026-12-02); sade benzetim, deneysel.</p>
 
-        <div class="alert alert-soft alert-info"><span><strong>Kontrol sorusu:</strong> 20 000 bölüm sonra kare (13, 6)'nın öğrenilen satırı −1,01 · −0,64 · −0,56 · −0,46 · −0,41. Aynı karenin modelle hesaplanan satırı (ilk torktan sonra dengeli politikayla devam edildiği varsayılarak) −1,45 · −1,17 · −0,97 · −0,78 · −0,60 idi. Öğrenilen sayılar neden daha yüksek (daha az eksi)? Kuraldaki hangi simge buna yol açıyor? Panele yaz.</span></div>
+        <div class="alert alert-soft alert-info"><span><strong>Kontrol sorusu:</strong> Aşağıda (13, 6) karesinin satırı iki ayrı yolla verilmiştir. Sıra her iki satırda aynıdır: −8, −4, 0, +4, +8 torkları.<br><br>Birinci satır, Q-öğrenmenin 20 000 bölüm sonra öğrendiği satırdır: −1,01 · −0,64 · −0,56 · −0,46 · −0,41.<br><br>İkinci satır modelle hesaplanmıştır. Bu hesap şunu varsayar: kol ilk torku uygular, sonra dengeli politikayla devam eder. İkinci satır: −1,45 · −1,17 · −0,97 · −0,78 · −0,60.<br><br>Soru: Öğrenilen sayılar neden sıfıra daha yakındır? Güncelleme kuralındaki hangi simge bu farkı üretir? Cevabını panele yaz.</span></div>
       </div>
     </div>
-  </section>
-
-  <section class="parca grid-cols-1 lg:grid-cols-5 gap-4" data-ad="8b devam · keşif ve sınır">
+  </section>  <section class="parca grid-cols-1 lg:grid-cols-5 gap-4" data-ad="8b devam · keşif ve sınır">
     <div class="lg:col-span-3 space-y-2">
       <video controls preload="metadata" src="rl-ders-2/08b.mp4"></video>
       <p class="text-xs opacity-60">Klip 8b (aynı klip; bu parça yeni klip içermez, öğrenilen değerin anlamını, keşfi ve tablonun sınırını açar)</p>
@@ -981,87 +1155,198 @@
           <div id="c8b2-metin" class="space-y-1" style="min-height:6rem"></div>
         </div>
       </div>
+      <div class="card bg-base-100 shadow-md" id="d8c-kutu">
+        <div class="card-body space-y-2" style="min-width:0">
+          <h3 class="font-bold">Deney 8b-devam · Keşif ve başlangıç sayısını sen ayarla</h3>
+          <p class="text-sm">Bu deney etkileşimlidir. Deney, Q-öğrenmeyi 20 000 bölüm boyunca gözünün önünde koşturur. Sen iki ayarı seçersin: keşif olasılığı ε ve tablonun başlangıç sayısı.</p>
+          <p class="text-sm"><strong>Ne yaparsın:</strong> Hazır deneylerden birine bas. Ya da kaydırıcıları kendin ayarla ve "Öğrenmeyi başlat" düğmesine bas.</p>
+          <div class="flex items-center gap-2 flex-wrap">
+            <button class="btn btn-xs" id="d8c-o4">Başlangıç 0, ε = 0,1</button>
+            <button class="btn btn-xs" id="d8c-o1">Başlangıç 0, ε = 0</button>
+            <button class="btn btn-xs" id="d8c-o2">Başlangıç −5, ε = 0</button>
+            <button class="btn btn-xs" id="d8c-o3">Başlangıç −5, ε = 0,1</button>
+          </div>
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-2 text-sm">
+            <label>Keşif olasılığı ε = <b id="d8c-eps-yazi"></b><input type="range" class="range range-xs" id="d8c-eps" min="0" max="0.5" step="0.01" value="0"></label>
+            <label>Tablonun başlangıç sayısı = <b id="d8c-bas-yazi"></b><input type="range" class="range range-xs" id="d8c-bas" min="-5" max="0" step="0.5" value="-5"></label>
+          </div>
+          <div class="flex items-center gap-2 flex-wrap">
+            <button class="btn btn-sm btn-primary" id="d8c-basla">Öğrenmeyi başlat</button>
+            <button class="btn btn-sm btn-ghost" id="d8c-sifir">Sıfırla</button>
+          </div>
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+            <div>
+              <p class="text-sm font-semibold">Harita 1: denenen tork sayısı</p>
+              <canvas id="d8c-denenen" width="320" height="240" style="width:100%;height:auto;cursor:pointer"></canvas>
+              <p class="text-xs opacity-70">Her karedeki sayı, kolun o karede kaç farklı tork denediğini gösterir. En büyük sayı 5 olur. Gri kare hiç denenmemiştir.</p>
+            </div>
+            <div>
+              <p class="text-sm font-semibold">Harita 2: öğrenilen politika</p>
+              <canvas id="d8c-politika" width="320" height="240" style="width:100%;height:auto;cursor:pointer"></canvas>
+              <p class="text-xs opacity-70">Karenin rengi, tablonun o karede seçtiği torku gösterir. Kırmızı tonlar eksi tork, gri sıfır tork, yeşil tonlar artı torktur. Siyah nokta şunu gösterir: tablo bu karede modelle bulunan en iyi politikadan farklı bir tork seçer.</p>
+            </div>
+          </div>
+          <p class="text-xs opacity-70">İki haritada yatay eksen hatadır ve dikey eksen hızdır. Bir kareye tıklarsan deney o karenin satırını aşağıda gösterir.</p>
+          <div class="overflow-x-auto"><table class="table table-xs"><tbody id="d8c-sonuc"></tbody></table></div>
+          <div id="d8c-satir" class="space-y-2 text-sm"></div>
+          <p class="text-sm"><strong>Neye bakarsın:</strong></p>
+          <ul class="list-disc pl-5 text-sm">
+            <li>"Başlangıç −5, ε = 0" deneyini koştur. Harita 1'de çoğu karede 1 sayısı kalır. Kol tek torka takılmıştır.</li>
+            <li>Aynı deneyde (13, 6) karesine tıkla. Dört hücrenin −5 sayısında ve "0 kez" durumunda kaldığını gör.</li>
+            <li>"Başlangıç −5, ε = 0,1" deneyini koştur. Harita 1'deki sayılar 5'e çıkar. Getiri sıfıra yaklaşır.</li>
+            <li>"Başlangıç 0, ε = 0" deneyini koştur. Keşif kapalıdır, ama Harita 1 yine 5 sayılarıyla dolar. Sebep iyimser başlangıçtır.</li>
+            <li>Başlangıç sayısını −1 yap ve ε = 0 ile koştur. Sonucu −5 başlangıcıyla karşılaştır.</li>
+          </ul>
+          <p class="text-xs opacity-60">Hesap tarayıcıda yapılır. Kural <code>sim.py</code> içindeki <code>q_ogren</code> ile aynıdır (α = 0,1 ve γ = 0,9). Rastgele sayılar farklıdır. Bu nedenle sonuçlar metindeki sayılara yakındır ama birebir aynı değildir. Sade benzetim, deneysel.</p>
+        </div>
+      </div>
     </div>
     <div class="lg:col-span-2 card bg-base-100 shadow-md">
       <div class="card-body anlatim space-y-3">
         <h2 class="card-title">8b devam · Ne öğrenildi, keşif neden gerekli, tablo nerede biter?</h2>
-        <p><strong>Bu parçanın söylediği tek şey:</strong> Q-öğrenme dengeli politikanın değil, en iyi politikanın değerini öğrenir; bunu yaparken davranışı (ε-açgözlü) ile öğrendiği şey (açgözlü) ayrıdır.</p>
+        <p><strong>Bu parçanın ana fikri:</strong> Q-öğrenme, en iyi politikanın değerini öğrenir. Kol öğrenirken ise en iyi politikayı uygulamaz, ε-açgözlü seçimle davranır. Kolun davranışı ile tablonun öğrendiği şey birbirinden farklıdır.</p>
 
-        <h3 class="font-bold">Hangi politikanın değeri?</h3>
-        <p>Modelle hesapladığımız Q<sup>π</sup>, "a'yı uygula, sonra dengeli politikayla devam et" demekti. Q-öğrenmenin hedefindeki max ise "sonra her adımda en iyi torkla devam et" der.</p>
-        <p>Bu yüzden öğrenilen tablo, en iyi politikanın eylem değerine yaklaşır. Simgesi Q* (q yıldız).</p>
-        <p>Modelle çalışırken iki ayrı tur vardı: önce politikayı değerlendir (değer haritasını çıkar), sonra iyileştir (her karede en iyi torku seç). Burada bunlar ayrı turlar değil. max her güncellemede küçük bir iyileştirme yapar. Bu ikisinin tek kurala karışmış hâlidir [?].</p>
-
-        <h3 class="font-bold">Davranış ile hedef ayrı</h3>
-        <p>Kol öğrenirken ε-açgözlü davranır: adımların yaklaşık onda biri rastgele. İlk 400 adımda 43 keşif adımı oldu.</p>
-        <p>Ama hedefteki max, keşfi hesaba katmaz; "bundan sonra hep en iyisini seçeceğim" diye hesaplar.</p>
+        <h3 class="font-bold">Bu parçada kullanılan simgeler</h3>
         <div class="terim pl-3 space-y-2">
-          <p><strong>Politika dışı öğrenme (off-policy):</strong> bir politikayla davranıp başka bir politikanın değerini öğrenmek. Q-öğrenme politika dışıdır: ε-açgözlü davranır, açgözlü politikanın değerini öğrenir.</p>
+          <p><strong>s:</strong> Kolun durumudur. Durum, hata ve hız sayılarından oluşur. <strong>s′:</strong> Kolun bir tork uyguladıktan sonra vardığı yeni durumdur.</p>
+          <p><strong>Tork (a):</strong> Kolun seçtiği komuttur. Beş seçenek vardır: −8, −4, 0, +4, +8.</p>
+          <p><strong>Kare, satır, hücre:</strong> Durum düzlemi 192 kareye bölünmüştür. Tablo her kare için beş sayı tutar. Bu beş sayıya satır diyoruz. Satırın her sayısına hücre diyoruz. Q(s, a), s durumunun karesinde a torkunun hücresidir.</p>
+          <p><strong>R:</strong> Kolun bir adımda aldığı ödüldür. Ödül her zaman eksidir. <strong>Getiri:</strong> Kolun topladığı ödüllerin indirimli toplamıdır.</p>
+          <p><strong>Güncelleme kuralı:</strong> Q(s, a) ← Q(s, a) + α [ R + γ max<sub>a′</sub> Q(s′, a′) − Q(s, a) ]. Burada α = 0,1 öğrenme oranıdır ve γ = 0,9 indirim katsayısıdır.</p>
+          <p><strong>Hedef:</strong> Kuralın R + γ max<sub>a′</sub> Q(s′, a′) kısmıdır. max, yeni durumun satırındaki en büyük sayıyı alır.</p>
+          <p><strong>ε (epsilon):</strong> Keşif olasılığıdır. Kol ε olasılıkla rastgele bir tork seçer. Bu seçime keşif denir. Kol kalan olasılıkla satırdaki en büyük sayının torkunu seçer. Bu seçime sömürü ya da açgözlü seçim denir.</p>
         </div>
 
-        <h3 class="font-bold">Keşif neden gerekli?</h3>
-        <p><strong>Önce bir sürpriz.</strong> Tablo 0'dan başlarken keşifsiz (ε = 0) de denedik: 192 karenin 177'sinde modelle bulunan en iyi politikayla aynı tork, getiri yine −0,44. Keşifsiz de çalıştı.</p>
-        <p><strong>Neden?</strong> Bütün ödüller eksi ve tablo 0'dan başlıyor. Denenen bir torkun sayısı eksiye düşer; denenmeyenler 0'da kalır ve en büyük görünür. Açgözlü seçim bu yüzden kendiliğinden her torku dener. Buna iyimser başlangıç (optimistic initialization) denir [?].</p>
-        <p><strong>Başlangıç değişince ne olur?</strong> Klibin son kısmında tablo her hücrede −5'ten başlatıldı; bu, gerçek değerlerin hepsinden daha kötü bir sayıdır (kötümser başlangıç). Solda ε = 0, sağda ε = 0,1.</p>
+        <h3 class="font-bold">Tablo hangi politikanın değerini öğrendi?</h3>
+        <p>Politika, her durumda hangi torkun seçileceğini söyleyen kuraldır. Bir Q sayısının anlamı, ilk torktan sonra hangi politikanın izlendiğine bağlıdır.</p>
+        <p>Önce modelle hesaplanan Q sayısını hatırlayalım. Modelle hesaplanan Q sayısı şunu ölçer: "Kol a torkunu bir kez uygular. Kol sonra dengeli politikayla devam eder." Dengeli politika, elle yazılmış sabit kuraldır. Bu Q sayısının simgesi Q<sup>π</sup> olur. π harfi, sonradan izlenen politikayı gösterir.</p>
+        <p>Q-öğrenmenin hedefinde max vardır. max şunu ölçer: "Kol a torkunu bir kez uygular. Kol sonra her adımda en iyi torkla devam eder."</p>
+        <p>Bu nedenle Q-öğrenmenin tablosu, en iyi politikanın eylem değerine yaklaşır. En iyi politikanın eylem değerinin simgesi Q* olur. Q* simgesi "Q yıldız" diye okunur.</p>
+        <p>Somut örnek: (13, 6) karesinde +8 torkunun hücresine bakalım. Dengeli politikayla devam eden hesap −0,60 verir. Q-öğrenme aynı hücre için −0,41 öğrenir. Öğrenilen sayı sıfıra daha yakındır. Sebep şudur: en iyi torkla devam eden kol, dengeli politikayla devam eden koldan daha az ceza toplar.</p>
+
+        <h3 class="font-bold">Değerlendirme ve iyileştirme tek kuralda birleşti</h3>
+        <p>Model kullanan yöntem iki ayrı tur yapıyordu.</p>
+        <p>Birinci tur politika değerlendirmedir. Politika değerlendirme, eldeki politikanın değer haritasını hesaplar.</p>
+        <p>İkinci tur politika iyileştirmedir. Politika iyileştirme, her karede değeri en büyük yapan torku seçer.</p>
+        <p>Q-öğrenme bu iki turu ayrı yapmaz. Hedefteki max, her güncellemede en büyük sayıyı seçer. En büyük sayıyı seçmek küçük bir politika iyileştirmedir. Güncellemenin geri kalanı küçük bir politika değerlendirmedir. Q-öğrenme iki işi tek kuralda birleştirir [?].</p>
+
+        <h3 class="font-bold">Kolun davranışı ile tablonun hedefi ayrıdır</h3>
+        <p>Kol öğrenirken ε-açgözlü seçimle davranır. Kol adımların yaklaşık onda birinde rastgele tork seçer. Ölçüm: kol ilk 400 adımın 43'ünde keşif yaptı.</p>
+        <p>Hedefteki max ise keşfi hesaba katmaz. max şunu varsayar: "Kol yeni durumdan sonra her zaman en iyi torku seçecek."</p>
+        <p>Sonuç olarak iki ayrı politika vardır. Birinci politika kolun uyguladığı politikadır ve ε-açgözlüdür. İkinci politika tablonun değerini öğrendiği politikadır ve tam açgözlüdür.</p>
+        <div class="terim pl-3 space-y-2">
+          <p><strong>Davranış politikası (behavior policy):</strong> Kolun öğrenirken gerçekten uyguladığı politikadır.</p>
+          <p><strong>Hedef politika (target policy):</strong> Tablonun değerini öğrendiği politikadır.</p>
+          <p><strong>Politika dışı öğrenme (off-policy):</strong> Davranış politikası ile hedef politikanın farklı olduğu öğrenmedir. Q-öğrenme politika dışıdır. Q-öğrenmede davranış politikası ε-açgözlüdür ve hedef politika açgözlüdür.</p>
+        </div>
+
+        <h3 class="font-bold">Keşif neden gerekli? Deney 1: tablo 0'dan başlar</h3>
+        <p>Bu deneyde tablonun bütün hücreleri 0 sayısıyla başladı. Keşfi kapattık, yani ε = 0 yaptık. Kol her adımda satırdaki en büyük sayının torkunu seçti.</p>
+        <p>Sonuç beklenmedik çıktı. Keşifsiz kol da iyi öğrendi. Keşifsiz kolun politikası 192 karenin 177'sinde modelle bulunan en iyi politikayla aynı torku seçti. Keşifsiz kolun getirisi −0,44 oldu. Modelle bulunan en iyi politikanın getirisi de −0,44'tür.</p>
+        <p><strong>Keşifsiz kol neden iyi öğrendi?</strong> Bütün ödüller eksidir. Kol bir torku denediğinde o torkun hücresi 0'dan eksi bir sayıya düşer. Kolun denemediği hücreler 0'da kalır. 0 her eksi sayıdan büyüktür. Bu nedenle denenmemiş hücre satırın en büyüğü olur. Açgözlü seçim bir sonraki gelişte denenmemiş torku seçer. Kol böylece her torku kendiliğinden dener.</p>
+        <p>Bu durumun adı iyimser başlangıçtır (optimistic initialization) [?]. İyimser başlangıçta tablo, gerçek değerlerden daha iyi sayılarla başlar.</p>
+
+        <h3 class="font-bold">Deney 2: tablo −5'ten başlar</h3>
+        <p>Bu deneyde tablonun bütün hücreleri −5 sayısıyla başladı. −5, gerçek Q değerlerinin hepsinden daha kötü bir sayıdır. Bu başlangıcın adı kötümser başlangıçtır.</p>
+        <p>Klibin son kısmı bu deneyi gösterir. Soldaki harita keşifsiz kolu gösterir (ε = 0). Sağdaki harita keşif yapan kolu gösterir (ε = 0,1).</p>
         <p class="cizim-bag">Şimdi soldaki Çizim 8b-2'yi adım adım incele, sonra buradan sürdür.</p>
-        <p>Mekanizma tek karede şöyle: hücreler eşitken açgözlü seçim küçük torku tutar, yani 0'ı dener. Denenen hücrenin sayısı −5'ten biraz yukarı çıkar (−4,970). Artık satırın en büyüğü odur; açgözlü seçim bir daha başka torka bakmaz. Öbür dört hücre −5'te donar.</p>
-        <p>Bütün tabloda: keşifsiz kol 20 000 bölümde 960 hücrenin yalnız 366'sını denedi; 192 karenin 137'sinde tek bir tork denendi. Politikası 192 karenin 46'sında modelle bulunan en iyi politikayla aynı, getirisi <strong>−3,03</strong> (dengeli politika bile −0,87).</p>
-        <p>ε = 0,1 ile aynı başlangıç: 960 hücrenin 958'i denendi, getiri <strong>−0,64</strong>. Keşif her torka hep küçük bir deneme şansı bıraktığı için takılma çözülür.</p>
-        <p><strong>Genel ders.</strong> Ödüller artı olabilir ya da tablo başka bir sayıdan başlayabilir. O zaman ilk denenen, şanslı bir gürültüyle iyi görünen tork sonsuza dek seçilebilir. İyimser başlangıç bu benzetimde keşfin işini gördü; ε ise başlangıca bağlı olmayan bir güvencedir.</p>
+        <p>Keşifsiz kolun tek bir karede yaşadığı olay şöyledir.</p>
+        <p>1. Satırın beş hücresi −5'tir. Beş hücre eşittir. Eşitlik durumunda seçim kuralı mutlak değeri en küçük torku seçer. Kol 0 torkunu dener.</p>
+        <p>2. Tablo 0 torkunun hücresini günceller. Hücre −5'ten −4,970'e çıkar.</p>
+        <p>3. −4,970 sayısı −5'ten büyüktür. Satırın en büyük sayısı artık 0 torkunun hücresidir.</p>
+        <p>4. Kol bu kareye her geldiğinde yine 0 torkunu seçer. Kol öbür dört torku hiç denemez.</p>
+        <p>5. Öbür dört hücre −5'te kalır. Tablo bu dört torkun gerçek değerini hiç öğrenmez.</p>
+        <p>Modelle bulunan en iyi politika bu karede +8 torkunu seçer. Keşifsiz kol +8 torkunu hiç denemediği için +8 torkunun iyi olduğunu öğrenemez.</p>
+        <p><strong>Bütün tablodaki sonuç, keşifsiz kol (ε = 0):</strong></p>
+        <ul class="list-disc pl-5">
+          <li>Kol 20 000 bölümde 960 hücrenin yalnız 366'sını denedi.</li>
+          <li>Kol 192 karenin 137'sinde yalnız tek bir tork denedi.</li>
+          <li>Kolun politikası 192 karenin yalnız 46'sında modelle bulunan en iyi politikayla aynı torku seçti.</li>
+          <li>Kolun getirisi <strong>−3,03</strong> oldu. Öğrenmeyen dengeli politikanın getirisi −0,87'dir. Keşifsiz kol dengeli politikadan da kötüdür.</li>
+        </ul>
+        <p><strong>Bütün tablodaki sonuç, keşif yapan kol (ε = 0,1), aynı −5 başlangıcı:</strong></p>
+        <ul class="list-disc pl-5">
+          <li>Kol 960 hücrenin 958'ini denedi.</li>
+          <li>Kolun getirisi <strong>−0,64</strong> oldu.</li>
+        </ul>
+        <p>Keşif, her torka her adımda küçük bir deneme olasılığı verir. Bu nedenle kol tek bir torka takılıp kalmaz.</p>
+
+        <p class="cizim-bag">Şimdi soldaki Deney 8b-devam ile iki deneyi kendin koştur. Sonra buradan sürdür.</p>
+
+        <h3 class="font-bold">İki deneyden çıkan genel sonuç</h3>
+        <p>Deney 1'de keşifsiz kol iyi öğrendi. Sebep keşifsizlik değildi. Sebep, ödüllerin eksi olması ve tablonun 0'dan başlamasıydı.</p>
+        <p>Başka bir problemde ödüller artı olabilir. Tablo başka bir sayıyla da başlayabilir. O durumda kolun ilk denediği tork, şanslı bir gürültü yüzünden iyi görünebilir. Keşifsiz kol o torku sonsuza kadar seçer.</p>
+        <p>İyimser başlangıç yalnız uygun ödül ve uygun başlangıç sayısıyla çalışır. ε ile keşif, ödülün işaretine ve başlangıç sayısına bağlı değildir. Bu nedenle ε ile keşif daha güvenli yöntemdir.</p>
         <p class="text-xs opacity-60">Sayılar <code>sim.py</code> koşumundan (<code>q_ogren</code>, ε = 0 ve ε = 0,1, başlangıç 0 ve −5, 2026-12-02); sade benzetim, deneysel.</p>
 
-        <h3 class="font-bold">Fark kalan 17 kare ve tablonun sınırı</h3>
-        <p>175/192: kalan 17 karenin 13'ünde satırın en büyük iki sayısı arasındaki fark 0,05'ten küçük; gürültülü öğrenmede bu kadar yakın iki sayının sırası kolayca değişir. Kalan 4 karenin 3'ü ızgaranın köşesinde, kolun nadiren gittiği yerde.</p>
-        <p>Getirilerin aynı çıkması da bundandır: başlangıçtan 200 adımlık yol 8 kareden geçiyor ve bu 17 karenin hiçbirine uğramıyor. İki politika o 8 karede aynı torku seçiyor, yol birebir aynı.</p>
-        <p>Bu sayfadaki tablo 192 × 5 = 960 sayı tuttu ve 600 000 adımda doldu. Tablonun boyut hesabı: iki eklemli kolun dört boyutlu durumu ve 5 × 5 = 25 tork çifti için eksen başına 16 karede 65 536 × 25 ≈ 1,6 milyon hücre. Her hücre birçok kez ziyaret edilmeli. Tablo büyümez.</p>
+        <h3 class="font-bold">Farklı kalan 17 kare</h3>
+        <p>Şimdi ilk öğrenmeye dönelim: tablo 0'dan başladı ve ε = 0,1 idi. Q-öğrenme politikası 192 karenin 175'inde modelle bulunan en iyi politikayla aynı torku seçti. Geriye 17 kare kalır. Q-öğrenme politikası bu 17 karede farklı bir tork seçti.</p>
+        <ul class="list-disc pl-5">
+          <li>17 karenin 13'ünde satırın en büyük iki sayısı birbirine çok yakındır. Aradaki fark 0,05'ten küçüktür. Gürültülü öğrenme, bu kadar yakın iki sayının sırasını kolayca değiştirir.</li>
+          <li>Geriye 4 kare kalır. Bu 4 karenin 3'ü ızgaranın köşesindedir. Kol ızgaranın köşesine nadiren gider. Tablo nadiren gidilen kareyi az günceller.</li>
+        </ul>
+        <p><strong>Getiriler neden yine de aynı çıktı?</strong> İki politikanın getirisi −0,44'tür. Kol başlangıç durumundan 200 adım atar. Bu yol yalnız 8 kareden geçer. Bu 8 karenin hiçbiri, farklı kalan 17 karenin arasında değildir. İki politika bu 8 karede aynı torku seçer. Bu nedenle iki politika kolu birebir aynı yoldan götürür.</p>
+
+        <h3 class="font-bold">Tablonun sınırı</h3>
+        <p>Bu sayfadaki tablo küçüktür. Tablo 192 kare × 5 tork = 960 sayı tutar. Kol tabloyu 20 000 bölüm × 30 adım = 600 000 adımda doldurdu.</p>
+        <p>Tezdeki kol iki eklemlidir. İki eklemli kolun durumu dört sayıdan oluşur: her eklem için bir hata ve bir hız. Her sayıyı 16 aralığa bölelim. Kare sayısı 16 × 16 × 16 × 16 = 65 536 olur.</p>
+        <p>İki eklemli kolda iki motor vardır. Her motor beş tork seçeneğine sahiptir. Tork çifti sayısı 5 × 5 = 25 olur.</p>
+        <p>Tablonun hücre sayısı 65 536 × 25 ≈ 1,6 milyon olur. Kol her hücreyi birçok kez denemelidir. Gereken adım sayısı uygulanamayacak kadar büyüktür.</p>
+        <p>Sonuç: tablo yöntemi, durum sayısı arttığında kullanılamaz.</p>
 
         <h3 class="font-bold">Tezle bağ</h3>
-        <p>Tezdeki pekiştirmeli öğrenme kısmı burada gördüğün döngünün aynısını kullanır: dene, ölç, hedefe doğru düzelt. Değişecek olan tablonun kendisidir.</p>
+        <p>Tezin pekiştirmeli öğrenme kısmı aynı döngüyü kullanır. Döngünün üç adımı vardır: kol bir tork dener, kol sonucu ölçer, yöntem tahmini hedefe doğru düzeltir.</p>
+        <p>Tezde değişen tek parça tablodur. Tablonun yerine bir fonksiyon gelir.</p>
 
-        <div class="alert alert-soft alert-info"><span><strong>Kontrol sorusu:</strong> tablo −5'ten başlayınca ε = 0,1 ile bile 20 000 bölüm sonunda politika 192 karenin yalnız 99'unda modelle bulunan en iyi politikayla aynı; tablo 0'dan başlayınca 175. Kötümser başlangıç öğrenmeyi neden bu kadar yavaşlatıyor? Kuraldaki hangi terim yanlış başlangıç değerini uzun süre taşıyor? Panele yaz.</span></div>
+        <div class="alert alert-soft alert-info"><span><strong>Kontrol sorusu:</strong> İki öğrenmeyi karşılaştır. İki öğrenmede de ε = 0,1'dir ve süre 20 000 bölümdür.<br><br>Birinci öğrenmede tablo 0'dan başlar. Öğrenilen politika 192 karenin 175'inde modelle bulunan en iyi politikayla aynı torku seçer.<br><br>İkinci öğrenmede tablo −5'ten başlar. Öğrenilen politika 192 karenin yalnız 99'unda modelle bulunan en iyi politikayla aynı torku seçer.<br><br>Soru: Kötümser başlangıç öğrenmeyi neden bu kadar yavaşlatır? Güncelleme kuralının hangi terimi yanlış başlangıç sayısını uzun süre taşır? Cevabını panele yaz.</span></div>
 
-        <p><strong>Sıradaki sayfa:</strong> tablo yerine sinir ağıyla Q. Durum girer, her tork için bir Q sayısı çıkar; komşu durumlar aynı ağırlıkları paylaştığı için birbirinden öğrenir (fonksiyon yaklaşımı).</p>
+        <p><strong>Sıradaki sayfa:</strong> Sıradaki sayfa tablonun yerine bir fonksiyon koyar. Fonksiyon durumu girdi olarak alır. Fonksiyon her tork için bir Q sayısı üretir. Bu yöntemin adı fonksiyon yaklaşımıdır (function approximation). Fonksiyon yaklaşımında komşu durumlar aynı parametreleri paylaşır. Bu nedenle bir durumda öğrenilen bilgi komşu durumlara da yayılır.</p>
       </div>
     </div>
-  </section>
-
-  <section class="parca grid-cols-1 gap-4" data-ad="defter özeti · sayfa 5-8">
+  </section>  <section class="parca grid-cols-1 gap-4" data-ad="defter özeti · sayfa 5-8">
     <div class="card bg-base-100 shadow-md">
       <div class="card-body anlatim space-y-3 select-text" style="max-width:52rem">
         <h2 class="card-title">Özet · sayfa 5-8: değeri hesaplamak, sonra deneyimden öğrenmek</h2>
-        <p class="text-xs opacity-60">Bu özeti olduğu gibi deftere yaz. Dört sayfanın tek, bütün özeti; yeni bilgi içermez.</p>
+        <p class="text-xs opacity-60">Bu özeti olduğu gibi deftere yaz. Bu özet dört sayfanın tek, bütün özetidir. Bu özet yeni bilgi içermez.</p>
 
-        <p>Getiri kendine benzer: G<sub>t</sub> = R<sub>t+1</sub> + γ G<sub>t+1</sub>. Uzun toplamın yerini "bir adım at, gerisini bilen birine sor" alır. İki tarafın beklenen değeri alınınca Bellman denklemi çıkar:</p>
+        <p><strong>Simgeler.</strong> s durumdur. a eylemdir; bu örnekte eylem torktur. s′ yeni durumdur. R ödüldür. γ indirim katsayısıdır. α öğrenme oranıdır. π politikadır; politika her durumda bir eylem seçer.</p>
+
+        <p><strong>Getiri.</strong> Getiri G, ödüllerin indirimli toplamıdır. Getiri kendini tekrar eder: G<sub>t</sub> = R<sub>t+1</sub> + γ G<sub>t+1</sub>. Okunuşu: şimdiki getiri, bir adımın ödülü artı γ çarpı sonraki getiridir.</p>
+
+        <p><strong>Bellman denklemi.</strong> Durum değeri V<sup>π</sup>(s), s durumundan beklenen getiridir. Getiri eşitliğinin beklenen değeri Bellman denklemini verir:</p>
         <p>V<sup>π</sup>(s) = R + γ V<sup>π</sup>(s′)</p>
-        <p>Okunuşu: bir durumun değeri, o adımın ödülü artı γ çarpı varılan durumun değeridir. Genel hâlde sağ taraf, politikanın seçimi π(a | s) ve geçiş olasılığı P(s′ | s, a) üzerinden ortalanır.</p>
+        <p>Okunuşu: bir durumun değeri, bir adımın ödülü artı γ çarpı yeni durumun değeridir. Genel halde sağ taraf bir ortalamadır. Ortalama, politikanın seçim olasılığı π(a | s) ve geçiş olasılığı P(s′ | s, a) ile alınır.</p>
 
-        <p>Her durum için böyle bir denklem vardır; değer haritası bu denklem takımının çözümüdür. Dinamik programlama onu koşu yapmadan bulur: tabloya bir başlangıç sayısı yaz, V(s) ← R + γ V(s′) atamasını bütün karelere uygula, sayılar değişmeyince dur. Her süpürme bilinen geleceği bir adım uzatır; eklenen pay her turda bir γ daha küçüldüğü için yöntem durur.</p>
+        <p><strong>Politika değerlendirme.</strong> Her durum için bir Bellman denklemi vardır. Değer haritası bu denklemlerin ortak çözümüdür. Dinamik programlama bu çözümü koşu yapmadan bulur. Yöntem şudur: tabloya bir başlangıç sayısı yaz. V(s) ← R + γ V(s′) atamasını bütün karelere uygula. Sayılar değişmeyince dur. Her tur, tablonun bildiği geleceği bir adım uzatır. Her turun eklediği pay γ kadar küçülür. Yöntem bu nedenle durur.</p>
 
-        <p>Değer elimizdeyse daha iyi bir politika seçebiliriz:</p>
+        <p><strong>Politika iyileştirme.</strong> Değer haritası daha iyi bir politika verir:</p>
         <p>π′(s) = argmax<sub>a</sub> [ R + γ V<sup>π</sup>(s′) ]</p>
-        <p>Okunuşu: her durumda, ödül artı γ çarpı varılan değeri en büyük yapan eylemi seç. Bu açgözlü seçimle değerlendirmeyi sırayla tekrarlamak politika iterasyonudur.</p>
+        <p>Okunuşu: her durumda, ödül artı γ çarpı yeni durumun değerini en büyük yapan eylemi seç. Bu seçimin adı açgözlü seçimdir. Politika iterasyonu, değerlendirme ile iyileştirmeyi sırayla tekrarlar.</p>
 
-        <p>Bunun bedeli iki tanedir. "Bu eylem beni nereye götürür?" sorusunu her adımda model P cevapladı; ve ızgara, boyut sayısıyla üstel büyür. Model yoksa değer deneyimden kestirilir. Monte Carlo aynı durumdan koşular yapıp getirilerin ortalamasını alır: yansızdır, ama hatası 1 / √n ile yavaş küçülür ve her kestirim koşunun sonunu bekler.</p>
+        <p><strong>Bu yöntemin iki bedeli.</strong> Birinci bedel modeldir. Model P, "bu eylem hangi duruma götürür" sorusunu cevaplar. Yöntem her adımda modeli kullanır. İkinci bedel tablonun boyutudur. Kare sayısı, durumun boyut sayısıyla üstel artar.</p>
 
-        <p>Zamansal fark sonu beklemez:</p>
+        <p><strong>Monte Carlo.</strong> Model yoksa değer deneyimden kestirilir. Monte Carlo aynı durumdan birçok koşu yapar. Monte Carlo koşuların getirilerinin ortalamasını alır. Bu kestirim yansızdır. Kestirimin hatası 1 / √n oranında küçülür; n koşu sayısıdır. Monte Carlo her koşunun sonunu bekler.</p>
+
+        <p><strong>Zamansal fark.</strong> Zamansal fark koşunun sonunu beklemez:</p>
         <p>V(s) ← V(s) + α [ R + γ V(s′) − V(s) ]</p>
-        <p>Okunuşu: eski tahmini, bir adım sonra görülen hedefe doğru farkın α kadarıyla çek; köşeli parantez zamansal fark hatasıdır. Hedef tablonun kendi tahminine dayanır (bootstrapping); yine de her adımda gerçek ödül R girdiği ve γ &lt; 1 olduğu için tablo doğru değere varır.</p>
+        <p>Okunuşu: eski tahmini hedefe doğru çek. Hedef R + γ V(s′) sayısıdır. Çekme miktarı, farkın α katıdır. Köşeli parantezin içi zamansal fark hatasıdır. Hedef, tablonun kendi tahminini kullanır. Bu kullanımın adı bootstrapping olur. Tablo yine de doğru değere varır. Sebep şudur: her adımda gerçek ödül R hedefe girer ve γ 1'den küçüktür.</p>
 
-        <p>V ile karar vermek hâlâ s′'yi, yani modeli ister. Çare değeri durum ile eylemin çiftine vermektir: Q(s, a), s'de a'yı bir kez yapıp sonra politikayla sürdürmenin beklenen getirisidir. Karar artık bir okumadır, a* = argmax<sub>a</sub> Q(s, a); bedeli kare başına eylem sayısı kadar sayıdır.</p>
+        <p><strong>Eylem değeri Q.</strong> V tablosuyla karar vermek yeni durumu ister. Yeni durumu yalnız model verir. Çözüm, değeri durum ile eylemin çiftine vermektir. Q(s, a) şunun beklenen getirisidir: s durumunda a eylemini bir kez uygula, sonra politikayla devam et. Karar bir okuma olur: a* = argmax<sub>a</sub> Q(s, a). Bedeli şudur: tablo her kare için eylem sayısı kadar sayı tutar.</p>
 
-        <p>Q tablosu da deneyimden öğrenilir:</p>
+        <p><strong>Q-öğrenme.</strong> Q tablosu da deneyimden öğrenilir:</p>
         <p>Q(s, a) ← Q(s, a) + α [ R + γ max<sub>a′</sub> Q(s′, a′) − Q(s, a) ]</p>
-        <p>Okunuşu: denenen hücreyi, ödül artı s′'deki en iyi eylemin değerine doğru çek. max yüzünden en iyi politikanın değeri Q* öğrenilir; kol ise ε-açgözlü davranır, bu yüzden Q-öğrenme politika dışıdır.</p>
+        <p>Okunuşu: denenen eylemin hücresini hedefe doğru çek. Hedef, ödül artı γ çarpı yeni durumun satırındaki en büyük sayıdır. max yüzünden tablo en iyi politikanın değerini öğrenir. Bu değerin simgesi Q* olur. Kol ise ε-açgözlü davranır. Davranış politikası ile hedef politika farklıdır. Bu nedenle Q-öğrenme politika dışıdır (off-policy).</p>
 
-        <p>Keşif, ε olasılıkla rastgele bir eylem denemektir; o olmadan ilk denenen eyleme takılıp öbürlerini hiç öğrenmemek mümkündür. Tablo büyük durum uzayında büyümez; sıradaki adım tabloyu bir fonksiyonla değiştirmektir.</p>
+        <p><strong>Keşif.</strong> Keşif, ε olasılıkla rastgele bir eylem denemektir. Keşif olmazsa kol ilk denediği eyleme takılabilir. Takılan kol öbür eylemlerin değerini hiç öğrenmez.</p>
 
-        <p>Zincir: getiri G → Bellman denklemi → süpürme (model ile) → açgözlü iyileştirme → Monte Carlo (model yok) → zamansal fark → Q(s, a) → Q-öğrenme ve ε keşif.</p>
+        <p><strong>Sınır.</strong> Tablo yöntemi büyük durum uzayında kullanılamaz, çünkü hücre sayısı çok hızlı artar. Sıradaki adım, tablonun yerine bir fonksiyon koymaktır.</p>
+
+        <p><strong>Zincir:</strong> getiri G → Bellman denklemi → politika değerlendirme (model ile) → açgözlü iyileştirme → Monte Carlo (model yok) → zamansal fark → Q(s, a) → Q-öğrenme ve ε ile keşif.</p>
       </div>
     </div>
   </section>
 
-</div>
-<script>
+</div><script>
 (function () {
   var parcalar = Array.prototype.slice.call(document.querySelectorAll('.parca'));
   var sekmeler = document.getElementById('sekmeler');
@@ -1213,32 +1498,32 @@
     { tur: 'Başlangıç', m: '<p>Kare (13, 6): <b>s = (0,275; 0,17)</b>. Altta Q satırı: beş tork, beş boş hücre.</p><p>Doldurulacak hücre: Q(s, +8).</p>' },
     { tur: 'Tork +8', m: '<p>s\'de tork +8 uygulanır. Kol <b>s′ = (0,195; 1,06)</b> durumuna varır: hata azaldı (kol hedefe yaklaştı), hız arttı (tam güçle itildi).</p><p>Bu oku burada model çizdi; amaç tanıdık sayılarla göstermek.</p>' },
     { tur: 'Ödül', m: '<p><b>R = −|0,195| = −0,20</b></p>' },
-    { tur: 'Sonrası', m: '<p>s′\'den sonra dengeli politikayla devam edilir. Bunun değeri 6a haritasından (ara değerle) okunur: <b>V(s′) = −0,45</b>.</p>' },
+    { tur: 'Sonrası', m: '<p>Kol yeni durumdan sonra dengeli politikayla devam eder. Dengeli politikanın değer haritası bu yeni durum için şu sayıyı verir: <b>V(s′) = −0,45</b>.</p>' },
     { tur: 'Hücreye yaz', m: '<p>Q(s, +8) = R + γ V(s′) = −0,20 + 0,9 × (−0,45) = <b>−0,60</b></p><p>"+8\'i bir kez uygula, sonra politikayla devam et" kararının beklenen getirisi.</p>' },
     { tur: 'Satır dolu', m: '<p>Öbür dört hücre aynı yolla dolar: <b>−1,45 · −1,17 · −0,97 · −0,78</b>.</p><p>Eksi tork kolu hedeften uzaklaştırır; hücreleri daha kötü.</p>' },
     { tur: 'Karar', m: '<p>Satırın en büyüğü <b>−0,60</b>, torku <b>+8</b>: a* = argmax<sub>a</sub> Q(s, a) = +8.</p><p>Bu okuma için yalnız alt satır kullanıldı.</p>' }
   ]);
 
   cizimKur('c8b1', [
-    { tur: 'Başlangıç', m: '<p>Bölüm 3430. Kol <b>s = (0,289; 0,07)</b> durumunda; kare (13, 6). Üst satır, tablonun o andaki beş Q sayısı.</p>' },
-    { tur: 'Zar', m: '<p>Zar 0,1 olasılıkla keşif, 0,9 olasılıkla sömürü der. Bu kez <b>sömürü</b>: satırın en büyüğü seçilir.</p><p>En büyük −0,406, torku <b>+8</b>.</p>' },
-    { tur: 'Adım', m: '<p>Motor +8\'i gürültüyle uygular. Kol <b>s′ = (0,247; 0,57)</b> durumuna varır; kare (12, 7). Alt satır o karenin beş Q\'su.</p><p>Ödül <b>R = −0,247</b>.</p>' },
-    { tur: 'max', m: '<p>Hedef için s′ satırının en büyüğü okunur: <b>−0,312</b> (mavi çerçeve).</p><p>Anlamı: "s′\'den sonra en iyi torkla devam edeceğim". Kol o torku henüz uygulamadı; yalnız tablodan okundu.</p>' },
-    { tur: 'Hedef', m: '<p>Hedef = R + γ × max = −0,247 + 0,9 × (−0,312) = <b>−0,527</b></p>' },
-    { tur: 'Fark', m: '<p>Fark = hedef − eski = −0,527 − (−0,406) = <b>−0,1215</b> (dört basamakla; üç basamağa yuvarlanmış sayılarla −0,121 görünür).</p><p>Eksi: +8 bu adımda beklenenden kötü sonuç verdi.</p>' },
-    { tur: 'Yaz', m: '<p>Q(s, +8) ← −0,406 + 0,1 × (−0,1215) = <b>−0,418</b></p><p>Yalnız +8 hücresi değişti. Öbür dört hücre bu adımda denenmedi; onlar hakkında yeni bilgi yok.</p>' }
+    { tur: 'Başlangıç', m: '<p>Bu adım öğrenmenin 3430. bölümünden alınmıştır. Kol <b>s</b> durumundadır: hata 0,289 ve hız 0,07. Bu durum (13, 6) karesinin içindedir.</p><p>Üst satır, (13, 6) karesinin o andaki beş Q sayısını gösterir. Her hücre bir torka aittir.</p>' },
+    { tur: 'Zar', m: '<p>Kol zar atar. Zar 0,1 olasılıkla keşif sonucunu verir. Zar 0,9 olasılıkla sömürü sonucunu verir.</p><p>Bu kez sonuç <b>sömürüdür</b>. Kol satırdaki en büyük sayıyı seçer. En büyük sayı −0,406\'dır ve <b>+8</b> torkuna aittir.</p>' },
+    { tur: 'Adım', m: '<p>Kol +8 torkunu uygular. Motor torka gürültü ekler. Kol yeni duruma varır: <b>s′</b> durumunda hata 0,247 ve hız 0,57\'dir. Yeni durum (12, 7) karesinin içindedir.</p><p>Alt satır, (12, 7) karesinin beş Q sayısını gösterir. Kol ödülü alır: <b>R = −0,247</b>.</p>' },
+    { tur: 'max', m: '<p>Tablo, yeni durumun satırındaki en büyük sayıyı okur. En büyük sayı <b>−0,312</b>\'dir. Mavi çerçeve bu hücreyi gösterir.</p><p>Bu sayının anlamı şudur: "Kol yeni durumdan sonra en iyi torkla devam ederse bu kadar getiri toplar." Kol o torku henüz uygulamadı. Tablo yalnız sayıyı okudu.</p>' },
+    { tur: 'Hedef', m: '<p>Tablo hedefi hesaplar.</p><p>Hedef = ödül + γ × yeni satırın en büyüğü = −0,247 + 0,9 × (−0,312) = <b>−0,527</b></p>' },
+    { tur: 'Fark', m: '<p>Tablo farkı hesaplar.</p><p>Fark = hedef − eski tahmin = −0,527 − (−0,406) = <b>−0,1215</b></p><p>Fark eksidir. +8 torku bu adımda tablonun beklediğinden kötü sonuç vermiştir.</p>' },
+    { tur: 'Yaz', m: '<p>Tablo yeni sayıyı yazar.</p><p>Yeni Q(s, +8) = eski tahmin + α × fark = −0,406 + 0,1 × (−0,1215) = <b>−0,418</b></p><p>Yalnız +8 torkunun hücresi değişti. Kol öbür dört torku bu adımda denemedi. Tablo öbür dört tork hakkında yeni bilgi almadı.</p>' }
   ]);
 
   cizimKur('c8b2', [
-    { tur: 'Başlangıç', m: '<p>Tablo her hücrede <b>−5</b>. ε = 0: kol her adımda satırın en büyüğünü seçer.</p><p>Beş hücre eşit; eşitlikte küçük tork tutulur: <b>0</b>.</p>' },
-    { tur: 'İlk deneme', m: '<p>Bölüm 9: kol bu karede 0 torkunu dener. Ödül <b>R = −0,227</b>, varılan karenin en büyüğü <b>−4,970</b>.</p><p>Hedef = −0,227 + 0,9 × (−4,970) = −4,699. Q(s, 0) ← −5 + 0,1 × (−4,699 − (−5)) = <b>−4,970</b>.</p>' },
-    { tur: 'Takılma', m: '<p>−4,970, −5\'ten büyük. Artık satırın en büyüğü 0\'ın hücresi. Kol bu kareye her gelişinde yine 0\'ı seçer.</p><p>Öbür dört hücre (gri) hiç denenmez; −5\'te donar.</p>' },
-    { tur: '20 000 bölüm', m: '<p>Sonuçta satır: <b>−5 · −5 · −2,011 · −5 · −5</b>. 0\'ın sayısı düzeldi, ama öbürleri hiç öğrenilmedi.</p><p>6b bu karede +8 seçiyordu (turuncu kesikli çerçeve). Keşifsiz kol +8\'in değerini hiç görmedi.</p>' },
-    { tur: 'Bütün tablo', m: '<p>192 karenin <b>137</b>\'sinde yalnız bir tork denendi; 960 hücrenin 366\'sı. Politika 46 karede modelle bulunan en iyi politikayla aynı.</p><p>Getiri <b>−3,03</b>; dengeli politika bile −0,87.</p>' },
-    { tur: 'ε = 0,1', m: '<p>Aynı −5 başlangıcı, ε = 0,1: arada bir rastgele tork denenir; −5\'te donan hücre kalmaz.</p><p>960 hücrenin <b>958</b>\'i denendi; getiri <b>−0,64</b>.</p>' }
+    { tur: 'Başlangıç', m: '<p>Tablonun bütün hücreleri <b>−5</b> sayısıyla başlar. Keşif kapalıdır: ε = 0. Kol her adımda satırdaki en büyük sayının torkunu seçer.</p><p>Beş hücre eşittir. Eşitlik durumunda seçim kuralı mutlak değeri en küçük torku seçer. Bu tork <b>0</b> torkudur.</p>' },
+    { tur: 'İlk deneme', m: '<p>Kol 9. bölümde bu kareye gelir ve 0 torkunu dener. Kol ödülü alır: <b>R = −0,227</b>. Kolun vardığı karenin satırındaki en büyük sayı <b>−4,970</b>\'tir.</p><p>Hedef = −0,227 + 0,9 × (−4,970) = −4,699.</p><p>Yeni Q(s, 0) = −5 + 0,1 × (−4,699 − (−5)) = <b>−4,970</b>.</p>' },
+    { tur: 'Takılma', m: '<p>−4,970 sayısı −5\'ten büyüktür. Satırın en büyük sayısı artık 0 torkunun hücresidir. Kol bu kareye her geldiğinde yine 0 torkunu seçer.</p><p>Gri hücreler öbür dört torka aittir. Kol bu dört torku hiç denemez. Dört hücre −5\'te kalır.</p>' },
+    { tur: '20 000 bölüm', m: '<p>20 000 bölüm sonra satır şöyledir: <b>−5 · −5 · −2,011 · −5 · −5</b>. Tablo 0 torkunun sayısını düzeltti. Tablo öbür dört torkun sayısını hiç öğrenmedi.</p><p>Turuncu kesikli çerçeve, modelle bulunan en iyi politikanın bu karede seçtiği torku gösterir: +8. Keşifsiz kol +8 torkunu hiç denemedi.</p>' },
+    { tur: 'Bütün tablo', m: '<p>Keşifsiz kol 192 karenin <b>137</b>\'sinde yalnız tek bir tork denedi. Kol 960 hücrenin yalnız 366\'sını denedi. Kolun politikası yalnız 46 karede modelle bulunan en iyi politikayla aynı torku seçti.</p><p>Keşifsiz kolun getirisi <b>−3,03</b> oldu. Öğrenmeyen dengeli politikanın getirisi −0,87\'dir.</p>' },
+    { tur: 'ε = 0,1', m: '<p>Şimdi aynı −5 başlangıcını keşifle deniyoruz: ε = 0,1. Kol yaklaşık her on adımın birinde rastgele bir tork dener. Bu nedenle hiçbir hücre −5\'te kalmaz.</p><p>Keşif yapan kol 960 hücrenin <b>958</b>\'ini denedi. Keşif yapan kolun getirisi <b>−0,64</b> oldu.</p>' }
   ]);
 })();
-</script>
+</script><script src="rl-etkilesim-8.js"></script>
 <script src="rl-ortak.js"></script>
 </body>
 </html>
