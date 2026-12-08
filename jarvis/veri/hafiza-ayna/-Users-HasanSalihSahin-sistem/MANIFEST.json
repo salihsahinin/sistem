@@ -1,16 +1,16 @@
 {
  "anahtar": "C--sistem-sistem",
  "kaynak": "C:\\Users\\sasah/.claude/projects/C--sistem-sistem/memory",
- "uretim": "2026-12-02",
+ "uretim": "2026-12-08",
  "karar": "Karar 104 M3 (2026-09-20)",
- "dosya_sayisi": 54,
+ "dosya_sayisi": 55,
  "kaynakta_yok": [],
  "dosyalar": [
   {
    "ad": "MEMORY.md",
-   "sha256": "914436ef64575c0a5cfa3f88fb5ce5aaa96445c3c5c3de4a385c44d867fddaea",
-   "bayt": 8896,
-   "kaynak_mtime": "2026-11-30T15:14:30",
+   "sha256": "8fc85f8c21b15a81fcd6bff1b972333efa5ae15f1c7f3d7674cbe567d7cc0268",
+   "bayt": 9103,
+   "kaynak_mtime": "2026-12-07T18:47:06",
    "durum": "ayna"
   },
   {
@@ -53,6 +53,13 @@
    "sha256": "951fc4e4127f9006f3d0175c56dc819d0374a5060eb49c9c27189e628e753a50",
    "bayt": 1766,
    "kaynak_mtime": "2026-09-22T18:41:43",
+   "durum": "ayna"
+  },
+  {
+   "ad": "feedback-ders-geri-atif-yok.md",
+   "sha256": "1dc1a663fa66ba1ba8064835f044f05f186e1a80df0190f5edcce76965bd62e0",
+   "bayt": 1292,
+   "kaynak_mtime": "2026-12-07T18:47:04",
    "durum": "ayna"
   },
   {

@@ -2,10 +2,10 @@
   "meta": {
     "sema": "akis-graf v1 (Karar 122)",
     "uretici": "durum graf",
-    "tarih": "2026-12-02",
+    "tarih": "2026-12-08",
     "alan": null,
-    "dugum_sayisi": 253,
-    "kenar_sayisi": 426,
+    "dugum_sayisi": 257,
+    "kenar_sayisi": 432,
     "not": "türetilmiş görünüm; kaynak ortak/durum-olay.jsonl; gövde deterministik"
   },
   "dugumler": [
@@ -663,6 +663,24 @@
         221,
         222,
         223
+      ]
+    },
+    {
+      "id": "seans:2026-12-02-jarvis",
+      "tur": "seans",
+      "alan": "jarvis",
+      "etiket": "2026-12-02-jarvis",
+      "ac_ts": "2026-12-02T12:41:53Z",
+      "kapat_ts": "2026-12-08T12:54:17Z",
+      "hedef": "Pekiştirmeli öğrenme dersinde Sayfa 7'den (7a parçası) devam (Salih beyanı 2026-12-02).",
+      "hedef_tutuldu": true,
+      "kayit": "jarvis/raporlar/seans/seans-teslim-2026-12-08-rl-8b-antigravity.json",
+      "ortuk": false,
+      "dokunulan": [
+        223,
+        224,
+        225,
+        226
       ]
     },
     {
@@ -3984,14 +4002,60 @@
       "id": "is:223",
       "tur": "is",
       "alan": "jarvis",
-      "durum": "acik",
+      "durum": "tamam",
       "etiket": "Pekiştirmeli öğrenme dersi: Sayfa 9-12 (klip, metin, adım adım çizim, tutor notu, Sayfa 9-12 defter özeti)",
       "sonraki_eylem": "Salih başlık listesini onaylayınca (öneri: 9 fonksiyon yaklaşımı ve derin Q ağı, 10 politika gradyanı, 11 aktör-eleştirmen, 12 sürekli torklu yöntemler ve tez bağı) işçi ajanla üret; kılavuz cc/film/rl-kisa/isci-ortak.md v2",
       "acilis_ts": "2026-12-02T12:36:46Z",
+      "al_ts": "2026-12-08T12:53:48Z",
+      "bitir_ts": "2026-12-08T12:53:48Z",
+      "oturumlar": [
+        "2026-12-01-jarvis",
+        "2026-12-02-jarvis"
+      ],
+      "sirada": false
+    },
+    {
+      "id": "is:224",
+      "tur": "is",
+      "alan": "jarvis",
+      "durum": "acik",
+      "etiket": "Pekiştirmeli öğrenme dersi: Sayfa 11-12 (politika gradyanı, aktör-eleştirmen) ve Sayfa 9-12 defter özeti; Sayfa 9-10 metnindeki parça numaralı geri atıfların temizlenmesi",
+      "sonraki_eylem": "Salih isteyince işçi ajanla üret; emre geri atıf yasağı yazılır",
+      "acilis_ts": "2026-12-08T12:53:48Z",
       "al_ts": null,
       "bitir_ts": null,
       "oturumlar": [
-        "2026-12-01-jarvis"
+        "2026-12-02-jarvis"
+      ],
+      "sirada": true
+    },
+    {
+      "id": "is:225",
+      "tur": "is",
+      "alan": "jarvis",
+      "durum": "acik",
+      "etiket": "Antigravity harness eşlemesi: gerçek Antigravity oturumunda doğrulama (hook köprüsü, skill, kural, ajan tanımları) ve eksikler (oda modu, graf paneli, Stop büyük harf freni, PostToolUse bağlam ekleme, hareket kütüğü, diğer ajanlar)",
+      "sonraki_eylem": "Salih Antigravity'de jarvis klasöründe yeni konuşmada 'seans başı' dener; çıkan eksik düzeltilir",
+      "acilis_ts": "2026-12-08T12:53:48Z",
+      "al_ts": null,
+      "bitir_ts": null,
+      "oturumlar": [
+        "2026-12-02-jarvis"
+      ],
+      "sirada": true
+    },
+    {
+      "id": "is:226",
+      "tur": "is",
+      "alan": "jarvis",
+      "durum": "acik",
+      "etiket": "Salih pekiştirmeli öğrenme dersinde 8b devam parçasında; kalan: 8b devam, Sayfa 5-8 defter özeti, Sayfa 9-10",
+      "sonraki_eylem": "Lavish ve tutor aktarıcısı açılır; Salih panelden sürdürür",
+      "acilis_ts": "2026-12-08T12:53:48Z",
+      "al_ts": null,
+      "bitir_ts": null,
+      "oturumlar": [
+        "2026-12-02-jarvis"
       ],
       "sirada": true
     },
@@ -5690,6 +5754,11 @@
     },
     {
       "k": "seans:2026-12-01-jarvis",
+      "h": "seans:2026-12-02-jarvis",
+      "tur": "sonra"
+    },
+    {
+      "k": "seans:2026-12-01-jarvis",
       "h": "is:221",
       "tur": "acti"
     },
@@ -5706,6 +5775,26 @@
     {
       "k": "seans:2026-12-01-jarvis",
       "h": "is:220",
+      "tur": "bitirdi"
+    },
+    {
+      "k": "seans:2026-12-02-jarvis",
+      "h": "is:224",
+      "tur": "acti"
+    },
+    {
+      "k": "seans:2026-12-02-jarvis",
+      "h": "is:225",
+      "tur": "acti"
+    },
+    {
+      "k": "seans:2026-12-02-jarvis",
+      "h": "is:226",
+      "tur": "acti"
+    },
+    {
+      "k": "seans:2026-12-02-jarvis",
+      "h": "is:223",
       "tur": "bitirdi"
     },
     {
@@ -6166,6 +6255,11 @@
     {
       "k": "is:220",
       "h": "is:223",
+      "tur": "girdi"
+    },
+    {
+      "k": "is:223",
+      "h": "is:224",
       "tur": "girdi"
     }
   ]
