@@ -1,0 +1,764 @@
+<!doctype html>
+<html lang="tr" data-theme="luxury">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>rl-ders-3: pekiştirmeli öğrenme, kısa film + anlatım (sayfa 9-10 / 12)</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/daisyui@5.5.19/daisyui.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/daisyui@5.5.19/themes.css">
+<script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4.2.4/dist/index.global.js"></script>
+<style>
+  *, *::before, *::after { box-sizing: border-box; }
+  :where(.grid, .flex) > * { min-width: 0; }
+  :where(p, h1, h2, h3, li, td, th, .badge) { overflow-wrap: anywhere; }
+  body { background: var(--color-base-200); }
+  .parca { display: none; }
+  .parca.acik { display: grid; }
+  .anlatim p { line-height: 1.65; }
+  .anlatim .zaman { font-variant-numeric: tabular-nums; }
+  video { width: 100%; border-radius: 0.75rem; background: #101418; display: block; }
+  .terim { border-left: 3px solid var(--color-primary); }
+  .cizim-bag { border-left: 3px solid var(--color-warning); background: color-mix(in oklab, var(--color-warning) 10%, transparent); padding: 0.4rem 0.7rem; border-radius: 0.4rem; font-weight: 600; }
+</style>
+</head>
+<body class="min-h-screen text-base-content">
+<div class="max-w-7xl mx-auto p-4 sm:p-6 space-y-4">
+
+  <header class="flex flex-wrap items-center gap-3">
+    <h1 class="text-xl font-semibold">Pekiştirmeli öğrenme: kısa film + anlatım</h1>
+    <span class="badge badge-primary">sayfa 9-10 / 12 · 7 parça</span>
+    <span class="text-sm opacity-70">Örnek her yerde aynı: iki eklemli kol. Solda klip, sağda klibin anlatmadığı ayrıntı. Soru ve itiraz için sağdaki sohbet panelini ya da metni seçip not bırakmayı kullan.</span>
+  </header>
+
+  <ul class="steps steps-horizontal w-full text-xs sm:text-sm" id="akis">
+    <li class="step step-primary">Klibi izle</li>
+    <li class="step step-primary">Anlatımı oku; sırası gelince soldaki çizime bak</li>
+    <li class="step step-primary">Kontrol sorusunu panelden cevapla</li>
+    <li class="step">"devam" yaz</li>
+  </ul>
+
+  <nav class="flex flex-wrap items-center gap-2" id="gezinti">
+    <button class="btn btn-sm" id="geri">Önceki</button>
+    <div class="join" id="sekmeler"></div>
+    <button class="btn btn-sm btn-primary" id="ileri">Sonraki</button>
+  </nav>
+
+  <section class="parca grid-cols-1 lg:grid-cols-5 gap-4" data-ad="9a · tablo neden yetmez">
+    <div class="lg:col-span-3 space-y-2">
+      <video controls preload="metadata" src="rl-ders-3/09a.mp4"></video>
+      <p class="text-xs opacity-60">Klip 9a · 41 sn · kaynak <code>jarvis/cc/film/rl-kisa/bolum_09.py</code> (sınıf Bolum09a, üç boyutlu sahne) · solda tablo (7b'deki TD(0)), sağda 20 ağırlıklı fonksiyon (9b); ikisi aynı deneyimle, α = 0,1, γ = 0,9; turuncu ağ 6a yüzeyi. Tek güncellemenin derinliği görünsün diye büyütüldü.</p>
+
+      <div class="card bg-base-100 shadow-md" id="c9a1-kutu">
+        <div class="card-body space-y-2" style="min-width:0">
+          <h3 class="font-bold">Çizim 9a-1 · Bir güncelleme kaç kareyi oynatır?</h3>
+          <p class="text-xs opacity-60">Sağdaki "Bir güncelleme kaç kareyi oynatır?" bölümüne ait. 16 × 12 ızgaranın tamamı; yatay açı hatası, dikey hız (yukarı artı). Turuncu çerçeve: kare (14, 8). Sayılar <code>sim.py</code> koşumundan (<code>td_degerlendir</code>, <code>lin_td</code>, 2026-12-02); sade benzetim, deneysel.</p>
+          <svg viewBox="0 0 440 230" style="width:100%;height:auto;max-width:640px" role="img" aria-label="Güncellemenin ayak izi ve dokunulmamış kareler">
+<g fill="currentColor" fill-opacity=".05" stroke="currentColor" stroke-opacity=".18"><rect x="40" y="179" width="22" height="15"/><rect x="40" y="164" width="22" height="15"/><rect x="40" y="149" width="22" height="15"/><rect x="40" y="134" width="22" height="15"/><rect x="40" y="119" width="22" height="15"/><rect x="40" y="104" width="22" height="15"/><rect x="40" y="89" width="22" height="15"/><rect x="40" y="74" width="22" height="15"/><rect x="40" y="59" width="22" height="15"/><rect x="40" y="44" width="22" height="15"/><rect x="40" y="29" width="22" height="15"/><rect x="40" y="14" width="22" height="15"/><rect x="62" y="179" width="22" height="15"/><rect x="62" y="164" width="22" height="15"/><rect x="62" y="149" width="22" height="15"/><rect x="62" y="134" width="22" height="15"/><rect x="62" y="119" width="22" height="15"/><rect x="62" y="104" width="22" height="15"/><rect x="62" y="89" width="22" height="15"/><rect x="62" y="74" width="22" height="15"/><rect x="62" y="59" width="22" height="15"/><rect x="62" y="44" width="22" height="15"/><rect x="62" y="29" width="22" height="15"/><rect x="62" y="14" width="22" height="15"/><rect x="84" y="179" width="22" height="15"/><rect x="84" y="164" width="22" height="15"/><rect x="84" y="149" width="22" height="15"/><rect x="84" y="134" width="22" height="15"/><rect x="84" y="119" width="22" height="15"/><rect x="84" y="104" width="22" height="15"/><rect x="84" y="89" width="22" height="15"/><rect x="84" y="74" width="22" height="15"/><rect x="84" y="59" width="22" height="15"/><rect x="84" y="44" width="22" height="15"/><rect x="84" y="29" width="22" height="15"/><rect x="84" y="14" width="22" height="15"/><rect x="106" y="179" width="22" height="15"/><rect x="106" y="164" width="22" height="15"/><rect x="106" y="149" width="22" height="15"/><rect x="106" y="134" width="22" height="15"/><rect x="106" y="119" width="22" height="15"/><rect x="106" y="104" width="22" height="15"/><rect x="106" y="89" width="22" height="15"/><rect x="106" y="74" width="22" height="15"/><rect x="106" y="59" width="22" height="15"/><rect x="106" y="44" width="22" height="15"/><rect x="106" y="29" width="22" height="15"/><rect x="106" y="14" width="22" height="15"/><rect x="128" y="179" width="22" height="15"/><rect x="128" y="164" width="22" height="15"/><rect x="128" y="149" width="22" height="15"/><rect x="128" y="134" width="22" height="15"/><rect x="128" y="119" width="22" height="15"/><rect x="128" y="104" width="22" height="15"/><rect x="128" y="89" width="22" height="15"/><rect x="128" y="74" width="22" height="15"/><rect x="128" y="59" width="22" height="15"/><rect x="128" y="44" width="22" height="15"/><rect x="128" y="29" width="22" height="15"/><rect x="128" y="14" width="22" height="15"/><rect x="150" y="179" width="22" height="15"/><rect x="150" y="164" width="22" height="15"/><rect x="150" y="149" width="22" height="15"/><rect x="150" y="134" width="22" height="15"/><rect x="150" y="119" width="22" height="15"/><rect x="150" y="104" width="22" height="15"/><rect x="150" y="89" width="22" height="15"/><rect x="150" y="74" width="22" height="15"/><rect x="150" y="59" width="22" height="15"/><rect x="150" y="44" width="22" height="15"/><rect x="150" y="29" width="22" height="15"/><rect x="150" y="14" width="22" height="15"/><rect x="172" y="179" width="22" height="15"/><rect x="172" y="164" width="22" height="15"/><rect x="172" y="149" width="22" height="15"/><rect x="172" y="134" width="22" height="15"/><rect x="172" y="119" width="22" height="15"/><rect x="172" y="104" width="22" height="15"/><rect x="172" y="89" width="22" height="15"/><rect x="172" y="74" width="22" height="15"/><rect x="172" y="59" width="22" height="15"/><rect x="172" y="44" width="22" height="15"/><rect x="172" y="29" width="22" height="15"/><rect x="172" y="14" width="22" height="15"/><rect x="194" y="179" width="22" height="15"/><rect x="194" y="164" width="22" height="15"/><rect x="194" y="149" width="22" height="15"/><rect x="194" y="134" width="22" height="15"/><rect x="194" y="119" width="22" height="15"/><rect x="194" y="104" width="22" height="15"/><rect x="194" y="89" width="22" height="15"/><rect x="194" y="74" width="22" height="15"/><rect x="194" y="59" width="22" height="15"/><rect x="194" y="44" width="22" height="15"/><rect x="194" y="29" width="22" height="15"/><rect x="194" y="14" width="22" height="15"/><rect x="216" y="179" width="22" height="15"/><rect x="216" y="164" width="22" height="15"/><rect x="216" y="149" width="22" height="15"/><rect x="216" y="134" width="22" height="15"/><rect x="216" y="119" width="22" height="15"/><rect x="216" y="104" width="22" height="15"/><rect x="216" y="89" width="22" height="15"/><rect x="216" y="74" width="22" height="15"/><rect x="216" y="59" width="22" height="15"/><rect x="216" y="44" width="22" height="15"/><rect x="216" y="29" width="22" height="15"/><rect x="216" y="14" width="22" height="15"/><rect x="238" y="179" width="22" height="15"/><rect x="238" y="164" width="22" height="15"/><rect x="238" y="149" width="22" height="15"/><rect x="238" y="134" width="22" height="15"/><rect x="238" y="119" width="22" height="15"/><rect x="238" y="104" width="22" height="15"/><rect x="238" y="89" width="22" height="15"/><rect x="238" y="74" width="22" height="15"/><rect x="238" y="59" width="22" height="15"/><rect x="238" y="44" width="22" height="15"/><rect x="238" y="29" width="22" height="15"/><rect x="238" y="14" width="22" height="15"/><rect x="260" y="179" width="22" height="15"/><rect x="260" y="164" width="22" height="15"/><rect x="260" y="149" width="22" height="15"/><rect x="260" y="134" width="22" height="15"/><rect x="260" y="119" width="22" height="15"/><rect x="260" y="104" width="22" height="15"/><rect x="260" y="89" width="22" height="15"/><rect x="260" y="74" width="22" height="15"/><rect x="260" y="59" width="22" height="15"/><rect x="260" y="44" width="22" height="15"/><rect x="260" y="29" width="22" height="15"/><rect x="260" y="14" width="22" height="15"/><rect x="282" y="179" width="22" height="15"/><rect x="282" y="164" width="22" height="15"/><rect x="282" y="149" width="22" height="15"/><rect x="282" y="134" width="22" height="15"/><rect x="282" y="119" width="22" height="15"/><rect x="282" y="104" width="22" height="15"/><rect x="282" y="89" width="22" height="15"/><rect x="282" y="74" width="22" height="15"/><rect x="282" y="59" width="22" height="15"/><rect x="282" y="44" width="22" height="15"/><rect x="282" y="29" width="22" height="15"/><rect x="282" y="14" width="22" height="15"/><rect x="304" y="179" width="22" height="15"/><rect x="304" y="164" width="22" height="15"/><rect x="304" y="149" width="22" height="15"/><rect x="304" y="134" width="22" height="15"/><rect x="304" y="119" width="22" height="15"/><rect x="304" y="104" width="22" height="15"/><rect x="304" y="89" width="22" height="15"/><rect x="304" y="74" width="22" height="15"/><rect x="304" y="59" width="22" height="15"/><rect x="304" y="44" width="22" height="15"/><rect x="304" y="29" width="22" height="15"/><rect x="304" y="14" width="22" height="15"/><rect x="326" y="179" width="22" height="15"/><rect x="326" y="164" width="22" height="15"/><rect x="326" y="149" width="22" height="15"/><rect x="326" y="134" width="22" height="15"/><rect x="326" y="119" width="22" height="15"/><rect x="326" y="104" width="22" height="15"/><rect x="326" y="89" width="22" height="15"/><rect x="326" y="74" width="22" height="15"/><rect x="326" y="59" width="22" height="15"/><rect x="326" y="44" width="22" height="15"/><rect x="326" y="29" width="22" height="15"/><rect x="326" y="14" width="22" height="15"/><rect x="348" y="179" width="22" height="15"/><rect x="348" y="164" width="22" height="15"/><rect x="348" y="149" width="22" height="15"/><rect x="348" y="134" width="22" height="15"/><rect x="348" y="119" width="22" height="15"/><rect x="348" y="104" width="22" height="15"/><rect x="348" y="89" width="22" height="15"/><rect x="348" y="74" width="22" height="15"/><rect x="348" y="59" width="22" height="15"/><rect x="348" y="44" width="22" height="15"/><rect x="348" y="29" width="22" height="15"/><rect x="348" y="14" width="22" height="15"/><rect x="370" y="179" width="22" height="15"/><rect x="370" y="164" width="22" height="15"/><rect x="370" y="149" width="22" height="15"/><rect x="370" y="134" width="22" height="15"/><rect x="370" y="119" width="22" height="15"/><rect x="370" y="104" width="22" height="15"/><rect x="370" y="89" width="22" height="15"/><rect x="370" y="74" width="22" height="15"/><rect x="370" y="59" width="22" height="15"/><rect x="370" y="44" width="22" height="15"/><rect x="370" y="29" width="22" height="15"/><rect x="370" y="14" width="22" height="15"/></g>
+<g data-s="1" data-e="2"><rect x="349" y="60" width="20" height="13" fill="#f97316" fill-opacity="0.90"/></g>
+<g data-s="2" data-e="3"><rect x="195" y="105" width="20" height="13" fill="#f97316" fill-opacity="0.02"/><rect x="195" y="90" width="20" height="13" fill="#f97316" fill-opacity="0.03"/><rect x="195" y="75" width="20" height="13" fill="#f97316" fill-opacity="0.04"/><rect x="195" y="60" width="20" height="13" fill="#f97316" fill-opacity="0.04"/><rect x="195" y="45" width="20" height="13" fill="#f97316" fill-opacity="0.03"/><rect x="195" y="30" width="20" height="13" fill="#f97316" fill-opacity="0.02"/><rect x="217" y="120" width="20" height="13" fill="#f97316" fill-opacity="0.03"/><rect x="217" y="105" width="20" height="13" fill="#f97316" fill-opacity="0.05"/><rect x="217" y="90" width="20" height="13" fill="#f97316" fill-opacity="0.08"/><rect x="217" y="75" width="20" height="13" fill="#f97316" fill-opacity="0.09"/><rect x="217" y="60" width="20" height="13" fill="#f97316" fill-opacity="0.09"/><rect x="217" y="45" width="20" height="13" fill="#f97316" fill-opacity="0.08"/><rect x="217" y="30" width="20" height="13" fill="#f97316" fill-opacity="0.05"/><rect x="217" y="15" width="20" height="13" fill="#f97316" fill-opacity="0.03"/><rect x="239" y="150" width="20" height="13" fill="#f97316" fill-opacity="0.02"/><rect x="239" y="135" width="20" height="13" fill="#f97316" fill-opacity="0.04"/><rect x="239" y="120" width="20" height="13" fill="#f97316" fill-opacity="0.06"/><rect x="239" y="105" width="20" height="13" fill="#f97316" fill-opacity="0.11"/><rect x="239" y="90" width="20" height="13" fill="#f97316" fill-opacity="0.16"/><rect x="239" y="75" width="20" height="13" fill="#f97316" fill-opacity="0.20"/><rect x="239" y="60" width="20" height="13" fill="#f97316" fill-opacity="0.20"/><rect x="239" y="45" width="20" height="13" fill="#f97316" fill-opacity="0.16"/><rect x="239" y="30" width="20" height="13" fill="#f97316" fill-opacity="0.11"/><rect x="239" y="15" width="20" height="13" fill="#f97316" fill-opacity="0.07"/><rect x="261" y="165" width="20" height="13" fill="#f97316" fill-opacity="0.02"/><rect x="261" y="150" width="20" height="13" fill="#f97316" fill-opacity="0.04"/><rect x="261" y="135" width="20" height="13" fill="#f97316" fill-opacity="0.06"/><rect x="261" y="120" width="20" height="13" fill="#f97316" fill-opacity="0.11"/><rect x="261" y="105" width="20" height="13" fill="#f97316" fill-opacity="0.18"/><rect x="261" y="90" width="20" height="13" fill="#f97316" fill-opacity="0.27"/><rect x="261" y="75" width="20" height="13" fill="#f97316" fill-opacity="0.33"/><rect x="261" y="60" width="20" height="13" fill="#f97316" fill-opacity="0.33"/><rect x="261" y="45" width="20" height="13" fill="#f97316" fill-opacity="0.27"/><rect x="261" y="30" width="20" height="13" fill="#f97316" fill-opacity="0.19"/><rect x="261" y="15" width="20" height="13" fill="#f97316" fill-opacity="0.12"/><rect x="283" y="165" width="20" height="13" fill="#f97316" fill-opacity="0.03"/><rect x="283" y="150" width="20" height="13" fill="#f97316" fill-opacity="0.05"/><rect x="283" y="135" width="20" height="13" fill="#f97316" fill-opacity="0.09"/><rect x="283" y="120" width="20" height="13" fill="#f97316" fill-opacity="0.15"/><rect x="283" y="105" width="20" height="13" fill="#f97316" fill-opacity="0.25"/><rect x="283" y="90" width="20" height="13" fill="#f97316" fill-opacity="0.38"/><rect x="283" y="75" width="20" height="13" fill="#f97316" fill-opacity="0.47"/><rect x="283" y="60" width="20" height="13" fill="#f97316" fill-opacity="0.47"/><rect x="283" y="45" width="20" height="13" fill="#f97316" fill-opacity="0.39"/><rect x="283" y="30" width="20" height="13" fill="#f97316" fill-opacity="0.27"/><rect x="283" y="15" width="20" height="13" fill="#f97316" fill-opacity="0.17"/><rect x="305" y="165" width="20" height="13" fill="#f97316" fill-opacity="0.03"/><rect x="305" y="150" width="20" height="13" fill="#f97316" fill-opacity="0.06"/><rect x="305" y="135" width="20" height="13" fill="#f97316" fill-opacity="0.11"/><rect x="305" y="120" width="20" height="13" fill="#f97316" fill-opacity="0.19"/><rect x="305" y="105" width="20" height="13" fill="#f97316" fill-opacity="0.32"/><rect x="305" y="90" width="20" height="13" fill="#f97316" fill-opacity="0.47"/><rect x="305" y="75" width="20" height="13" fill="#f97316" fill-opacity="0.59"/><rect x="305" y="60" width="20" height="13" fill="#f97316" fill-opacity="0.59"/><rect x="305" y="45" width="20" height="13" fill="#f97316" fill-opacity="0.48"/><rect x="305" y="30" width="20" height="13" fill="#f97316" fill-opacity="0.34"/><rect x="305" y="15" width="20" height="13" fill="#f97316" fill-opacity="0.21"/><rect x="327" y="180" width="20" height="13" fill="#f97316" fill-opacity="0.02"/><rect x="327" y="165" width="20" height="13" fill="#f97316" fill-opacity="0.04"/><rect x="327" y="150" width="20" height="13" fill="#f97316" fill-opacity="0.08"/><rect x="327" y="135" width="20" height="13" fill="#f97316" fill-opacity="0.14"/><rect x="327" y="120" width="20" height="13" fill="#f97316" fill-opacity="0.23"/><rect x="327" y="105" width="20" height="13" fill="#f97316" fill-opacity="0.39"/><rect x="327" y="90" width="20" height="13" fill="#f97316" fill-opacity="0.57"/><rect x="327" y="75" width="20" height="13" fill="#f97316" fill-opacity="0.71"/><rect x="327" y="60" width="20" height="13" fill="#f97316" fill-opacity="0.71"/><rect x="327" y="45" width="20" height="13" fill="#f97316" fill-opacity="0.58"/><rect x="327" y="30" width="20" height="13" fill="#f97316" fill-opacity="0.41"/><rect x="327" y="15" width="20" height="13" fill="#f97316" fill-opacity="0.26"/><rect x="349" y="180" width="20" height="13" fill="#f97316" fill-opacity="0.02"/><rect x="349" y="165" width="20" height="13" fill="#f97316" fill-opacity="0.05"/><rect x="349" y="150" width="20" height="13" fill="#f97316" fill-opacity="0.09"/><rect x="349" y="135" width="20" height="13" fill="#f97316" fill-opacity="0.16"/><rect x="349" y="120" width="20" height="13" fill="#f97316" fill-opacity="0.28"/><rect x="349" y="105" width="20" height="13" fill="#f97316" fill-opacity="0.46"/><rect x="349" y="90" width="20" height="13" fill="#f97316" fill-opacity="0.68"/><rect x="349" y="75" width="20" height="13" fill="#f97316" fill-opacity="0.85"/><rect x="349" y="60" width="20" height="13" fill="#f97316" fill-opacity="0.85"/><rect x="349" y="45" width="20" height="13" fill="#f97316" fill-opacity="0.70"/><rect x="349" y="30" width="20" height="13" fill="#f97316" fill-opacity="0.48"/><rect x="349" y="15" width="20" height="13" fill="#f97316" fill-opacity="0.31"/><rect x="371" y="180" width="20" height="13" fill="#f97316" fill-opacity="0.02"/><rect x="371" y="165" width="20" height="13" fill="#f97316" fill-opacity="0.05"/><rect x="371" y="150" width="20" height="13" fill="#f97316" fill-opacity="0.10"/><rect x="371" y="135" width="20" height="13" fill="#f97316" fill-opacity="0.18"/><rect x="371" y="120" width="20" height="13" fill="#f97316" fill-opacity="0.31"/><rect x="371" y="105" width="20" height="13" fill="#f97316" fill-opacity="0.51"/><rect x="371" y="90" width="20" height="13" fill="#f97316" fill-opacity="0.75"/><rect x="371" y="75" width="20" height="13" fill="#f97316" fill-opacity="0.90"/><rect x="371" y="60" width="20" height="13" fill="#f97316" fill-opacity="0.90"/><rect x="371" y="45" width="20" height="13" fill="#f97316" fill-opacity="0.77"/><rect x="371" y="30" width="20" height="13" fill="#f97316" fill-opacity="0.53"/><rect x="371" y="15" width="20" height="13" fill="#f97316" fill-opacity="0.34"/></g>
+<g data-s="3" data-e="4"><rect x="41" y="180" width="20" height="13" fill="#dc2626" fill-opacity="0.62"/><rect x="41" y="165" width="20" height="13" fill="#dc2626" fill-opacity="0.67"/><rect x="41" y="150" width="20" height="13" fill="#dc2626" fill-opacity="0.71"/><rect x="41" y="135" width="20" height="13" fill="#dc2626" fill-opacity="0.65"/><rect x="41" y="120" width="20" height="13" fill="#dc2626" fill-opacity="0.73"/><rect x="41" y="105" width="20" height="13" fill="#dc2626" fill-opacity="0.78"/><rect x="41" y="90" width="20" height="13" fill="#dc2626" fill-opacity="0.85"/><rect x="41" y="75" width="20" height="13" fill="#dc2626" fill-opacity="0.85"/><rect x="41" y="60" width="20" height="13" fill="#dc2626" fill-opacity="0.85"/><rect x="41" y="45" width="20" height="13" fill="#dc2626" fill-opacity="0.85"/><rect x="41" y="30" width="20" height="13" fill="#dc2626" fill-opacity="0.85"/><rect x="41" y="15" width="20" height="13" fill="#dc2626" fill-opacity="0.85"/><rect x="63" y="180" width="20" height="13" fill="#dc2626" fill-opacity="0.50"/><rect x="63" y="165" width="20" height="13" fill="#dc2626" fill-opacity="0.59"/><circle cx="73.0" cy="171.5" r="2.2" fill="currentColor"/><rect x="63" y="150" width="20" height="13" fill="#dc2626" fill-opacity="0.63"/><rect x="63" y="135" width="20" height="13" fill="#dc2626" fill-opacity="0.63"/><rect x="63" y="120" width="20" height="13" fill="#dc2626" fill-opacity="0.70"/><rect x="63" y="105" width="20" height="13" fill="#dc2626" fill-opacity="0.80"/><rect x="63" y="90" width="20" height="13" fill="#dc2626" fill-opacity="0.84"/><rect x="63" y="75" width="20" height="13" fill="#dc2626" fill-opacity="0.85"/><rect x="63" y="60" width="20" height="13" fill="#dc2626" fill-opacity="0.85"/><circle cx="73.0" cy="66.5" r="2.2" fill="currentColor"/><rect x="63" y="45" width="20" height="13" fill="#dc2626" fill-opacity="0.85"/><circle cx="73.0" cy="51.5" r="2.2" fill="currentColor"/><rect x="63" y="30" width="20" height="13" fill="#dc2626" fill-opacity="0.85"/><rect x="63" y="15" width="20" height="13" fill="#dc2626" fill-opacity="0.85"/><rect x="85" y="180" width="20" height="13" fill="#dc2626" fill-opacity="0.37"/><rect x="85" y="165" width="20" height="13" fill="#dc2626" fill-opacity="0.48"/><circle cx="95.0" cy="171.5" r="2.2" fill="currentColor"/><rect x="85" y="150" width="20" height="13" fill="#dc2626" fill-opacity="0.51"/><rect x="85" y="135" width="20" height="13" fill="#dc2626" fill-opacity="0.51"/><rect x="85" y="120" width="20" height="13" fill="#dc2626" fill-opacity="0.53"/><rect x="85" y="105" width="20" height="13" fill="#dc2626" fill-opacity="0.69"/><rect x="85" y="90" width="20" height="13" fill="#dc2626" fill-opacity="0.78"/><circle cx="95.0" cy="96.5" r="2.2" fill="currentColor"/><rect x="85" y="75" width="20" height="13" fill="#dc2626" fill-opacity="0.84"/><circle cx="95.0" cy="81.5" r="2.2" fill="currentColor"/><rect x="85" y="60" width="20" height="13" fill="#dc2626" fill-opacity="0.85"/><circle cx="95.0" cy="66.5" r="2.2" fill="currentColor"/><rect x="85" y="45" width="20" height="13" fill="#dc2626" fill-opacity="0.85"/><circle cx="95.0" cy="51.5" r="2.2" fill="currentColor"/><rect x="85" y="30" width="20" height="13" fill="#dc2626" fill-opacity="0.85"/><circle cx="95.0" cy="36.5" r="2.2" fill="currentColor"/><rect x="85" y="15" width="20" height="13" fill="#dc2626" fill-opacity="0.85"/><rect x="107" y="180" width="20" height="13" fill="#dc2626" fill-opacity="0.27"/><circle cx="117.0" cy="186.5" r="2.2" fill="currentColor"/><rect x="107" y="165" width="20" height="13" fill="#dc2626" fill-opacity="0.32"/><rect x="107" y="150" width="20" height="13" fill="#dc2626" fill-opacity="0.41"/><rect x="107" y="135" width="20" height="13" fill="#dc2626" fill-opacity="0.40"/><rect x="107" y="120" width="20" height="13" fill="#dc2626" fill-opacity="0.39"/><rect x="107" y="105" width="20" height="13" fill="#dc2626" fill-opacity="0.53"/><rect x="107" y="90" width="20" height="13" fill="#dc2626" fill-opacity="0.62"/><rect x="107" y="75" width="20" height="13" fill="#dc2626" fill-opacity="0.70"/><rect x="107" y="60" width="20" height="13" fill="#dc2626" fill-opacity="0.80"/><rect x="107" y="45" width="20" height="13" fill="#dc2626" fill-opacity="0.85"/><circle cx="117.0" cy="51.5" r="2.2" fill="currentColor"/><rect x="107" y="30" width="20" height="13" fill="#dc2626" fill-opacity="0.85"/><rect x="107" y="15" width="20" height="13" fill="#dc2626" fill-opacity="0.85"/><circle cx="117.0" cy="21.5" r="2.2" fill="currentColor"/><rect x="129" y="180" width="20" height="13" fill="#dc2626" fill-opacity="0.22"/><circle cx="139.0" cy="186.5" r="2.2" fill="currentColor"/><rect x="129" y="165" width="20" height="13" fill="#dc2626" fill-opacity="0.27"/><circle cx="139.0" cy="171.5" r="2.2" fill="currentColor"/><rect x="129" y="150" width="20" height="13" fill="#dc2626" fill-opacity="0.27"/><rect x="129" y="135" width="20" height="13" fill="#dc2626" fill-opacity="0.35"/><rect x="129" y="120" width="20" height="13" fill="#dc2626" fill-opacity="0.25"/><rect x="129" y="105" width="20" height="13" fill="#dc2626" fill-opacity="0.36"/><rect x="129" y="90" width="20" height="13" fill="#dc2626" fill-opacity="0.51"/><rect x="129" y="75" width="20" height="13" fill="#dc2626" fill-opacity="0.61"/><circle cx="139.0" cy="81.5" r="2.2" fill="currentColor"/><rect x="129" y="60" width="20" height="13" fill="#dc2626" fill-opacity="0.66"/><rect x="129" y="45" width="20" height="13" fill="#dc2626" fill-opacity="0.84"/><circle cx="139.0" cy="51.5" r="2.2" fill="currentColor"/><rect x="129" y="30" width="20" height="13" fill="#dc2626" fill-opacity="0.85"/><circle cx="139.0" cy="36.5" r="2.2" fill="currentColor"/><rect x="129" y="15" width="20" height="13" fill="#dc2626" fill-opacity="0.85"/><circle cx="139.0" cy="21.5" r="2.2" fill="currentColor"/><rect x="151" y="180" width="20" height="13" fill="#dc2626" fill-opacity="0.28"/><rect x="151" y="165" width="20" height="13" fill="#dc2626" fill-opacity="0.19"/><rect x="151" y="150" width="20" height="13" fill="#dc2626" fill-opacity="0.24"/><circle cx="161.0" cy="156.5" r="2.2" fill="currentColor"/><rect x="151" y="135" width="20" height="13" fill="#dc2626" fill-opacity="0.21"/><rect x="151" y="120" width="20" height="13" fill="#dc2626" fill-opacity="0.17"/><rect x="151" y="105" width="20" height="13" fill="#dc2626" fill-opacity="0.13"/><rect x="151" y="90" width="20" height="13" fill="#dc2626" fill-opacity="0.28"/><rect x="151" y="75" width="20" height="13" fill="#dc2626" fill-opacity="0.50"/><circle cx="161.0" cy="81.5" r="2.2" fill="currentColor"/><rect x="151" y="60" width="20" height="13" fill="#dc2626" fill-opacity="0.54"/><rect x="151" y="45" width="20" height="13" fill="#dc2626" fill-opacity="0.69"/><circle cx="161.0" cy="51.5" r="2.2" fill="currentColor"/><rect x="151" y="30" width="20" height="13" fill="#dc2626" fill-opacity="0.83"/><rect x="151" y="15" width="20" height="13" fill="#dc2626" fill-opacity="0.85"/><circle cx="161.0" cy="21.5" r="2.2" fill="currentColor"/><rect x="173" y="180" width="20" height="13" fill="#dc2626" fill-opacity="0.43"/><circle cx="183.0" cy="186.5" r="2.2" fill="currentColor"/><rect x="173" y="165" width="20" height="13" fill="#dc2626" fill-opacity="0.25"/><rect x="173" y="150" width="20" height="13" fill="#dc2626" fill-opacity="0.19"/><rect x="173" y="135" width="20" height="13" fill="#dc2626" fill-opacity="0.20"/><rect x="173" y="120" width="20" height="13" fill="#dc2626" fill-opacity="0.07"/><rect x="173" y="105" width="20" height="13" fill="#dc2626" fill-opacity="0.05"/><rect x="173" y="90" width="20" height="13" fill="#dc2626" fill-opacity="0.07"/><rect x="173" y="75" width="20" height="13" fill="#dc2626" fill-opacity="0.24"/><rect x="173" y="60" width="20" height="13" fill="#dc2626" fill-opacity="0.43"/><rect x="173" y="45" width="20" height="13" fill="#dc2626" fill-opacity="0.55"/><circle cx="183.0" cy="51.5" r="2.2" fill="currentColor"/><rect x="173" y="30" width="20" height="13" fill="#dc2626" fill-opacity="0.69"/><rect x="173" y="15" width="20" height="13" fill="#dc2626" fill-opacity="0.85"/><rect x="195" y="180" width="20" height="13" fill="#dc2626" fill-opacity="0.57"/><circle cx="205.0" cy="186.5" r="2.2" fill="currentColor"/><rect x="195" y="165" width="20" height="13" fill="#dc2626" fill-opacity="0.40"/><rect x="195" y="150" width="20" height="13" fill="#dc2626" fill-opacity="0.28"/><circle cx="205.0" cy="156.5" r="2.2" fill="currentColor"/><rect x="195" y="135" width="20" height="13" fill="#dc2626" fill-opacity="0.23"/><circle cx="205.0" cy="141.5" r="2.2" fill="currentColor"/><rect x="195" y="120" width="20" height="13" fill="#dc2626" fill-opacity="0.04"/><rect x="195" y="105" width="20" height="13" fill="#dc2626" fill-opacity="0.02"/><rect x="195" y="90" width="20" height="13" fill="#dc2626" fill-opacity="0.05"/><rect x="195" y="75" width="20" height="13" fill="#dc2626" fill-opacity="0.10"/><rect x="195" y="60" width="20" height="13" fill="#dc2626" fill-opacity="0.32"/><rect x="195" y="45" width="20" height="13" fill="#dc2626" fill-opacity="0.38"/><rect x="195" y="30" width="20" height="13" fill="#dc2626" fill-opacity="0.56"/><circle cx="205.0" cy="36.5" r="2.2" fill="currentColor"/><rect x="195" y="15" width="20" height="13" fill="#dc2626" fill-opacity="0.72"/><circle cx="205.0" cy="21.5" r="2.2" fill="currentColor"/><rect x="217" y="180" width="20" height="13" fill="#dc2626" fill-opacity="0.71"/><rect x="217" y="165" width="20" height="13" fill="#dc2626" fill-opacity="0.56"/><circle cx="227.0" cy="171.5" r="2.2" fill="currentColor"/><rect x="217" y="150" width="20" height="13" fill="#dc2626" fill-opacity="0.41"/><circle cx="227.0" cy="156.5" r="2.2" fill="currentColor"/><rect x="217" y="135" width="20" height="13" fill="#dc2626" fill-opacity="0.33"/><circle cx="227.0" cy="141.5" r="2.2" fill="currentColor"/><rect x="217" y="120" width="20" height="13" fill="#dc2626" fill-opacity="0.09"/><rect x="217" y="105" width="20" height="13" fill="#dc2626" fill-opacity="0.04"/><rect x="217" y="90" width="20" height="13" fill="#dc2626" fill-opacity="0.02"/><rect x="217" y="75" width="20" height="13" fill="#dc2626" fill-opacity="0.04"/><rect x="217" y="60" width="20" height="13" fill="#dc2626" fill-opacity="0.23"/><circle cx="227.0" cy="66.5" r="2.2" fill="currentColor"/><rect x="217" y="45" width="20" height="13" fill="#dc2626" fill-opacity="0.24"/><rect x="217" y="30" width="20" height="13" fill="#dc2626" fill-opacity="0.42"/><circle cx="227.0" cy="36.5" r="2.2" fill="currentColor"/><rect x="217" y="15" width="20" height="13" fill="#dc2626" fill-opacity="0.55"/><rect x="239" y="180" width="20" height="13" fill="#dc2626" fill-opacity="0.85"/><circle cx="249.0" cy="186.5" r="2.2" fill="currentColor"/><rect x="239" y="165" width="20" height="13" fill="#dc2626" fill-opacity="0.69"/><rect x="239" y="150" width="20" height="13" fill="#dc2626" fill-opacity="0.55"/><circle cx="249.0" cy="156.5" r="2.2" fill="currentColor"/><rect x="239" y="135" width="20" height="13" fill="#dc2626" fill-opacity="0.39"/><rect x="239" y="120" width="20" height="13" fill="#dc2626" fill-opacity="0.20"/><rect x="239" y="105" width="20" height="13" fill="#dc2626" fill-opacity="0.05"/><rect x="239" y="90" width="20" height="13" fill="#dc2626" fill-opacity="0.03"/><rect x="239" y="75" width="20" height="13" fill="#dc2626" fill-opacity="0.08"/><rect x="239" y="60" width="20" height="13" fill="#dc2626" fill-opacity="0.19"/><rect x="239" y="45" width="20" height="13" fill="#dc2626" fill-opacity="0.20"/><circle cx="249.0" cy="51.5" r="2.2" fill="currentColor"/><rect x="239" y="30" width="20" height="13" fill="#dc2626" fill-opacity="0.27"/><rect x="239" y="15" width="20" height="13" fill="#dc2626" fill-opacity="0.43"/><circle cx="249.0" cy="21.5" r="2.2" fill="currentColor"/><rect x="261" y="180" width="20" height="13" fill="#dc2626" fill-opacity="0.85"/><rect x="261" y="165" width="20" height="13" fill="#dc2626" fill-opacity="0.85"/><circle cx="271.0" cy="171.5" r="2.2" fill="currentColor"/><rect x="261" y="150" width="20" height="13" fill="#dc2626" fill-opacity="0.69"/><circle cx="271.0" cy="156.5" r="2.2" fill="currentColor"/><rect x="261" y="135" width="20" height="13" fill="#dc2626" fill-opacity="0.55"/><circle cx="271.0" cy="141.5" r="2.2" fill="currentColor"/><rect x="261" y="120" width="20" height="13" fill="#dc2626" fill-opacity="0.47"/><rect x="261" y="105" width="20" height="13" fill="#dc2626" fill-opacity="0.28"/><rect x="261" y="90" width="20" height="13" fill="#dc2626" fill-opacity="0.13"/><rect x="261" y="75" width="20" height="13" fill="#dc2626" fill-opacity="0.12"/><rect x="261" y="60" width="20" height="13" fill="#dc2626" fill-opacity="0.25"/><rect x="261" y="45" width="20" height="13" fill="#dc2626" fill-opacity="0.22"/><rect x="261" y="30" width="20" height="13" fill="#dc2626" fill-opacity="0.21"/><rect x="261" y="15" width="20" height="13" fill="#dc2626" fill-opacity="0.29"/><circle cx="271.0" cy="21.5" r="2.2" fill="currentColor"/><rect x="283" y="180" width="20" height="13" fill="#dc2626" fill-opacity="0.85"/><rect x="283" y="165" width="20" height="13" fill="#dc2626" fill-opacity="0.85"/><circle cx="293.0" cy="171.5" r="2.2" fill="currentColor"/><rect x="283" y="150" width="20" height="13" fill="#dc2626" fill-opacity="0.79"/><rect x="283" y="135" width="20" height="13" fill="#dc2626" fill-opacity="0.61"/><rect x="283" y="120" width="20" height="13" fill="#dc2626" fill-opacity="0.55"/><rect x="283" y="105" width="20" height="13" fill="#dc2626" fill-opacity="0.55"/><circle cx="293.0" cy="111.5" r="2.2" fill="currentColor"/><rect x="283" y="90" width="20" height="13" fill="#dc2626" fill-opacity="0.25"/><rect x="283" y="75" width="20" height="13" fill="#dc2626" fill-opacity="0.26"/><rect x="283" y="60" width="20" height="13" fill="#dc2626" fill-opacity="0.30"/><rect x="283" y="45" width="20" height="13" fill="#dc2626" fill-opacity="0.29"/><rect x="283" y="30" width="20" height="13" fill="#dc2626" fill-opacity="0.27"/><circle cx="293.0" cy="36.5" r="2.2" fill="currentColor"/><rect x="283" y="15" width="20" height="13" fill="#dc2626" fill-opacity="0.22"/><circle cx="293.0" cy="21.5" r="2.2" fill="currentColor"/><rect x="305" y="180" width="20" height="13" fill="#dc2626" fill-opacity="0.85"/><circle cx="315.0" cy="186.5" r="2.2" fill="currentColor"/><rect x="305" y="165" width="20" height="13" fill="#dc2626" fill-opacity="0.85"/><rect x="305" y="150" width="20" height="13" fill="#dc2626" fill-opacity="0.85"/><circle cx="315.0" cy="156.5" r="2.2" fill="currentColor"/><rect x="305" y="135" width="20" height="13" fill="#dc2626" fill-opacity="0.80"/><rect x="305" y="120" width="20" height="13" fill="#dc2626" fill-opacity="0.70"/><rect x="305" y="105" width="20" height="13" fill="#dc2626" fill-opacity="0.61"/><rect x="305" y="90" width="20" height="13" fill="#dc2626" fill-opacity="0.47"/><rect x="305" y="75" width="20" height="13" fill="#dc2626" fill-opacity="0.39"/><rect x="305" y="60" width="20" height="13" fill="#dc2626" fill-opacity="0.36"/><rect x="305" y="45" width="20" height="13" fill="#dc2626" fill-opacity="0.41"/><rect x="305" y="30" width="20" height="13" fill="#dc2626" fill-opacity="0.33"/><rect x="305" y="15" width="20" height="13" fill="#dc2626" fill-opacity="0.27"/><circle cx="315.0" cy="21.5" r="2.2" fill="currentColor"/><rect x="327" y="180" width="20" height="13" fill="#dc2626" fill-opacity="0.85"/><circle cx="337.0" cy="186.5" r="2.2" fill="currentColor"/><rect x="327" y="165" width="20" height="13" fill="#dc2626" fill-opacity="0.85"/><rect x="327" y="150" width="20" height="13" fill="#dc2626" fill-opacity="0.85"/><rect x="327" y="135" width="20" height="13" fill="#dc2626" fill-opacity="0.85"/><rect x="327" y="120" width="20" height="13" fill="#dc2626" fill-opacity="0.82"/><rect x="327" y="105" width="20" height="13" fill="#dc2626" fill-opacity="0.70"/><rect x="327" y="90" width="20" height="13" fill="#dc2626" fill-opacity="0.58"/><rect x="327" y="75" width="20" height="13" fill="#dc2626" fill-opacity="0.49"/><rect x="327" y="60" width="20" height="13" fill="#dc2626" fill-opacity="0.56"/><rect x="327" y="45" width="20" height="13" fill="#dc2626" fill-opacity="0.52"/><rect x="327" y="30" width="20" height="13" fill="#dc2626" fill-opacity="0.48"/><circle cx="337.0" cy="36.5" r="2.2" fill="currentColor"/><rect x="327" y="15" width="20" height="13" fill="#dc2626" fill-opacity="0.38"/><circle cx="337.0" cy="21.5" r="2.2" fill="currentColor"/><rect x="349" y="180" width="20" height="13" fill="#dc2626" fill-opacity="0.85"/><rect x="349" y="165" width="20" height="13" fill="#dc2626" fill-opacity="0.85"/><rect x="349" y="150" width="20" height="13" fill="#dc2626" fill-opacity="0.85"/><circle cx="359.0" cy="156.5" r="2.2" fill="currentColor"/><rect x="349" y="135" width="20" height="13" fill="#dc2626" fill-opacity="0.85"/><circle cx="359.0" cy="141.5" r="2.2" fill="currentColor"/><rect x="349" y="120" width="20" height="13" fill="#dc2626" fill-opacity="0.85"/><rect x="349" y="105" width="20" height="13" fill="#dc2626" fill-opacity="0.85"/><rect x="349" y="90" width="20" height="13" fill="#dc2626" fill-opacity="0.73"/><rect x="349" y="75" width="20" height="13" fill="#dc2626" fill-opacity="0.62"/><rect x="349" y="60" width="20" height="13" fill="#dc2626" fill-opacity="0.68"/><rect x="349" y="45" width="20" height="13" fill="#dc2626" fill-opacity="0.65"/><circle cx="359.0" cy="51.5" r="2.2" fill="currentColor"/><rect x="349" y="30" width="20" height="13" fill="#dc2626" fill-opacity="0.59"/><circle cx="359.0" cy="36.5" r="2.2" fill="currentColor"/><rect x="349" y="15" width="20" height="13" fill="#dc2626" fill-opacity="0.52"/><circle cx="359.0" cy="21.5" r="2.2" fill="currentColor"/><rect x="371" y="180" width="20" height="13" fill="#dc2626" fill-opacity="0.85"/><circle cx="381.0" cy="186.5" r="2.2" fill="currentColor"/><rect x="371" y="165" width="20" height="13" fill="#dc2626" fill-opacity="0.85"/><circle cx="381.0" cy="171.5" r="2.2" fill="currentColor"/><rect x="371" y="150" width="20" height="13" fill="#dc2626" fill-opacity="0.85"/><circle cx="381.0" cy="156.5" r="2.2" fill="currentColor"/><rect x="371" y="135" width="20" height="13" fill="#dc2626" fill-opacity="0.85"/><rect x="371" y="120" width="20" height="13" fill="#dc2626" fill-opacity="0.85"/><circle cx="381.0" cy="126.5" r="2.2" fill="currentColor"/><rect x="371" y="105" width="20" height="13" fill="#dc2626" fill-opacity="0.85"/><rect x="371" y="90" width="20" height="13" fill="#dc2626" fill-opacity="0.82"/><rect x="371" y="75" width="20" height="13" fill="#dc2626" fill-opacity="0.85"/><rect x="371" y="60" width="20" height="13" fill="#dc2626" fill-opacity="0.76"/><rect x="371" y="45" width="20" height="13" fill="#dc2626" fill-opacity="0.76"/><circle cx="381.0" cy="51.5" r="2.2" fill="currentColor"/><rect x="371" y="30" width="20" height="13" fill="#dc2626" fill-opacity="0.70"/><circle cx="381.0" cy="36.5" r="2.2" fill="currentColor"/><rect x="371" y="15" width="20" height="13" fill="#dc2626" fill-opacity="0.64"/><circle cx="381.0" cy="21.5" r="2.2" fill="currentColor"/></g>
+<g data-s="4" data-e="5"><rect x="41" y="180" width="20" height="13" fill="#dc2626" fill-opacity="0.27"/><rect x="41" y="165" width="20" height="13" fill="#dc2626" fill-opacity="0.19"/><rect x="41" y="150" width="20" height="13" fill="#dc2626" fill-opacity="0.08"/><rect x="41" y="135" width="20" height="13" fill="#dc2626" fill-opacity="0.00"/><rect x="41" y="120" width="20" height="13" fill="#dc2626" fill-opacity="0.01"/><rect x="41" y="105" width="20" height="13" fill="#dc2626" fill-opacity="0.06"/><rect x="41" y="90" width="20" height="13" fill="#dc2626" fill-opacity="0.13"/><rect x="41" y="75" width="20" height="13" fill="#dc2626" fill-opacity="0.23"/><rect x="41" y="60" width="20" height="13" fill="#dc2626" fill-opacity="0.39"/><rect x="41" y="45" width="20" height="13" fill="#dc2626" fill-opacity="0.59"/><rect x="41" y="30" width="20" height="13" fill="#dc2626" fill-opacity="0.83"/><rect x="41" y="15" width="20" height="13" fill="#dc2626" fill-opacity="0.85"/><rect x="63" y="180" width="20" height="13" fill="#dc2626" fill-opacity="0.16"/><rect x="63" y="165" width="20" height="13" fill="#dc2626" fill-opacity="0.11"/><rect x="63" y="150" width="20" height="13" fill="#dc2626" fill-opacity="0.02"/><rect x="63" y="135" width="20" height="13" fill="#dc2626" fill-opacity="0.06"/><rect x="63" y="120" width="20" height="13" fill="#dc2626" fill-opacity="0.07"/><rect x="63" y="105" width="20" height="13" fill="#dc2626" fill-opacity="0.02"/><rect x="63" y="90" width="20" height="13" fill="#dc2626" fill-opacity="0.04"/><rect x="63" y="75" width="20" height="13" fill="#dc2626" fill-opacity="0.10"/><rect x="63" y="60" width="20" height="13" fill="#dc2626" fill-opacity="0.32"/><rect x="63" y="45" width="20" height="13" fill="#dc2626" fill-opacity="0.55"/><rect x="63" y="30" width="20" height="13" fill="#dc2626" fill-opacity="0.79"/><rect x="63" y="15" width="20" height="13" fill="#dc2626" fill-opacity="0.85"/><rect x="85" y="180" width="20" height="13" fill="#dc2626" fill-opacity="0.06"/><rect x="85" y="165" width="20" height="13" fill="#dc2626" fill-opacity="0.05"/><rect x="85" y="150" width="20" height="13" fill="#dc2626" fill-opacity="0.02"/><rect x="85" y="135" width="20" height="13" fill="#dc2626" fill-opacity="0.08"/><rect x="85" y="120" width="20" height="13" fill="#dc2626" fill-opacity="0.08"/><rect x="85" y="105" width="20" height="13" fill="#dc2626" fill-opacity="0.05"/><rect x="85" y="90" width="20" height="13" fill="#dc2626" fill-opacity="0.01"/><rect x="85" y="75" width="20" height="13" fill="#dc2626" fill-opacity="0.03"/><rect x="85" y="60" width="20" height="13" fill="#dc2626" fill-opacity="0.20"/><rect x="85" y="45" width="20" height="13" fill="#dc2626" fill-opacity="0.47"/><rect x="85" y="30" width="20" height="13" fill="#dc2626" fill-opacity="0.76"/><rect x="85" y="15" width="20" height="13" fill="#dc2626" fill-opacity="0.85"/><rect x="107" y="180" width="20" height="13" fill="#dc2626" fill-opacity="0.03"/><rect x="107" y="165" width="20" height="13" fill="#dc2626" fill-opacity="0.01"/><rect x="107" y="150" width="20" height="13" fill="#dc2626" fill-opacity="0.06"/><rect x="107" y="135" width="20" height="13" fill="#dc2626" fill-opacity="0.10"/><rect x="107" y="120" width="20" height="13" fill="#dc2626" fill-opacity="0.11"/><rect x="107" y="105" width="20" height="13" fill="#dc2626" fill-opacity="0.08"/><rect x="107" y="90" width="20" height="13" fill="#dc2626" fill-opacity="0.06"/><rect x="107" y="75" width="20" height="13" fill="#dc2626" fill-opacity="0.03"/><rect x="107" y="60" width="20" height="13" fill="#dc2626" fill-opacity="0.10"/><rect x="107" y="45" width="20" height="13" fill="#dc2626" fill-opacity="0.35"/><rect x="107" y="30" width="20" height="13" fill="#dc2626" fill-opacity="0.62"/><rect x="107" y="15" width="20" height="13" fill="#dc2626" fill-opacity="0.85"/><rect x="129" y="180" width="20" height="13" fill="#dc2626" fill-opacity="0.05"/><rect x="129" y="165" width="20" height="13" fill="#dc2626" fill-opacity="0.06"/><rect x="129" y="150" width="20" height="13" fill="#dc2626" fill-opacity="0.09"/><rect x="129" y="135" width="20" height="13" fill="#dc2626" fill-opacity="0.12"/><rect x="129" y="120" width="20" height="13" fill="#dc2626" fill-opacity="0.11"/><rect x="129" y="105" width="20" height="13" fill="#dc2626" fill-opacity="0.09"/><rect x="129" y="90" width="20" height="13" fill="#dc2626" fill-opacity="0.08"/><rect x="129" y="75" width="20" height="13" fill="#dc2626" fill-opacity="0.05"/><rect x="129" y="60" width="20" height="13" fill="#dc2626" fill-opacity="0.04"/><rect x="129" y="45" width="20" height="13" fill="#dc2626" fill-opacity="0.27"/><rect x="129" y="30" width="20" height="13" fill="#dc2626" fill-opacity="0.52"/><rect x="129" y="15" width="20" height="13" fill="#dc2626" fill-opacity="0.81"/><rect x="151" y="180" width="20" height="13" fill="#dc2626" fill-opacity="0.04"/><rect x="151" y="165" width="20" height="13" fill="#dc2626" fill-opacity="0.08"/><rect x="151" y="150" width="20" height="13" fill="#dc2626" fill-opacity="0.09"/><rect x="151" y="135" width="20" height="13" fill="#dc2626" fill-opacity="0.09"/><rect x="151" y="120" width="20" height="13" fill="#dc2626" fill-opacity="0.08"/><rect x="151" y="105" width="20" height="13" fill="#dc2626" fill-opacity="0.05"/><rect x="151" y="90" width="20" height="13" fill="#dc2626" fill-opacity="0.03"/><rect x="151" y="75" width="20" height="13" fill="#dc2626" fill-opacity="0.00"/><rect x="151" y="60" width="20" height="13" fill="#dc2626" fill-opacity="0.06"/><rect x="151" y="45" width="20" height="13" fill="#dc2626" fill-opacity="0.25"/><rect x="151" y="30" width="20" height="13" fill="#dc2626" fill-opacity="0.46"/><rect x="151" y="15" width="20" height="13" fill="#dc2626" fill-opacity="0.71"/><rect x="173" y="180" width="20" height="13" fill="#dc2626" fill-opacity="0.19"/><rect x="173" y="165" width="20" height="13" fill="#dc2626" fill-opacity="0.04"/><rect x="173" y="150" width="20" height="13" fill="#dc2626" fill-opacity="0.04"/><rect x="173" y="135" width="20" height="13" fill="#dc2626" fill-opacity="0.05"/><rect x="173" y="120" width="20" height="13" fill="#dc2626" fill-opacity="0.03"/><rect x="173" y="105" width="20" height="13" fill="#dc2626" fill-opacity="0.00"/><rect x="173" y="90" width="20" height="13" fill="#dc2626" fill-opacity="0.02"/><rect x="173" y="75" width="20" height="13" fill="#dc2626" fill-opacity="0.06"/><rect x="173" y="60" width="20" height="13" fill="#dc2626" fill-opacity="0.11"/><rect x="173" y="45" width="20" height="13" fill="#dc2626" fill-opacity="0.23"/><rect x="173" y="30" width="20" height="13" fill="#dc2626" fill-opacity="0.40"/><rect x="173" y="15" width="20" height="13" fill="#dc2626" fill-opacity="0.60"/><rect x="195" y="180" width="20" height="13" fill="#dc2626" fill-opacity="0.32"/><rect x="195" y="165" width="20" height="13" fill="#dc2626" fill-opacity="0.18"/><rect x="195" y="150" width="20" height="13" fill="#dc2626" fill-opacity="0.07"/><rect x="195" y="135" width="20" height="13" fill="#dc2626" fill-opacity="0.03"/><rect x="195" y="120" width="20" height="13" fill="#dc2626" fill-opacity="0.01"/><rect x="195" y="105" width="20" height="13" fill="#dc2626" fill-opacity="0.01"/><rect x="195" y="90" width="20" height="13" fill="#dc2626" fill-opacity="0.03"/><rect x="195" y="75" width="20" height="13" fill="#dc2626" fill-opacity="0.06"/><rect x="195" y="60" width="20" height="13" fill="#dc2626" fill-opacity="0.11"/><rect x="195" y="45" width="20" height="13" fill="#dc2626" fill-opacity="0.18"/><rect x="195" y="30" width="20" height="13" fill="#dc2626" fill-opacity="0.32"/><rect x="195" y="15" width="20" height="13" fill="#dc2626" fill-opacity="0.49"/><rect x="217" y="180" width="20" height="13" fill="#dc2626" fill-opacity="0.43"/><rect x="217" y="165" width="20" height="13" fill="#dc2626" fill-opacity="0.28"/><rect x="217" y="150" width="20" height="13" fill="#dc2626" fill-opacity="0.15"/><rect x="217" y="135" width="20" height="13" fill="#dc2626" fill-opacity="0.09"/><rect x="217" y="120" width="20" height="13" fill="#dc2626" fill-opacity="0.05"/><rect x="217" y="105" width="20" height="13" fill="#dc2626" fill-opacity="0.02"/><rect x="217" y="90" width="20" height="13" fill="#dc2626" fill-opacity="0.00"/><rect x="217" y="75" width="20" height="13" fill="#dc2626" fill-opacity="0.00"/><rect x="217" y="60" width="20" height="13" fill="#dc2626" fill-opacity="0.03"/><rect x="217" y="45" width="20" height="13" fill="#dc2626" fill-opacity="0.08"/><rect x="217" y="30" width="20" height="13" fill="#dc2626" fill-opacity="0.21"/><rect x="217" y="15" width="20" height="13" fill="#dc2626" fill-opacity="0.36"/><rect x="239" y="180" width="20" height="13" fill="#dc2626" fill-opacity="0.53"/><rect x="239" y="165" width="20" height="13" fill="#dc2626" fill-opacity="0.33"/><rect x="239" y="150" width="20" height="13" fill="#dc2626" fill-opacity="0.17"/><rect x="239" y="135" width="20" height="13" fill="#dc2626" fill-opacity="0.05"/><rect x="239" y="120" width="20" height="13" fill="#dc2626" fill-opacity="0.01"/><rect x="239" y="105" width="20" height="13" fill="#dc2626" fill-opacity="0.02"/><rect x="239" y="90" width="20" height="13" fill="#dc2626" fill-opacity="0.03"/><rect x="239" y="75" width="20" height="13" fill="#dc2626" fill-opacity="0.05"/><rect x="239" y="60" width="20" height="13" fill="#dc2626" fill-opacity="0.06"/><rect x="239" y="45" width="20" height="13" fill="#dc2626" fill-opacity="0.04"/><rect x="239" y="30" width="20" height="13" fill="#dc2626" fill-opacity="0.07"/><rect x="239" y="15" width="20" height="13" fill="#dc2626" fill-opacity="0.23"/><rect x="261" y="180" width="20" height="13" fill="#dc2626" fill-opacity="0.60"/><rect x="261" y="165" width="20" height="13" fill="#dc2626" fill-opacity="0.35"/><rect x="261" y="150" width="20" height="13" fill="#dc2626" fill-opacity="0.14"/><rect x="261" y="135" width="20" height="13" fill="#dc2626" fill-opacity="0.04"/><rect x="261" y="120" width="20" height="13" fill="#dc2626" fill-opacity="0.09"/><rect x="261" y="105" width="20" height="13" fill="#dc2626" fill-opacity="0.10"/><rect x="261" y="90" width="20" height="13" fill="#dc2626" fill-opacity="0.10"/><rect x="261" y="75" width="20" height="13" fill="#dc2626" fill-opacity="0.10"/><rect x="261" y="60" width="20" height="13" fill="#dc2626" fill-opacity="0.10"/><rect x="261" y="45" width="20" height="13" fill="#dc2626" fill-opacity="0.07"/><rect x="261" y="30" width="20" height="13" fill="#dc2626" fill-opacity="0.04"/><rect x="261" y="15" width="20" height="13" fill="#dc2626" fill-opacity="0.09"/><rect x="283" y="180" width="20" height="13" fill="#dc2626" fill-opacity="0.69"/><rect x="283" y="165" width="20" height="13" fill="#dc2626" fill-opacity="0.39"/><rect x="283" y="150" width="20" height="13" fill="#dc2626" fill-opacity="0.15"/><rect x="283" y="135" width="20" height="13" fill="#dc2626" fill-opacity="0.09"/><rect x="283" y="120" width="20" height="13" fill="#dc2626" fill-opacity="0.16"/><rect x="283" y="105" width="20" height="13" fill="#dc2626" fill-opacity="0.16"/><rect x="283" y="90" width="20" height="13" fill="#dc2626" fill-opacity="0.14"/><rect x="283" y="75" width="20" height="13" fill="#dc2626" fill-opacity="0.13"/><rect x="283" y="60" width="20" height="13" fill="#dc2626" fill-opacity="0.11"/><rect x="283" y="45" width="20" height="13" fill="#dc2626" fill-opacity="0.07"/><rect x="283" y="30" width="20" height="13" fill="#dc2626" fill-opacity="0.01"/><rect x="283" y="15" width="20" height="13" fill="#dc2626" fill-opacity="0.02"/><rect x="305" y="180" width="20" height="13" fill="#dc2626" fill-opacity="0.82"/><rect x="305" y="165" width="20" height="13" fill="#dc2626" fill-opacity="0.52"/><rect x="305" y="150" width="20" height="13" fill="#dc2626" fill-opacity="0.25"/><rect x="305" y="135" width="20" height="13" fill="#dc2626" fill-opacity="0.01"/><rect x="305" y="120" width="20" height="13" fill="#dc2626" fill-opacity="0.12"/><rect x="305" y="105" width="20" height="13" fill="#dc2626" fill-opacity="0.13"/><rect x="305" y="90" width="20" height="13" fill="#dc2626" fill-opacity="0.11"/><rect x="305" y="75" width="20" height="13" fill="#dc2626" fill-opacity="0.10"/><rect x="305" y="60" width="20" height="13" fill="#dc2626" fill-opacity="0.08"/><rect x="305" y="45" width="20" height="13" fill="#dc2626" fill-opacity="0.01"/><rect x="305" y="30" width="20" height="13" fill="#dc2626" fill-opacity="0.06"/><rect x="305" y="15" width="20" height="13" fill="#dc2626" fill-opacity="0.06"/><rect x="327" y="180" width="20" height="13" fill="#dc2626" fill-opacity="0.85"/><rect x="327" y="165" width="20" height="13" fill="#dc2626" fill-opacity="0.73"/><rect x="327" y="150" width="20" height="13" fill="#dc2626" fill-opacity="0.44"/><rect x="327" y="135" width="20" height="13" fill="#dc2626" fill-opacity="0.17"/><rect x="327" y="120" width="20" height="13" fill="#dc2626" fill-opacity="0.01"/><rect x="327" y="105" width="20" height="13" fill="#dc2626" fill-opacity="0.02"/><rect x="327" y="90" width="20" height="13" fill="#dc2626" fill-opacity="0.03"/><rect x="327" y="75" width="20" height="13" fill="#dc2626" fill-opacity="0.04"/><rect x="327" y="60" width="20" height="13" fill="#dc2626" fill-opacity="0.01"/><rect x="327" y="45" width="20" height="13" fill="#dc2626" fill-opacity="0.06"/><rect x="327" y="30" width="20" height="13" fill="#dc2626" fill-opacity="0.16"/><rect x="327" y="15" width="20" height="13" fill="#dc2626" fill-opacity="0.18"/><rect x="349" y="180" width="20" height="13" fill="#dc2626" fill-opacity="0.85"/><rect x="349" y="165" width="20" height="13" fill="#dc2626" fill-opacity="0.85"/><rect x="349" y="150" width="20" height="13" fill="#dc2626" fill-opacity="0.61"/><rect x="349" y="135" width="20" height="13" fill="#dc2626" fill-opacity="0.38"/><rect x="349" y="120" width="20" height="13" fill="#dc2626" fill-opacity="0.17"/><rect x="349" y="105" width="20" height="13" fill="#dc2626" fill-opacity="0.11"/><rect x="349" y="90" width="20" height="13" fill="#dc2626" fill-opacity="0.07"/><rect x="349" y="75" width="20" height="13" fill="#dc2626" fill-opacity="0.04"/><rect x="349" y="60" width="20" height="13" fill="#dc2626" fill-opacity="0.06"/><rect x="349" y="45" width="20" height="13" fill="#dc2626" fill-opacity="0.14"/><rect x="349" y="30" width="20" height="13" fill="#dc2626" fill-opacity="0.25"/><rect x="349" y="15" width="20" height="13" fill="#dc2626" fill-opacity="0.31"/><rect x="371" y="180" width="20" height="13" fill="#dc2626" fill-opacity="0.85"/><rect x="371" y="165" width="20" height="13" fill="#dc2626" fill-opacity="0.85"/><rect x="371" y="150" width="20" height="13" fill="#dc2626" fill-opacity="0.72"/><rect x="371" y="135" width="20" height="13" fill="#dc2626" fill-opacity="0.52"/><rect x="371" y="120" width="20" height="13" fill="#dc2626" fill-opacity="0.36"/><rect x="371" y="105" width="20" height="13" fill="#dc2626" fill-opacity="0.26"/><rect x="371" y="90" width="20" height="13" fill="#dc2626" fill-opacity="0.19"/><rect x="371" y="75" width="20" height="13" fill="#dc2626" fill-opacity="0.14"/><rect x="371" y="60" width="20" height="13" fill="#dc2626" fill-opacity="0.15"/><rect x="371" y="45" width="20" height="13" fill="#dc2626" fill-opacity="0.24"/><rect x="371" y="30" width="20" height="13" fill="#dc2626" fill-opacity="0.36"/><rect x="371" y="15" width="20" height="13" fill="#dc2626" fill-opacity="0.44"/></g>
+<rect x="348" y="59" width="22" height="15" fill="none" stroke="#f97316" stroke-width="2.5"/>
+
+            <g font-size="10" fill="currentColor" opacity=".6" text-anchor="middle">
+              <text x="216" y="208">açı hatası →</text>
+              <text x="26" y="104" transform="rotate(-90 26 104)">hız →</text>
+            </g>
+            <text data-s="1" data-e="2" x="216" y="224" font-size="11" fill="#f97316" text-anchor="middle">tablo: 1 kare değişti</text>
+            <text data-s="2" data-e="3" x="216" y="224" font-size="11" fill="#f97316" text-anchor="middle">20 ağırlık: 62 kare en az onda bir oranında değişti</text>
+            <text data-s="3" data-e="4" x="216" y="224" font-size="11" fill="#dc2626" text-anchor="middle">tablo, 100 bölüm: 64 kare hiç güncellenmedi (nokta) · ort. fark 0,716</text>
+            <text data-s="4" x="216" y="224" font-size="11" fill="#dc2626" text-anchor="middle">20 ağırlık, 100 bölüm: ort. fark 0,257</text>
+          </svg>
+          <div class="flex items-center gap-2 flex-wrap">
+            <button class="btn btn-sm" id="c9a1-geri">Geri</button>
+            <button class="btn btn-sm btn-primary" id="c9a1-ileri">İleri</button>
+            <span class="badge badge-outline" id="c9a1-sayac"></span>
+            <span class="badge badge-warning" id="c9a1-tur"></span>
+          </div>
+          <div id="c9a1-metin" class="space-y-1" style="min-height:6rem"></div>
+        </div>
+      </div>
+    </div>
+    <div class="lg:col-span-2 card bg-base-100 shadow-md">
+      <div class="card-body anlatim space-y-3">
+        <h2 class="card-title">9a · Tablo neden yetmez, genelleme nedir (generalization)</h2>
+        <p><strong>Klibin gösterdiği:</strong> tabloda bir güncelleme yüzeyde yalnız tek noktayı çeker; az sayıda ağırlıkla çizilen bir yüzeyde aynı güncelleme noktanın çevresini de birlikte çeker, ve aynı deneyimle bu yüzey boşlukları komşulardan doldurur.</p>
+
+        <h3 class="font-bold">Sorun: kare sayısı</h3>
+        <p>Sayfa 7 ve 8'de tek eklemin durum düzlemini 16 × 12 = 192 kareye böldük. Bu yetti: 7b'de 1000. bölümde dokunulmamış kare kalmamıştı.</p>
+        <p>İki eklemli kolda durum dört sayıdır: iki açı hatası, iki hız. Her eklem için aynı çözünürlüğü kullanırsak kare sayısı 192 × 192 = <strong>36 864</strong> olur.</p>
+        <p>Q tablosunda her kareye eylem sayısı kadar hücre düşer. Her eklemin beş torku varsa 5 × 5 = 25 tork çifti; tablo 36 864 × 25 = <strong>921 600</strong> hücre. (8b devamda eksen başına 16 kareyle 1,6 milyon bulmuştuk; burada hız ekseni 12 kare.)</p>
+
+        <h3 class="font-bold">Bir güncelleme kaç kareyi oynatır?</h3>
+        <p>Tabloda bir güncelleme yalnız s'nin düştüğü karenin sayısını değiştirir. Komşu kare, çok benzer bir durum olsa da, hiçbir şey öğrenmez. Kolun hiç uğramadığı kare başlangıç değerinde (0) kalır.</p>
+        <p>Tek eklemde, 7b'deki deneyim akışıyla sayım (192 kareden hiç güncellenmemiş olanlar): 10 bölümde (300 adım) <strong>151</strong> · 100 bölümde (3000 adım) <strong>64</strong> · 300 bölümde <strong>16</strong> · 1000 bölümde 0.</p>
+        <p class="cizim-bag">Şimdi soldaki Çizim 9a-1'i adım adım incele, sonra buradan sürdür.</p>
+        <p>İki eklemde 3000 adım en çok 3000 kareye dokunabilir; bu 36 864 karenin yaklaşık yüzde 8'i. Geri kalan yüzde 92 hiçbir şey bilmez.</p>
+
+        <div class="terim pl-3 space-y-2">
+          <p><strong>Genelleme (generalization):</strong> bir durumdan öğrenileni, görülmemiş ama benzer durumlara taşımak. Tabloda genelleme yoktur: kareler arasında hiçbir bağ yoktur.</p>
+          <p><strong>Fonksiyon yaklaşımı (function approximation):</strong> tabloyu az sayıda ayarlanabilir sayıyla çalışan bir fonksiyonla değiştirmek: V̂(s; w).</p>
+          <p><strong>V̂:</strong> şapka "yaklaşık" demektir; gerçek V değil, onun tahmini. <strong>w:</strong> ağırlıklar (parametreler), fonksiyonun ayarlanan sayıları. Noktalı virgülden sonraki w, "bu fonksiyonun biçimi w'ye bağlı" diye okunur.</p>
+        </div>
+
+        <h3 class="font-bold">Fonksiyonda neden çevresi de iner?</h3>
+        <p>Fonksiyonda bir karenin değeri ayrı bir sayı olarak saklanmaz; ağırlıklardan hesaplanır. Bir ağırlık birçok karenin değerine katılır. Bir güncelleme ağırlıkları oynatınca, o ağırlıklara bağlı bütün karelerin değeri birlikte değişir.</p>
+        <p>Klipteki tek güncelleme kolun kare (14, 8)'e ilk geldiği adımdır (bölüm 72; 7b devamdaki Çizim 7b-2'nin ilk noktası). Tabloda 1 kare değişti. 20 ağırlıklı fonksiyonda 192 karenin <strong>62</strong>'si, s'deki değişimin en az onda biri kadar değişti.</p>
+        <p>Klibin ikinci yarısında iki öğrenici aynı adımları yaşar. 6a yüzeyinden kare başına ortalama fark: 100 bölümde tablo 0,716, fonksiyon 0,257 · 300 bölümde tablo 0,632, fonksiyon 0,125.</p>
+        <p class="text-xs opacity-60">Sayılar <code>sim.py</code> koşumundan (<code>td_degerlendir</code>, <code>lin_td</code>, tohum 7, 2026-12-02); sade benzetim, deneysel.</p>
+
+        <h3 class="font-bold">Kolda karşılığı</h3>
+        <p>Fiziksel kolda "benzer durum benzer değerdedir" varsayımı genelde doğrudur: 0,30 rad hatayla 0,31 rad hata hemen hemen aynı geleceği taşır. Genelleme bu benzerliği kullanır; tablo onu boşa harcar.</p>
+
+        <div class="alert alert-soft alert-info"><span><strong>Kontrol sorusu:</strong> 100 bölüm sonra tabloda hiç güncellenmemiş bir karenin değeri kaçtır, ve bu sayı neden yanlıştır? 20 ağırlıklı fonksiyonda aynı karenin değeri, kol o kareye hiç uğramadığı hâlde neden değişebiliyor? Panele yaz.</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="parca grid-cols-1 lg:grid-cols-5 gap-4" data-ad="9b · doğrusal yaklaşım">
+    <div class="lg:col-span-3 space-y-2">
+      <video controls preload="metadata" src="rl-ders-3/09b.mp4"></video>
+      <p class="text-xs opacity-60">Klip 9b · 40 sn · kaynak <code>jarvis/cc/film/rl-kisa/bolum_09.py</code> (sınıf Bolum09b, üç boyutlu sahne) · 5 × 4 = 20 tümsek, σ<sub>e</sub> = 0,10 rad, σ<sub>w</sub> = 0,667 rad/sn; yarı gradyan TD(0), α = 0,1, γ = 0,9, 5000 bölüm × 30 adım; sarı noktalar ağırlıklar, turuncu ağ 6a yüzeyi</p>
+
+      <div class="card bg-base-100 shadow-md" id="c9b1-kutu">
+        <div class="card-body space-y-2" style="min-width:0">
+          <h3 class="font-bold">Çizim 9b-1 · Tek ağırlık güncellemesi, adım adım</h3>
+          <p class="text-xs opacity-60">Sağdaki "Tek güncelleme, adım adım" bölümüne ait. Solda durum düzleminin parçası (yatay açı hatası, dikey hız) ve s'ye en yakın dört tümseğin merkezi; sağda o dört tümseğin ağırlıkları. Sayılar <code>sim.py</code> koşumundan (<code>lin_td</code>, bölüm 72, 2026-12-02); sade benzetim, deneysel.</p>
+          <svg viewBox="0 0 440 250" style="width:100%;height:auto;max-width:640px" role="img" aria-label="Doğrusal yaklaşımda tek güncelleme">
+            <defs><marker id="c9b1-ok" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#16a34a"/></marker></defs>
+            <rect x="12" y="14" width="190" height="196" fill="currentColor" fill-opacity=".04" stroke="currentColor" stroke-opacity=".3"/>
+            <text x="107" y="226" font-size="10" fill="currentColor" opacity=".6" text-anchor="middle">durum düzlemi (parça)</text>
+            <g fill="#0ea5e9">
+              <circle cx="166" cy="109" r="4"/><circle cx="69" cy="109" r="4"/><circle cx="166" cy="36" r="4"/><circle cx="166" cy="182" r="4"/>
+            </g>
+            <g font-size="10" fill="#0ea5e9" text-anchor="middle">
+              <text x="180" y="98">18</text><text x="69" y="98">14</text><text x="166" y="27">19</text><text x="166" y="200">17</text>
+            </g>
+            <g data-s="1" stroke="#0ea5e9" stroke-dasharray="3 3" stroke-width="1.2">
+              <line x1="135" y1="106" x2="162" y2="109"/><line x1="135" y1="106" x2="73" y2="109"/><line x1="135" y1="106" x2="164" y2="40"/><line x1="135" y1="106" x2="164" y2="178"/>
+            </g>
+            <g data-s="1" font-size="10" fill="#0ea5e9">
+              <text x="172" y="122">0,820</text><text x="76" y="124">0,388</text><text x="172" y="50">0,129</text><text x="172" y="172">0,096</text>
+            </g>
+            <circle cx="135" cy="106" r="5" fill="#f97316"/>
+            <text x="135" y="86" font-size="11" fill="#f97316" text-anchor="middle">s</text>
+            <g data-s="2">
+              <line x1="131" y1="108" x2="105" y2="116" stroke="#16a34a" stroke-width="2.5" marker-end="url(#c9b1-ok)"/>
+              <circle cx="100" cy="118" r="5" fill="#0ea5e9"/>
+              <text x="96" y="140" font-size="11" fill="#0ea5e9" text-anchor="middle">s′</text>
+              <text x="20" y="160" font-size="10" fill="#16a34a">tork −0,29 + gürültü</text>
+              <text x="20" y="174" font-size="10" fill="#eab308">R = −0,265</text>
+            </g>
+            <g font-size="10" fill="currentColor" opacity=".7" text-anchor="middle">
+              <text x="245" y="24">tümsek</text><text x="292" y="24">φ(s)</text><text x="340" y="24">w</text><text x="395" y="24" data-s="5">yeni w</text>
+            </g>
+            <g font-size="12" text-anchor="middle" fill="currentColor">
+              <text x="245" y="44">18</text><text x="245" y="64">14</text><text x="245" y="84">19</text><text x="245" y="104">17</text>
+              <text x="340" y="44">−0,537</text><text x="340" y="64">−0,507</text><text x="340" y="84">−0,049</text><text x="340" y="104">−0,469</text>
+            </g>
+            <g data-s="1" font-size="12" text-anchor="middle" fill="#0ea5e9">
+              <text x="292" y="44">0,820</text><text x="292" y="64">0,388</text><text x="292" y="84">0,129</text><text x="292" y="104">0,096</text>
+            </g>
+            <g data-s="5" font-size="12" font-weight="700" text-anchor="middle" fill="#f97316">
+              <text x="395" y="44">−0,556</text><text x="395" y="64">−0,516</text><text x="395" y="84">−0,052</text><text x="395" y="104">−0,471</text>
+            </g>
+            <text x="222" y="132" font-size="11" fill="#f97316" data-e="6">V̂(s) = w · φ(s) = −0,726</text>
+            <text x="222" y="132" font-size="11" fill="#f97316" data-s="6" font-weight="700">yeni V̂(s) = −0,746</text>
+            <text data-s="3" x="222" y="152" font-size="11" fill="#0ea5e9">V̂(s′) = −0,778</text>
+            <text data-s="3" x="222" y="172" font-size="11" fill="#eab308">hedef = −0,265 + 0,9 × (−0,778) = −0,965</text>
+            <text data-s="4" x="222" y="192" font-size="11" fill="#dc2626">δ = −0,965 − (−0,726) = −0,240</text>
+            <text data-s="5" x="222" y="212" font-size="11" fill="currentColor">Δw = 0,1 × (−0,240) × φ(s)</text>
+            <text data-s="6" x="222" y="232" font-size="11" fill="currentColor" opacity=".8">tablo, aynı adım: 0 → −0,037 · 6a: −0,835</text>
+          </svg>
+          <div class="flex items-center gap-2 flex-wrap">
+            <button class="btn btn-sm" id="c9b1-geri">Geri</button>
+            <button class="btn btn-sm btn-primary" id="c9b1-ileri">İleri</button>
+            <span class="badge badge-outline" id="c9b1-sayac"></span>
+            <span class="badge badge-warning" id="c9b1-tur"></span>
+          </div>
+          <div id="c9b1-metin" class="space-y-1" style="min-height:6rem"></div>
+        </div>
+      </div>
+    </div>
+    <div class="lg:col-span-2 card bg-base-100 shadow-md">
+      <div class="card-body anlatim space-y-3">
+        <h2 class="card-title">9b · Doğrusal yaklaşım ve yarı gradyan zamansal fark (semi-gradient TD)</h2>
+        <p><strong>Klibin gösterdiği:</strong> durum düzlemine serilmiş 20 tümseğin her biri bir ağırlıkla çarpılıp toplanınca bir yüzey çıkar; öğrenme yalnız bu 20 ağırlığı oynatır ve yüzey 6a'nın yüzeyine oturur; tümsekler yanlış seçilince oturmaz.</p>
+
+        <div class="terim pl-3 space-y-2">
+          <p><strong>Özellik (feature) φ<sub>k</sub>(s):</strong> durumdan hesaplanan bir sayı. Bütün özelliklerin listesi φ(s) = (φ<sub>1</sub>(s), …, φ<sub>20</sub>(s)).</p>
+          <p><strong>Tümsek (radyal taban fonksiyonu, radial basis function):</strong> φ<sub>k</sub>(s) = exp( −(e − c<sub>e</sub>)² / (2σ<sub>e</sub>²) − (w − c<sub>w</sub>)² / (2σ<sub>w</sub>²) ). s = (e, w): açı hatası ve hız. (c<sub>e</sub>, c<sub>w</sub>): tümseğin merkezi. σ: genişliği. s merkezdeyse φ<sub>k</sub> = 1; uzaklaştıkça 0'a iner.</p>
+          <p><strong>Doğrusal yaklaşım:</strong> V̂(s; w) = w · φ(s) = Σ<sub>k</sub> w<sub>k</sub> φ<sub>k</sub>(s). "Doğrusal" yüzeyin düz olduğu anlamına gelmez; V̂ ağırlıklara göre doğrusaldır: bir ağırlığı iki katına çıkarmak onun katkısını iki katına çıkarır.</p>
+        </div>
+
+        <p><strong>Bu sayfadaki seçim.</strong> Merkezler: açı hatası ekseninde −0,4 · −0,2 · 0 · 0,2 · 0,4 rad; hız ekseninde −2 · −0,67 · 0,67 · 2 rad/sn. Genişlik komşu merkezler arası uzaklığın yarısı: σ<sub>e</sub> = 0,10 rad, σ<sub>w</sub> = 0,667 rad/sn. Tümseklere 0'dan 19'a numara verdik: k = 4 × (açı sırası) + (hız sırası), sıralar 0'dan sayılır. Örnekte geçen 18 numaralı tümseğin merkezi (0,4; 0,67).</p>
+
+        <div class="terim pl-3 space-y-2">
+          <p><strong>Kural:</strong> w ← w + α δ ∇<sub>w</sub>V̂(s; w) = w + α δ φ(s)</p>
+          <p><strong>δ:</strong> zamansal fark hatası, R + γ V̂(s′; w) − V̂(s; w). 7b'deki köşeli parantezin aynısı; tek fark sayıların tablodan değil fonksiyondan okunması.</p>
+          <p><strong>∇<sub>w</sub>V̂ (gradyan):</strong> her ağırlık biraz artınca V̂(s)'nin ne kadar arttığını gösteren liste. Doğrusal yaklaşımda w<sub>k</sub> bir birim artınca V̂ tam φ<sub>k</sub>(s) kadar artar; bu yüzden gradyan φ(s)'nin kendisidir.</p>
+        </div>
+
+        <p><strong>Neden φ(s) ile çarpılıyor?</strong> Hata s'de görüldü. s'ye yakın tümseğin özelliği büyük; onun ağırlığı çok değişir. Uzak tümseğin özelliği 0'a yakın; ağırlığı hemen hemen hiç değişmez. Düzeltme, s'deki değere ne kadar katkı verdiyse o kadar paylaştırılır.</p>
+        <p><strong>Tablo da bir doğrusal yaklaşımdır.</strong> 192 özellik düşün: s'nin düştüğü kare için 1, öbür 191 kare için 0 (tek-sıcak kodlama, one-hot). O zaman V̂(s) = s'nin karesinin ağırlığı, ve kural yalnız o ağırlığı α δ kadar değiştirir: 7b kuralının ta kendisi. Tümsekler bu 0-1 kutularını yumuşatıp genişletir; genelleme buradan gelir.</p>
+
+        <h3 class="font-bold">Tek güncelleme, adım adım</h3>
+        <p>Kolun kare (14, 8)'e ilk geldiği adım (bölüm 72). 7b devamda tablonun bu karesi ilk kez bu adımda güncellenmişti.</p>
+        <p class="cizim-bag">Şimdi soldaki Çizim 9b-1'i adım adım incele, sonra buradan sürdür.</p>
+        <p>1. Durum <strong>s = (0,337; 0,716)</strong>. Tabloda bu karenin sayısı hâlâ 0. Fonksiyon ise <strong>V̂(s) = −0,726</strong> diyor; bu kareyi hiç görmeden, komşulardan öğrendiğiyle.</p>
+        <p>2. En büyük dört özellik: 0,820 · 0,388 · 0,129 · 0,096 (kalan 16'sının toplamı 0,111). V̂(s)'nin −0,688'i bu dördünden gelir.</p>
+        <p>3. Politika −0,29 tork ister; kol <strong>s′ = (0,265; 0,507)</strong> durumuna varır, <strong>R = −0,265</strong>.</p>
+        <p>4. <strong>V̂(s′) = −0,778</strong>. Hedef: −0,265 + 0,9 × (−0,778) = <strong>−0,965</strong>.</p>
+        <p>5. δ = −0,965 − (−0,726) = <strong>−0,240</strong> (dört basamakla −0,2396; üç basamağa yuvarlanmış sayılarla −0,239 görünür).</p>
+        <p>6. Her ağırlık α δ φ<sub>k</sub> kadar değişir: 18 numara −0,537 → <strong>−0,556</strong>, 14 numara −0,507 → −0,516, öbürleri daha az.</p>
+        <p>7. Yeni <strong>V̂(s) = −0,746</strong>. Değişim α δ Σ φ<sub>k</sub>² = 0,1 × (−0,240) × 0,854 = −0,0205.</p>
+        <p>Aynı adımda tablo: eski 0, hedef −0,371, yeni −0,037. 6a'nın modelle bulduğu değer −0,835. Fonksiyon ilk ziyaretten önce bile doğruya tablodan çok daha yakındı.</p>
+        <p class="text-xs opacity-60">Sayılar <code>sim.py</code> koşumundan (<code>lin_td</code>, <code>td_degerlendir</code>, 2026-12-02); sade benzetim, deneysel.</p>
+
+        <h3 class="font-bold">"Yarı gradyan" adı nereden geliyor?</h3>
+        <p>Hedef R + γ V̂(s′; w) de w'ye bağlıdır. Kaybı ½ δ² diye yazıp tam türev alsaydık, hedefin w'ye bağlı olduğunu da hesaba katardık: ∇(½ δ²) = δ (γ φ(s′) − φ(s)). Biz yalnız V̂(s) kısmının türevini aldık ve hedefi o an için sabit bir sayı gibi tuttuk. Gradyanın bir parçası kullanıldığı için adı yarı gradyandır. Hedef "doğru cevap" rolündedir; onu da oynatmak tahmini doğruya değil, doğruyu tahmine yaklaştırmaya kayar [?]. Sayfa 10'daki hedef ağ bu fikrin devamıdır.</p>
+
+        <div class="alert alert-soft alert-info"><span><strong>Kontrol sorusu:</strong> bu güncellemede 18 numaralı tümseğin ağırlığı −0,0196, 17 numaralınınki yalnız −0,0023 değişti; hata ikisi için aynı δ idi. Fark neden? Tabloyu tek-sıcak özelliklerle yazınca w ← w + α δ φ(s) kuralı neden 7b'deki kurala dönüşür? Panele yaz.</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="parca grid-cols-1 lg:grid-cols-5 gap-4" data-ad="9b devam · tabloyla yarış ve sınır">
+    <div class="lg:col-span-3 space-y-2">
+      <video controls preload="metadata" src="rl-ders-3/09b.mp4"></video>
+      <p class="text-xs opacity-60">Klip 9b (aynı klip; bu parça yeni klip içermez, öğrenme hızını, ayrıntı sınırını ve klibin sonundaki kötü özelliği açar)</p>
+
+      <div class="card bg-base-100 shadow-md" id="c9b2-kutu">
+        <div class="card-body space-y-2" style="min-width:0">
+          <h3 class="font-bold">Çizim 9b-2 · Aynı deneyim, iki öğrenici</h3>
+          <p class="text-xs opacity-60">Sağdaki "Kim önce yaklaşır?" bölümüne ait. Dikey: 6a yüzeyinden kare başına ortalama mutlak fark (aşağı daha iyi). Yatay: bölüm (eşit aralıklı değil). Sayılar <code>sim.py</code> koşumundan (<code>td_degerlendir</code>, <code>lin_td</code>, tohum 7, 2026-12-02); sade benzetim, deneysel.</p>
+          <svg viewBox="0 0 440 215" style="width:100%;height:auto;max-width:640px" role="img" aria-label="Tablo ve doğrusal yaklaşımın öğrenme eğrileri">
+<line x1="50" y1="180" x2="400" y2="180" stroke="currentColor" stroke-opacity=".35"/>
+<line x1="50" y1="25" x2="50" y2="180" stroke="currentColor" stroke-opacity=".35"/>
+<g font-size="10" fill="currentColor" opacity=".6" text-anchor="end"><text x="45" y="183.0">0,0</text><text x="45" y="145.5">0,2</text><text x="45" y="108.0">0,4</text><text x="45" y="70.5">0,6</text><text x="45" y="33.0">0,8</text></g>
+<g font-size="10" fill="currentColor" opacity=".6" text-anchor="middle"><text x="60" y="194">10</text><text x="115" y="194">30</text><text x="170" y="194">100</text><text x="225" y="194">300</text><text x="280" y="194">1000</text><text x="335" y="194">3000</text><text x="390" y="194">5000</text><text x="225" y="210">bölüm</text></g>
+<circle data-s="0" cx="60" cy="34.9" r="4" fill="#dc2626"/>
+<line data-s="0" x1="60" y1="34.9" x2="115" y2="37.5" stroke="#dc2626" stroke-width="2"/>
+<circle data-s="0" cx="115" cy="37.5" r="4" fill="#dc2626"/>
+<line data-s="1" x1="115" y1="37.5" x2="170" y2="45.8" stroke="#dc2626" stroke-width="2"/>
+<circle data-s="1" cx="170" cy="45.8" r="4" fill="#dc2626"/>
+<line data-s="2" x1="170" y1="45.8" x2="225" y2="61.5" stroke="#dc2626" stroke-width="2"/>
+<circle data-s="2" cx="225" cy="61.5" r="4" fill="#dc2626"/>
+<line data-s="3" x1="225" y1="61.5" x2="280" y2="100.7" stroke="#dc2626" stroke-width="2"/>
+<circle data-s="3" cx="280" cy="100.7" r="4" fill="#dc2626"/>
+<line data-s="4" x1="280" y1="100.7" x2="335" y2="152.6" stroke="#dc2626" stroke-width="2"/>
+<circle data-s="4" cx="335" cy="152.6" r="4" fill="#dc2626"/>
+<line data-s="4" x1="335" y1="152.6" x2="390" y2="169.1" stroke="#dc2626" stroke-width="2"/>
+<circle data-s="4" cx="390" cy="169.1" r="4" fill="#dc2626"/>
+<circle data-s="0" cx="60" cy="61.7" r="4" fill="#f97316"/>
+<line data-s="0" x1="60" y1="61.7" x2="115" y2="88.7" stroke="#f97316" stroke-width="2"/>
+<circle data-s="0" cx="115" cy="88.7" r="4" fill="#f97316"/>
+<line data-s="1" x1="115" y1="88.7" x2="170" y2="131.8" stroke="#f97316" stroke-width="2"/>
+<circle data-s="1" cx="170" cy="131.8" r="4" fill="#f97316"/>
+<line data-s="2" x1="170" y1="131.8" x2="225" y2="156.6" stroke="#f97316" stroke-width="2"/>
+<circle data-s="2" cx="225" cy="156.6" r="4" fill="#f97316"/>
+<line data-s="3" x1="225" y1="156.6" x2="280" y2="163.9" stroke="#f97316" stroke-width="2"/>
+<circle data-s="3" cx="280" cy="163.9" r="4" fill="#f97316"/>
+<line data-s="4" x1="280" y1="163.9" x2="335" y2="167.2" stroke="#f97316" stroke-width="2"/>
+<circle data-s="4" cx="335" cy="167.2" r="4" fill="#f97316"/>
+<line data-s="4" x1="335" y1="167.2" x2="390" y2="165.8" stroke="#f97316" stroke-width="2"/>
+<circle data-s="4" cx="390" cy="165.8" r="4" fill="#f97316"/>
+<g data-s="5"><line x1="50" y1="174.6" x2="400" y2="174.6" stroke="#f97316" stroke-dasharray="4 3"/><text x="398" y="170.6" font-size="10" fill="#f97316" text-anchor="end">20 tümseğin en iyi uyumu: 0,029</text></g>
+<g font-size="11"><text x="250" y="40" fill="#dc2626">tablo, 192 sayı</text><text x="250" y="56" fill="#f97316">20 ağırlık</text></g>
+
+          </svg>
+          <div class="flex items-center gap-2 flex-wrap">
+            <button class="btn btn-sm" id="c9b2-geri">Geri</button>
+            <button class="btn btn-sm btn-primary" id="c9b2-ileri">İleri</button>
+            <span class="badge badge-outline" id="c9b2-sayac"></span>
+            <span class="badge badge-warning" id="c9b2-tur"></span>
+          </div>
+          <div id="c9b2-metin" class="space-y-1" style="min-height:5rem"></div>
+        </div>
+      </div>
+    </div>
+    <div class="lg:col-span-2 card bg-base-100 shadow-md">
+      <div class="card-body anlatim space-y-3">
+        <h2 class="card-title">9b devam · Tabloyla yarış, ayrıntı sınırı, kötü özellik</h2>
+        <p><strong>Bu parçanın söylediği tek şey:</strong> az ağırlık hızlı genelleme getirir ama ayrıntıyı sınırlar; ve ne kadar hızlı ve ne kadar iyi öğrenileceğini özelliklerin seçimi belirler.</p>
+
+        <h3 class="font-bold">Kim önce yaklaşır?</h3>
+        <p>İki öğrenici aynı tohumla aynı adımları yaşadı; tek fark değeri nasıl sakladıkları.</p>
+        <p class="cizim-bag">Şimdi soldaki Çizim 9b-2'yi adım adım incele, sonra buradan sürdür.</p>
+        <p>20 ağırlık 300 bölümde (9000 adım) 0,125'e indi. Tablo o düzeyin altına 3000 ile 5000 bölüm arasında indi (3000'de 0,146, 5000'de 0,058).</p>
+        <p>Az veride fonksiyon çok önde, çünkü her güncelleme 60 kadar kareye bilgi taşıyor (9a). Tablonun her karesi kendi deneyimini beklemek zorunda.</p>
+
+        <h3 class="font-bold">Neden sonunda tablo öne geçiyor?</h3>
+        <p>5000 bölümde tablo 0,058, 20 ağırlık 0,076. 20 tümsekle çizilebilecek yüzeyler sınırlıdır. 6a yüzeyine en çok ne kadar yaklaşılabileceğini en küçük kareler uyumuyla ölçtük: ağırlıklar elle en iyi seçilse bile kare başına 0,029 fark kalıyor.</p>
+        <p>Tablonun böyle bir sınırı yok: her kare kendi sayısını tutabilir. Bedeli, her kareyi tek tek ziyaret etmek. Az ağırlıklı fonksiyon bu bedeli ödemez, ama ince ayrıntıyı (ör. hedefin çevresindeki keskin kıvrım) çizemez.</p>
+        <p>Geri kalan farkta iki kaynak daha var, ikisi de 7b'den tanıdık: motor gürültüsü değeri biraz düşürür, sabit α her yeni gürültülü adımda ağırlıkları biraz oynatır.</p>
+
+        <h3 class="font-bold">Kötü özellik</h3>
+        <p>Klibin sonunda tümsekler yalnız açı hatasına bakıyor: 5 tümsek, hız ekseninde sabit. Bu yüzey hız yönünde düz olmak zorunda.</p>
+        <p>Oysa gerçek değer hıza bağlıdır: aynı hatada hedefe doğru hızla gelen kol ile hedeften uzaklaşan kolun geleceği farklıdır. Sonuç: 5000 bölümde fark <strong>0,289</strong>; en küçük kareler uyumu bile <strong>0,255</strong>. Daha çok veri bunu düzeltmez; eksik olan veri değil, özelliktir.</p>
+        <p class="text-xs opacity-60">Sayılar <code>sim.py</code> koşumundan (<code>lin_td</code>, en küçük kareler numpy <code>lstsq</code>, 2026-12-02); sade benzetim, deneysel.</p>
+
+        <h3 class="font-bold">Sınır: özellikleri kim seçecek?</h3>
+        <p>Bu sayfadaki her başarı, tümsekleri doğru yere ve doğru genişlikte koymamıza bağlıydı. Tek eklemde iki boyut var; gözle seçmek kolay.</p>
+        <p>İki eklemde durum dört boyutlu. Eksen başına 5 tümsek koyarsak 5<sup>4</sup> = 625 tümsek gerekir; tümsek sayısı da boyutla üstel büyür. Ayrıca hangi bölgede sık, hangisinde seyrek tümsek gerektiği önceden bilinmez.</p>
+        <p>Sayfa 10'un fikri: özellikleri elle seçmek yerine, özelliklerini de kendisi öğrenen bir fonksiyon kullanmak.</p>
+
+        <div class="alert alert-soft alert-info"><span><strong>Kontrol sorusu:</strong> 5000 bölüm sonunda tablo 0,058, 20 ağırlık 0,076. Daha çok veriyle tablo neden öne geçti? Yalnız açı hatasına bakan özellikler neden hiçbir veri miktarında 6a yüzeyine oturamaz? Panele yaz.</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="parca grid-cols-1 lg:grid-cols-5 gap-4" data-ad="10a · sinir ağı">
+    <div class="lg:col-span-3 space-y-2">
+      <video controls preload="metadata" src="rl-ders-3/10a.mp4"></video>
+      <p class="text-xs opacity-60">Klip 10a · 35 sn · kaynak <code>jarvis/cc/film/rl-kisa/bolum_10.py</code> (sınıf Bolum10a, üç boyutlu sahne), eğitim <code>veri_10_uret.py</code> → <code>veri_10.json</code> · ağ 2 → 32 → 32 → 5, ReLU, 1317 ağırlık; deneyim tekrarı + hedef ağ; ε = 0,1, γ = 0,9, 3000 bölüm × 30 adım, tohum 3; turuncu ağ 8b'nin Q tablosu (20 000 bölüm)</p>
+
+      <div class="card bg-base-100 shadow-md" id="c10a1-kutu">
+        <div class="card-body space-y-2" style="min-width:0">
+          <h3 class="font-bold">Çizim 10a-1 · Ağ bir durumu nasıl beş sayıya çevirir?</h3>
+          <p class="text-xs opacity-60">Sağdaki "Ağın içi, adım adım" bölümüne ait. Daireler birim; her katmanın 32 biriminden 8'i çizildi. Durum: 7b'deki s. Ağ: ana koşunun 250. bölümdeki hâli. Sayılar <code>sim.py</code> koşumundan (<code>Ag.ileri</code>, 2026-12-02); sade benzetim, deneysel.</p>
+          <svg viewBox="0 0 440 240" style="width:100%;height:auto;max-width:640px" role="img" aria-label="Sinir ağının ileri hesabı">
+            <g font-size="10" fill="currentColor" opacity=".6" text-anchor="middle">
+              <text x="40" y="18">giriş</text><text x="150" y="18">gizli katman 1</text><text x="250" y="18">gizli katman 2</text><text x="350" y="18">çıkış</text>
+            </g>
+            <g stroke="currentColor" stroke-opacity=".12">
+              <line x1="40" y1="95" x2="150" y2="35"/><line x1="40" y1="95" x2="150" y2="85"/><line x1="40" y1="95" x2="150" y2="135"/><line x1="40" y1="95" x2="150" y2="185"/>
+              <line x1="40" y1="155" x2="150" y2="35"/><line x1="40" y1="155" x2="150" y2="85"/><line x1="40" y1="155" x2="150" y2="135"/><line x1="40" y1="155" x2="150" y2="185"/>
+              <line x1="150" y1="35" x2="250" y2="60"/><line x1="150" y1="85" x2="250" y2="110"/><line x1="150" y1="135" x2="250" y2="160"/><line x1="150" y1="185" x2="250" y2="210"/>
+              <line x1="150" y1="35" x2="250" y2="160"/><line x1="150" y1="185" x2="250" y2="60"/>
+              <line x1="250" y1="60" x2="350" y2="40"/><line x1="250" y1="110" x2="350" y2="80"/><line x1="250" y1="160" x2="350" y2="120"/><line x1="250" y1="210" x2="350" y2="160"/><line x1="250" y1="110" x2="350" y2="200"/>
+            </g>
+            <g fill="currentColor" fill-opacity=".08" stroke="currentColor" stroke-opacity=".5">
+              <circle cx="40" cy="95" r="9"/><circle cx="40" cy="155" r="9"/>
+              <circle cx="150" cy="35" r="8"/><circle cx="150" cy="60" r="8"/><circle cx="150" cy="85" r="8"/><circle cx="150" cy="110" r="8"/><circle cx="150" cy="135" r="8"/><circle cx="150" cy="160" r="8"/><circle cx="150" cy="185" r="8"/><circle cx="150" cy="210" r="8"/>
+              <circle cx="250" cy="35" r="8"/><circle cx="250" cy="60" r="8"/><circle cx="250" cy="85" r="8"/><circle cx="250" cy="110" r="8"/><circle cx="250" cy="135" r="8"/><circle cx="250" cy="160" r="8"/><circle cx="250" cy="185" r="8"/><circle cx="250" cy="210" r="8"/>
+              <circle cx="350" cy="40" r="9"/><circle cx="350" cy="80" r="9"/><circle cx="350" cy="120" r="9"/><circle cx="350" cy="160" r="9"/><circle cx="350" cy="200" r="9"/>
+            </g>
+            <g font-size="10" fill="currentColor" opacity=".7" text-anchor="end">
+              <text x="27" y="98">e/0,4</text><text x="27" y="158">w/2</text>
+            </g>
+            <g font-size="10" text-anchor="start">
+              <text x="362" y="43" fill="#dc2626">Q(s, −8)</text><text x="362" y="83" fill="#dc2626">Q(s, −4)</text><text x="362" y="123" fill="currentColor">Q(s, 0)</text><text x="362" y="163" fill="#16a34a">Q(s, +4)</text><text x="362" y="203" fill="#16a34a">Q(s, +8)</text>
+            </g>
+            <text data-e="1" x="200" y="232" font-size="11" fill="currentColor" text-anchor="middle">2 → 32 → 32 → 5 · 1317 ağırlık</text>
+            <g data-s="1" font-size="11" font-weight="700" fill="#0ea5e9" text-anchor="middle">
+              <text x="40" y="78">0,816</text><text x="40" y="178">0,465</text>
+            </g>
+            <g data-s="2" data-e="3">
+              <line x1="49" y1="94" x2="142" y2="37" stroke="#16a34a" stroke-width="2.5"/><line x1="49" y1="154" x2="142" y2="38" stroke="#16a34a" stroke-width="2.5"/>
+              <circle cx="150" cy="35" r="8" fill="#16a34a" fill-opacity=".6"/>
+              <text x="95" y="56" font-size="10" fill="#16a34a" text-anchor="middle">1,476</text><text x="104" y="104" font-size="10" fill="#16a34a" text-anchor="middle">1,441</text>
+              <text x="165" y="32" font-size="10" fill="#16a34a">birim 22: z ≈ 2,35 → 2,35</text>
+            </g>
+            <g data-s="3" data-e="4">
+              <line x1="49" y1="96" x2="142" y2="184" stroke="#dc2626" stroke-width="2.5"/><line x1="49" y1="156" x2="142" y2="186" stroke="#dc2626" stroke-width="2.5"/>
+              <circle cx="150" cy="185" r="8" fill="#dc2626" fill-opacity=".35"/>
+              <text x="88" y="132" font-size="10" fill="#dc2626" text-anchor="middle">−1,833</text><text x="96" y="183" font-size="10" fill="#dc2626" text-anchor="middle">−2,145</text>
+              <text x="165" y="205" font-size="10" fill="#dc2626">birim 3: z ≈ −3,54 → 0</text>
+            </g>
+            <g data-s="4" font-size="11" font-weight="700" text-anchor="end" fill="currentColor">
+              <text x="335" y="44">−0,443</text><text x="335" y="84">−0,404</text><text x="335" y="124">−0,196</text><text x="335" y="164">−0,244</text><text x="335" y="204">−0,214</text>
+            </g>
+            <text data-s="4" x="200" y="232" font-size="11" fill="currentColor" text-anchor="middle">bu s için katman 1'in 32 biriminden 12'si açık</text>
+            <g data-s="5"><circle cx="350" cy="120" r="12" fill="none" stroke="#f97316" stroke-width="3"/><text x="362" y="137" font-size="10" fill="#f97316">en büyük → tork 0</text></g>
+          </svg>
+          <div class="flex items-center gap-2 flex-wrap">
+            <button class="btn btn-sm" id="c10a1-geri">Geri</button>
+            <button class="btn btn-sm btn-primary" id="c10a1-ileri">İleri</button>
+            <span class="badge badge-outline" id="c10a1-sayac"></span>
+            <span class="badge badge-warning" id="c10a1-tur"></span>
+          </div>
+          <div id="c10a1-metin" class="space-y-1" style="min-height:6rem"></div>
+        </div>
+      </div>
+    </div>
+    <div class="lg:col-span-2 card bg-base-100 shadow-md">
+      <div class="card-body anlatim space-y-3">
+        <h2 class="card-title">10a · Sinir ağı: özelliklerini kendisi öğrenen fonksiyon (neural network)</h2>
+        <p><strong>Klibin gösterdiği:</strong> bir sinir ağı her durum için beş Q verir; bu Q'ların en büyüğü bir yüzeydir; eğitim boyunca yüzeyin tamamı birlikte biçim değiştirir ve 8b'deki Q tablosunun yüzeyine yaklaşır; yüzeyin rengi ağın politikasıdır.</p>
+
+        <h3 class="font-bold">Yapı taşları</h3>
+        <div class="terim pl-3 space-y-2">
+          <p><strong>Birim (nöron, unit):</strong> birkaç sayı alır, tek sayı verir. Önce girişlerin ağırlıklı toplamını alır: z = w<sub>1</sub> x<sub>1</sub> + w<sub>2</sub> x<sub>2</sub> + … + b. Sonra z'yi bir etkinleştirme fonksiyonundan geçirir.</p>
+          <p><strong>Ağırlık (weight) w ve yanlılık (bias) b:</strong> birimin ayarlanan sayıları. Ağırlık bir girişin ne kadar sayılacağını, yanlılık birimin ne kadar kolay açılacağını belirler. 9a'daki "w" ile aynı rol: fonksiyonun biçimini bunlar belirler.</p>
+          <p><strong>Etkinleştirme (activation) fonksiyonu:</strong> z'ye uygulanan doğrusal olmayan fonksiyon. Burada ReLU: ReLU(z) = max(0, z). z eksi ise birim 0 verir (kapalı); artı ise z'nin kendisini verir.</p>
+          <p><strong>Katman (layer):</strong> aynı girişleri alan birimlerin grubu. Bir katmanın çıkışları bir sonraki katmanın girişleridir. Girişle çıkış arasındaki katmanlara gizli katman denir.</p>
+        </div>
+
+        <h3 class="font-bold">Bu sayfadaki ağ</h3>
+        <p><strong>Giriş:</strong> iki sayı, durumun kendisi. Ölçek benzer olsun diye açı hatası 0,4'e, hız 2'ye bölünür (ızgaranın yarı genişlikleri).</p>
+        <p><strong>İki gizli katman:</strong> her biri 32 birim, ReLU.</p>
+        <p><strong>Çıkış:</strong> beş birim, etkinleştirmesiz. Her biri bir tork seçeneğinin Q'su: Q(s, −8), Q(s, −4), Q(s, 0), Q(s, +4), Q(s, +8).</p>
+        <p>Ayarlanan sayı sayısı 2 × 32 + 32 + 32 × 32 + 32 + 32 × 5 + 5 = <strong>1317</strong>. 8b'deki tablo 960 sayıydı: bu küçük problemde ağ tablodan küçük değil. Kazanç, ağın boyutunun ızgaraya bağlı olmamasıdır (aşağıda, tezle bağ).</p>
+
+        <h3 class="font-bold">Ağın içi, adım adım</h3>
+        <p class="cizim-bag">Şimdi soldaki Çizim 10a-1'i adım adım incele, sonra buradan sürdür.</p>
+        <p>Durum s = (0,326; 0,931) girer; ölçeklenmiş giriş (0,816; 0,465). Birinci katmanda 22 numaralı birimin toplamı yaklaşık 2,35, ReLU'dan aynen geçer. 3 numaralı birimin toplamı yaklaşık −3,54, ReLU onu 0'a indirir. Bu durum için birinci katmanın 32 biriminden 12'si açık.</p>
+        <p>Aynı hesap ikinci katmanda ve çıkışta tekrarlanır. Çıkış: −0,443 · −0,404 · −0,196 · −0,244 · −0,214. En büyüğü tork 0'ın Q'su.</p>
+        <p class="text-xs opacity-60">Sayılar <code>sim.py</code> koşumundan (<code>Ag</code>, <code>ag_q</code>, ana koşunun 250. bölüm kopyası, 2026-12-02); sade benzetim, deneysel. Eğitimin ortasındaki bir ağ; değerler henüz doğru değil.</p>
+
+        <h3 class="font-bold">Neden "özelliklerini kendisi öğrenen"?</h3>
+        <p>Çıkış katmanına bak: her Q, ikinci gizli katmanın 32 sayısının ağırlıklı toplamı. Bu, 9b'deki V̂ = w · φ(s) ile aynı biçim. İkinci gizli katmanın çıkışları ağın özellikleridir: φ(s).</p>
+        <p>9b'de φ(s) elle seçilmiş 20 tümsekti ve sabitti. Burada φ(s), önceki katmanların ağırlıklarıyla birlikte öğrenilir. Eğitim yalnız "özellikleri nasıl toplayayım" sorusunu değil, "hangi özellikleri kullanayım" sorusunu da cevaplar.</p>
+        <p>Geometrik okuyuş: ReLU'lu bir birim durum düzlemini bir doğruyla ikiye böler; bir yanda 0, öbür yanda eğik bir düzlem verir. Ağın yüzeyi bu kırık düzlemlerin üst üste konmasıyla oluşur. Klipte yüzeydeki hafif köşeler bundandır.</p>
+
+        <h3 class="font-bold">Klipte ne oldu?</h3>
+        <p>Ağ 3000 bölüm (90 000 adım) eğitildi. Sonda ana koşunun açgözlü politikası, 192 kare merkezinin <strong>181</strong>'inde 6b'nin torkunu, <strong>170</strong>'inde 8b'deki Q tablosunun torkunu seçiyor. En büyük Q yüzeyi ile 8b tablosunun en büyük Q'su arasında kare başına ortalama fark <strong>0,078</strong>.</p>
+        <p>8b tablosu bu yere 20 000 bölümde (600 000 adım) varmıştı. Karşılaştırma tam adil değil: ağ her adımda 32 örnekle eğitilir (10b), tablo her adımda tek hücre günceller.</p>
+        <p class="text-xs opacity-60">Sayılar <code>veri_10_uret.py</code> koşumundan (<code>dqn_ogren</code>, tohum 3, 2026-12-02); sade benzetim, deneysel.</p>
+
+        <div class="alert alert-soft alert-info"><span><strong>Kontrol sorusu:</strong> ağın çıkış katmanını 9b'deki doğrusal yaklaşıma benzet: burada φ(s) nedir, w nedir? 9b'deki tümseklerden temel farkı ne, ve bu fark iki eklemli kolda neden önemli? Panele yaz.</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="parca grid-cols-1 lg:grid-cols-5 gap-4" data-ad="10a devam · kayıp ve ağırlık itme">
+    <div class="lg:col-span-3 space-y-2">
+      <video controls preload="metadata" src="rl-ders-3/10a.mp4"></video>
+      <p class="text-xs opacity-60">Klip 10a (aynı klip; bu parça yeni klip içermez, klipteki "ağırlıklar biraz itilir" cümlesini tek bir güncellemeyle açar)</p>
+
+      <div class="card bg-base-100 shadow-md" id="c10a2-kutu">
+        <div class="card-body space-y-2" style="min-width:0">
+          <h3 class="font-bold">Çizim 10a-2 · Tek ağ güncellemesi: hedef, kayıp, itme</h3>
+          <p class="text-xs opacity-60">Sağdaki "Tek güncelleme, adım adım" bölümüne ait. Üst satır: ağın s için beş Q'su. Alt satır: hedef ağın s′ için beş Q'su. Ağ: ana koşunun 250. bölüm kopyası; tek örnekle bir düz gradyan adımı, η = 0,01. Sayılar <code>sim.py</code> koşumundan (<code>Ag.gradyan</code>, <code>Ag.sgd</code>, 2026-12-02); sade benzetim, deneysel.</p>
+          <svg viewBox="0 0 440 240" style="width:100%;height:auto;max-width:640px" role="img" aria-label="Sinir ağında tek Q güncellemesi">
+            <g font-size="10" text-anchor="middle">
+              <text x="122" y="20" fill="#dc2626">−8</text><text x="190" y="20" fill="#dc2626">−4</text><text x="258" y="20" fill="currentColor">0</text><text x="326" y="20" fill="#16a34a">+4</text><text x="394" y="20" fill="#16a34a">+8</text>
+            </g>
+            <text x="82" y="44" font-size="11" fill="#f97316" text-anchor="end">Q(s, ·)</text>
+            <g stroke="currentColor" stroke-opacity=".4" fill="currentColor" fill-opacity=".04">
+              <rect x="90" y="26" width="64" height="30"/><rect x="158" y="26" width="64" height="30"/><rect x="226" y="26" width="64" height="30"/><rect x="294" y="26" width="64" height="30"/><rect x="362" y="26" width="64" height="30"/>
+            </g>
+            <g font-size="13" font-weight="700" text-anchor="middle" fill="currentColor" data-e="5">
+              <text x="122" y="46">−0,443</text><text x="190" y="46">−0,404</text><text x="258" y="46">−0,196</text><text x="326" y="46">−0,244</text><text x="394" y="46">−0,214</text>
+            </g>
+            <g font-size="13" font-weight="700" text-anchor="middle" fill="#f97316" data-s="5">
+              <text x="122" y="46">−0,468</text><text x="190" y="46">−0,432</text><text x="258" y="46">−0,339</text><text x="326" y="46">−0,278</text><text x="394" y="46">−0,242</text>
+            </g>
+            <rect data-s="1" x="224" y="24" width="68" height="34" fill="none" stroke="#16a34a" stroke-width="3"/>
+            <text data-s="1" x="90" y="74" font-size="11" fill="#16a34a">açgözlü seçim: tork 0</text>
+            <g data-s="2">
+              <text x="90" y="92" font-size="11" fill="#0ea5e9">kol s′ = (0,213; 0,958) durumuna vardı · R = −0,213</text>
+              <text x="82" y="122" font-size="11" fill="#0ea5e9" text-anchor="end">Q⁻(s′, ·)</text>
+              <g stroke="currentColor" stroke-opacity=".4" fill="currentColor" fill-opacity=".04">
+                <rect x="90" y="104" width="64" height="30"/><rect x="158" y="104" width="64" height="30"/><rect x="226" y="104" width="64" height="30"/><rect x="294" y="104" width="64" height="30"/><rect x="362" y="104" width="64" height="30"/>
+              </g>
+              <g font-size="13" font-weight="700" text-anchor="middle" fill="currentColor">
+                <text x="122" y="124">−0,308</text><text x="190" y="124">−0,279</text><text x="258" y="124">−0,156</text><text x="326" y="124">−0,258</text><text x="394" y="124">−0,396</text>
+              </g>
+              <rect x="224" y="102" width="68" height="34" fill="none" stroke="#0ea5e9" stroke-width="3"/>
+            </g>
+            <text data-s="3" x="90" y="156" font-size="11" fill="#eab308">y = −0,213 + 0,9 × (−0,156) = −0,353</text>
+            <text data-s="4" x="90" y="174" font-size="11" fill="#dc2626">δ = y − Q(s, 0) = −0,156 · kayıp ½ δ² = 0,0122</text>
+            <text data-s="5" x="90" y="192" font-size="11" fill="#f97316">ağırlıklar itildi: Q(s, 0) −0,196 → −0,339; öbür dört Q da indi</text>
+            <text data-s="6" x="90" y="210" font-size="11" fill="currentColor">komşu (0,275; 0,833): Q(·, 0) −0,145 → −0,277</text>
+            <text data-s="6" x="90" y="228" font-size="11" fill="currentColor">uzak (−0,275; −0,833): Q(·, 0) −0,157 → −0,261</text>
+          </svg>
+          <div class="flex items-center gap-2 flex-wrap">
+            <button class="btn btn-sm" id="c10a2-geri">Geri</button>
+            <button class="btn btn-sm btn-primary" id="c10a2-ileri">İleri</button>
+            <span class="badge badge-outline" id="c10a2-sayac"></span>
+            <span class="badge badge-warning" id="c10a2-tur"></span>
+          </div>
+          <div id="c10a2-metin" class="space-y-1" style="min-height:6rem"></div>
+        </div>
+      </div>
+    </div>
+    <div class="lg:col-span-2 card bg-base-100 shadow-md">
+      <div class="card-body anlatim space-y-3">
+        <h2 class="card-title">10a devam · Kayıp ve ağırlıkların itilmesi (loss, gradient step)</h2>
+        <p><strong>Bu parçanın söylediği tek şey:</strong> hedef 8b'deki Q-öğrenme hedefinin aynısıdır; tek fark, sonucun bir tablo hücresine yazılması yerine ağın ağırlıklarının hedefe doğru itilmesidir.</p>
+
+        <div class="terim pl-3 space-y-2">
+          <p><strong>Hedef:</strong> y = R + γ max<sub>a′</sub> Q⁻(s′, a′). 8b'deki hedefle aynı; Q⁻, hedef ağın verdiği Q'dur (10b). Şimdilik "ağın bir kopyası" diye oku.</p>
+          <p><strong>Kayıp (loss):</strong> L = ½ (y − Q(s, a; w))². Tahminin hedeften uzaklığının karesi. Tahmin hedefe eşitse 0; uzaklaştıkça hızla büyür.</p>
+          <p><strong>Gradyan adımı:</strong> w ← w − η ∇<sub>w</sub>L = w + η δ ∇<sub>w</sub>Q(s, a; w). δ = y − Q(s, a), 8b'deki farkın aynısı. η (eta): öğrenme oranı, 8b'deki α'nın karşılığı.</p>
+          <p><strong>∇<sub>w</sub>Q:</strong> her ağırlık biraz artınca Q(s, a)'nın ne kadar arttığı. 9b'de bu liste φ(s) idi; ağda katmanlar boyunca zincir kuralıyla, çıkıştan girişe doğru hesaplanır. Bu hesabın adı geri yayılım (backpropagation).</p>
+        </div>
+
+        <p><strong>8b ile yan yana.</strong> Tabloda: Q(s, a) ← Q(s, a) + α δ. Ağda: w ← w + η δ ∇<sub>w</sub>Q(s, a). İkisinde de aynı δ; tabloda değişen tek hücre, ağda değişen bütün ağırlıklar.</p>
+
+        <h3 class="font-bold">Tek güncelleme, adım adım</h3>
+        <p>Anlaşılsın diye en sade biçim: tek örnek, düz gradyan adımı, η = 0,01. Eğitimin kendisi biraz farklıydı (aşağıda).</p>
+        <p class="cizim-bag">Şimdi soldaki Çizim 10a-2'yi adım adım incele, sonra buradan sürdür.</p>
+        <p>1. s = (0,326; 0,931). Ağın beş Q'su: −0,443 · −0,404 · −0,196 · −0,244 · −0,214. Açgözlü seçim tork 0.</p>
+        <p>2. Kol <strong>s′ = (0,213; 0,958)</strong> durumuna varır, <strong>R = −0,213</strong>. Hedef ağın s′ satırının en büyüğü <strong>−0,156</strong>.</p>
+        <p>3. Hedef y = −0,213 + 0,9 × (−0,156) = <strong>−0,353</strong>.</p>
+        <p>4. δ = −0,353 − (−0,196) = <strong>−0,156</strong> (dört basamakla −0,1563; üç basamağa yuvarlanmış sayılarla −0,157 görünür). Kayıp ½ δ² = <strong>0,0122</strong>.</p>
+        <p>5. Ağırlıklar bir adım itilir. Q(s, 0): −0,196 → <strong>−0,339</strong>.</p>
+        <p class="text-xs opacity-60">Sayılar <code>sim.py</code> koşumundan (<code>Ag.gradyan</code>, <code>Ag.sgd</code>, gürültü tohumu 21, 2026-12-02); sade benzetim, deneysel.</p>
+
+        <h3 class="font-bold">Bir itme, her yerde</h3>
+        <p>Yalnız Q(s, 0) itildi; ama s'deki öbür dört Q da indi (örneğin Q(s, −8): −0,443 → −0,468). Beş çıkış aynı gizli katmanları paylaşır.</p>
+        <p>Komşu durum (0,275; 0,833)'te Q(·, 0) −0,145'ten −0,277'ye, uzaktaki (−0,275; −0,833)'te bile −0,157'den −0,261'e indi. 192 kare merkezinin hepsinde değişim, s'deki değişimin en az onda biri.</p>
+        <p>9b'de aynı tür bir güncelleme 62 kareyi oynatmıştı; bu ağda 192'sini. Genelleme güçlü, ama denetimsiz: bir yeri düzeltmek uzaktaki doğru bir sayıyı bozabilir. 10b'deki iki çarenin sebebi budur.</p>
+
+        <h3 class="font-bold">Eğitimdeki gerçek düzen</h3>
+        <p>Her adımda tek örnek yerine 32 örneklik bir yığın (mini-batch) kullanıldı; kayıp 32 örneğin ortalaması. Adım düz gradyanla değil Adam ile atıldı, öğrenme oranı 0,001. Adam, her ağırlığın adım boyunu o ağırlığın geçmiş gradyanlarına göre ayarlayan yaygın bir gradyan yöntemidir [?]. Fikir aynı: ağırlıkları kaybı azaltan yöne it.</p>
+
+        <div class="alert alert-soft alert-info"><span><strong>Kontrol sorusu:</strong> 8b'deki tabloda bu adım yalnız Q(s, 0) hücresini değiştirirdi. Ağda Q(s, −8) de, uzak bir karenin Q'su da değişti. Neden? Bu ne zaman işe yarar, ne zaman zarar verir? Panele yaz.</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="parca grid-cols-1 lg:grid-cols-5 gap-4" data-ad="10b · kararsızlık ve iki çare">
+    <div class="lg:col-span-3 space-y-2">
+      <video controls preload="metadata" src="rl-ders-3/10b.mp4"></video>
+      <p class="text-xs opacity-60">Klip 10b · 44 sn · kaynak <code>jarvis/cc/film/rl-kisa/bolum_10.py</code> (sınıf Bolum10b), eğitim <code>veri_10_uret.py</code> · yığın 32, bellek 20 000 geçiş, hedef ağ her 500 adımda kopyalanır; kovalama: tek geçiş, düz gradyan, η = 0,01; eğriler: her düzen 5 tohum × 3000 bölüm</p>
+
+      <div class="card bg-base-100 shadow-md" id="c10b1-kutu">
+        <div class="card-body space-y-2" style="min-width:0">
+          <h3 class="font-bold">Çizim 10b-1 · Kaçan hedef, adım adım</h3>
+          <p class="text-xs opacity-60">Sağdaki "Hareketli hedef" bölümüne ait (klibin ortasındaki eğrilerin sayıları). 10a devamdaki geçiş; aynı örnekle art arda gradyan adımı. Sol sütun: hedef güncellenen ağın kendisinden. Sağ sütun: hedef dondurulmuş kopyadan. Sayılar <code>sim.py</code> koşumundan (<code>Ag.sgd</code>, 2026-12-02); sade benzetim, deneysel.</p>
+          <svg viewBox="0 0 440 210" style="width:100%;height:auto;max-width:640px" role="img" aria-label="Hareketli hedef ve dondurulmuş hedef">
+            <g font-size="11" font-weight="700" text-anchor="middle">
+              <text x="180" y="20" fill="#dc2626">hedef: aynı ağ</text><text x="345" y="20" fill="#0ea5e9">hedef: dondurulmuş kopya</text>
+            </g>
+            <g font-size="10" fill="currentColor" opacity=".7" text-anchor="middle">
+              <text x="145" y="38">Q(s, 0)</text><text x="215" y="38">y</text><text x="310" y="38">Q(s, 0)</text><text x="380" y="38">y</text>
+            </g>
+            <line x1="20" y1="44" x2="425" y2="44" stroke="currentColor" stroke-opacity=".25"/>
+            <g font-size="11" fill="currentColor" opacity=".7">
+              <text x="20" y="64">adım 0</text><text data-s="1" x="20" y="92">adım 1</text><text data-s="2" x="20" y="120">adım 2</text><text data-s="3" x="20" y="148">adım 5</text>
+            </g>
+            <g font-size="12" font-weight="700" text-anchor="middle">
+              <g fill="#f97316"><text x="145" y="64">−0,196</text><text x="310" y="64">−0,196</text></g>
+              <g fill="#eab308"><text x="215" y="64">−0,353</text><text x="380" y="64">−0,353</text></g>
+              <g data-s="1"><text x="145" y="92" fill="#f97316">−0,339</text><text x="215" y="92" fill="#dc2626">−0,466</text><text x="310" y="92" fill="#f97316">−0,339</text><text x="380" y="92" fill="#eab308">−0,353</text></g>
+              <g data-s="2"><text x="145" y="120" fill="#f97316">−0,455</text><text x="215" y="120" fill="#dc2626">−0,488</text><text x="310" y="120" fill="#f97316">−0,351</text><text x="380" y="120" fill="#eab308">−0,353</text></g>
+              <g data-s="3"><text x="145" y="148" fill="#f97316">−0,494</text><text x="215" y="148" fill="#dc2626">−0,495</text><text x="310" y="148" fill="#f97316">−0,353</text><text x="380" y="148" fill="#eab308">−0,353</text></g>
+            </g>
+            <g data-s="4" font-size="11">
+              <text x="20" y="178" fill="#dc2626">sol: hedef −0,353'ten −0,495'e kaçtı (0,142)</text>
+              <text x="20" y="198" fill="#0ea5e9">sağ: hedef yerinde durdu; Q ona vardı</text>
+            </g>
+          </svg>
+          <div class="flex items-center gap-2 flex-wrap">
+            <button class="btn btn-sm" id="c10b1-geri">Geri</button>
+            <button class="btn btn-sm btn-primary" id="c10b1-ileri">İleri</button>
+            <span class="badge badge-outline" id="c10b1-sayac"></span>
+            <span class="badge badge-warning" id="c10b1-tur"></span>
+          </div>
+          <div id="c10b1-metin" class="space-y-1" style="min-height:5rem"></div>
+        </div>
+      </div>
+    </div>
+    <div class="lg:col-span-2 card bg-base-100 shadow-md">
+      <div class="card-body anlatim space-y-3">
+        <h2 class="card-title">10b · Neden kararsız, iki çare: deneyim tekrarı ve hedef ağ (experience replay, target network)</h2>
+        <p><strong>Klibin gösterdiği:</strong> art arda gelen adımlar durum düzleminin dar bir şeridinde toplanır, bellekten rastgele çekilen adımlar düzleme yayılır; hedef güncellenen ağın kendisinden okunursa ağ itildikçe hedef de kaçar, dondurulmuş kopyadan okunursa durur; iki çareyle eğitilen ağın öğrenme eğrileri daha yüksek ve birbirine daha yakın biter.</p>
+
+        <p><strong>Önce neden.</strong> 10a devamda gördük: ağın bir yerine yapılan itme her yeri oynatır. Tabloda bu sorun yoktu. Ağda iki kaynaktan kararsızlık doğar.</p>
+
+        <h3 class="font-bold">1. Ardışık adımlar birbirine bağımlı</h3>
+        <p>Kolun art arda attığı adımlar birbirine benzer: aynı bölgede, aynı yolun üstünde. Klipte son 32 adım bir iki yolun üzerinde dizilmiş.</p>
+        <p>Ağ yalnız bunlarla eğitilirse bir süre hep aynı bölgeye uyar. İtme her yeri oynattığı için, o sırada görmediği bölgelerde daha önce öğrendiğini bozar. Sonra kol başka bölgeye geçer, aynı şey ters yönde olur.</p>
+        <div class="terim pl-3 space-y-2">
+          <p><strong>Deneyim tekrarı (experience replay):</strong> her geçiş (s, a, R, s′) bir belleğe yazılır; burada son 20 000 geçiş tutulur. Her adımda ağ, bellekten rastgele seçilen 32 geçişle eğitilir. Yığın düzlemin her yerinden gelir; bir geçiş birçok kez kullanılır.</p>
+        </div>
+
+        <h3 class="font-bold">2. Hareketli hedef</h3>
+        <p>Hedef y = R + γ max Q(s′, ·), Q'yu veren ağın kendisinden hesaplanırsa, ağ Q(s, a)'yı hedefe doğru ittiğinde Q(s′, ·) de kayar; çünkü s′ çoğu kez s'ye yakındır ve aynı ağırlıkları paylaşır. Hedef, kovalayanın her adımında yer değiştirir.</p>
+        <p class="cizim-bag">Şimdi soldaki Çizim 10b-1'i adım adım incele, sonra buradan sürdür.</p>
+        <p>Tek bir geçişte bile hedef ilk adımda −0,353'ten −0,466'ya kaydı ve 5. adımda −0,495'te durdu: 0,142'lik bir kayma. Bu tek örnekte yine bir yere oturdu. Eğitimde ise binlerce geçiş aynı ağırlıkları birbirine bağlı biçimde çeker; kaymalar birikebilir.</p>
+        <div class="terim pl-3 space-y-2">
+          <p><strong>Hedef ağ (target network):</strong> ağın ağırlıklarının bir kopyası, w⁻. Hedefteki max Q bu kopyadan okunur: y = R + γ max<sub>a′</sub> Q(s′, a′; w⁻). Kopya burada her 500 adımda bir güncel ağdan yenilenir, arada donuk kalır.</p>
+          <p>9b'deki yarı gradyan fikrinin güçlü hâlidir: orada hedef yalnız türevlenmiyordu; burada bir süre hiç kımıldamaz.</p>
+        </div>
+        <p class="text-xs opacity-60">Sayılar <code>sim.py</code> koşumundan (<code>Ag.sgd</code>, 2026-12-02); sade benzetim, deneysel.</p>
+
+        <div class="alert alert-soft alert-info"><span><strong>Kontrol sorusu:</strong> kovalamada Q(s, 0)'ı itmek neden y'yi de kaydırdı? Ardışık 32 adımlık bir yığın, bellekten rastgele çekilen 32 adımlık yığından neden daha zararlıdır? Panele yaz.</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="parca grid-cols-1 lg:grid-cols-5 gap-4" data-ad="10b devam · sonuç ve tez">
+    <div class="lg:col-span-3 space-y-2">
+      <video controls preload="metadata" src="rl-ders-3/10b.mp4"></video>
+      <p class="text-xs opacity-60">Klip 10b (aynı klip; bu parça yeni klip içermez, klibin sonundaki öğrenme eğrilerini dört düzenle açar)</p>
+
+      <div class="card bg-base-100 shadow-md" id="c10b2-kutu">
+        <div class="card-body space-y-2" style="min-width:0">
+          <h3 class="font-bold">Çizim 10b-2 · Dört düzen, beş tohum</h3>
+          <p class="text-xs opacity-60">Sağdaki "Dört düzen" bölümüne ait. Çubuk: 3000 bölüm sonunda 192 kare merkezinin kaçında 6b ile aynı tork (5 tohumun ortalaması). Dikey çizgi: 5 tohumun en küçüğü ile en büyüğü. Sayılar <code>veri_10_uret.py</code> koşumundan (<code>dqn_ogren</code>, tohum 1-5, 2026-12-02); sade benzetim, deneysel.</p>
+          <svg viewBox="0 0 440 225" style="width:100%;height:auto;max-width:640px" role="img" aria-label="Dört eğitim düzeninin sonuçları">
+<line x1="50" y1="190" x2="420" y2="190" stroke="currentColor" stroke-opacity=".35"/>
+<line x1="50" y1="25" x2="50" y2="190" stroke="currentColor" stroke-opacity=".35"/>
+<g font-size="10" fill="currentColor" opacity=".6" text-anchor="end"><text x="45" y="193.0">100</text><text x="45" y="149.5">125</text><text x="45" y="106.0">150</text><text x="45" y="62.6">175</text><text x="45" y="33.0">192</text></g>
+<line x1="50" y1="30.0" x2="420" y2="30.0" stroke="currentColor" stroke-opacity=".2" stroke-dasharray="3 3"/>
+<g data-s="0"><rect x="75" y="74.5" width="50" height="115.5" fill="#dc2626" fill-opacity=".55"/><line x1="100" y1="49.1" x2="100" y2="96.1" stroke="currentColor" stroke-width="1.5"/><line x1="93" y1="49.1" x2="107" y2="49.1" stroke="currentColor" stroke-width="1.5"/><line x1="93" y1="96.1" x2="107" y2="96.1" stroke="currentColor" stroke-width="1.5"/><text x="100" y="43.1" font-size="11" font-weight="700" fill="#dc2626" text-anchor="middle">166,4</text><text x="100" y="204" font-size="10" fill="#dc2626" text-anchor="middle">çaresiz</text></g>
+<g data-s="4"><circle cx="100" cy="109.7" r="4.5" fill="none" stroke="#dc2626" stroke-width="2"/></g>
+<g data-s="1"><rect x="165" y="50.9" width="50" height="139.1" fill="#f97316" fill-opacity=".55"/><line x1="190" y1="49.1" x2="190" y2="54.3" stroke="currentColor" stroke-width="1.5"/><line x1="183" y1="49.1" x2="197" y2="49.1" stroke="currentColor" stroke-width="1.5"/><line x1="183" y1="54.3" x2="197" y2="54.3" stroke="currentColor" stroke-width="1.5"/><text x="190" y="43.1" font-size="11" font-weight="700" fill="#f97316" text-anchor="middle">180,0</text><text x="190" y="204" font-size="10" fill="#f97316" text-anchor="middle">yalnız tekrar</text></g>
+<g data-s="4"><circle cx="190" cy="135.7" r="4.5" fill="none" stroke="#f97316" stroke-width="2"/></g>
+<g data-s="2"><rect x="255" y="76.3" width="50" height="113.7" fill="#0ea5e9" fill-opacity=".55"/><line x1="280" y1="56.1" x2="280" y2="110.0" stroke="currentColor" stroke-width="1.5"/><line x1="273" y1="56.1" x2="287" y2="56.1" stroke="currentColor" stroke-width="1.5"/><line x1="273" y1="110.0" x2="287" y2="110.0" stroke="currentColor" stroke-width="1.5"/><text x="280" y="50.1" font-size="11" font-weight="700" fill="#0ea5e9" text-anchor="middle">165,4</text><text x="280" y="204" font-size="10" fill="#0ea5e9" text-anchor="middle">yalnız hedef ağ</text></g>
+<g data-s="4"><circle cx="280" cy="105.5" r="4.5" fill="none" stroke="#0ea5e9" stroke-width="2"/></g>
+<g data-s="3"><rect x="345" y="55.7" width="50" height="134.3" fill="#16a34a" fill-opacity=".55"/><line x1="370" y1="47.4" x2="370" y2="73.5" stroke="currentColor" stroke-width="1.5"/><line x1="363" y1="47.4" x2="377" y2="47.4" stroke="currentColor" stroke-width="1.5"/><line x1="363" y1="73.5" x2="377" y2="73.5" stroke="currentColor" stroke-width="1.5"/><text x="370" y="41.4" font-size="11" font-weight="700" fill="#16a34a" text-anchor="middle">177,2</text><text x="370" y="204" font-size="10" fill="#16a34a" text-anchor="middle">iki çare</text></g>
+<g data-s="4"><circle cx="370" cy="134.3" r="4.5" fill="none" stroke="#16a34a" stroke-width="2"/></g>
+<g data-s="4" font-size="10" fill="currentColor" opacity=".8"><circle cx="300" cy="214" r="4" fill="none" stroke="currentColor"/><text x="308" y="217">halka: bölüm 250 ortalaması</text></g>
+          </svg>
+          <div class="flex items-center gap-2 flex-wrap">
+            <button class="btn btn-sm" id="c10b2-geri">Geri</button>
+            <button class="btn btn-sm btn-primary" id="c10b2-ileri">İleri</button>
+            <span class="badge badge-outline" id="c10b2-sayac"></span>
+            <span class="badge badge-warning" id="c10b2-tur"></span>
+          </div>
+          <div id="c10b2-metin" class="space-y-1" style="min-height:5rem"></div>
+        </div>
+      </div>
+    </div>
+    <div class="lg:col-span-2 card bg-base-100 shadow-md">
+      <div class="card-body anlatim space-y-3">
+        <h2 class="card-title">10b devam · Sonuç, sınır ve tezle bağ</h2>
+        <p><strong>Bu parçanın söylediği tek şey:</strong> bu küçük problemde iki çarenin farkı küçük ama ölçülebilir; işin çoğunu deneyim tekrarı yapıyor; ve tezdeki kolda tablo kurulamadığı için bu yöntem zorunlu.</p>
+
+        <h3 class="font-bold">Deney düzeni</h3>
+        <p>Dört düzen: çaresiz (son 32 ardışık adım, hedef aynı ağdan) · yalnız deneyim tekrarı · yalnız hedef ağ · ikisi birden. Her düzen 5 farklı tohumla 3000 bölüm. Başka her şey aynı.</p>
+
+        <h3 class="font-bold">Dört düzen</h3>
+        <p class="cizim-bag">Şimdi soldaki Çizim 10b-2'yi adım adım incele, sonra buradan sürdür.</p>
+        <p>3000 bölüm sonunda 6b ile aynı tork (192 kareden, 5 tohum ortalaması, parantezde en küçük ile en büyük): çaresiz <strong>166,4</strong> (154-181) · yalnız tekrar <strong>180,0</strong> (178-181) · yalnız hedef ağ <strong>165,4</strong> (146-177) · ikisi <strong>177,2</strong> (167-182).</p>
+        <p>Başta tablo tersine: 250. bölümde çaresiz 146,2, ikisi 132,0. Çaresiz eğitim ilk yüzlerce bölümde daha hızlı yükseldi; donuk hedef ve eski deneyimlerle karışık yığın öğrenmeyi başta yavaşlatır.</p>
+        <p><strong>Dürüst okuma.</strong> Bu küçük problemde fark küçük. Sondaki üstünlüğün çoğunu deneyim tekrarı getiriyor; hedef ağ tek başına bu benzetimde sonucu iyileştirmedi. İki çare tohumlar arasındaki dağılımı da daralttı (167-182 aralığı, çaresizde 154-181). Beş tohum az bir örnektir; bu sayılar eğilim gösterir, kesin sıralama değil.</p>
+
+        <h3 class="font-bold">Öğrenilen politika</h3>
+        <p>İki çareli 5 koşunun ortalaması: 192 karenin 177,2'sinde 6b ile, 174,6'sında 8b'deki Q tablosunun politikasıyla aynı tork.</p>
+        <p>Her zamanki başlangıçtan (hata 0,30; hız 0), gürültüsüz 200 adım: iki çareli koşular <strong>−0,415</strong> (−0,421 ile −0,402 arası) · çaresiz −0,458 · 6b ve 8b −0,44 · dengeli −0,87. Ağın biraz daha iyi çıkmasının olası bir nedeni: tablo bir karenin içinde tek tork seçer, ağın girişi ise sürekli durumdur ve kare içinde de torkunu değiştirebilir.</p>
+        <p class="text-xs opacity-60">Sayılar <code>veri_10_uret.py</code> koşumundan (<code>dqn_ogren</code>, <code>ag_politika</code>, <code>tek_getiri</code>, 2026-12-02) ve Sayfa 8'den; sade benzetim, deneysel.</p>
+
+        <h3 class="font-bold">Tezle bağ</h3>
+        <p>Tezdeki kol iki eklemli ve tork süreklidir. Durum dört sayı; aynı ızgarayla tablo 36 864 kare ve 25 tork çiftiyle 921 600 hücre ister, tork sürekli olunca hücre sayısı tanımsızlaşır. Tablo orada kurulamaz; fonksiyon, pratikte bir sinir ağı, zorunludur.</p>
+        <p>Ağın boyutu ızgaraya bağlı değildir. Aynı mimari dört girişli ve 25 çıkışlı yazılırsa 4 × 32 + 32 + 32 × 32 + 32 + 32 × 25 + 25 = <strong>2041</strong> ağırlık eder. Sürekli tork için "her eylem bir çıkış" fikri de yetmez; bunun için politikayı doğrudan öğrenen yöntemler gerekir [?].</p>
+
+        <div class="alert alert-soft alert-info"><span><strong>Kontrol sorusu:</strong> deneyim tekrarı bir geçişi birçok kez kullanır ve eski politikayla toplanmış geçişleri de içerir. Q-öğrenme bu eski geçişlerden neden yine de doğru şeyi öğrenebilir? (İpucu: 8b devamdaki politika dışı öğrenme.) Bu benzetimde çaresiz eğitim başta neden daha hızlıydı? Panele yaz.</span></div>
+
+        <p><strong>Sıradaki sayfa:</strong> politika gradyanı. Değer öğrenip ondan politika çıkarmak yerine politikanın kendisini doğrudan ayarlamak.</p>
+      </div>
+    </div>
+  </section>
+
+
+</div>
+<script>
+(function () {
+  var parcalar = Array.prototype.slice.call(document.querySelectorAll('.parca'));
+  var sekmeler = document.getElementById('sekmeler');
+  var simdi = 0;
+  function goster(i) {
+    simdi = Math.max(0, Math.min(parcalar.length - 1, i));
+    parcalar.forEach(function (p, k) {
+      p.classList.toggle('acik', k === simdi);
+      var v = p.querySelector('video');
+      if (k !== simdi && v) { v.pause(); }
+    });
+    Array.prototype.forEach.call(sekmeler.children, function (b, k) {
+      b.classList.toggle('btn-active', k === simdi);
+    });
+    document.getElementById('geri').disabled = simdi === 0;
+    document.getElementById('ileri').disabled = simdi === parcalar.length - 1;
+  }
+  parcalar.forEach(function (p, k) {
+    var b = document.createElement('button');
+    b.className = 'btn btn-sm join-item';
+    b.textContent = p.getAttribute('data-ad');
+    b.addEventListener('click', function () { goster(k); });
+    sekmeler.appendChild(b);
+  });
+  document.getElementById('geri').addEventListener('click', function () { goster(simdi - 1); });
+  document.getElementById('ileri').addEventListener('click', function () { goster(simdi + 1); });
+  goster(0);
+})();
+</script>
+<script>
+(function () {
+  // Adım adım çizimler (sayfa 9-10). Her çizimin öğeleri data-s (bu adımdan itibaren görünür) ve
+  // data-e (bu adımdan itibaren gizli) ile işaretli; adımlar 0'dan sayılır. Her çizimin id öneki ayrı.
+  function cizimKur(onek, adimlar) {
+    var kutu = document.getElementById(onek + '-kutu');
+    if (!kutu) return;
+    var g = function (ad) { return document.getElementById(onek + '-' + ad); };
+    var ogeler = kutu.querySelectorAll('[data-s], [data-e]');
+    var k = 0;
+    function ciz() {
+      Array.prototype.forEach.call(ogeler, function (o) {
+        var s = o.hasAttribute('data-s') ? +o.getAttribute('data-s') : 0;
+        var e = o.hasAttribute('data-e') ? +o.getAttribute('data-e') : Infinity;
+        o.style.display = (k >= s && k < e) ? '' : 'none';
+      });
+      g('metin').innerHTML = adimlar[k].m;
+      g('sayac').textContent = (k + 1) + ' / ' + adimlar.length;
+      g('tur').textContent = adimlar[k].tur;
+      g('geri').disabled = k === 0;
+      g('ileri').disabled = k === adimlar.length - 1;
+    }
+    g('geri').addEventListener('click', function () { if (k > 0) { k--; ciz(); } });
+    g('ileri').addEventListener('click', function () { if (k < adimlar.length - 1) { k++; ciz(); } });
+    ciz();
+  }
+
+  cizimKur('c9a1', [
+    { tur: 'Izgara', m: '<p>Tek eklemin bütün durum düzlemi: 16 × 12 = <b>192</b> kare. Turuncu çerçeve: kare (14, 8), 6a\'dan beri izlediğimiz kare.</p><p>Kol bölüm 72\'de bu kareye ilk kez geldi ve bir düzeltme aldı.</p>' },
+    { tur: 'Tablo', m: '<p>Tabloda bu düzeltme yalnız kare (14, 8)\'in sayısını değiştirdi: <b>1 kare</b>.</p><p>Hemen yanındaki kare (13, 8) çok benzer bir durum; ama tabloda onunla hiçbir bağı yok.</p>' },
+    { tur: '20 ağırlık', m: '<p>Aynı düzeltme 20 ağırlıklı fonksiyonda ağırlıkları değiştirdi. Renk koyuluğu: karenin değişimi, s\'deki değişime oranla.</p><p>Komşu kare (13, 8) s\'deki değişimin 0,79 katı, (12, 8) 0,66 katı değişti. <b>62 kare</b> en az onda bir oranında değişti.</p>' },
+    { tur: 'Tablo, 100 bölüm', m: '<p>3000 adım sonra tablo. Kırmızılık: 6a yüzeyinden fark (koyu kırmızı 1 ve üstü). Nokta: hiç güncellenmemiş kare.</p><p><b>64</b> kare hâlâ 0\'da; kare başına ortalama fark <b>0,716</b>.</p>' },
+    { tur: '20 ağırlık, 100 bölüm', m: '<p>Aynı 3000 adım, 20 ağırlıklı fonksiyon. Hiç ziyaret edilmemiş kareler de komşularından değer aldı.</p><p>Ortalama fark <b>0,257</b>: tablonun üçte birinden küçük.</p>' }
+  ]);
+
+  cizimKur('c9b1', [
+    { tur: 'Başlangıç', m: '<p>Bölüm 72. Kol <b>s = (0,337; 0,716)</b> durumunda, kare (14, 8). Kol bu kareye ilk kez geliyor.</p><p>Fonksiyonun bu durum için söylediği: V̂(s) = w · φ(s) = <b>−0,726</b>. Tabloda aynı karede hâlâ 0 yazıyordu.</p>' },
+    { tur: 'φ(s)', m: '<p>s\'nin tümseklere uzaklığı özellikleri verir. En yakın merkez 18 numara (0,4; 0,67): <b>φ = 0,820</b>. Sonra 14 numara: 0,388.</p><p>V̂(s) = Σ w<sub>k</sub> φ<sub>k</sub>: bu dört terim −0,440 − 0,197 − 0,006 − 0,045 = −0,688; kalan 16 tümsekten −0,038.</p>' },
+    { tur: 'Adım', m: '<p>Dengeli politika 14 × 0,337 − 7 × 0,716 = <b>−0,29</b> tork ister. Motor gürültüyle uygular; kol <b>s′ = (0,265; 0,507)</b> durumuna varır.</p><p>Ödül <b>R = −|0,265| = −0,265</b>.</p>' },
+    { tur: 'Hedef', m: '<p>s′ için fonksiyon okunur: <b>V̂(s′) = −0,778</b>.</p><p>Hedef = R + γ V̂(s′) = −0,265 + 0,9 × (−0,778) = <b>−0,965</b>.</p>' },
+    { tur: 'δ', m: '<p>δ = hedef − tahmin = −0,965 − (−0,726) = <b>−0,240</b> (dört basamakla −0,2396).</p><p>Eksi: fonksiyon bu durum için biraz iyimserdi.</p>' },
+    { tur: 'Ağırlıklar', m: '<p>Her ağırlık Δw<sub>k</sub> = α δ φ<sub>k</sub>(s) kadar değişir:</p><p>18: 0,1 × (−0,240) × 0,820 = −0,0196 → <b>−0,556</b><br>14: × 0,388 = −0,0093 → −0,516<br>19: × 0,129 = −0,0031 → −0,052<br>17: × 0,096 = −0,0023 → −0,471</p>' },
+    { tur: 'Sonuç', m: '<p>Yeni <b>V̂(s) = −0,746</b>; değişim α δ Σ φ<sub>k</sub>² = 0,1 × (−0,240) × 0,854 = −0,0205.</p><p>Aynı adımda tablo 0\'dan −0,037\'ye indi. 6a\'nın değeri −0,835.</p>' }
+  ]);
+
+  cizimKur('c9b2', [
+    { tur: 'Bölüm 10, 30', m: '<p>İlk 300 ve 900 adım. Tablo: <b>0,774</b>, 0,760; çoğu kare hâlâ 0. 20 ağırlık: <b>0,631</b>, 0,487.</p>' },
+    { tur: 'Bölüm 100', m: '<p>3000 adım. Tablo 0,716; 20 ağırlık <b>0,257</b>.</p>' },
+    { tur: 'Bölüm 300', m: '<p>9000 adım. Tablo 0,632; 20 ağırlık <b>0,125</b>. Fonksiyon burada büyük ölçüde oturdu.</p>' },
+    { tur: 'Bölüm 1000', m: '<p>Tablo 0,423: artık her kare en az bir kez güncellendi, ama sayılar hâlâ yerine gidiyor. 20 ağırlık 0,086.</p>' },
+    { tur: 'Bölüm 3000, 5000', m: '<p>3000: tablo 0,146, 20 ağırlık 0,068. 5000: tablo <b>0,058</b>, 20 ağırlık <b>0,076</b>.</p><p>Eğriler kesişti: çok veride tablo öne geçti.</p>' },
+    { tur: 'Sınır', m: '<p>Turuncu kesikli çizgi: 20 tümsekle, ağırlıklar en iyi seçilse bile (en küçük kareler) varılabilecek en küçük fark, <b>0,029</b>.</p><p>Fonksiyon bu çizginin altına inemez; tablonun böyle bir çizgisi yok.</p>' }
+  ]);
+
+  cizimKur('c10a1', [
+    { tur: 'Yapı', m: '<p>Soldan sağa: <b>2 giriş</b> → 32 birimlik gizli katman → 32 birimlik gizli katman → <b>5 çıkış</b>. Her çizgi bir ağırlık; her birimin bir de yanlılığı var.</p><p>Toplam <b>1317</b> ayarlanan sayı.</p>' },
+    { tur: 'Giriş', m: '<p>Durum s = (0,326; 0,931), 7b\'deki s. Ölçeklenince giriş: 0,326 / 0,4 = <b>0,816</b> ve 0,931 / 2 = <b>0,465</b>.</p>' },
+    { tur: 'Açık birim', m: '<p>Birinci katmanın 22 numaralı birimi. Ağırlıkları 1,476 ve 1,441, yanlılığı 0,477:</p><p>z = 1,476 × 0,816 + 1,441 × 0,465 + 0,477 = 1,204 + 0,671 + 0,477 ≈ <b>2,35</b></p><p>z artı; ReLU onu aynen geçirir: çıkış 2,35.</p>' },
+    { tur: 'Kapalı birim', m: '<p>3 numaralı birim. Ağırlıkları −1,833 ve −2,145, yanlılığı −1,046:</p><p>z = −1,494 − 0,998 − 1,046 ≈ <b>−3,54</b></p><p>z eksi; ReLU(z) = max(0, z) = <b>0</b>. Bu birim bu durum için kapalı.</p>' },
+    { tur: 'Çıkış', m: '<p>Birinci katmanın 32 biriminden <b>12</b>\'si açık. Aynı hesap ikinci katmanda, sonra çıkışta tekrarlanır (çıkışta ReLU yok).</p><p>Beş Q: −0,443 · −0,404 · −0,196 · −0,244 · −0,214.</p>' },
+    { tur: 'Karar', m: '<p>En büyüğü <b>−0,196</b>, torku <b>0</b>. 8a\'daki "en uzun çubuğu oku" kararının aynısı; tek fark, çubuklar tablodan değil ağdan geliyor.</p><p>Bu, eğitimin 250. bölümündeki ağ; değerler henüz doğru değil.</p>' }
+  ]);
+
+  cizimKur('c10a2', [
+    { tur: 'Başlangıç', m: '<p>Ağ s = (0,326; 0,931) için beş Q verir (üst satır). Ağ, ana koşunun 250. bölümdeki kopyası.</p>' },
+    { tur: 'Seçim', m: '<p>Açgözlü seçim satırın en büyüğü: <b>tork 0</b>, Q(s, 0) = −0,196.</p>' },
+    { tur: 'Adım', m: '<p>Motor 0 torkunu gürültüyle uygular. Kol <b>s′ = (0,213; 0,958)</b> durumuna varır; ödül <b>R = −0,213</b>.</p><p>Hedef ağ s′ için beş Q verir (alt satır); en büyüğü <b>−0,156</b>.</p>' },
+    { tur: 'Hedef', m: '<p>y = R + γ max Q⁻(s′, ·) = −0,213 + 0,9 × (−0,156) = <b>−0,353</b></p><p>8b\'deki hedefin aynısı.</p>' },
+    { tur: 'Kayıp', m: '<p>δ = y − Q(s, 0) = −0,353 − (−0,196) = <b>−0,156</b> (dört basamakla −0,1563).</p><p>Kayıp L = ½ δ² = <b>0,0122</b>. Tahmin hedeften yüksek; kaybı azaltmak için Q(s, 0) inmeli.</p>' },
+    { tur: 'İtme', m: '<p>w ← w − 0,01 × ∇L. Bütün 1317 ağırlık birer miktar değişti.</p><p>Q(s, 0): −0,196 → <b>−0,339</b>. Seçilmeyen dört Q da indi: −0,443 → −0,468, −0,404 → −0,432, −0,244 → −0,278, −0,214 → −0,242.</p>' },
+    { tur: 'Her yerde', m: '<p>Komşu durum (0,275; 0,833): Q(·, 0) −0,145 → <b>−0,277</b>.</p><p>Uzak durum (−0,275; −0,833): Q(·, 0) −0,157 → <b>−0,261</b>.</p><p>Tabloda (8b) bu adım yalnız tek hücreyi değiştirirdi.</p>' }
+  ]);
+
+  cizimKur('c10b1', [
+    { tur: 'Adım 0', m: '<p>İki sütunda aynı başlangıç: Q(s, 0) = −0,196, hedef y = −0,353. Fark −0,156.</p>' },
+    { tur: 'Adım 1', m: '<p>Bir gradyan adımı, η = 0,01. İki sütunda da Q −0,339\'a indi.</p><p>Sol: hedef de aynı ağdan okunuyor; s′\'nin Q\'ları da indiği için y <b>−0,466</b>\'ya kaydı. Sağ: donuk kopya değişmedi, y yine −0,353.</p>' },
+    { tur: 'Adım 2', m: '<p>Sol: Q −0,455, y −0,488; hedef yine kaçtı. Sağ: Q −0,351, hedefin hemen yanında.</p>' },
+    { tur: 'Adım 5', m: '<p>Sol: Q −0,494, y −0,495; ikisi birlikte bir yere oturdu. Sağ: Q = y = −0,353.</p>' },
+    { tur: 'Sonuç', m: '<p>Solda hedef <b>0,142</b> kaydı; Q, kovaladığı hedefi kendisi itti. Sağda hedef yerinde durdu.</p><p>Bu tek örnekte sol da sonunda oturdu. Eğitimde binlerce geçiş aynı ağırlıkları çeker; hedef ağ bu kaymaları 500 adımlık süre boyunca dondurur.</p>' }
+  ]);
+
+  cizimKur('c10b2', [
+    { tur: 'Çaresiz', m: '<p>Son 32 ardışık adımla eğitim, hedef aynı ağdan: ortalama <b>166,4</b> kare; 5 tohum 154 ile 181 arası.</p>' },
+    { tur: 'Yalnız tekrar', m: '<p>Bellekten rastgele 32 geçiş, hedef aynı ağdan: <b>180,0</b>; 178 ile 181 arası. En yüksek ve en dar.</p>' },
+    { tur: 'Yalnız hedef ağ', m: '<p>Ardışık yığın, hedef donuk kopyadan: <b>165,4</b>; 146 ile 177 arası. Bu benzetimde hedef ağ tek başına yardım etmedi.</p>' },
+    { tur: 'İki çare', m: '<p>İkisi birden: <b>177,2</b>; 167 ile 182 arası. Çaresizden ortalamada 11 kare yukarıda, dağılım daha dar.</p>' },
+    { tur: 'Başta', m: '<p>Halkalar 250. bölümün ortalaması: çaresiz 146,2 · tekrar 131,2 · hedef ağ 148,6 · ikisi 132,0.</p><p>Başta sıralama tersine: deneyim tekrarlı düzenler daha yavaş başladı, sonra öne geçti.</p>' }
+  ]);
+
+})();
+</script>
+<script src="rl-ortak.js"></script>
+</body>
+</html>

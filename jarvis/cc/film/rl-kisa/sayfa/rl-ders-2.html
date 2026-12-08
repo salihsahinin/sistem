@@ -683,7 +683,7 @@
       <div class="card bg-base-100 shadow-md" id="c7b2-kutu">
         <div class="card-body space-y-2" style="min-width:0">
           <h3 class="font-bold">Çizim 7b-2 · Çerçeveli kare nasıl oturdu?</h3>
-          <p class="text-xs opacity-60">Sağdaki "Çerçeveli kare nasıl oturdu?" bölümüne ait. Yatay eksen: kare (14, 8) için tablodaki değer. Turuncu nokta: o bölümdeki değer. Sayılar <code>sim.py</code> koşumundan (<code>td_degerlendir</code>, <code>iz_degerlendir</code>, 2026-12-02); sade benzetim, deneysel.</p>
+          <p class="text-xs opacity-60">Sağdaki "Çerçeveli kare nasıl oturdu?" bölümüne ait. Yatay eksen: kare (14, 8) için tablodaki değer. Güncelleme sayısı yalnız bu karenin aldığı güncellemelerdir, bütün tablonun değil: 100 bölümde tabloya toplam 3000 güncelleme yazıldı, kol bu kareye yalnız 1 kez bastı. Turuncu nokta: o bölümdeki değer. Sayılar <code>sim.py</code> koşumundan (<code>td_degerlendir</code>, <code>iz_degerlendir</code>, 2026-12-02); sade benzetim, deneysel.</p>
           <svg viewBox="0 0 440 170" style="width:100%;height:auto;max-width:640px" role="img" aria-label="Bir karenin değerinin öğrenme boyunca seyri">
             <line x1="30" y1="110" x2="410" y2="110" stroke="currentColor" stroke-opacity=".35"/>
             <g font-size="10" fill="currentColor" opacity=".6" text-anchor="middle">
@@ -899,7 +899,7 @@
     <div class="lg:col-span-2 card bg-base-100 shadow-md">
       <div class="card-body anlatim space-y-3">
         <h2 class="card-title">8b · Q-öğrenme ve ε-açgözlü keşif (Q-learning, epsilon-greedy)</h2>
-        <p><strong>Klibin gösterdiği:</strong> her adımda yalnız denenen torkun çubuğu hedefe doğru çekilir; adımlar biriktikçe tablonun bütün hücreleri yanar, politika bölgeler hâlinde oturur ve 6b'nin modelle bulduğu haritaya yaklaşır.</p>
+        <p><strong>Klibin gösterdiği:</strong> her adımda yalnız denenen torkun çubuğu hedefe doğru çekilir; adımlar biriktikçe tablonun bütün hücreleri yanar, politika bölgeler hâlinde oturur ve model kullanılarak bulunmuş en iyi politikanın haritasına yaklaşır.</p>
 
         <div class="terim pl-3 space-y-2">
           <p><strong>Kural:</strong> Q(s, a) ← Q(s, a) + α [ R + γ max<sub>a′</sub> Q(s′, a′) − Q(s, a) ]</p>
@@ -913,7 +913,7 @@
         </div>
 
         <h3 class="font-bold">Tek güncelleme, adım adım</h3>
-        <p>Klibin başındaki iki çubuk grubu, 3430. bölümden bir adımdır; 6b'nin karesinde.</p>
+        <p>Klibin başındaki iki çubuk grubu, 3430. bölümden bir adımdır; kare (13, 6)'da.</p>
         <p class="cizim-bag">Şimdi soldaki Çizim 8b-1'i adım adım incele, sonra buradan sürdür.</p>
         <p>1. Durum s = (hata 0,289; hız 0,07). Kare (13, 6).</p>
         <p>2. Zar sömürü dedi. Satırın en büyüğü <strong>+8</strong> hücresinde: <strong>Q(s, +8) = −0,406</strong>.</p>
@@ -925,12 +925,12 @@
 
         <h3 class="font-bold">Sonuç</h3>
         <p>Klibin ortasındaki parlak haritada her kare, o karede kaç farklı torkun en az bir kez denendiğini gösterir. 960 hücrenin denenen sayısı: 10. bölümde 189 · 50'de 533 · 200'de 960.</p>
-        <p>20 000 bölüm sonra öğrenilen tablonun açgözlü politikası, 192 karenin <strong>175</strong>'inde 6b'nin seçtiği torku seçiyor. Öğrenme sırasında: 0. bölümde 14 · 500'de 107 · 2000'de 152 · 5000'de 175.</p>
-        <p>Her zamanki başlangıçtan (hata 0,30; hız 0), gürültüsüz 200 adım: dengeli <strong>−0,87</strong> · 6b, model ile <strong>−0,44</strong> · Q-öğrenme, modelsiz <strong>−0,44</strong>.</p>
-        <p>Gürültülü kolda, 1000 koşunun ortalaması: dengeli −0,97 · 6b −0,49 · Q-öğrenme −0,50.</p>
+        <p>20 000 bölüm sonra öğrenilen tablonun açgözlü politikası, 192 karenin <strong>175</strong>'inde modelle bulunan en iyi politikanın seçtiği torku seçiyor. Öğrenme sırasında: 0. bölümde 14 · 500'de 107 · 2000'de 152 · 5000'de 175.</p>
+        <p>Her zamanki başlangıçtan (hata 0,30; hız 0), gürültüsüz 200 adım: dengeli <strong>−0,87</strong> · modelle bulunan en iyi politika <strong>−0,44</strong> · Q-öğrenme, modelsiz <strong>−0,44</strong>.</p>
+        <p>Gürültülü kolda, 1000 koşunun ortalaması: dengeli −0,97 · modelle bulunan en iyi politika −0,49 · Q-öğrenme −0,50.</p>
         <p class="text-xs opacity-60">Sayılar <code>sim.py</code> koşumundan (<code>q_ogren</code>, <code>q_politika</code>, <code>iz_acgozlu</code>, <code>tek_getiri</code>, <code>mc_getiri</code>, 2026-12-02); sade benzetim, deneysel.</p>
 
-        <div class="alert alert-soft alert-info"><span><strong>Kontrol sorusu:</strong> 20 000 bölüm sonra kare (13, 6)'nın öğrenilen satırı −1,01 · −0,64 · −0,56 · −0,46 · −0,41. 8a'daki satır −1,45 · −1,17 · −0,97 · −0,78 · −0,60 idi. Öğrenilen sayılar neden daha yüksek (daha az eksi)? Kuraldaki hangi simge buna yol açıyor? Panele yaz.</span></div>
+        <div class="alert alert-soft alert-info"><span><strong>Kontrol sorusu:</strong> 20 000 bölüm sonra kare (13, 6)'nın öğrenilen satırı −1,01 · −0,64 · −0,56 · −0,46 · −0,41. Aynı karenin modelle hesaplanan satırı (ilk torktan sonra dengeli politikayla devam edildiği varsayılarak) −1,45 · −1,17 · −0,97 · −0,78 · −0,60 idi. Öğrenilen sayılar neden daha yüksek (daha az eksi)? Kuraldaki hangi simge buna yol açıyor? Panele yaz.</span></div>
       </div>
     </div>
   </section>
@@ -964,7 +964,7 @@
             <rect data-s="1" x="224" y="38" width="68" height="44" fill="none" stroke="#16a34a" stroke-width="3"/>
             <g data-s="3">
               <rect x="364" y="42" width="60" height="36" fill="none" stroke="#f97316" stroke-width="2" stroke-dasharray="4 3"/>
-              <text x="394" y="96" font-size="10" fill="#f97316" text-anchor="middle">6b'nin seçimi: +8</text>
+              <text x="394" y="96" font-size="10" fill="#f97316" text-anchor="middle">modelle en iyi: +8</text>
             </g>
             <text data-s="1" data-e="3" x="90" y="118" font-size="11" fill="#16a34a">tork 0 denendi: hedef = −0,227 + 0,9 × (−4,970) = −4,699</text>
             <text data-s="2" data-e="3" x="90" y="138" font-size="11" fill="currentColor">−4,970 &gt; −5: en büyük artık hep 0'ın hücresi</text>
@@ -988,9 +988,9 @@
         <p><strong>Bu parçanın söylediği tek şey:</strong> Q-öğrenme dengeli politikanın değil, en iyi politikanın değerini öğrenir; bunu yaparken davranışı (ε-açgözlü) ile öğrendiği şey (açgözlü) ayrıdır.</p>
 
         <h3 class="font-bold">Hangi politikanın değeri?</h3>
-        <p>8a'daki Q<sup>π</sup>, "a'yı uygula, sonra dengeli politikayla devam et" demekti. Q-öğrenmenin hedefindeki max ise "sonra her adımda en iyi torkla devam et" der.</p>
+        <p>Modelle hesapladığımız Q<sup>π</sup>, "a'yı uygula, sonra dengeli politikayla devam et" demekti. Q-öğrenmenin hedefindeki max ise "sonra her adımda en iyi torkla devam et" der.</p>
         <p>Bu yüzden öğrenilen tablo, en iyi politikanın eylem değerine yaklaşır. Simgesi Q* (q yıldız).</p>
-        <p>Sayfa 6'nın dilinde: 6a (değerlendir) ile 6b (iyileştir) burada ayrı turlar değil. max her güncellemede küçük bir iyileştirme yapar. Bu ikisinin tek kurala karışmış hâlidir [?].</p>
+        <p>Modelle çalışırken iki ayrı tur vardı: önce politikayı değerlendir (değer haritasını çıkar), sonra iyileştir (her karede en iyi torku seç). Burada bunlar ayrı turlar değil. max her güncellemede küçük bir iyileştirme yapar. Bu ikisinin tek kurala karışmış hâlidir [?].</p>
 
         <h3 class="font-bold">Davranış ile hedef ayrı</h3>
         <p>Kol öğrenirken ε-açgözlü davranır: adımların yaklaşık onda biri rastgele. İlk 400 adımda 43 keşif adımı oldu.</p>
@@ -1000,12 +1000,12 @@
         </div>
 
         <h3 class="font-bold">Keşif neden gerekli?</h3>
-        <p><strong>Önce bir sürpriz.</strong> Tablo 0'dan başlarken keşifsiz (ε = 0) de denedik: 192 karenin 177'sinde 6b ile aynı tork, getiri yine −0,44. Keşifsiz de çalıştı.</p>
+        <p><strong>Önce bir sürpriz.</strong> Tablo 0'dan başlarken keşifsiz (ε = 0) de denedik: 192 karenin 177'sinde modelle bulunan en iyi politikayla aynı tork, getiri yine −0,44. Keşifsiz de çalıştı.</p>
         <p><strong>Neden?</strong> Bütün ödüller eksi ve tablo 0'dan başlıyor. Denenen bir torkun sayısı eksiye düşer; denenmeyenler 0'da kalır ve en büyük görünür. Açgözlü seçim bu yüzden kendiliğinden her torku dener. Buna iyimser başlangıç (optimistic initialization) denir [?].</p>
         <p><strong>Başlangıç değişince ne olur?</strong> Klibin son kısmında tablo her hücrede −5'ten başlatıldı; bu, gerçek değerlerin hepsinden daha kötü bir sayıdır (kötümser başlangıç). Solda ε = 0, sağda ε = 0,1.</p>
         <p class="cizim-bag">Şimdi soldaki Çizim 8b-2'yi adım adım incele, sonra buradan sürdür.</p>
         <p>Mekanizma tek karede şöyle: hücreler eşitken açgözlü seçim küçük torku tutar, yani 0'ı dener. Denenen hücrenin sayısı −5'ten biraz yukarı çıkar (−4,970). Artık satırın en büyüğü odur; açgözlü seçim bir daha başka torka bakmaz. Öbür dört hücre −5'te donar.</p>
-        <p>Bütün tabloda: keşifsiz kol 20 000 bölümde 960 hücrenin yalnız 366'sını denedi; 192 karenin 137'sinde tek bir tork denendi. Politikası 192 karenin 46'sında 6b ile aynı, getirisi <strong>−3,03</strong> (dengeli politika bile −0,87).</p>
+        <p>Bütün tabloda: keşifsiz kol 20 000 bölümde 960 hücrenin yalnız 366'sını denedi; 192 karenin 137'sinde tek bir tork denendi. Politikası 192 karenin 46'sında modelle bulunan en iyi politikayla aynı, getirisi <strong>−3,03</strong> (dengeli politika bile −0,87).</p>
         <p>ε = 0,1 ile aynı başlangıç: 960 hücrenin 958'i denendi, getiri <strong>−0,64</strong>. Keşif her torka hep küçük bir deneme şansı bıraktığı için takılma çözülür.</p>
         <p><strong>Genel ders.</strong> Ödüller artı olabilir ya da tablo başka bir sayıdan başlayabilir. O zaman ilk denenen, şanslı bir gürültüyle iyi görünen tork sonsuza dek seçilebilir. İyimser başlangıç bu benzetimde keşfin işini gördü; ε ise başlangıca bağlı olmayan bir güvencedir.</p>
         <p class="text-xs opacity-60">Sayılar <code>sim.py</code> koşumundan (<code>q_ogren</code>, ε = 0 ve ε = 0,1, başlangıç 0 ve −5, 2026-12-02); sade benzetim, deneysel.</p>
@@ -1013,12 +1013,12 @@
         <h3 class="font-bold">Fark kalan 17 kare ve tablonun sınırı</h3>
         <p>175/192: kalan 17 karenin 13'ünde satırın en büyük iki sayısı arasındaki fark 0,05'ten küçük; gürültülü öğrenmede bu kadar yakın iki sayının sırası kolayca değişir. Kalan 4 karenin 3'ü ızgaranın köşesinde, kolun nadiren gittiği yerde.</p>
         <p>Getirilerin aynı çıkması da bundandır: başlangıçtan 200 adımlık yol 8 kareden geçiyor ve bu 17 karenin hiçbirine uğramıyor. İki politika o 8 karede aynı torku seçiyor, yol birebir aynı.</p>
-        <p>Bu sayfadaki tablo 192 × 5 = 960 sayı tuttu ve 600 000 adımda doldu. 6b devamdaki hesap yine geçerli: iki eklemli kolun dört boyutlu durumu ve 5 × 5 = 25 tork çifti için eksen başına 16 karede 65 536 × 25 ≈ 1,6 milyon hücre. Her hücre birçok kez ziyaret edilmeli. Tablo büyümez.</p>
+        <p>Bu sayfadaki tablo 192 × 5 = 960 sayı tuttu ve 600 000 adımda doldu. Tablonun boyut hesabı: iki eklemli kolun dört boyutlu durumu ve 5 × 5 = 25 tork çifti için eksen başına 16 karede 65 536 × 25 ≈ 1,6 milyon hücre. Her hücre birçok kez ziyaret edilmeli. Tablo büyümez.</p>
 
         <h3 class="font-bold">Tezle bağ</h3>
         <p>Tezdeki pekiştirmeli öğrenme kısmı burada gördüğün döngünün aynısını kullanır: dene, ölç, hedefe doğru düzelt. Değişecek olan tablonun kendisidir.</p>
 
-        <div class="alert alert-soft alert-info"><span><strong>Kontrol sorusu:</strong> tablo −5'ten başlayınca ε = 0,1 ile bile 20 000 bölüm sonunda politika 192 karenin yalnız 99'unda 6b ile aynı; tablo 0'dan başlayınca 175. Kötümser başlangıç öğrenmeyi neden bu kadar yavaşlatıyor? Kuraldaki hangi terim yanlış başlangıç değerini uzun süre taşıyor? Panele yaz.</span></div>
+        <div class="alert alert-soft alert-info"><span><strong>Kontrol sorusu:</strong> tablo −5'ten başlayınca ε = 0,1 ile bile 20 000 bölüm sonunda politika 192 karenin yalnız 99'unda modelle bulunan en iyi politikayla aynı; tablo 0'dan başlayınca 175. Kötümser başlangıç öğrenmeyi neden bu kadar yavaşlatıyor? Kuraldaki hangi terim yanlış başlangıç değerini uzun süre taşıyor? Panele yaz.</span></div>
 
         <p><strong>Sıradaki sayfa:</strong> tablo yerine sinir ağıyla Q. Durum girer, her tork için bir Q sayısı çıkar; komşu durumlar aynı ağırlıkları paylaştığı için birbirinden öğrenir (fonksiyon yaklaşımı).</p>
       </div>
@@ -1234,7 +1234,7 @@
     { tur: 'İlk deneme', m: '<p>Bölüm 9: kol bu karede 0 torkunu dener. Ödül <b>R = −0,227</b>, varılan karenin en büyüğü <b>−4,970</b>.</p><p>Hedef = −0,227 + 0,9 × (−4,970) = −4,699. Q(s, 0) ← −5 + 0,1 × (−4,699 − (−5)) = <b>−4,970</b>.</p>' },
     { tur: 'Takılma', m: '<p>−4,970, −5\'ten büyük. Artık satırın en büyüğü 0\'ın hücresi. Kol bu kareye her gelişinde yine 0\'ı seçer.</p><p>Öbür dört hücre (gri) hiç denenmez; −5\'te donar.</p>' },
     { tur: '20 000 bölüm', m: '<p>Sonuçta satır: <b>−5 · −5 · −2,011 · −5 · −5</b>. 0\'ın sayısı düzeldi, ama öbürleri hiç öğrenilmedi.</p><p>6b bu karede +8 seçiyordu (turuncu kesikli çerçeve). Keşifsiz kol +8\'in değerini hiç görmedi.</p>' },
-    { tur: 'Bütün tablo', m: '<p>192 karenin <b>137</b>\'sinde yalnız bir tork denendi; 960 hücrenin 366\'sı. Politika 46 karede 6b ile aynı.</p><p>Getiri <b>−3,03</b>; dengeli politika bile −0,87.</p>' },
+    { tur: 'Bütün tablo', m: '<p>192 karenin <b>137</b>\'sinde yalnız bir tork denendi; 960 hücrenin 366\'sı. Politika 46 karede modelle bulunan en iyi politikayla aynı.</p><p>Getiri <b>−3,03</b>; dengeli politika bile −0,87.</p>' },
     { tur: 'ε = 0,1', m: '<p>Aynı −5 başlangıcı, ε = 0,1: arada bir rastgele tork denenir; −5\'te donan hücre kalmaz.</p><p>960 hücrenin <b>958</b>\'i denendi; getiri <b>−0,64</b>.</p>' }
   ]);
 })();
