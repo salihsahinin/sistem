@@ -1,16 +1,16 @@
 {
  "anahtar": "C--sistem-sistem",
  "kaynak": "C:\\Users\\sasah/.claude/projects/C--sistem-sistem/memory",
- "uretim": "2026-12-08",
+ "uretim": "2026-12-09",
  "karar": "Karar 104 M3 (2026-09-20)",
- "dosya_sayisi": 55,
+ "dosya_sayisi": 57,
  "kaynakta_yok": [],
  "dosyalar": [
   {
    "ad": "MEMORY.md",
-   "sha256": "8fc85f8c21b15a81fcd6bff1b972333efa5ae15f1c7f3d7674cbe567d7cc0268",
-   "bayt": 9103,
-   "kaynak_mtime": "2026-12-07T18:47:06",
+   "sha256": "36e646ff339b5829adb4aae04b2430f8f9e2a47c1bf4d31d326d7d48771295ad",
+   "bayt": 9524,
+   "kaynak_mtime": "2026-12-09T02:47:51",
    "durum": "ayna"
   },
   {
@@ -74,6 +74,13 @@
    "sha256": "202548eea38755b2cc9fb18f121ff54f0bf321cf9498db3e78ab3663ed797f4f",
    "bayt": 1280,
    "kaynak_mtime": "2026-11-30T15:14:28",
+   "durum": "ayna"
+  },
+  {
+   "ad": "feedback-ders-metni-ste100.md",
+   "sha256": "7e6dab8e342ef1ca7c3eea6c19c305cf5bbe1a813ee2ef401c7a4cb61181f7af",
+   "bayt": 1516,
+   "kaynak_mtime": "2026-12-08T19:00:56",
    "durum": "ayna"
   },
   {
@@ -347,6 +354,13 @@
    "sha256": "3487e30edb845278d8492cb96336b87daef98d9085a74d4a292e79dd98819b02",
    "bayt": 1431,
    "kaynak_mtime": "2026-11-29T17:07:03",
+   "durum": "ayna"
+  },
+  {
+   "ad": "project-is-basvuru-kaydi.md",
+   "sha256": "8d8b28439cd201479a36e711bcf83ab426b2774441f9eca085ee3d64abf7e12d",
+   "bayt": 1400,
+   "kaynak_mtime": "2026-12-09T02:47:49",
    "durum": "ayna"
   },
   {

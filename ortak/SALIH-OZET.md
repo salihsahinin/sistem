@@ -1,38 +1,10 @@
-# Sistem özeti (Salih için) · AS-OF 2026-12-08 · üretici `durum ozet` (Karar 122; kaynak `ortak/durum-olay.jsonl` + seans kayıtları)
+# Sistem özeti (Salih için) · AS-OF 2026-12-09 · üretici `durum ozet` (Karar 122; kaynak `ortak/durum-olay.jsonl` + seans kayıtları)
 
 Bu dosya her seans kapanışında yeniden üretilir. Elle düzenlenmez. Görsel: `ortak/graf/akis-<alan>.svg`.
 
 ## jarvis
 
-**Konum:** seans `2026-12-02-jarvis` (kapandı 2026-12-08). Hedef: Pekiştirmeli öğrenme dersinde Sayfa 7'den (7a parçası) devam (Salih beyanı 2026-12-02).. Hedef tutuldu.
-
-**Son seansta ne değişti**
-- Salih Sayfa 7'yi (7a, 7a devam, 7b, 7b devam) ve Sayfa 8'in 8a ile 8b parçalarını çalıştı. Kontrol soruları ve sorular Lavish panelinden yazıldı, cevaplar panelden verildi.
-- Çizim 7b-2 açıklamasına bir cümle eklendi: sayaç bütün tablonun değil, yalnız çerçeveli karenin güncellemelerini sayar. Dosya cc/film/rl-kisa/sayfa/rl-ders-2.html.
-- 8b ve 8b devam parçalarındaki 14 parça numaralı geri atıf açık ifadeyle değiştirildi (örnek: '6b ile aynı' yerine 'modelle bulunan en iyi politikayla aynı'). Dosya cc/film/rl-kisa/sayfa/rl-ders-2.html.
-- Sayfa 9 (doğrusal fonksiyon yaklaşımı) ve Sayfa 10 (sinir ağıyla Q) üretildi: dört klip, metin, adım adım çizimler, tutor notu. Dosyalar cc/film/rl-kisa/sayfa/rl-ders-3.html, bolum_09.py, bolum_10.py, veri_10_uret.py, veri_10.json, sokrates/notlar/sayfa-09-10.md.
-- sim.py dosyasına Sayfa 9-10 işlevleri eklendi (yalnız ekleme).
-- Antigravity harness eşlemesi kuruldu. Hook köprüsü kod/hook/src/bin/antigravity_kopru.rs Antigravity olaylarını mevcut hook dağıtıcısına çevirir. Kök .agents/hooks.json köprüyü beş olaya bağlar.
-- jarvis/.agents/ altına Antigravity karşılıkları yazıldı: skills.json (.claude/skills işaret eder), mcp_config.json, beş kural dosyası, dört ajan tanımı. Ajan tanımlarını köprünün 'uret' alt komutu .claude/agents dosyalarından üretir.
-- Sonda betiği bin/antigravity-sonda.py bu makinede Antigravity hook olaylarının ateşlediğini gösterdi (6 kayıt, ortak/antigravity-sonda.jsonl).
-- Köprü örnek yüklerle sınandı: zararsız komut geçti, kabukla kanon yazımı kesildi, alt ajanın ogrenme/ okuması kesildi, açılış brifi enjekte edildi.
-- kaynak-kodu/README.md tablosuna Antigravity eşlemesi satırı ve kaynak-kodu/agents kapısı eklendi.
-- Harness hafızasına ders kuralı yazıldı: parça numarasıyla geri atıf yok (feedback-ders-geri-atif-yok).
-- İş #223 kapandı (Sayfa 9-10 üretildi); kalan için iş #224 açıldı. İş #225 (Antigravity doğrulama ve eksikler) ve iş #226 (ders devamı) açıldı.
-
-**Hangi karar verildi**
-- Derste parça numarasıyla geri atıf yok: Metin, kontrol sorusu ve cevaplar '8a'daki satır' gibi atıf kullanmaz. Atıf yapılan şey yerinde adıyla ve tanımıyla yeniden yazılır.
-- Antigravity eşlemesinde en güçlü model Fable'a eşit sayılır: Eşleme yalnız Antigravity ile çalışacak biçimde kurulur. Kanondaki 'en güçlü model' ifadesi o harness'te seçili en güçlü modele okunur. Bu bir deneme varsayımıdır; kanon metni değişmedi.
-
-**Senin kararını bekleyen**
-- PR #30 ve PR #31 açık; bu seansın commit'leri PR #31 dalının üstünde.
-- Sayfa 11-12 üretimi (iş #224).
-- Antigravity denemesi sonrası kanon kararı (model yetkisi, harness bağımsızlığı).
-- İş #221 (klip kusurları) ve iş #222 (tutor notları) bekliyor.
-
-**Sapma:** Seans 2026-12-02'de açıldı ve 2026-12-08'de kapandı. Araya iki iş girdi: Sayfa 9-10 üretimi (Salih isteği) ve Antigravity harness eşlemesi (Salih isteği 2026-12-06). Salih Sayfa 7'yi ve 8a, 8b parçalarını çalıştı; 8b devam parçasına geldi.
-
-Kayıt: `jarvis/raporlar/seans/seans-teslim-2026-12-08-rl-8b-antigravity.json`
+**Konum:** seans `2026-12-08-jarvis-3` (açık). Hedef: Arkadaş için computational optimization sınav çalışma sayfası: 7 konu, klipli, tek dosya HTML (Salih beyanı 2026-12-08; paralel oturum).
 
 **Sırada (girdileri tamam)**
 - #20 Python araçlarının Rust'a taşınması (Karar 117 EK-3, 5b): 59 araç, 7 parti. Sonraki adım: parti 1 omp'de (worktree omp-rust-p1); sonra parti 2-7 sırayla.
@@ -70,7 +42,10 @@ Kayıt: `jarvis/raporlar/seans/seans-teslim-2026-12-08-rl-8b-antigravity.json`
 - #222 Sokratik tutor paneli: Sayfa 1-6 için tutor notu yok; tutor oturumunun socratic-tutor skill'ini yüklediği doğrulanmadı. Sonraki adım: Salih isterse cc/film/rl-kisa/sokrates/notlar/ altına sayfa-01-06 notu yazılır; skill yüklemesi tutor oturumunda Salih'in ilk sorgusunda gözlenir.
 - #224 Pekiştirmeli öğrenme dersi: Sayfa 11-12 (politika gradyanı, aktör-eleştirmen) ve Sayfa 9-12 defter özeti; Sayfa 9-10 metnindeki parça numaralı geri atıfların temizlenmesi. Sonraki adım: Salih isteyince işçi ajanla üret; emre geri atıf yasağı yazılır.
 - #225 Antigravity harness eşlemesi: gerçek Antigravity oturumunda doğrulama (hook köprüsü, skill, kural, ajan tanımları) ve eksikler (oda modu, graf paneli, Stop büyük harf freni, PostToolUse bağlam ekleme, hareket kütüğü, diğer ajanlar). Sonraki adım: Salih Antigravity'de jarvis klasöründe yeni konuşmada 'seans başı' dener; çıkan eksik düzeltilir.
-- #226 Salih pekiştirmeli öğrenme dersinde 8b devam parçasında; kalan: 8b devam, Sayfa 5-8 defter özeti, Sayfa 9-10. Sonraki adım: Lavish ve tutor aktarıcısı açılır; Salih panelden sürdürür.
+- #227 Pekiştirmeli öğrenme dersi: Sayfa 10 için etkileşimli deneyler (sinir ağıyla Q); Sayfa 8 deneyindeki küçük sayı farkının (−1,44 / −1,45) sebebi. Sonraki adım: Salih isteyince rl-etkilesim-9.js kalıbıyla rl-etkilesim-10.js yazılır.
+- #228 Tez katkısı tartışması: makale taramasındaki aday katkılar (K1-K7) kitin eyleyici türüne göre elenir. Sonraki adım: Salih kitin eyleyici türünü söyler (tork ya da akım kontrolü mü, yalnız konum servosu mu); sonra adaylar elenir.
+- #229 İş başvuruları: 2026-12-09 08:00 planlı 48 e-postanın gönderimi doğrulanır; günlük başvuru turları kayıt dosyasıyla sürer. Sonraki adım: Gmail Gönderilmiş klasörüne ve geri dönen iletilere bakılır; veri/is-basvuru/basvurular.csv durum sütunu güncellenir.
+- #230 Salih pekiştirmeli öğrenme dersinde Sayfa 9a parçasında; kalan: 9a, 9b, 9b devam, Sayfa 10. Sonraki adım: Lavish ile rl-ders-3.html açılır ve panel dinlemesi başlatılır; Salih panelden sürdürür.
 
 **Bekler (girdisi açık)**
 - #35 Karar 118 M1: atlas-kosum doğrudan kodlu akışa geçer (pilot şartı kalktı): emir şeması JSON/Lean + Workflow + Rust V26/done + JSON teslim bekler: #21.

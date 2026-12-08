@@ -1,0 +1,142 @@
+{
+  "hedef": "Pekiştirmeli öğrenme dersine Sayfa 8 (Q-learning) 8b devam parçasından devam; konu anlatımı ASD-STE100 biçiminde yeniden yazılır (Salih beyanı 2026-12-08).",
+  "hedef_tutuldu": true,
+  "sapma": "Seans 2026-12-08'de açıldı ve 2026-12-09'da kapandı. Araya Salih isteğiyle üç iş girdi: etkileşimli deneyler, tez makale taraması (iç içe oturumda) ve teknokent staj başvuruları (ayrı oturumda). Salih Sayfa 8'i bitirdi ve Sayfa 9a parçasına geçti.",
+  "ne_degisti": [
+    "Sayfa 8'in 8a, 8b ve 8b devam anlatımı ASD-STE100 kurallarıyla yeniden yazıldı. Her parça kullanılan sözcükler ve simgeler kutusuyla başlar. Dosya cc/film/rl-kisa/sayfa/rl-ders-2.html.",
+    "Sayfa 1-4 ve Sayfa 5-8 defter özetleri aynı kurallarla yeniden yazıldı. Dosyalar cc/film/rl-kisa/sayfa/rl-ders.html ve rl-ders-2.html.",
+    "Sayfa 9-10 anlatımı (yedi parça) bir işçi ajanla aynı kurallarla yeniden yazıldı. Dosya cc/film/rl-kisa/sayfa/rl-ders-3.html.",
+    "Sayfa 8'e üç etkileşimli deney eklendi: durumu seç ve Q satırını oku, güncellemeyi adım adım yap, keşif ve başlangıç değeri. Kaynak cc/film/rl-kisa/sayfa/rl-etkilesim-8.js.",
+    "Sayfa 9'a üç etkileşimli deney eklendi: tek güncellemenin izi, ağırlıkları elle değiştirme ve adım adım yarı gradyan güncellemesi, tabloyla yarış. Kaynak cc/film/rl-kisa/sayfa/rl-etkilesim-9.js.",
+    "İki deney dosyası Node ile ve Chrome'da sınandı. Betik hatası çıkmadı. Sayılar ders metnine yakın çıktı, birebir aynı çıkmadı.",
+    "İşçi ortak kuralına iki bölüm eklendi: ASD-STE100 yazım kuralı ve etkileşimli deney kalıbı. Dosya cc/film/rl-kisa/isci-ortak.md.",
+    "Harness hafızasına iki kayıt yazıldı: ders metni ve özetler ASD-STE100 biçimindedir (feedback-ders-metni-ste100); iş başvuru kaydı ve tekrar başvuru yasağı (project-is-basvuru-kaydi).",
+    "Salih 9a kontrol sorusunun cevabını panelden istedi. Cevap panele yazıldı.",
+    "İç içe Opus oturumu tez makale taramasını yazdı: 33 makale, boşluk tablosu, yedi aday katkı. Dosya raporlar/2026-12/tez-makale-taramasi-2026-12-08.md. Ekip sürümü raporlar/2026-12/tez-makale-listesi-ekip-2026-12-09.pdf ve .html.",
+    "Ayrı bir oturum iki teknokent dizinini taradı ve Salih 48 firmaya staj başvurusunu Gmail'de 2026-12-09 08:00 için planladı. Kayıt veri/is-basvuru/basvurular.csv dosyasındadır.",
+    "Başvuru kaydı klasörü ve teknokent raporu jarvis/.gitignore dosyasına eklendi (Salih beyanı 2026-12-09).",
+    "İş #226 kapandı; kalanı iş #230 oldu. İş #227 (Sayfa 10 deneyleri), iş #228 (tez katkısı tartışması) ve iş #229 (başvuru gönderim doğrulaması) açıldı."
+  ],
+  "kararlar": [
+    {
+      "ad": "Ders metni ve özetler ASD-STE100 biçiminde",
+      "ozet": "Konu anlatımı ve defter özetleri kısa, etken, tek fikirli cümlelerle yazılır. Her simge her parçada yeniden tanımlanır. Bağlam için metin uzayabilir.",
+      "kaynak": "Salih beyanı 2026-12-08",
+      "gerekce": "Salih geriye dönük kısaltma içeren sözcükleri ve ağır dilbilgisini anlamakta zorlanıyor.",
+      "geri_acma": "Salih biçimi değiştirirse."
+    },
+    {
+      "ad": "Çizim alanlarında etkileşimli deney",
+      "ozet": "Ders sayfalarında çizim için ayrılan alanlara Salih'in kendisinin değiştirebildiği canlı deneyler konur.",
+      "kaynak": "Salih beyanı 2026-12-08",
+      "gerekce": "Salih mekanizmayı kendi eliyle denemek istiyor.",
+      "geri_acma": "Salih biçimi değiştirirse."
+    },
+    {
+      "ad": "Başvuru kaydı ve tekrar başvuru yasağı",
+      "ozet": "Her başvuru turundan önce veri/is-basvuru/basvurular.csv okunur. Alan adı kayıtlı firmaya ikinci başvuru hazırlanmaz. Kayıt ve teknokent raporu depoya girmez.",
+      "kaynak": "Salih beyanı 2026-12-09 (kural Teknokent oturumu üzerinden aktarıldı; gitignore beyanı bu oturumda verildi)",
+      "gerekce": "Başvurular günlük sürecek ve kayıt kişisel veri içeriyor.",
+      "geri_acma": "Salih kaydın yerini ya da kuralı değiştirirse."
+    }
+  ],
+  "adaylar": [
+    "Sonraki başvuru turlarının raporları için gitignore'a kalıp satırı konabilir (raporlar/**/teknokent-firma-listesi-*.md).",
+    "Lavish panel dinlemesi oturum yeniden başlayınca duruyor; her açılışta elle yeniden başlatılıyor."
+  ],
+  "sonraki_ilk_is": [
+    "#230: Salih dersi Sayfa 9a parçasından sürdürür; Lavish ile rl-ders-3.html açılır ve panel dinlemesi başlatılır.",
+    "#229: 48 başvuru e-postasının gönderimi Gmail'de doğrulanır ve kayıt güncellenir.",
+    "#228: Salih kitin eyleyici türünü söyler; aday katkılar elenir.",
+    "#227: Salih isteyince Sayfa 10 deneyleri yazılır."
+  ],
+  "yeniden_acma": [
+    "Sayfa 8 deneyinde bir Q sayısı −1,44, ders metninde −1,45 çıkıyor; getirilerde de 0,01 fark var. Sebep araştırılmadı.",
+    "Sayfa 9 deneyinde tek güncellemenin izi 63 kare, ders metninde 62 kare. Sebep büyük olasılıkla örnek durumun üç basamağa yuvarlanmasıdır; doğrulanmadı.",
+    "Tümsek formülünde w simgesi hem hızı hem ağırlığı gösteriyor; yalnız uyarı satırı eklendi.",
+    "Sayfa 9-10 anlatımının yeni hâli tarayıcıda baştan sona okunarak doğrulanmadı; yalnız deney kartları görüldü.",
+    "Makale taramasındaki sayılar makalelerle tek tek karşılaştırılmadı; yalnız yedi makalenin başlık, yazar ve tarihi arXiv üzerinden doğrulandı.",
+    "48 başvuru e-postasının gerçekten gittiği doğrulanmadı.",
+    "Bayat çekim adımında üç dosya listelendi; canlı çekim yapılmadı (atlandı).",
+    "Sokratik tutor aktarıcısı bu seansta kapalıydı."
+  ],
+  "salih_karar": [
+    "PR #30 ve PR #31 açık; 'birleştir' beyanı bekliyor.",
+    "Sayfa 11-12 üretimi (iş #224).",
+    "Tez katkısı seçimi (iş #228).",
+    "Makalelerin dosyalarının tek dosyada birleştirilmesi (özgeçmiş oturumunun açık teklifi)."
+  ],
+  "baglar": {
+    "karar": [],
+    "pr": [
+      "#30",
+      "#31"
+    ],
+    "durum": [
+      226,
+      227,
+      228,
+      229,
+      230
+    ]
+  },
+  "sayaclar": {
+    "model": "Fable 5.2",
+    "kutu": 0,
+    "soru_dogru": 0,
+    "soru_yanlis": 0,
+    "pratik_salih_beyani": "KALAN"
+  },
+  "hasat": {
+    "ozutler": [
+      "Deney dosyası benzetimin JS portunu kendi içinde taşır; sayfa başına tek dosya kalıbı iki sayfada çalıştı.",
+      "Dosyada CRLF varsa blok değiştirme betiği tek satırlık işaretçi kullanmalıdır.",
+      "Oturumlar arası mesaj yalnız oturum kimliğiyle gider; ad ile gönderim başarısız oldu."
+    ],
+    "wiki_delta": [],
+    "verilebilir_miydi": "Sayfa 9-10 yeniden yazımı işçi ajana verildi; Sayfa 8 yeniden yazımı ve deneyler ana oturumda yapıldı.",
+    "token_zaman": "Bağlam seyri: oturum 7ef6c62b en yüksek bağlam 291937, 182 tur 128K üstünde (baglam-seyir çıktısı)."
+  },
+  "kapanis": {
+    "test_kapisi": "cargo build --release geçti · lake build geçti (82 iş) · hook testi 2 dosya, FAIL 0 · tam Python takımı koşulmadı (tools/ değişmedi)",
+    "silver_saglik": "kapı çıkış 0 · WARN 5 sınıf (ılık kalıntı 279, yetim uyarı 639)",
+    "kural_sayaci": "18 birim, eşik 100, OK",
+    "skill_esik": "7 çift, yeni pencere sapması 0",
+    "bayat_cekim": "liste 3 dosya · çekilen 0/3 (atlandı)",
+    "hafiza_ayna": "57 dosya · yeni 2 · değişen 1",
+    "uzun_kosum": "max bağlam 291937 (182 tur üstte)",
+    "hasat_kontrol": "(1) kural adayları hafızaya ve işçi ortak kuralına girdi · (2) açık pipeline yok · (3) alt ajan koşum kaydı ayrıca düşülmedi · (4) paralel oturumlar: özgeçmiş oturumu ve optimizasyon oturumu; dosya çakışması görülmedi"
+  },
+  "sema": "seans-teslim v1 (Karar 121/122)",
+  "alan": "jarvis",
+  "oturum": "2026-12-08-jarvis",
+  "tarih": "2026-12-09",
+  "etiket": "rl-ste-deney",
+  "olcum": {
+    "ac_ts": "2026-12-08T15:33:04Z",
+    "kapat_ts": "2026-12-08T23:56:45Z",
+    "git": {
+      "head": "4ce96986",
+      "dal": "jarvis/seans-2026-12-02-rl-sayfa-7-8",
+      "since": "2026-12-08T15:33:04Z",
+      "commit_sayisi": 0,
+      "commitler": [],
+      "degisen_dosya_sayisi": 0
+    },
+    "durum": {
+      "acilan": [
+        227,
+        228,
+        229,
+        230
+      ],
+      "alinan": [
+        226
+      ],
+      "bitirilen": [
+        226
+      ],
+      "acik_kalan": 47
+    }
+  }
+}

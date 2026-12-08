@@ -1,5 +1,5 @@
 imza_sha8,durum,k_W,n,toplam_tekrar,skill_ici,kapsanan,ilk_tarih,son_tarih,ornek_oturum,imza
-4126aa32,ADAY,17,2,17,1,0,2026-10-24,2026-12-02,1335bea6,Skill:seans-acilis → Bash:acilis-kapilari+1+head
+4126aa32,ADAY,18,2,18,1,0,2026-10-24,2026-12-08,1335bea6,Skill:seans-acilis → Bash:acilis-kapilari+1+head
 9a868b77,ADAY,15,2,25,0,0,2026-09-09,2026-12-02,0e5df1e6,Write:dış → Bash:py:inline
 372eef2d,ADAY,15,2,20,0,0,2026-09-10,2026-12-02,1268ffa1,Write:dış → Edit:dış
 c70a0d0c,ADAY,14,2,16,0,0,2026-09-09,2026-12-02,1268ffa1,Bash:py:inline → Write:dış
@@ -27,6 +27,7 @@ a50c8ec3,ADAY,5,2,7,0,0,2026-10-29,2026-11-26,2b89f382,Write:C: → Write:dış
 1f94b34d,ADAY,5,2,5,0,0,2026-09-09,2026-11-10,2b89f382,Edit:core → Edit:.claude/skills
 48860ea4,ADAY,5,2,5,0,0,2026-10-29,2026-11-25,1335bea6,mcp__jarvis-oda__oda_ac → mcp__jarvis-oda__oda_plan
 93690b11,ADAY,4,3,4,1,0,2026-10-26,2026-10-31,3e1fa2e3,Skill:seans-acilis → Bash:acilis-kapilari+1+head → Bash:katman-hatti+1+py:katman-hatti
+249ccf03,ADAY,4,3,4,1,0,2026-11-17,2026-12-08,1b9d13f7,Skill:seans-acilis → Bash:acilis-kapilari+1+head → Bash:katman-hatti+1+tail
 b0bf901d,ADAY,4,3,4,1,0,2026-09-15,2026-09-22,2f73aa04,Skill:seans-acilis → Bash:py:acilis-kapilari+1+head → Bash:py:katman-hatti+1+tail
 831eb71b,ADAY,4,3,4,0,0,2026-09-09,2026-12-02,2b89f382,Write:dış → Bash:py:inline → Write:dış
 2ebef862,ADAY,4,2,13,0,0,2026-09-22,2026-10-26,351e6dbd,Edit:C: → Read:C:
@@ -40,6 +41,7 @@ e9e0eb52,ADAY,4,2,5,0,0,2026-09-09,2026-09-18,1268ffa1,Edit:core/durum-kapsulu.m
 36571727,ADAY,4,2,5,0,0,2026-09-14,2026-12-02,0e5df1e6,ToolSearch → WebSearch
 131681f5,ADAY,4,2,4,1,0,2026-11-17,2026-11-29,31b8560c,Bash:(cargo+1+tail → Write:raporlar
 64acaaeb,ADAY,4,2,4,1,1,2026-10-26,2026-10-31,3e1fa2e3,Bash:acilis-kapilari+1+head → Bash:katman-hatti+1+py:katman-hatti
+f2eddcf9,ADAY,4,2,4,1,1,2026-11-17,2026-12-08,1b9d13f7,Bash:acilis-kapilari+1+head → Bash:katman-hatti+1+tail
 d29853aa,ADAY,4,2,4,0,0,2026-09-09,2026-11-29,235a8c0f,Bash:cat → Bash:python
 bf6aa56a,ADAY,4,2,4,1,0,2026-11-03,2026-11-29,1b9d13f7,Bash:durum.exe → Bash:git:add
 c0402c30,ADAY,4,2,4,1,0,2026-10-26,2026-12-02,3e1fa2e3,Bash:durum.exe+1+head → Bash:durum.exe
@@ -57,7 +59,6 @@ bcd9aa2b,ADAY,4,2,4,1,0,2026-09-15,2026-11-17,351e6dbd,Skill:atlas-kosum → Age
 b3c6a986,ADAY,4,2,4,0,0,2026-09-09,2026-11-01,2c13ad80,Write:dış → Bash:echo
 91038cae,ADAY,3,3,10,0,0,2026-09-22,2026-10-16,351e6dbd,Edit:C: → Read:C: → Edit:C:
 b930d18d,ADAY,3,3,3,1,0,2026-11-11,2026-11-30,871f051c,Skill:seans-acilis → Bash:acilis-kapilari+1+head → Bash:katman-hatti
-249ccf03,ADAY,3,3,3,1,0,2026-11-17,2026-12-02,1b9d13f7,Skill:seans-acilis → Bash:acilis-kapilari+1+head → Bash:katman-hatti+1+tail
 a945becf,ADAY,3,3,3,1,0,2026-11-08,2026-11-29,1b9d13f7,Write:raporlar → Bash:durum.exe → Bash:git:add
 ef884d8a,ADAY,3,3,3,0,0,2026-11-10,2026-11-25,1b9d13f7,mcp__jarvis-oda__oda_ac → mcp__jarvis-oda__oda_plan → mcp__jarvis-oda__oda_gorev_ver
 6a2ba1bc,ADAY,3,3,3,0,0,2026-10-29,2026-11-10,2b89f382,mcp__jarvis-oda__oda_plan → mcp__jarvis-oda__oda_gorev_ver → Bash:py:inline
@@ -80,7 +81,6 @@ f1e30bdb,ADAY,3,2,4,0,0,2026-10-16,2026-11-17,2b89f382,Read:C: → Write:C:
 4eb6b0b5,ADAY,3,2,4,0,0,2026-10-08,2026-11-21,4c7939a1,Read:dış → Bash:py:inline
 961faf33,ADAY,3,2,3,0,0,2026-09-15,2026-11-10,2b89f382,Bash:- → Bash:py:inline
 04e76b39,ADAY,3,2,3,1,1,2026-11-11,2026-11-30,871f051c,Bash:acilis-kapilari+1+head → Bash:katman-hatti
-f2eddcf9,ADAY,3,2,3,1,1,2026-11-17,2026-12-02,1b9d13f7,Bash:acilis-kapilari+1+head → Bash:katman-hatti+1+tail
 2765d6ff,ADAY,3,2,3,0,0,2026-09-09,2026-10-27,5fcbb2ab,Bash:cat → Bash:sed
 1cf1703a,ADAY,3,2,3,0,0,2026-10-16,2026-10-30,0c685ec7,Bash:durum.exe → Bash:git:add+git:commit
 31b44ad3,ADAY,3,2,3,0,0,2026-09-11,2026-10-16,351e6dbd,Bash:git:add → Bash:git:commit

@@ -2,10 +2,10 @@
  "meta": {
   "uretici": "tools/pointer-graf.py",
   "db": "veri/baglam.sqlite",
-  "silver_uretim": "2026-12-08T15:55:21+03:00",
-  "silver_git_head": "c621ff3370df39ca274be4d441b3e8fc74958d02",
-  "git_head": "c621ff33",
-  "uretim_zamani": "2026-12-08T15:56:27+03:00",
+  "silver_uretim": "2026-12-08T18:33:13+03:00",
+  "silver_git_head": "4ce96986490a7684096b46c1603d213e7b824ac6",
+  "git_head": "4ce96986",
+  "uretim_zamani": "2026-12-08T18:33:51+03:00",
   "dugum_sayisi": 80,
   "kenar_sayisi": 58,
   "sema": "pointer-graf-model v0 (deneysel m.29)",
@@ -96,19 +96,19 @@
    "id": "katman:soguk",
    "kind": "dosya_katmani",
    "label": "soguk",
-   "sayi": 1061
+   "sayi": 1075
   },
   {
    "id": "katman:yapisal",
    "kind": "dosya_katmani",
    "label": "yapisal",
-   "sayi": 250
+   "sayi": 258
   },
   {
    "id": "hat:bronz",
    "kind": "hat_katmani",
    "label": "bronz (git-izlenen md/json/jsonl)",
-   "sayi": 1494
+   "sayi": 1516
   },
   {
    "id": "hat:gold",
@@ -155,7 +155,7 @@
    "id": "hat:silver",
    "kind": "hat_katmani",
    "label": "silver (veri/baglam.sqlite)",
-   "sayi": 1392432
+   "sayi": 1412515
   },
   {
    "id": "ilke:adres",
@@ -252,7 +252,7 @@
    "id": "ref:anahtar_terim",
    "kind": "referans_turu",
    "label": "anahtar_terim",
-   "sayi": 45253,
+   "sayi": 45405,
    "cozumlu": 0,
    "kirik": 0
   },
@@ -260,15 +260,15 @@
    "id": "ref:dosya_pointer",
    "kind": "referans_turu",
    "label": "dosya_pointer",
-   "sayi": 21216,
-   "cozumlu": 12667,
-   "kirik": 8549
+   "sayi": 21267,
+   "cozumlu": 12701,
+   "kirik": 8566
   },
   {
    "id": "ref:etiket",
    "kind": "referans_turu",
    "label": "etiket",
-   "sayi": 6605,
+   "sayi": 6607,
    "cozumlu": 0,
    "kirik": 0
   },
@@ -276,7 +276,7 @@
    "id": "ref:kart",
    "kind": "referans_turu",
    "label": "kart",
-   "sayi": 2295,
+   "sayi": 2298,
    "cozumlu": 0,
    "kirik": 0
   },
@@ -284,7 +284,7 @@
    "id": "ref:sha",
    "kind": "referans_turu",
    "label": "sha",
-   "sayi": 3657,
+   "sayi": 3768,
    "cozumlu": 0,
    "kirik": 0
   },
@@ -292,7 +292,7 @@
    "id": "ref:skill_adi",
    "kind": "referans_turu",
    "label": "skill_adi",
-   "sayi": 3996,
+   "sayi": 4043,
    "cozumlu": 0,
    "kirik": 0
   },
@@ -300,7 +300,7 @@
    "id": "ref:tarih",
    "kind": "referans_turu",
    "label": "tarih",
-   "sayi": 8485,
+   "sayi": 8606,
    "cozumlu": 0,
    "kirik": 0
   },
@@ -308,7 +308,7 @@
    "id": "ref:tuzuk_madde",
    "kind": "referans_turu",
    "label": "tuzuk_madde",
-   "sayi": 9760,
+   "sayi": 9775,
    "cozumlu": 0,
    "kirik": 0
   },
@@ -324,7 +324,7 @@
    "id": "ref:v_no",
    "kind": "referans_turu",
    "label": "v_no",
-   "sayi": 4107,
+   "sayi": 4133,
    "cozumlu": 0,
    "kirik": 0
   },
@@ -332,7 +332,7 @@
    "id": "ref:wiki_link",
    "kind": "referans_turu",
    "label": "wiki_link",
-   "sayi": 454,
+   "sayi": 456,
    "cozumlu": 0,
    "kirik": 0
   },
@@ -424,7 +424,7 @@
    "id": "tablo:amb_olgu_prompt",
    "kind": "tablo",
    "label": "amb_olgu_prompt",
-   "satir": 2168,
+   "satir": 2169,
    "pk": null,
    "kolonlar": [
     "prompt_id",
@@ -574,7 +574,7 @@
    "id": "tablo:baglam_olay",
    "kind": "tablo",
    "label": "baglam_olay",
-   "satir": 27072,
+   "satir": 27094,
    "pk": null,
    "kolonlar": [
     "olay_id",
@@ -719,7 +719,7 @@
    "id": "tablo:dosya",
    "kind": "tablo",
    "label": "dosya",
-   "satir": 1494,
+   "satir": 1516,
    "pk": "dosya_id",
    "kolonlar": [
     "dosya_id",
@@ -742,7 +742,7 @@
    "id": "tablo:erisim_genisletme",
    "kind": "tablo",
    "label": "erisim_genisletme",
-   "satir": 85448,
+   "satir": 85978,
    "pk": null,
    "kolonlar": [
     "kayit_id",
@@ -758,7 +758,7 @@
    "id": "tablo:erisim_ozet",
    "kind": "tablo",
    "label": "erisim_ozet",
-   "satir": 85448,
+   "satir": 85978,
    "pk": null,
    "kolonlar": [
     "kayit_id",
@@ -771,7 +771,7 @@
    "id": "tablo:hareket",
    "kind": "tablo",
    "label": "hareket",
-   "satir": 13507,
+   "satir": 13520,
    "pk": "hareket_id",
    "kolonlar": [
     "hareket_id",
@@ -799,7 +799,7 @@
    "id": "tablo:json_kayit",
    "kind": "tablo",
    "label": "json_kayit",
-   "satir": 703197,
+   "satir": 719500,
    "pk": null,
    "kolonlar": [
     "dosya_id",
@@ -862,7 +862,7 @@
    "id": "tablo:kayit",
    "kind": "tablo",
    "label": "kayit",
-   "satir": 85448,
+   "satir": 85978,
    "pk": "kayit_id",
    "kolonlar": [
     "kayit_id",
@@ -898,7 +898,7 @@
    "id": "tablo:kayit_fts",
    "kind": "tablo",
    "label": "kayit_fts",
-   "satir": 85448,
+   "satir": 85978,
    "pk": null,
    "kolonlar": [
     "kayit_id",
@@ -927,7 +927,7 @@
    "id": "tablo:kayit_fts_content",
    "kind": "tablo",
    "label": "kayit_fts_content",
-   "satir": 85448,
+   "satir": 85978,
    "pk": null,
    "kolonlar": [
     "id",
@@ -945,7 +945,7 @@
    "id": "tablo:kayit_fts_data",
    "kind": "tablo",
    "label": "kayit_fts_data",
-   "satir": 6734,
+   "satir": 6759,
    "pk": null,
    "kolonlar": [
     "id",
@@ -957,7 +957,7 @@
    "id": "tablo:kayit_fts_docsize",
    "kind": "tablo",
    "label": "kayit_fts_docsize",
-   "satir": 85448,
+   "satir": 85978,
    "pk": null,
    "kolonlar": [
     "id",
@@ -969,7 +969,7 @@
    "id": "tablo:kayit_fts_idx",
    "kind": "tablo",
    "label": "kayit_fts_idx",
-   "satir": 3403,
+   "satir": 3389,
    "pk": null,
    "kolonlar": [
     "segid",
@@ -1002,7 +1002,7 @@
    "id": "tablo:prompt",
    "kind": "tablo",
    "label": "prompt",
-   "satir": 2168,
+   "satir": 2169,
    "pk": "prompt_id",
    "kolonlar": [
     "prompt_id",
@@ -1028,7 +1028,7 @@
    "id": "tablo:referans",
    "kind": "tablo",
    "label": "referans",
-   "satir": 112397,
+   "satir": 112927,
    "pk": null,
    "kolonlar": [
     "kayit_id",
@@ -1238,9 +1238,9 @@
    "from": "ref:dosya_pointer",
    "type": "pointer_hedef",
    "to": "tablo:dosya",
-   "label": "yol → dosya (hedef_var ile çözümlü/kırık) · 12.667 çözümlü / 8.549 KIRIK",
-   "cozumlu": 12667,
-   "kirik": 8549
+   "label": "yol → dosya (hedef_var ile çözümlü/kırık) · 12.701 çözümlü / 8.566 KIRIK",
+   "cozumlu": 12701,
+   "kirik": 8566
   },
   {
    "from": "ref:etiket",
@@ -1375,13 +1375,13 @@
    "from": "tablo:dosya",
    "type": "icerir",
    "to": "katman:soguk",
-   "label": "1.061"
+   "label": "1.075"
   },
   {
    "from": "tablo:dosya",
    "type": "icerir",
    "to": "katman:yapisal",
-   "label": "250"
+   "label": "258"
   },
   {
    "from": "tablo:json_kayit",
@@ -1452,49 +1452,49 @@
    "from": "tablo:referans",
    "type": "icerir",
    "to": "ref:anahtar_terim",
-   "label": "45.253"
+   "label": "45.405"
   },
   {
    "from": "tablo:referans",
    "type": "icerir",
    "to": "ref:dosya_pointer",
-   "label": "21.216"
+   "label": "21.267"
   },
   {
    "from": "tablo:referans",
    "type": "icerir",
    "to": "ref:etiket",
-   "label": "6.605"
+   "label": "6.607"
   },
   {
    "from": "tablo:referans",
    "type": "icerir",
    "to": "ref:kart",
-   "label": "2.295"
+   "label": "2.298"
   },
   {
    "from": "tablo:referans",
    "type": "icerir",
    "to": "ref:sha",
-   "label": "3.657"
+   "label": "3.768"
   },
   {
    "from": "tablo:referans",
    "type": "icerir",
    "to": "ref:skill_adi",
-   "label": "3.996"
+   "label": "4.043"
   },
   {
    "from": "tablo:referans",
    "type": "icerir",
    "to": "ref:tarih",
-   "label": "8.485"
+   "label": "8.606"
   },
   {
    "from": "tablo:referans",
    "type": "icerir",
    "to": "ref:tuzuk_madde",
-   "label": "9.760"
+   "label": "9.775"
   },
   {
    "from": "tablo:referans",
@@ -1506,13 +1506,13 @@
    "from": "tablo:referans",
    "type": "icerir",
    "to": "ref:v_no",
-   "label": "4.107"
+   "label": "4.133"
   },
   {
    "from": "tablo:referans",
    "type": "icerir",
    "to": "ref:wiki_link",
-   "label": "454"
+   "label": "456"
   }
  ]
 }
