@@ -1,0 +1,37 @@
+{
+  "jarvis-kopru": {
+    "SessionStart": [
+      {"type": "command", "command": "C:\\sistem\\sistem\\target\\release\\antigravity-kopru.exe SessionStart", "timeout": 30}
+    ],
+    "PreInvocation": [
+      {"type": "command", "command": "C:\\sistem\\sistem\\target\\release\\antigravity-kopru.exe PreInvocation", "timeout": 15}
+    ],
+    "PreToolUse": [
+      {"matcher": "*", "hooks": [{"type": "command", "command": "C:\\sistem\\sistem\\target\\release\\antigravity-kopru.exe PreToolUse", "timeout": 15}]}
+    ],
+    "PostToolUse": [
+      {"matcher": "*", "hooks": [{"type": "command", "command": "C:\\sistem\\sistem\\target\\release\\antigravity-kopru.exe PostToolUse", "timeout": 15}]}
+    ],
+    "Stop": [
+      {"type": "command", "command": "C:\\sistem\\sistem\\target\\release\\antigravity-kopru.exe Stop", "timeout": 15}
+    ]
+  },
+  "jarvis-sonda": {
+    "enabled": false,
+    "SessionStart": [
+      {"type": "command", "command": "python C:/sistem/sistem/bin/antigravity-sonda.py SessionStart", "timeout": 10}
+    ],
+    "PreInvocation": [
+      {"type": "command", "command": "python C:/sistem/sistem/bin/antigravity-sonda.py PreInvocation", "timeout": 10}
+    ],
+    "PreToolUse": [
+      {"matcher": "*", "hooks": [{"type": "command", "command": "python C:/sistem/sistem/bin/antigravity-sonda.py PreToolUse", "timeout": 10}]}
+    ],
+    "PostToolUse": [
+      {"matcher": "*", "hooks": [{"type": "command", "command": "python C:/sistem/sistem/bin/antigravity-sonda.py PostToolUse", "timeout": 10}]}
+    ],
+    "Stop": [
+      {"type": "command", "command": "python C:/sistem/sistem/bin/antigravity-sonda.py Stop", "timeout": 10}
+    ]
+  }
+}

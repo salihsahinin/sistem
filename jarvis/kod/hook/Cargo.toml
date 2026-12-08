@@ -24,3 +24,7 @@ path = "src/main.rs"
 [[bin]]
 name = "hook-dispatch"
 path = "src/bin/hook_dispatch.rs"
+
+[[bin]]
+name = "antigravity-kopru"
+path = "src/bin/antigravity_kopru.rs"
