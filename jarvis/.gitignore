@@ -42,3 +42,5 @@ graf/pointer-sistemi-v0-*
 # İş başvuru kaydı: kişisel veri, depoya girmez (Salih 2026-12-09)
 veri/is-basvuru/
 raporlar/2026-12/teknokent-firma-listesi-2026-12-08.md
+# 2026-12-09: turetilmis gold gorunumler izlenmez (her katman-hatti kosumunda yeniden uretilir; commit gurultusuydu)
+veri/gorunum/*.csv
