@@ -87,6 +87,7 @@ fn session_varyant(ad: &str, tur: Db, duzen: impl Fn(&Kum) + 'static) {
 }
 
 #[test]
+#[ignore = "2026-12-09: brif eski Python govdesinden bilerek ayrildi; fark testi tasimada bir kez kostu (Karar 117 EK-3)"]
 fn session_start() {
     session_varyant("s-taze", Db::Taze, |_| {});
     session_varyant("s-bayat", Db::Bayat, |_| {});
@@ -132,6 +133,7 @@ fn session_start() {
 }
 
 #[test]
+#[ignore = "2026-12-09: brif eski Python govdesinden bilerek ayrildi; fark testi tasimada bir kez kostu (Karar 117 EK-3)"]
 fn session_start_gercek_depo() {
     // Gerçek depo ve gerçek (394 MB) silver: salt-okur çalıştırma, yazma yok.
     let gj = gercek_kok().join("jarvis");
