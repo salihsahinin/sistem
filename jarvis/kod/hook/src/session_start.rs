@@ -179,6 +179,20 @@ fn karakter_sinirinda_kes(mut t: String, kapi: usize) -> String {
     t
 }
 
+fn sabah_ozeti(repo: &std::path::Path) -> Option<(String, String)> {
+    let mut adlar: Vec<String> = std::fs::read_dir(repo.join("raporlar").join("sabah"))
+        .ok()?
+        .flatten()
+        .map(|e| e.file_name().to_string_lossy().into_owned())
+        .filter(|a| a.starts_with("sabah-ozet-") && a.ends_with(".md"))
+        .collect();
+    adlar.sort();
+    let ad = adlar.pop()?;
+    let metin = std::fs::read_to_string(repo.join("raporlar").join("sabah").join(&ad)).ok()?;
+    let hukum = metin.lines().find_map(|l| l.strip_prefix("**Tek satır:**")).unwrap_or("").trim().to_string();
+    Some((ad, hukum))
+}
+
 pub fn kos(o: &Ortam) -> Sonuc {
     let giris = match o.env("CLAUDE_CODE_ENTRYPOINT") {
         Some(x) if !x.is_empty() => x.to_string(),
@@ -189,6 +203,10 @@ pub fn kos(o: &Ortam) -> Sonuc {
         "AD (Karar 93): Salih'le konuşan ajan = JARVİS (eski ad Carvis) · repo = 'depo'/'kanon' · denetim ../target/release/ad-esitligi-denetim".into(),
         format!("YETKİ (m.41 GK-2): Claude Code (giriş: {giris}) = ANA-SIRA · kanon kararı = (ana-sıra ∧ en güçlü model, bugün Fable) ∨ Salih imzası · Katman-1 (core/, CLAUDE.md, tüzük) yalnız Salih · frenler: push Salih beyanıyla (m.9) · md.49 · PreToolUse teli · canlı paralel oturumda git add <yol> (H4)."),
     ];
+    // Gece damıtma görevinin sabah özeti (2026-12-09): en yeni dosyanın "Tek satır" hükmü brifin başına girer.
+    if let Some((ad, hukum)) = sabah_ozeti(&o.repo) {
+        satirlar.insert(1, ilk_n(&format!("SABAH: raporlar/sabah/{ad} · {hukum}"), 220));
+    }
     satirlar.extend(python_kismi(&o.repo));
     satirlar.push("OKU (CLAUDE.md §3): durum oturum-basi --alan jarvis → raporlar/seans/*.json → ritüel 'seans başı' (K1-K3; İB-91). Kapsül/pano dondu (Karar 122).".into());
     satirlar.push("=== /SessionStart ===".into());
