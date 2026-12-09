@@ -299,6 +299,17 @@ name = "jarvis-baglam"
 version = "0.1.0"
 
 [[package]]
+name = "jarvis-hafiza"
+version = "0.1.0"
+dependencies = [
+ "chrono",
+ "jarvis-ortak",
+ "regex",
+ "rusqlite",
+ "serde_json",
+]
+
+[[package]]
 name = "jarvis-hook"
 version = "0.1.0"
 dependencies = [

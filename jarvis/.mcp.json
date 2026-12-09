@@ -3,6 +3,11 @@
     "context7": {
       "type": "http",
       "url": "https://mcp.context7.com/mcp"
+    },
+    "hafiza": {
+      "type": "stdio",
+      "command": "C:/sistem/sistem/target/release/hafiza.exe",
+      "args": ["mcp", "--repo", "C:/sistem/sistem/jarvis"]
     }
   }
 }
