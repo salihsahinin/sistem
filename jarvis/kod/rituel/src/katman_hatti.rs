@@ -27,7 +27,7 @@ fn adimlar() -> Vec<Adim> {
         ("tarama", vec!["tools/tarama-plan.py", "--sessiz"]),
         ("saglik", vec!["tools/silver-saglik.py", "--sessiz"]),
         ("bag", vec!["tools/bag-tablo.py", "--sessiz"]),
-        ("erisim", vec!["tools/erisim-fts.py", "--insa", "--eval", "--sessiz"]),
+        ("erisim", vec!["tools/erisim-fts.py", "--insa", "--sessiz"]),
         (
             "graf",
             vec![
