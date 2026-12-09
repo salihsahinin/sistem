@@ -3,14 +3,14 @@
  "kaynak": "C:\\Users\\sasah/.claude/projects/C--sistem-sistem/memory",
  "uretim": "2026-12-09",
  "karar": "Karar 104 M3 (2026-09-20)",
- "dosya_sayisi": 57,
+ "dosya_sayisi": 58,
  "kaynakta_yok": [],
  "dosyalar": [
   {
    "ad": "MEMORY.md",
-   "sha256": "36e646ff339b5829adb4aae04b2430f8f9e2a47c1bf4d31d326d7d48771295ad",
-   "bayt": 9524,
-   "kaynak_mtime": "2026-12-09T02:47:51",
+   "sha256": "f6e7872c13782f99f30c4da7630d5e2265bc26a6138e3bc26ee36c5e45cac7ae",
+   "bayt": 9747,
+   "kaynak_mtime": "2026-12-09T03:28:10",
    "durum": "ayna"
   },
   {
@@ -186,6 +186,13 @@
    "sha256": "cec26e23ab5a6abf9fe88df93d336467eb8a7b29fd2d4a151e6a0d4a778997b2",
    "bayt": 2229,
    "kaynak_mtime": "2026-09-22T18:41:43",
+   "durum": "ayna"
+  },
+  {
+   "ad": "feedback-oneri-oncesi-karar-koku.md",
+   "sha256": "e8eb2b12d2a2fc72204ecc2d98496bb64223b61e7223c00416d467e90f925067",
+   "bayt": 1869,
+   "kaynak_mtime": "2026-12-09T03:28:08",
    "durum": "ayna"
   },
   {

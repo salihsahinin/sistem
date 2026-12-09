@@ -1,0 +1,139 @@
+{
+  "hedef": "Hedef beyan edilmedi; seans Salih'in sistem teşhisi sorusuyla açıldı.",
+  "hedef_tutuldu": true,
+  "sapma": "",
+  "ne_degisti": [
+    "PR #30, #31, #32 ve #33 main'e birleşti.",
+    "Denetim raporu yazıldı: raporlar/2026-12/denetim-yaptigimi-sandigim-2026-12-09.md (21 madde, üç kök sebep).",
+    "Hafıza araması MCP aracı oldu: kod/hafiza, araçlar hafiza_ara ve karar_oku, kayıt jarvis/.mcp.json (commit 86e4a206).",
+    "Arama ölçüldü: kendi seti recall@5 0,975 (n=40); bağımsız set ham soru 0,47, ajan sorguyu yeniden yazınca 0,90 (n=30); eski dizin 0,49.",
+    "Kullanım sayacı eklendi: hafiza kullanim --gun 30 (son 30 gün 36 oturum, 11.522 araç çağrısı, 15 skill sıfır çağrı).",
+    "Gece görevi kuruldu: jarvis-gece-damitma, her gün 04:02, yerel; çıktı raporlar/sabah/sabah-ozet-<tarih>.md.",
+    "Altı alan ajanı oda ajan kaydına rol olarak girdi: tart, span, calc, deci, vega, sage (commit 3e00c646).",
+    "CI kuruldu: her push'ta Rust ve Lean derlenir, test koşmaz (.github/workflows/ci.yml); ilk koşum geçti.",
+    "Açılış brifinden altı eski dönem satırı çıktı; hook tablosundan yedi satır çıktı (üçü bayat kaynak, dördü sözcük tetikli).",
+    "veri/gorunum/*.csv izlemeden çıktı; dosyalar diskte kalır.",
+    "Durum: #71 ve #87 bayat; #231-#234 ve #236, #237 açıldı; #235 kapandı."
+  ],
+  "kararlar": [
+    {
+      "ad": "Salih 2026-12-09 (a)",
+      "ozet": "Kullanılmayan mekanizma kaldırılmaz; niyeti bugünkü araçlarla gerçekleştirilir.",
+      "kaynak": "Salih beyanı: 'niyetin gerçekleşmesini sağlamak yerine gerçekleşemeyeceğini kabul edip kaldırmak mı'",
+      "gerekce": "İlk tasarım kararları o günkü modellerle yapılamıyordu.",
+      "geri_acma": "Bir mekanizma 30 gün bağlı kaldığı halde çağrılmazsa."
+    },
+    {
+      "ad": "Salih 2026-12-09 (b)",
+      "ozet": "Jarvis'in en iyi bulduğu öneriler onaysız icra edilir.",
+      "kaynak": "Salih beyanı: 'bundan sonra önerdiğin ve en iyisi olacağını düşündüğün şekilde tüm önerilerini onaylıyorum'",
+      "gerekce": "Salih niyetini açıkladı; uzman rolü Jarvis'te.",
+      "geri_acma": "Salih geri alırsa. Push ve birleştirme yine açık beyan ister."
+    },
+    {
+      "ad": "Salih 2026-12-09 (c)",
+      "ozet": "Her şeyi test etme dönemi kapandı; eski dönem kuralları bağlama enjekte edilmez.",
+      "kaynak": "Salih beyanı: 'her şeyi test etmeyi bırakacağız demiştik zaten eski dönem kurallarının günümüz şartlarına enjekte olmasını da istemiyorum'",
+      "gerekce": "Bayat kural bağlamı kirletiyor.",
+      "geri_acma": "Salih belirli bir kuralın geri gelmesini isterse."
+    }
+  ],
+  "adaylar": [
+    "Bu üç beyan karar defterine numarayla yazılmadı; defter kaydı Salih imzası ister.",
+    "Ham soru recall'ı 0,47: eş anlamlı genişletme ya da gömme araması adayı.",
+    "seans-kapanis skill'inin 6c-6g adımları eski dönem ölçüm kapıları; (c) beyanına göre sadeleştirme adayı."
+  ],
+  "sonraki_ilk_is": [
+    "#236: yeni oturumda hafiza MCP sunucusunu onayla; 'karar 118'i oku' ile dene.",
+    "Gece görevini Scheduled bölümünden bir kez 'Run now' ile çalıştır; araç onaylarını ver.",
+    "#237: iş başvuru ajanı; Salih 'başla' deyince.",
+    "#229: 48 başvuru e-postasının gönderimini doğrula.",
+    "#230: ders Sayfa 9a."
+  ],
+  "yeniden_acma": [
+    "Gece özeti 7 günde 5'ten az hafiza_ara çağrısı gösterirse araç bağlantısı yeniden tartılır."
+  ],
+  "salih_karar": [
+    "Üç beyanın deftere Karar numarasıyla yazılması.",
+    "Kapanış ritüelinin eski ölçüm adımlarının sadeleştirilmesi."
+  ],
+  "baglar": {
+    "karar": [
+      "Karar 113",
+      "Karar 117",
+      "Karar 118",
+      "Karar 119",
+      "Karar 122",
+      "Karar 123",
+      "Karar 126"
+    ],
+    "pr": [
+      "#30",
+      "#31",
+      "#32",
+      "#33"
+    ],
+    "durum": [
+      231,
+      232,
+      233,
+      234,
+      235,
+      236,
+      237
+    ]
+  },
+  "sayaclar": {
+    "model": "Fable 5.2"
+  },
+  "kapanis": {
+    "atlanan": "6c skill-esik, 6d silver-saglik, 6f bayat-cekim, 6g duman testi koşulmadı (Salih 12-09 (c) beyanı).",
+    "derleme": "cargo build ve lake build CI'da geçti (PR #33)."
+  },
+  "sema": "seans-teslim v1 (Karar 121/122)",
+  "alan": "jarvis",
+  "oturum": "2026-12-09-jarvis",
+  "tarih": "2026-12-09",
+  "etiket": "denetim-icra",
+  "olcum": {
+    "ac_ts": "2026-12-09T00:05:48Z",
+    "kapat_ts": "2026-12-09T01:02:59Z",
+    "git": {
+      "head": "90b80ec6",
+      "dal": "jarvis/seans-2026-12-09-rl-ste-deney",
+      "since": "2026-12-09T00:05:48Z",
+      "commit_sayisi": 10,
+      "commitler": [
+        "90b80ec6 [icra] CI: build only, no test run",
+        "6ebb7ead [icra] Stop injecting old-era rules: SessionStart brief keeps only current state, prompt-file table keeps only explicit addresses",
+        "f8c8f5ff [icra] Stop tracking derived gold-view CSVs (regenerated on every pipeline run, files stay on disk)",
+        "3e00c646 [icra] Room mod: register six domain agents (tart, span, calc, deci, vega, sage) as roles, prompt read from each agent's own canon",
+        "693f2dc5 [icra] CI: cargo build and test on Windows, lake build for the Lean canon on every push",
+        "d0a39450 [icra] SessionStart brief: show the verdict line of the newest nightly morning summary",
+        "86e4a206 [icra] Memory search as an MCP tool: hafiza crate (fresh in-memory FTS5 over decisions, session records, memory files, rules, tasks, user messages), eval sets, usage counter",
+        "06f22fb2 [icra] Audit report: add correction section, realize early design intents with current tooling instead of removing them",
+        "1f070705 [ariza] Prompt-file hook table: remove three rows that injected frozen or stale sources (capsule next-step section, board cards, 2026-09-08 desk agenda)",
+        "4fac98dd [icra] Audit report: mechanisms built versus mechanisms used since repository start (usage counts from full transcripts, root causes, expert approach, decision package)"
+      ],
+      "degisen_dosya_sayisi": 49
+    },
+    "durum": {
+      "acilan": [
+        231,
+        232,
+        233,
+        234,
+        235,
+        236,
+        237
+      ],
+      "alinan": [
+        235
+      ],
+      "bitirilen": [
+        235
+      ],
+      "acik_kalan": 51
+    }
+  }
+}
