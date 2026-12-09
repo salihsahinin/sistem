@@ -1,0 +1,41 @@
+# hafiza eval soru seti v1 (2026-12-09). Gerçek ihtiyaçlardan: karar gerekçesi, kalıcı tercih, açık iş, kural. Satır = {id, soru, beklenen[]}; isabet = adres beklenen alt dizeyi içerir ya da başlık beklenene eşittir. Koşum: hafiza eval
+{"id":"H01","soru":"python araçları rust'a neden taşınıyor","beklenen":["Karar 113","Karar 117","Karar 117 EK-3"]}
+{"id":"H02","soru":"md okumuyorum seans kaydı json","beklenen":["Karar 121"]}
+{"id":"H03","soru":"kullanılmayacak kodlara bakım maliyeti","beklenen":["Karar 118"]}
+{"id":"H04","soru":"hazır servislerin benzerini sıfırdan inşa etmeyelim","beklenen":["Karar 119"]}
+{"id":"H05","soru":"plan taslak yerine direk implement ölçüm kapısı","beklenen":["Karar 123","feedback-plan-degil-icra"]}
+{"id":"H06","soru":"depo adı sistem monorepo friday","beklenen":["Karar 101","project-ekip-lideri"]}
+{"id":"H07","soru":"kapsül ve pano neden donduruldu","beklenen":["Karar 122"]}
+{"id":"H08","soru":"ajan adı carvis jarvis","beklenen":["Karar 93","project-ajan-adi-jarvis"]}
+{"id":"H09","soru":"büyük harfle vurgu caps lock","beklenen":["feedback-vurgusuz-anlatim"]}
+{"id":"H10","soru":"lobi-cli reposuna commit","beklenen":["feedback-lobi-cli"]}
+{"id":"H11","soru":"bitirme tezi konusu","beklenen":["user-bitirme-tezi"]}
+{"id":"H12","soru":"aynı firmaya ikinci başvuru","beklenen":["project-is-basvuru"]}
+{"id":"H13","soru":"ders metni kısa etken cümle STE","beklenen":["feedback-ders-metni-ste100"]}
+{"id":"H14","soru":"portal parkur oyunu durumu","beklenen":["project-portal-parkur"]}
+{"id":"H15","soru":"sokrates ajanı kanon nerede","beklenen":["project-sokrates","sokrates-ajani.md"]}
+{"id":"H16","soru":"push yalnız Salih beyanıyla","beklenen":["tuzuk-v0","AGENTS.md","CLAUDE.md"]}
+{"id":"H17","soru":"kayıt silinmez arşive iner pointer kalır","beklenen":["tuzuk-v0","AGENTS.md"]}
+{"id":"H18","soru":"paralel oturumda git add -A yasağı","beklenen":["paralel-oturum-protokolu","AGENTS.md","feedback-paralel-oturum"]}
+{"id":"H19","soru":"anakronizm tarih yalnız sistem saatinden","beklenen":["anakronizm-freni","AGENTS.md","tuzuk-v0"]}
+{"id":"H20","soru":"pekiştirmeli öğrenme dersi hangi sayfada kaldı","beklenen":["#230 [acik] jarvis","seans-teslim-2026-12-09-rl-ste-deney"]}
+{"id":"H21","soru":"48 başvuru e-postası gönderimi doğrulandı mı","beklenen":["#229 [acik] jarvis","seans-teslim-2026-12-09"]}
+{"id":"H22","soru":"tez katkı adayı kitin eyleyici türü","beklenen":["#228 [acik] jarvis","seans-teslim-2026-12-09"]}
+{"id":"H23","soru":"oda modunu çekirdek ve yüz olarak bölme","beklenen":["#212 [acik] jarvis"]}
+{"id":"H24","soru":"kendi ajan döngüsü agent sdk eval seti","beklenen":["#231 [acik] jarvis","#232 [acik] jarvis","#233 [acik] jarvis"]}
+{"id":"H25","soru":"test oranını düşür","beklenen":["Karar 113","Karar 115"]}
+{"id":"H26","soru":"tekrarlayan adım kümesi skill adayı","beklenen":["tuzuk-v0","skill-uretim-semasi"]}
+{"id":"H27","soru":"silver tazelik kapısı","beklenen":["seans-acilis/SKILL.md","veri-muhendisligi","veri/README.md"]}
+{"id":"H28","soru":"oturum açma talimatında worktree açık kapalı","beklenen":["feedback-oturum-acma-worktree"]}
+{"id":"H29","soru":"görsel metin kutusu değil mekanizma göstersin","beklenen":["feedback-gorsel-mekanizma"]}
+{"id":"H30","soru":"alan ajanı dizin adı ajan adı","beklenen":["AGENTS.md","Karar 105"]}
+{"id":"H31","soru":"antigravity harness eşlemesi doğrulama","beklenen":["#225 [acik] jarvis"]}
+{"id":"H32","soru":"portrisk emekli tek flagship kalksın","beklenen":["Karar 118"]}
+{"id":"H33","soru":"güvenlik örneği kullanma odak otomasyon","beklenen":["feedback-siber-guvenlik","Karar 126"]}
+{"id":"H34","soru":"ürünler ayrı klasör ayrı açık repo","beklenen":["feedback-urun-ayri-repo","Karar 124"]}
+{"id":"H35","soru":"hedef alt grafın kapağı graf içinde graf","beklenen":["project-graf-icinde-graf","Karar 125"]}
+{"id":"H36","soru":"sorf ana hedef world model demosu","beklenen":["project-sorf"]}
+{"id":"H37","soru":"ingilizce konuşma pratiği language note","beklenen":["feedback-ingilizce-konusma"]}
+{"id":"H38","soru":"friday neden uykuda","beklenen":["Karar 130","friday"]}
+{"id":"H39","soru":"opus lider sonnet işçi üç katman","beklenen":["ajan-metodolojisi","Karar 89","Karar 106"]}
+{"id":"H40","soru":"şirket metaforu emekli köle","beklenen":["CLAUDE.md","tuzuk-v0","baglam-anahtar-kaydi"]}

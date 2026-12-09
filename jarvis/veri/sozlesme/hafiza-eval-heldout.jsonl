@@ -1,0 +1,31 @@
+# hafiza eval held-out seti (bağımsız yazar, 2026-12-09)
+{"id":"B01","soru":"kabukta çok satırlı metin gömünce kesme işareti yüzünden patlıyor","beklenen":["feedback-bash-heredoc-tek-tirnak"]}
+{"id":"B02","soru":"Yağız'ın komut satırı projesine katkı gönderebilir miyiz","beklenen":["feedback-lobi-cli-repo-dokunulmaz"]}
+{"id":"B03","soru":"mezuniyet projemin konusu ve sunum zamanı neydi","beklenen":["user-bitirme-tezi-matematik-muhendisligi"]}
+{"id":"B04","soru":"yabancı dil alıştırması yaparken sohbet nasıl yürüyordu","beklenen":["feedback-ingilizce-konusma-pratigi"]}
+{"id":"B05","soru":"matrisleri anlatırken hücre hücre hesap yerine ne istemiştim","beklenen":["feedback-lineer-cebir-geometrik-yorum"]}
+{"id":"B06","soru":"aynı firmaya iki kez başvurmamak için tutulan tablo nerede","beklenen":["project-is-basvuru-kaydi"]}
+{"id":"B07","soru":"derslerde saldırı ve sızma örnekleri neden verilmiyor","beklenen":["feedback-siber-guvenlik-yok-otomasyon-odagi"]}
+{"id":"B08","soru":"yeni oyun ya da uygulama hangi klasöre ve depoya konur","beklenen":["feedback-urun-ayri-repo"]}
+{"id":"B09","soru":"birleştirmeden önce değişiklik özeti hangi üslupla yazılacak","beklenen":["feedback-pr-ozeti-ste"]}
+{"id":"B10","soru":"yeni pencere açtırırken ayrı çalışma kopyası açık mı kapalı mı söylenmeli","beklenen":["feedback-oturum-acma-worktree-beyani"]}
+{"id":"B11","soru":"ders sayfasının yanındaki soru soran sohbet kutusu nasıl bağlanmıştı","beklenen":["seans-teslim-2026-12-02-rl-sayfa-7-8"]}
+{"id":"B12","soru":"Google'ın kod editörüne kanca bağlantısı ne zaman kuruldu","beklenen":["seans-teslim-2026-12-08-rl-8b-antigravity"]}
+{"id":"B13","soru":"tez için kaç yayın bulundu, grup arkadaşlarına ne gönderildi","beklenen":["seans-teslim-2026-12-09-cv-tez-ekip"]}
+{"id":"B14","soru":"animasyon kütüphanesi resim çizerken sürüm çakışması çıkmıştı, çözüm neydi","beklenen":["seans-teslim-2026-11-29-gva-film"]}
+{"id":"B15","soru":"vizeye az kala hazırlanan eski sınav sorusu videosu","beklenen":["seans-teslim-2026-11-26-finmat-cikmis","#209 [bitir] jarvis"]}
+{"id":"B16","soru":"okul resimlerinden küp renkleri nasıl çıkarıldı","beklenen":["seans-teslim-2026-11-23-sorf-blok-evren"]}
+{"id":"B17","soru":"bütün klasörün baştan sona tarandığı büyük temizlik, kaç sorun çıktı","beklenen":["seans-teslim-2026-11-11-depo-denetimi"]}
+{"id":"B18","soru":"karar kayıtlarının tutulduğu dosya ne zaman parçalara ayrıldı","beklenen":["seans-teslim-2026-11-16-karar-130-icra"]}
+{"id":"B19","soru":"şarkı önerme ve beste üretme fikri ne durumda","beklenen":["#86 [acik] jarvis"]}
+{"id":"B20","soru":"ajanı yirmi örnekle otomatik notlayan sınama takımı","beklenen":["#233 [acik] jarvis"]}
+{"id":"B21","soru":"bozuk bağlantı sayısı neden olduğundan fazla görünüyor","beklenen":["#218 [acik] jarvis"]}
+{"id":"B22","soru":"insan kaynaklarına gösterilecek on dakikalık tanıtım videosu","beklenen":["#149 [acik] jarvis","seans-teslim-2026-11-21-sorf-filmler"]}
+{"id":"B23","soru":"uzman ajanlar ana dala doğrudan gönderebiliyor mu","beklenen":["#41 [bitir] jarvis"]}
+{"id":"B24","soru":"odada işçiye rol ajanı atama sürümü neden yarım kaldı","beklenen":["#71 [bayatla] jarvis"]}
+{"id":"B25","soru":"bugüne kadar çalıştığım tüm konuların tek belgede listesi","beklenen":["#215 [acik] jarvis"]}
+{"id":"B26","soru":"yazılarda uzun tire kullanmak serbest mi","beklenen":["AGENTS.md","CLAUDE.md"]}
+{"id":"B27","soru":"bir işin harcama ve bekleme süresi dengesi nasıl seçilir","beklenen":["token-x-zaman"]}
+{"id":"B28","soru":"gece boyu kendi kendine dönen hedefli koşum aracı","beklenen":["gnhf"]}
+{"id":"B29","soru":"bir bulgunun güvenilir sayılması için karşı görüş sınaması","beklenen":["adversarial-hayatta-kalma"]}
+{"id":"B30","soru":"devredilen her notun başında bulunması şart olan etiketler","beklenen":["ingest-semasi"]}

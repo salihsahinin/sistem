@@ -1,0 +1,16 @@
+[package]
+name = "jarvis-hafiza"
+description = "Hafıza araması: kararlar, seans kayıtları, harness hafızası, kurallar, işler ve Salih mesajları üzerinde her sorguda taze kurulan FTS5 dizini; CLI + MCP stdio sunucusu (tüzük m.20-21 adresli getirme)"
+edition.workspace = true
+version.workspace = true
+
+[dependencies]
+chrono = { version = "0.4", default-features = false, features = ["clock", "std"] }
+jarvis-ortak = { path = "../ortak" }
+regex = "1"
+rusqlite = { version = "0.32", features = ["bundled"] }
+serde_json = { version = "1", features = ["preserve_order"] }
+
+[[bin]]
+name = "hafiza"
+path = "src/main.rs"

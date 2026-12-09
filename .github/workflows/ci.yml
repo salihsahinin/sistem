@@ -1,0 +1,34 @@
+# Her push ve PR'da: Rust çalışma alanı ve Lean kanonu derlenir.
+# Amaç (2026-12-09 denetimi C-maddeleri): "kural kodda" iddiası ancak her değişiklikte derlenirse doğrudur.
+name: ci
+
+on:
+  push:
+  pull_request:
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  rust:
+    # Araçlar Windows yollarıyla (target/release/*.exe) çalışır; yerel makineyle aynı işletim sistemi.
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: dtolnay/rust-toolchain@stable
+      - uses: Swatinem/rust-cache@v2
+      # Yalnız derleme; test koşumu yok (Salih 2026-12-09: her şeyi test etme dönemi kapandı; Karar 115, 117).
+      - name: Derle
+        run: cargo build --workspace --release
+
+  lean:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: leanprover/lean-action@v1
+        with:
+          lake-package-directory: jarvis/lean
+          build: true
+          test: false
+          use-mathlib-cache: false

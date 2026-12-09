@@ -28,15 +28,6 @@ fn sv_str(v: &SV) -> String {
     }
 }
 
-fn sv_truthy(v: &SV) -> bool {
-    match v {
-        SV::Null => false,
-        SV::Integer(i) => *i != 0,
-        SV::Real(r) => *r != 0.0,
-        SV::Text(t) => !t.is_empty(),
-        SV::Blob(b) => !b.is_empty(),
-    }
-}
 
 /// Python sqlite3 hata iletisi karşılığı.
 fn hata_iletisi(e: &rusqlite::Error) -> String {
@@ -117,7 +108,6 @@ fn python_kismi(repo: &Path) -> Vec<String> {
     let ilk = durum.lines().next().unwrap_or("").replacen("## ", "", 1);
     o.push(format!("HEAD: {head} ({when}) · {ilk}"));
     o.push(kesim_satiri(repo));
-    o.extend(crate::sabit::brif_satiri(repo));
     let db = repo.join("veri").join("baglam.sqlite");
     let baglan = || Connection::open_with_flags(&db, OpenFlags::SQLITE_OPEN_READ_ONLY | OpenFlags::SQLITE_OPEN_URI | OpenFlags::SQLITE_OPEN_NO_MUTEX);
     let mut silver = || -> Result<(), rusqlite::Error> {
@@ -132,20 +122,6 @@ fn python_kismi(repo: &Path) -> Vec<String> {
             "SİLVER: {sha} ({zaman}) → {}",
             if taze { "TAZE" } else { "BAYAT → ../target/release/katman-hatti (Karar 62 İB-27)" }
         ));
-        if let Ok(Some(r)) = satir_oku(&c, "SELECT acik_salih_karari, acik_icra_borcu, son_teslim, son_kosum FROM v_amb_acilis_brifi LIMIT 1", 4) {
-            let veya = |v: &SV, n: usize| if sv_truthy(v) { ilk_n(&sv_str(v), n) } else { "-".to_string() };
-            o.push(format!("AS-OF: açık Salih kararı {} · açık icra borcu {} · son teslim {} · son koşum {}", sv_str(&r[0]), sv_str(&r[1]), veya(&r[2], 60), veya(&r[3], 50)));
-        }
-        let sag = (|| -> Result<String, rusqlite::Error> {
-            let s = satir_oku(&c, "SELECT sonuc FROM silver_saglik_son WHERE test_id='T-C3-sicak'", 1)?;
-            let q = satir_oku(&c, "SELECT COUNT(*) FROM silver_kuyruk", 1)?;
-            let q = q.map(|r| sv_str(&r[0])).unwrap_or_default();
-            let s = s.map(|r| sv_str(&r[0])).unwrap_or("?".into());
-            Ok(format!("SİLVER-SAĞLIK: sıcak kalıntı {s} · kuyruk aday {q} (v_silver_kuyruk_ozet)"))
-        })();
-        if let Ok(l) = sag {
-            o.push(l);
-        }
         Ok(())
     };
     if let Err(e) = silver() {
@@ -179,18 +155,31 @@ fn karakter_sinirinda_kes(mut t: String, kapi: usize) -> String {
     t
 }
 
+fn sabah_ozeti(repo: &std::path::Path) -> Option<(String, String)> {
+    let mut adlar: Vec<String> = std::fs::read_dir(repo.join("raporlar").join("sabah"))
+        .ok()?
+        .flatten()
+        .map(|e| e.file_name().to_string_lossy().into_owned())
+        .filter(|a| a.starts_with("sabah-ozet-") && a.ends_with(".md"))
+        .collect();
+    adlar.sort();
+    let ad = adlar.pop()?;
+    let metin = std::fs::read_to_string(repo.join("raporlar").join("sabah").join(&ad)).ok()?;
+    let hukum = metin.lines().find_map(|l| l.strip_prefix("**Tek satır:**")).unwrap_or("").trim().to_string();
+    Some((ad, hukum))
+}
+
 pub fn kos(o: &Ortam) -> Sonuc {
-    let giris = match o.env("CLAUDE_CODE_ENTRYPOINT") {
-        Some(x) if !x.is_empty() => x.to_string(),
-        _ => "?".into(),
-    };
+    // 2026-12-09 (Salih): eski dönem kural satırları (AD, YETKİ, AS-OF, SABİT-GÜNCELLİK, SİLVER-SAĞLIK, OKU) brifte basılmaz; kurallar CLAUDE.md'de, brif yalnız güncel durum taşır.
     let mut satirlar: Vec<String> = vec![
         "=== JARVIS SessionStart (brif ≤2 KB; tam durum: durum oturum-basi --alan jarvis · ortak/akis-graf.json) ===".into(),
-        "AD (Karar 93): Salih'le konuşan ajan = JARVİS (eski ad Carvis) · repo = 'depo'/'kanon' · denetim ../target/release/ad-esitligi-denetim".into(),
-        format!("YETKİ (m.41 GK-2): Claude Code (giriş: {giris}) = ANA-SIRA · kanon kararı = (ana-sıra ∧ en güçlü model, bugün Fable) ∨ Salih imzası · Katman-1 (core/, CLAUDE.md, tüzük) yalnız Salih · frenler: push Salih beyanıyla (m.9) · md.49 · PreToolUse teli · canlı paralel oturumda git add <yol> (H4)."),
     ];
+    // Gece damıtma görevinin sabah özeti (2026-12-09): en yeni dosyanın "Tek satır" hükmü brifin başına girer.
+    if let Some((ad, hukum)) = sabah_ozeti(&o.repo) {
+        satirlar.insert(1, ilk_n(&format!("SABAH: raporlar/sabah/{ad} · {hukum}"), 220));
+    }
     satirlar.extend(python_kismi(&o.repo));
-    satirlar.push("OKU (CLAUDE.md §3): durum oturum-basi --alan jarvis → raporlar/seans/*.json → ritüel 'seans başı' (K1-K3; İB-91). Kapsül/pano dondu (Karar 122).".into());
+    satirlar.push("HAFIZA: geçmişe dair soruda önce hafiza_ara (MCP); kapat/emekli/rafa önerisinden önce karar_oku. Güncel iş listesi: durum oturum-basi --alan jarvis.".into());
     satirlar.push("=== /SessionStart ===".into());
     let mut tam = satirlar.join("\n");
     tam.push('\n');

@@ -86,6 +86,9 @@ v0'da bilerek dışarıda: düşen (killed) ajan için alt-oda ilerletmesi (yokl
 | `sokrates` | karakter | `jarvis/core/sokrates-ajani.md` çekirdeği (`cekirdek:bas`/`cekirdek:son` arası, kod çiti atılır) | purple |
 
 **Kurma yolu:** motor programatik tanım kabul eder (`$.agent.register`). Mod açılışta rol ve karakterleri `jarvis-oda:<ad>` tipiyle kaydeder; spawn bu tipi kullanır. Bu tipler modelin ajan listesinden gizlenir (`agent.offer`). İstisna: hafızalı ajan (`hakem-kidemli`) ve kaynağı okunamayan ajan md tipiyle (`<ad>`) başlar; hafıza dizini `.claude/agent-memory/<ad>/` korunur.
+| `tart` · `span` · `calc` · `deci` · `vega` · `sage` | rol (alan ajanı) | ajanın kendi kanonu `<ad>/AGENTS.md` (kaynak türü `depo`; kopya tutulmaz) | cyan · blue · green · yellow · pink · purple |
+
+**Alan ajanları (2026-12-09):** `oda_gorev_ver` çağrısında `ajan: "tart"` gibi verilir; sistem metni o ajanın kanon dosyasından her oturum başında okunur. `gard` kayıtta yok (Karar 126: güvenlik alanı arşiv-pointer).
 
 **md dosyaları çıktıdır:** `/oda-ajan-uret` kayıttan `jarvis/.claude/agents/<ad>.md` üretir (`renk` → `color`, `hafiza` → `memory`, `maksTur` → `maxTurns`; frontmatter'ın ilk satırı üretim uyarısıdır). Ana oturumun Agent aracı bu md'leri görür. `sokrates.md` `karakter-turet` çıktısıdır; bu komut yazmaz.
 
