@@ -4,7 +4,31 @@ Bu dosya her seans kapanışında yeniden üretilir. Elle düzenlenmez. Görsel:
 
 ## jarvis
 
-**Konum:** seans `2026-12-08-jarvis-3` (açık). Hedef: Arkadaş için computational optimization sınav çalışma sayfası: 7 konu, klipli, tek dosya HTML (Salih beyanı 2026-12-08; paralel oturum).
+**Konum:** seans `2026-12-09-jarvis` (kapandı 2026-12-09). Hedef: Hedef beyan edilmedi; seans Salih'in sistem teşhisi sorusuyla açıldı.. Hedef tutuldu.
+
+**Son seansta ne değişti**
+- PR #30, #31, #32 ve #33 main'e birleşti.
+- Denetim raporu yazıldı: raporlar/2026-12/denetim-yaptigimi-sandigim-2026-12-09.md (21 madde, üç kök sebep).
+- Hafıza araması MCP aracı oldu: kod/hafiza, araçlar hafiza_ara ve karar_oku, kayıt jarvis/.mcp.json (commit 86e4a206).
+- Arama ölçüldü: kendi seti recall@5 0,975 (n=40); bağımsız set ham soru 0,47, ajan sorguyu yeniden yazınca 0,90 (n=30); eski dizin 0,49.
+- Kullanım sayacı eklendi: hafiza kullanim --gun 30 (son 30 gün 36 oturum, 11.522 araç çağrısı, 15 skill sıfır çağrı).
+- Gece görevi kuruldu: jarvis-gece-damitma, her gün 04:02, yerel; çıktı raporlar/sabah/sabah-ozet-<tarih>.md.
+- Altı alan ajanı oda ajan kaydına rol olarak girdi: tart, span, calc, deci, vega, sage (commit 3e00c646).
+- CI kuruldu: her push'ta Rust ve Lean derlenir, test koşmaz (.github/workflows/ci.yml); ilk koşum geçti.
+- Açılış brifinden altı eski dönem satırı çıktı; hook tablosundan yedi satır çıktı (üçü bayat kaynak, dördü sözcük tetikli).
+- veri/gorunum/*.csv izlemeden çıktı; dosyalar diskte kalır.
+- Durum: #71 ve #87 bayat; #231-#234 ve #236, #237 açıldı; #235 kapandı.
+
+**Hangi karar verildi**
+- Salih 2026-12-09 (a): Kullanılmayan mekanizma kaldırılmaz; niyeti bugünkü araçlarla gerçekleştirilir.
+- Salih 2026-12-09 (b): Jarvis'in en iyi bulduğu öneriler onaysız icra edilir.
+- Salih 2026-12-09 (c): Her şeyi test etme dönemi kapandı; eski dönem kuralları bağlama enjekte edilmez.
+
+**Senin kararını bekleyen**
+- Üç beyanın deftere Karar numarasıyla yazılması.
+- Kapanış ritüelinin eski ölçüm adımlarının sadeleştirilmesi.
+
+Kayıt: `jarvis/raporlar/seans/seans-teslim-2026-12-09-denetim-icra.json`
 
 **Sırada (girdileri tamam)**
 - #20 Python araçlarının Rust'a taşınması (Karar 117 EK-3, 5b): 59 araç, 7 parti. Sonraki adım: parti 1 omp'de (worktree omp-rust-p1); sonra parti 2-7 sırayla.
@@ -18,12 +42,10 @@ Bu dosya her seans kapanışında yeniden üretilir. Elle düzenlenmez. Görsel:
 - #39 defterdeki ölçüm şartlı geri-açma cümleleri (Karar 103/104 M1-M2, 112, 113, 114 M5, 115) Karar 123'e göre sadeleştirilir. Sonraki adım: her cümle: 'arıza görülürse' biçimine; tek [damıtma] commit.
 - #45 akış grafı HTML tasarımı optimizasyonu (Salih: istediğim tam olmadı, ileride optimize edeceğim; şimdilik açıklama yüzeyi değil). Sonraki adım: Salih tasarım kararını verir; başlangıç Karar 125 kaydı + tools/akis-graf-html.py.
 - #48 Öğrenme kutusu: ispat-arama algoritmaları (best-first/A*, MCTS+policy/value, HTPS, expert iteration, PRM+test-time compute, FunSearch/AlphaEvolve) ve search-then-distill döngüsü; kaynak Lex #503 dk 10-30 (Moitra 14:20, 18:54). Sonraki adım: Salih istediğinde ogren şeridinde kutu kutu; önce canlı doğrulama (AS-OF).
-- #71 jarvis-oda v0.4: oda_gorev_ver ajan alanı (rol ajanı işçi, yapan≠ölçen odada görünür); yan oturum yazdı, commit 7e78afb. Sonraki adım: ana oturum yeniden başlatılınca hakem turunu ajan:hakem ile odada koş; canlı doğrulama.
 - #83 Ders: depo dosya mimarisi, 8 kutu, düzeltme üzerinde öğretim (brif kuyruk/ders-dosya-mimarisi-2026-10-31.md). Sonraki adım: fork oturumunda 'seans başı, dosya-mimarisi' → ogren; kutu 4/5/8 kanon satırları Salih imzasıyla ana oturumda.
 - #84 Ders: ontolojik encode, 8 kutu, düzeltme üzerinde öğretim (brif kuyruk/ders-ontolojik-encode-2026-11-01.md). Sonraki adım: fork oturumunda 'seans başı, ontolojik-encode' → ogren; Katman-1 kalemler (Lean üst tip, sözlük tanımları) Salih imzasıyla ana oturumda.
 - #85 Bitirme tezi dersi: iki eklemli kol, 12 kutu (Mihelj Robotics B5/9/10 + NN/MPC/RL); kutu 1-8 kavramsal tamam, HTML sayfalar Mustafata2/robot_arm_control salih dalında. Sonraki adım: kutu 9 (Neural Network Dynamics Learning) alt adımlı; sonra 10-12; pratik: formülleri Python'da kurmak (Salih eli).
 - #86 Müzik projeleri (şarkı yönlendirme melez + sembolik üretim + kalite bariyeri): 3 atlas + en olabilir sürüm brifi raporlar/2026-11/muzik-projeleri-en-olabilir-surum-2026-11-05.md. Sonraki adım: Salih başlama beyanı; ilk adım müzik kodlama şeması, sonra yerel analiz hattı (200-500 parça).
-- #87 jarvis-oda v0.6 + jarvis-graf v0.2 canlı test ve ikinci iterasyon turu. Sonraki adım: Salih yeni oturumda /oda ve /graf dener (görev sınıfı, işçiye tıklama, sohbet kaydırma, düğüm detayı, HTML aç, oda_katil) ve fark listesi verir; Jarvis dis.ts-araclar.ts döngüsünü durum.ts'ye indirir; ortak/oda/ commit kararı Salih'te.
 - #88 müzik projeleri ön-bilgi dersi: 13 kutu, kutu 1 sorusunda. Sonraki adım: Salih: kutu 1 sorusunu cevaplar, kutu 2den devam; kayıt jarvis/kuyruk/ders-muzik-on-bilgi-2026-11-05.md.
 - #128 Karar 130 kalanları: A3 anahtarı (Salih debug denetimi) · C16 (Salih eli) · C17 dev-mods (yazma teli kesti) · D28 hafıza indeksi · E31 no-mistakes · B11 izolasyon hükmünün Lean ve kilit eşlemesi · alan ajanı SessionStart hook'u (Ö2) · K51 ogrenme yol satırları. Sonraki adım: D28 sınıflandırma tablosu Salih'e; Izolasyon.lean + okuma kilidi B11 cümlesine eşlenir; Salih 'A3'ü aç' derse kök settings env JARVIS_DISPATCH_DENY=1.
 - #129 Oda modu 0.9 canlı deneme: yeni pano ve ajan etiketleri Salih gözüyle; felsefe alt-odası için ikinci karakter (Salih seçer) + ilk münazara. Sonraki adım: mod yeniden yüklenir; Salih panoyu okur, fark listesi verir; ikinci karakter karakter-ajani şablonu + ajan kaydıyla kurulur; oda_altoda_ac ile ilk soru.
@@ -46,6 +68,11 @@ Bu dosya her seans kapanışında yeniden üretilir. Elle düzenlenmez. Görsel:
 - #228 Tez katkısı tartışması: makale taramasındaki aday katkılar (K1-K7) kitin eyleyici türüne göre elenir. Sonraki adım: Salih kitin eyleyici türünü söyler (tork ya da akım kontrolü mü, yalnız konum servosu mu); sonra adaylar elenir.
 - #229 İş başvuruları: 2026-12-09 08:00 planlı 48 e-postanın gönderimi doğrulanır; günlük başvuru turları kayıt dosyasıyla sürer. Sonraki adım: Gmail Gönderilmiş klasörüne ve geri dönen iletilere bakılır; veri/is-basvuru/basvurular.csv durum sütunu güncellenir.
 - #230 Salih pekiştirmeli öğrenme dersinde Sayfa 9a parçasında; kalan: 9a, 9b, 9b devam, Sayfa 10. Sonraki adım: Lavish ile rl-ders-3.html açılır ve panel dinlemesi başlatılır; Salih panelden sürdürür.
+- #232 Ajan döngüsü: model çağrısı, araç tanımları, durma koşulu, hata yönetimi Salih'in kendi kodunda (Claude Agent SDK). Sonraki adım: aday seçilince: repo iskeleti + 3 araç + tek uçtan uca koşum.
+- #233 Ajan eval seti: 20 örnek görev, otomatik puanlama, her değişiklikte başarı oranı kaydı. Sonraki adım: döngü çalışınca: 20 örnek + puanlayıcı + ilk taban ölçümü.
+- #234 Ajanın dış kullanıcısı: Salih dışında en az bir kişi ajanı kurup çalıştırır; geri bildirim kaydı. Sonraki adım: eval tabanı ölçülünce: README + kurulum + bir kullanıcıya teslim.
+- #236 hafiza MCP aracı: yeni oturumda sunucu onayı + 7 gün kullanım sayımı (hedef: ≥5 çağrı/hafta); ham soru recall 0,47 için eş anlamlı genişletme ya da gömme araması. Sonraki adım: yeni oturumda hafiza sunucusunu onayla; sabah özeti kullanım sayısını izle.
+- #237 Sıradaki inşa: iş başvuru ajanı (Claude Agent SDK, ayrı klasör + ayrı açık repo); denetim işleri bitti, Salih 12-09 'henüz başlama'. Sonraki adım: Salih 'başla' deyince: vizyon taraması + kendi döngüsü + 20 örnekli eval.
 
 **Bekler (girdisi açık)**
 - #35 Karar 118 M1: atlas-kosum doğrudan kodlu akışa geçer (pilot şartı kalktı): emir şeması JSON/Lean + Workflow + Rust V26/done + JSON teslim bekler: #21.

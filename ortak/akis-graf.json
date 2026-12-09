@@ -4,8 +4,8 @@
     "uretici": "durum graf",
     "tarih": "2026-12-09",
     "alan": null,
-    "dugum_sayisi": 264,
-    "kenar_sayisi": 441,
+    "dugum_sayisi": 272,
+    "kenar_sayisi": 454,
     "not": "türetilmiş görünüm; kaynak ortak/durum-olay.jsonl; gövde deterministik"
   },
   "dugumler": [
@@ -727,6 +727,27 @@
       "kayit": null,
       "ortuk": false,
       "dokunulan": []
+    },
+    {
+      "id": "seans:2026-12-09-jarvis",
+      "tur": "seans",
+      "alan": "jarvis",
+      "etiket": "2026-12-09-jarvis",
+      "ac_ts": "2026-12-09T00:05:48Z",
+      "kapat_ts": "2026-12-09T01:02:59Z",
+      "hedef": "Hedef beyan edilmedi; seans Salih'in sistem teşhisi sorusuyla açıldı.",
+      "hedef_tutuldu": true,
+      "kayit": "jarvis/raporlar/seans/seans-teslim-2026-12-09-denetim-icra.json",
+      "ortuk": false,
+      "dokunulan": [
+        231,
+        232,
+        233,
+        234,
+        235,
+        236,
+        237
+      ]
     },
     {
       "id": "is:1",
@@ -1732,16 +1753,17 @@
       "id": "is:71",
       "tur": "is",
       "alan": "jarvis",
-      "durum": "acik",
+      "durum": "bayat",
       "etiket": "jarvis-oda v0.4: oda_gorev_ver ajan alanı (rol ajanı işçi, yapan≠ölçen odada görünür); yan oturum yazdı, commit 7e78afb",
       "sonraki_eylem": "ana oturum yeniden başlatılınca hakem turunu ajan:hakem ile odada koş; canlı doğrulama",
       "acilis_ts": "2026-10-29T13:54:50Z",
       "al_ts": null,
       "bitir_ts": null,
       "oturumlar": [
-        "2026-10-29-jarvis"
+        "2026-10-29-jarvis",
+        "2026-12-09-jarvis"
       ],
-      "sirada": true
+      "sirada": false
     },
     {
       "id": "is:72",
@@ -1972,16 +1994,17 @@
       "id": "is:87",
       "tur": "is",
       "alan": "jarvis",
-      "durum": "acik",
+      "durum": "bayat",
       "etiket": "jarvis-oda v0.6 + jarvis-graf v0.2 canlı test ve ikinci iterasyon turu",
       "sonraki_eylem": "Salih yeni oturumda /oda ve /graf dener (görev sınıfı, işçiye tıklama, sohbet kaydırma, düğüm detayı, HTML aç, oda_katil) ve fark listesi verir; Jarvis dis.ts-araclar.ts döngüsünü durum.ts'ye indirir; ortak/oda/ commit kararı Salih'te",
       "acilis_ts": "2026-11-10T11:43:41Z",
       "al_ts": null,
       "bitir_ts": null,
       "oturumlar": [
-        "2026-11-10-jarvis-mod"
+        "2026-11-10-jarvis-mod",
+        "2026-12-09-jarvis"
       ],
-      "sirada": true
+      "sirada": false
     },
     {
       "id": "is:88",
@@ -4166,6 +4189,111 @@
       "sirada": true
     },
     {
+      "id": "is:231",
+      "tur": "hedef",
+      "alan": "jarvis",
+      "durum": "acik",
+      "etiket": "Modern ajan hedefi (Salih 2026-12-09): Claude Agent SDK ile kendi döngüsü, kendi araçları, eval seti ve dış kullanıcısı olan tek küçük ajan; ayrı klasör + ayrı açık repo",
+      "sonraki_eylem": "Salih ajan adayını seçer (öneri: iş başvuru ajanı); sonra alt işler sırayla",
+      "acilis_ts": "2026-12-09T00:23:14Z",
+      "al_ts": null,
+      "bitir_ts": null,
+      "oturumlar": [
+        "2026-12-09-jarvis"
+      ],
+      "sirada": false
+    },
+    {
+      "id": "is:232",
+      "tur": "is",
+      "alan": "jarvis",
+      "durum": "acik",
+      "etiket": "Ajan döngüsü: model çağrısı, araç tanımları, durma koşulu, hata yönetimi Salih'in kendi kodunda (Claude Agent SDK)",
+      "sonraki_eylem": "aday seçilince: repo iskeleti + 3 araç + tek uçtan uca koşum",
+      "acilis_ts": "2026-12-09T00:23:28Z",
+      "al_ts": null,
+      "bitir_ts": null,
+      "oturumlar": [
+        "2026-12-09-jarvis"
+      ],
+      "sirada": true
+    },
+    {
+      "id": "is:233",
+      "tur": "is",
+      "alan": "jarvis",
+      "durum": "acik",
+      "etiket": "Ajan eval seti: 20 örnek görev, otomatik puanlama, her değişiklikte başarı oranı kaydı",
+      "sonraki_eylem": "döngü çalışınca: 20 örnek + puanlayıcı + ilk taban ölçümü",
+      "acilis_ts": "2026-12-09T00:23:28Z",
+      "al_ts": null,
+      "bitir_ts": null,
+      "oturumlar": [
+        "2026-12-09-jarvis"
+      ],
+      "sirada": true
+    },
+    {
+      "id": "is:234",
+      "tur": "is",
+      "alan": "jarvis",
+      "durum": "acik",
+      "etiket": "Ajanın dış kullanıcısı: Salih dışında en az bir kişi ajanı kurup çalıştırır; geri bildirim kaydı",
+      "sonraki_eylem": "eval tabanı ölçülünce: README + kurulum + bir kullanıcıya teslim",
+      "acilis_ts": "2026-12-09T00:23:28Z",
+      "al_ts": null,
+      "bitir_ts": null,
+      "oturumlar": [
+        "2026-12-09-jarvis"
+      ],
+      "sirada": true
+    },
+    {
+      "id": "is:235",
+      "tur": "is",
+      "alan": "jarvis",
+      "durum": "tamam",
+      "etiket": "Denetim kalanı: Workflow hattında doğrulama aşaması varsayılan; okuyucusuz türetilmiş CSV commit'lerini durdur; hook tablosunda kalan gürültü satırları",
+      "sonraki_eylem": "pipeline-kosum ve atlas-kosum şablonuna hakem aşaması ekle; veri/gorunum CSV'lerini .gitignore adayı olarak ölç; prompt-dosya tablosunda push/işçi/ingest satırlarının isabetini say",
+      "acilis_ts": "2026-12-09T00:48:52Z",
+      "al_ts": "2026-12-09T01:00:29Z",
+      "bitir_ts": "2026-12-09T01:00:29Z",
+      "oturumlar": [
+        "2026-12-09-jarvis"
+      ],
+      "sirada": false
+    },
+    {
+      "id": "is:236",
+      "tur": "is",
+      "alan": "jarvis",
+      "durum": "acik",
+      "etiket": "hafiza MCP aracı: yeni oturumda sunucu onayı + 7 gün kullanım sayımı (hedef: ≥5 çağrı/hafta); ham soru recall 0,47 için eş anlamlı genişletme ya da gömme araması",
+      "sonraki_eylem": "yeni oturumda hafiza sunucusunu onayla; sabah özeti kullanım sayısını izle",
+      "acilis_ts": "2026-12-09T00:48:52Z",
+      "al_ts": null,
+      "bitir_ts": null,
+      "oturumlar": [
+        "2026-12-09-jarvis"
+      ],
+      "sirada": true
+    },
+    {
+      "id": "is:237",
+      "tur": "is",
+      "alan": "jarvis",
+      "durum": "acik",
+      "etiket": "Sıradaki inşa: iş başvuru ajanı (Claude Agent SDK, ayrı klasör + ayrı açık repo); denetim işleri bitti, Salih 12-09 'henüz başlama'",
+      "sonraki_eylem": "Salih 'başla' deyince: vizyon taraması + kendi döngüsü + 20 örnekli eval",
+      "acilis_ts": "2026-12-09T01:02:38Z",
+      "al_ts": null,
+      "bitir_ts": null,
+      "oturumlar": [
+        "2026-12-09-jarvis"
+      ],
+      "sirada": true
+    },
+    {
       "id": "is:16",
       "tur": "is",
       "alan": "span",
@@ -5944,6 +6072,51 @@
       "tur": "sonra"
     },
     {
+      "k": "seans:2026-12-08-jarvis-3",
+      "h": "seans:2026-12-09-jarvis",
+      "tur": "sonra"
+    },
+    {
+      "k": "seans:2026-12-09-jarvis",
+      "h": "is:231",
+      "tur": "acti"
+    },
+    {
+      "k": "seans:2026-12-09-jarvis",
+      "h": "is:232",
+      "tur": "acti"
+    },
+    {
+      "k": "seans:2026-12-09-jarvis",
+      "h": "is:233",
+      "tur": "acti"
+    },
+    {
+      "k": "seans:2026-12-09-jarvis",
+      "h": "is:234",
+      "tur": "acti"
+    },
+    {
+      "k": "seans:2026-12-09-jarvis",
+      "h": "is:235",
+      "tur": "acti"
+    },
+    {
+      "k": "seans:2026-12-09-jarvis",
+      "h": "is:236",
+      "tur": "acti"
+    },
+    {
+      "k": "seans:2026-12-09-jarvis",
+      "h": "is:237",
+      "tur": "acti"
+    },
+    {
+      "k": "seans:2026-12-09-jarvis",
+      "h": "is:235",
+      "tur": "bitirdi"
+    },
+    {
       "k": "is:1",
       "h": "is:11",
       "tur": "girdi"
@@ -6412,6 +6585,26 @@
       "k": "is:226",
       "h": "is:230",
       "tur": "girdi"
+    },
+    {
+      "k": "is:232",
+      "h": "is:231",
+      "tur": "hizmet"
+    },
+    {
+      "k": "is:233",
+      "h": "is:231",
+      "tur": "hizmet"
+    },
+    {
+      "k": "is:234",
+      "h": "is:231",
+      "tur": "hizmet"
+    },
+    {
+      "k": "is:237",
+      "h": "is:231",
+      "tur": "hizmet"
     }
   ]
 }

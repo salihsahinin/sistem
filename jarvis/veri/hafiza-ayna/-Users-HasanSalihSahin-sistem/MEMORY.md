@@ -43,4 +43,5 @@
 - [Finmat bilgi tabanı + çalışma durumu](project-finmat-bilgi-tabani-durum.md) — 11-26: ogrenme/finansal-matematik; kitaptan call opsiyona kadar, kalan film; martingale ve sonrası anlaşılmadı sayılır, öğretim oradan başlar
 - [Görsel veri analizi filmi + bilgi tabanı](project-gva-film-bilgi-tabani.md) — 11-29: MTH 416 sınavı iyi geçti; film jarvis/cc/film/gva-v1, taban ogrenme/gorsel-veri-analizi; uzun film = plan ana oturumda, icra ayrı terminallerde, 720p
 - [Ders metni ASD-STE100](feedback-ders-metni-ste100.md) — Salih 12-08: konu anlatımı STE kurallarıyla (tek fikirli kısa etken cümle, simge her parçada yeniden tanımlı, geri atıf yok); bağlam için metin uzar
+- [Öneri öncesi karar kökü](feedback-oneri-oncesi-karar-koku.md) — Salih 12-09: kapat/rafa/kullanılmıyor demeden önce Karar gövdesi + Salih gerekçesi okunur; sayım tam dökümden, "koştu" ≠ "kullanıldı"
 - [İş başvuru kaydı](project-is-basvuru-kaydi.md) — 12-09: jarvis/veri/is-basvuru/basvurular.csv; her tur önce okunur, alan_adi kayıtlı firmaya ikinci başvuru yok; gönderim Salih onayıyla
