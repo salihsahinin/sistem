@@ -1,0 +1,57 @@
+{
+  "hedef": "Genel amaçlı CV (data + finans + AI eng.) .tex olarak yeniden yazılır; Projects bölümü depodaki ürünlerle güncellenir (Salih beyanı, seans 2026-12-08-jarvis-2).",
+  "hedef_tutuldu": true,
+  "sapma": "Seansa iki iş eklendi: bitirme tezi makale taraması (Salih isteği, ana oturumdan iletildi, 2026-12-08) ve taramanın ekip arkadaşlarına gidecek PDF sürümü (Salih isteği, 2026-12-09). Bu girdiyi tez işlerini yapan yan oturum yazdı; CV işi bu yan oturumda yapılmadı, CV satırları dosya taramasına dayanır.",
+  "ne_degisti": [
+    "CV dosyaları Downloads klasöründe bulundu: C:\\Users\\sasah\\Downloads\\HasanSalihSahin_CV_v2.tex ve C:\\Users\\sasah\\Downloads\\HasanSalihSahin_CV_v2.pdf (değişme zamanı 2026-12-08 18:47). İçerikleri bu yan oturumda okunmadı; CV'nin hedefi karşıladığını ana oturum doğrular.",
+    "Bitirme tezi makale taraması yazıldı: jarvis/raporlar/2026-12/tez-makale-taramasi-2026-12-08.md. Dosyada 33 doğrulanmış makale, boşluk tablosu (11 madde), 7 aday katkı ve açık sorular var.",
+    "Taramayı dört paralel alt ajan yaptı. Her makalenin sayfası açıldı. Sekiz kilit makalenin künyesi beşinci bir alt ajanla yeniden doğrulandı.",
+    "İki makalenin yalnız özeti okundu (P21, P29). Dört makalenin tam metni kısmen okundu (P13, P14, P15, P30). Dokuz aday doğrulanamadı; rapora alınmadı, ayrı listede duruyor.",
+    "Ekip sürümü üretildi: jarvis/raporlar/2026-12/tez-makale-listesi-ekip-2026-12-09.pdf (14 sayfa A4) ve aynı içerikli jarvis/raporlar/2026-12/tez-makale-listesi-ekip-2026-12-09.html.",
+    "Ekip sürümünde Salih adı ve iç sistem ifadeleri çıkarıldı. Yapay zekâ destekli tarama yöntem paragrafında açıkça yazıldı.",
+    "PDF, python-markdown ve Edge headless ile üretildi. Dönüştürme betiği yalnız scratchpad'de duruyor; depoya girmedi.",
+    "Sonuçlar iki kez ana oturuma (jarvis fable) mesajla iletildi."
+  ],
+  "kararlar": [],
+  "adaylar": [
+    "En güçlü üç tez katkı adayı: K1 aynı 2 DOF düzenekte PID / CTC / NN-NMPC / RL / artık RL açık kıyaslaması; K2 kararlılık sınırlı artık RL ile NMPC; K3 RL eğitimi ve dağıtımında CBF-QP güvenlik süzgeci. Seçim Salih'in ve ekibin.",
+    "Makale PDF'lerinin tek dosyada birleştirilmesi teklif edildi. 30'dan fazla indirme gerekir ve Salih onayı ister; ücretli dergilerdeki birkaç makale indirilemez.",
+    "Ekip PDF'i için tekrar kullanılabilir md'den PDF'e dönüştürme betiği tools/ altına alınabilir (şimdilik scratchpad'de)."
+  ],
+  "sonraki_ilk_is": [
+    "Bitirme tezi: danışman toplantısı (2026-12-09) sonrası Salih katkı adayını seçer; kitin eyleyici türü (tork mu, konum servosu mu) öğrenilir."
+  ],
+  "yeniden_acma": [
+    "Makalelerdeki sayılar PDF'lerle tek tek karşılaştırılmadı; tezde alıntıdan önce kontrol gerekir.",
+    "P17'nin IEEE RA-L künyesi arXiv özet sayfasında görünmüyor; künye işaretli ([?]).",
+    "Yapılabilirlik değerlendirmeleri kitin donanımı bilinmeden yapıldı; kit bilgisi gelince yeniden değerlendirilir.",
+    "CV .tex ve PDF içeriği bu yan oturumda doğrulanmadı."
+  ],
+  "salih_karar": [
+    "Tez katkı adayı seçimi (K1-K7).",
+    "Makale PDF'lerinin indirilip birleştirilmesi istenip istenmediği.",
+    "CV dosyalarının depoya girmemesi önerisi: kişisel veri içerir, Downloads'ta kalır."
+  ],
+  "baglar": {"karar": [], "pr": [], "durum": []},
+  "sayaclar": {"model": "Opus 5.5", "kutu": 0, "soru_dogru": 0, "soru_yanlis": 0, "pratik_salih_beyani": "KALAN"},
+  "hasat": {
+    "ozutler": [
+      "Paralel literatür taramasında aileler arası çakışma oldu (bir makale iki ailede geldi); birleştirmede tekilleştirme gerekir.",
+      "python-markdown liste öncesinde boş satır ister; boş satırsız md listeleri paragraf olur. Dönüştürmeden önce boş satır eklenir.",
+      "Büyük harf freni kısaltmaları (MPC, PID, CBF) da işaretliyor; kısaltma beyaz listesi yok."
+    ],
+    "alt_ajan_kosumlari": [
+      "Tarama (a) öğrenilmiş dinamik + MPC: 105 584 token, 22 araç çağrısı (görev bildirimi).",
+      "Tarama (b+d) RL ve sim-to-real: 117 812 token, 30 araç çağrısı (görev bildirimi).",
+      "Tarama (c) RL + MPC: 111 357 token, 25 araç çağrısı (görev bildirimi).",
+      "Tarama (e+f) karşılaştırma ve derleme: 121 804 token, 39 araç çağrısı (görev bildirimi).",
+      "Künye çapraz doğrulama: 45 026 token, 8 araç çağrısı (görev bildirimi)."
+    ],
+    "kontrol_listesi": {
+      "kalici_aday_ingest": "Karar yok; adaylar bu kayıtta.",
+      "acik_pipeline": "Yok.",
+      "tahmin_gercek": "Alt ajan koşumları bu kayıtta; tahmin yazılmadı.",
+      "paralel_oturum": "Bu yan oturum yalnız raporlar/2026-12/ altına üç dosya ve bu girdiyi yazdı; git komutu koşmadı."
+    }
+  }
+}

@@ -319,23 +319,30 @@
     <div class="card bg-base-100 shadow-md">
       <div class="card-body anlatim space-y-3 select-text" style="max-width:52rem">
         <h2 class="card-title">Özet · sayfa 1-4: problemi kurmak</h2>
-        <p class="text-xs opacity-60">Bu özeti olduğu gibi deftere yaz. Dört sayfanın tek, bütün özeti; yeni bilgi içermez.</p>
+        <p class="text-xs opacity-60">Bu özeti olduğu gibi deftere yaz. Bu özet dört sayfanın tek, bütün özetidir. Bu özet yeni bilgi içermez.</p>
 
-        <p>Pekiştirmeli öğrenmede bir ajan, bir ortamla adım adım etkileşir. Her adımda ajan durumu (S) görür, bir eylem (A) seçer; ortam ilerler ve bir ödül (R) ile yeni durumu verir. Kolda durum açılar, hızlar ve hedeftir; eylem motorlara verilen torklardır; ödül R = −uzaklık olarak bizim tanımladığımız tek sayıdır.</p>
+        <p><strong>Ajan ve ortam.</strong> Pekiştirmeli öğrenmede bir ajan bir ortamla adım adım etkileşir. Ajan her adımda durumu görür. Durumun simgesi S olur. Ajan bir eylem seçer. Eylemin simgesi A olur. Ortam bir adım ilerler. Ortam ajana bir ödül ve yeni durumu verir. Ödülün simgesi R olur.</p>
 
-        <p>Ajan tek bir ödülü değil, ardından gelen bütün ödülleri büyütmek ister. Bu toplamın adı getiridir:</p>
+        <p><strong>Koldaki karşılıklar.</strong> Kolda durum; açılardan, hızlardan ve hedeften oluşur. Eylem, motorlara verilen torklardır. Ödül tek bir sayıdır. Ödülü biz tanımlarız: R = −uzaklık.</p>
+
+        <p><strong>Getiri.</strong> Ajan tek bir ödülü büyütmek istemez. Ajan, sonradan gelen bütün ödüllerin toplamını büyütmek ister. Bu toplamın adı getiridir:</p>
         <p>G<sub>t</sub> = R<sub>t+1</sub> + γ R<sub>t+2</sub> + γ² R<sub>t+3</sub> + ...</p>
-        <p>Burada γ, 0 ile 1 arasında bir iskonto katsayısıdır: k adım ötedeki ödülün ağırlığı γ<sup>k</sup> olur. γ küçüldükçe ajan yakın geleceğe bakar; etkin ufuk yaklaşık 1 / (1 − γ) adımdır. γ &lt; 1 olunca toplam sonlu kalır.</p>
 
-        <p>Getiriyi hesaplayabilmek için geleceğin yalnız şimdiki duruma bağlı olması gerekir. Buna Markov özelliği denir: geçmişi eklemek tahmini iyileştirmiyorsa durum Markov'dur. Kolda yalnız açılar yetmez; hızlar da duruma eklenince özellik sağlanır. Yani Markov olmak dünyanın değil, durumu nasıl seçtiğimizin özelliğidir.</p>
+        <p><strong>İndirim katsayısı.</strong> γ (gama), 0 ile 1 arasında bir sayıdır. γ sayısının adı indirim katsayısıdır; iskonto katsayısı da denir. k adım sonraki ödülün ağırlığı γ<sup>k</sup> olur. γ küçükse ajan yakın geleceğe önem verir. Ajanın etkin ufku yaklaşık 1 / (1 − γ) adımdır. γ 1'den küçükse toplam sonlu kalır.</p>
 
-        <p>Bu parçaların hepsi birlikte Markov karar sürecini oluşturur: (S, A, P, R, γ). P(s′ | s, a), s durumunda a eylemi yapılınca s′ durumuna geçme olasılığıdır. P'yi kolun fiziği belirler; R ve γ bizim seçimimizdir.</p>
+        <p><strong>Markov özelliği.</strong> Getiriyi hesaplamak için bir koşul gerekir: gelecek yalnız şimdiki duruma bağlı olmalıdır. Bu koşulun adı Markov özelliğidir. Sınama şudur: geçmişi duruma eklemek tahmini iyileştirmiyorsa durum Markov'dur. Kolda yalnız açılar yeterli değildir. Hızları duruma ekleyince durum Markov olur. Sonuç: Markov özelliği dünyanın özelliği değildir. Markov özelliği, bizim durumu nasıl seçtiğimizin özelliğidir.</p>
 
-        <p>Ajanın davranışı politikadır: π, durumu eyleme çeviren kuraldır. Belirlenimci yazımı a = π(s), olasılıksal yazımı π(a | s). Bir politikanın ne kadar iyi olduğunu değer fonksiyonu ölçer:</p>
+        <p><strong>Markov karar süreci.</strong> Beş parça birlikte Markov karar sürecini oluşturur: (S, A, P, R, γ). P(s′ | s, a) bir olasılıktır. P(s′ | s, a), ajan s durumunda a eylemini yapınca s′ durumuna geçme olasılığıdır. P sayısını kolun fiziği belirler. R ve γ bizim seçimimizdir.</p>
+
+        <p><strong>Politika.</strong> Ajanın davranışına politika denir. Politikanın simgesi π olur. Politika, durumu eyleme çeviren kuraldır. Belirlenimci politikanın yazımı a = π(s) olur. Olasılıksal politikanın yazımı π(a | s) olur.</p>
+
+        <p><strong>Değer fonksiyonu.</strong> Değer fonksiyonu, bir politikanın ne kadar iyi olduğunu ölçer:</p>
         <p>V<sup>π</sup>(s) = E<sub>π</sub>[ G<sub>t</sub> | S<sub>t</sub> = s ]</p>
-        <p>Okunuşu: s durumundan başlayıp π politikasını izlersem beklediğim getiri. Politika ne yapılacağını söyler, değer bunun ne kadar iyi olduğunu söyler. Değer politikaya bağlıdır; her durumda en yüksek değeri veren politikaya π* denir ve aranan odur.</p>
+        <p>Okunuşu: ajan s durumundan başlar ve π politikasını izler. V<sup>π</sup>(s), ajanın beklediği getiridir. Politika, ajanın ne yapacağını söyler. Değer, o davranışın ne kadar iyi olduğunu söyler. Değer politikaya bağlıdır.</p>
 
-        <p>Zincir: durum s → politika π → eylem a → ortam P → yeni durum s′ ve ödül R → getiri G → değer V.</p>
+        <p><strong>En iyi politika.</strong> Her durumda en yüksek değeri veren politikanın simgesi π* olur. Pekiştirmeli öğrenmenin aradığı şey π* politikasıdır.</p>
+
+        <p><strong>Zincir:</strong> durum s → politika π → eylem a → ortam P → yeni durum s′ ve ödül R → getiri G → değer V.</p>
       </div>
     </div>
   </section>

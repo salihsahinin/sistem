@@ -46,12 +46,12 @@
   <section class="parca grid-cols-1 lg:grid-cols-5 gap-4" data-ad="9a · tablo neden yetmez">
     <div class="lg:col-span-3 space-y-2">
       <video controls preload="metadata" src="rl-ders-3/09a.mp4"></video>
-      <p class="text-xs opacity-60">Klip 9a · 41 sn · kaynak <code>jarvis/cc/film/rl-kisa/bolum_09.py</code> (sınıf Bolum09a, üç boyutlu sahne) · solda tablo (7b'deki TD(0)), sağda 20 ağırlıklı fonksiyon (9b); ikisi aynı deneyimle, α = 0,1, γ = 0,9; turuncu ağ 6a yüzeyi. Tek güncellemenin derinliği görünsün diye büyütüldü.</p>
+      <p class="text-xs opacity-60">Klip 9a · 41 sn · kaynak <code>jarvis/cc/film/rl-kisa/bolum_09.py</code> (sınıf Bolum09a, üç boyutlu sahne). Solda tablo öğrenicisi vardır. Tablo öğrenicisi zamansal fark kuralıyla, TD(0) ile öğrenir. Sağda 20 ağırlıklı fonksiyon vardır. İki öğrenici aynı deneyimle öğrenir. Öğrenme oranı α = 0,1, indirim katsayısı γ = 0,9. Turuncu ağ, modelden hesaplanan doğru değer yüzeyidir. Tek güncellemenin derinliği görünsün diye klipte bu değişim büyütüldü.</p>
 
       <div class="card bg-base-100 shadow-md" id="c9a1-kutu">
         <div class="card-body space-y-2" style="min-width:0">
           <h3 class="font-bold">Çizim 9a-1 · Bir güncelleme kaç kareyi oynatır?</h3>
-          <p class="text-xs opacity-60">Sağdaki "Bir güncelleme kaç kareyi oynatır?" bölümüne ait. 16 × 12 ızgaranın tamamı; yatay açı hatası, dikey hız (yukarı artı). Turuncu çerçeve: kare (14, 8). Sayılar <code>sim.py</code> koşumundan (<code>td_degerlendir</code>, <code>lin_td</code>, 2026-12-02); sade benzetim, deneysel.</p>
+          <p class="text-xs opacity-60">Sağdaki "Bir güncelleme kaç kareyi oynatır?" bölümüne aittir. Çizim 16 × 12 ızgaranın tamamını gösterir. Yatay eksen açı hatasıdır. Dikey eksen hızdır; yukarı yön artı hızdır. Turuncu çerçeve kare (14, 8)'i gösterir. Sayılar <code>sim.py</code> koşumundan (<code>td_degerlendir</code>, <code>lin_td</code>, 2026-12-02); sade benzetim, deneysel.</p>
           <svg viewBox="0 0 440 230" style="width:100%;height:auto;max-width:640px" role="img" aria-label="Güncellemenin ayak izi ve dokunulmamış kareler">
 <g fill="currentColor" fill-opacity=".05" stroke="currentColor" stroke-opacity=".18"><rect x="40" y="179" width="22" height="15"/><rect x="40" y="164" width="22" height="15"/><rect x="40" y="149" width="22" height="15"/><rect x="40" y="134" width="22" height="15"/><rect x="40" y="119" width="22" height="15"/><rect x="40" y="104" width="22" height="15"/><rect x="40" y="89" width="22" height="15"/><rect x="40" y="74" width="22" height="15"/><rect x="40" y="59" width="22" height="15"/><rect x="40" y="44" width="22" height="15"/><rect x="40" y="29" width="22" height="15"/><rect x="40" y="14" width="22" height="15"/><rect x="62" y="179" width="22" height="15"/><rect x="62" y="164" width="22" height="15"/><rect x="62" y="149" width="22" height="15"/><rect x="62" y="134" width="22" height="15"/><rect x="62" y="119" width="22" height="15"/><rect x="62" y="104" width="22" height="15"/><rect x="62" y="89" width="22" height="15"/><rect x="62" y="74" width="22" height="15"/><rect x="62" y="59" width="22" height="15"/><rect x="62" y="44" width="22" height="15"/><rect x="62" y="29" width="22" height="15"/><rect x="62" y="14" width="22" height="15"/><rect x="84" y="179" width="22" height="15"/><rect x="84" y="164" width="22" height="15"/><rect x="84" y="149" width="22" height="15"/><rect x="84" y="134" width="22" height="15"/><rect x="84" y="119" width="22" height="15"/><rect x="84" y="104" width="22" height="15"/><rect x="84" y="89" width="22" height="15"/><rect x="84" y="74" width="22" height="15"/><rect x="84" y="59" width="22" height="15"/><rect x="84" y="44" width="22" height="15"/><rect x="84" y="29" width="22" height="15"/><rect x="84" y="14" width="22" height="15"/><rect x="106" y="179" width="22" height="15"/><rect x="106" y="164" width="22" height="15"/><rect x="106" y="149" width="22" height="15"/><rect x="106" y="134" width="22" height="15"/><rect x="106" y="119" width="22" height="15"/><rect x="106" y="104" width="22" height="15"/><rect x="106" y="89" width="22" height="15"/><rect x="106" y="74" width="22" height="15"/><rect x="106" y="59" width="22" height="15"/><rect x="106" y="44" width="22" height="15"/><rect x="106" y="29" width="22" height="15"/><rect x="106" y="14" width="22" height="15"/><rect x="128" y="179" width="22" height="15"/><rect x="128" y="164" width="22" height="15"/><rect x="128" y="149" width="22" height="15"/><rect x="128" y="134" width="22" height="15"/><rect x="128" y="119" width="22" height="15"/><rect x="128" y="104" width="22" height="15"/><rect x="128" y="89" width="22" height="15"/><rect x="128" y="74" width="22" height="15"/><rect x="128" y="59" width="22" height="15"/><rect x="128" y="44" width="22" height="15"/><rect x="128" y="29" width="22" height="15"/><rect x="128" y="14" width="22" height="15"/><rect x="150" y="179" width="22" height="15"/><rect x="150" y="164" width="22" height="15"/><rect x="150" y="149" width="22" height="15"/><rect x="150" y="134" width="22" height="15"/><rect x="150" y="119" width="22" height="15"/><rect x="150" y="104" width="22" height="15"/><rect x="150" y="89" width="22" height="15"/><rect x="150" y="74" width="22" height="15"/><rect x="150" y="59" width="22" height="15"/><rect x="150" y="44" width="22" height="15"/><rect x="150" y="29" width="22" height="15"/><rect x="150" y="14" width="22" height="15"/><rect x="172" y="179" width="22" height="15"/><rect x="172" y="164" width="22" height="15"/><rect x="172" y="149" width="22" height="15"/><rect x="172" y="134" width="22" height="15"/><rect x="172" y="119" width="22" height="15"/><rect x="172" y="104" width="22" height="15"/><rect x="172" y="89" width="22" height="15"/><rect x="172" y="74" width="22" height="15"/><rect x="172" y="59" width="22" height="15"/><rect x="172" y="44" width="22" height="15"/><rect x="172" y="29" width="22" height="15"/><rect x="172" y="14" width="22" height="15"/><rect x="194" y="179" width="22" height="15"/><rect x="194" y="164" width="22" height="15"/><rect x="194" y="149" width="22" height="15"/><rect x="194" y="134" width="22" height="15"/><rect x="194" y="119" width="22" height="15"/><rect x="194" y="104" width="22" height="15"/><rect x="194" y="89" width="22" height="15"/><rect x="194" y="74" width="22" height="15"/><rect x="194" y="59" width="22" height="15"/><rect x="194" y="44" width="22" height="15"/><rect x="194" y="29" width="22" height="15"/><rect x="194" y="14" width="22" height="15"/><rect x="216" y="179" width="22" height="15"/><rect x="216" y="164" width="22" height="15"/><rect x="216" y="149" width="22" height="15"/><rect x="216" y="134" width="22" height="15"/><rect x="216" y="119" width="22" height="15"/><rect x="216" y="104" width="22" height="15"/><rect x="216" y="89" width="22" height="15"/><rect x="216" y="74" width="22" height="15"/><rect x="216" y="59" width="22" height="15"/><rect x="216" y="44" width="22" height="15"/><rect x="216" y="29" width="22" height="15"/><rect x="216" y="14" width="22" height="15"/><rect x="238" y="179" width="22" height="15"/><rect x="238" y="164" width="22" height="15"/><rect x="238" y="149" width="22" height="15"/><rect x="238" y="134" width="22" height="15"/><rect x="238" y="119" width="22" height="15"/><rect x="238" y="104" width="22" height="15"/><rect x="238" y="89" width="22" height="15"/><rect x="238" y="74" width="22" height="15"/><rect x="238" y="59" width="22" height="15"/><rect x="238" y="44" width="22" height="15"/><rect x="238" y="29" width="22" height="15"/><rect x="238" y="14" width="22" height="15"/><rect x="260" y="179" width="22" height="15"/><rect x="260" y="164" width="22" height="15"/><rect x="260" y="149" width="22" height="15"/><rect x="260" y="134" width="22" height="15"/><rect x="260" y="119" width="22" height="15"/><rect x="260" y="104" width="22" height="15"/><rect x="260" y="89" width="22" height="15"/><rect x="260" y="74" width="22" height="15"/><rect x="260" y="59" width="22" height="15"/><rect x="260" y="44" width="22" height="15"/><rect x="260" y="29" width="22" height="15"/><rect x="260" y="14" width="22" height="15"/><rect x="282" y="179" width="22" height="15"/><rect x="282" y="164" width="22" height="15"/><rect x="282" y="149" width="22" height="15"/><rect x="282" y="134" width="22" height="15"/><rect x="282" y="119" width="22" height="15"/><rect x="282" y="104" width="22" height="15"/><rect x="282" y="89" width="22" height="15"/><rect x="282" y="74" width="22" height="15"/><rect x="282" y="59" width="22" height="15"/><rect x="282" y="44" width="22" height="15"/><rect x="282" y="29" width="22" height="15"/><rect x="282" y="14" width="22" height="15"/><rect x="304" y="179" width="22" height="15"/><rect x="304" y="164" width="22" height="15"/><rect x="304" y="149" width="22" height="15"/><rect x="304" y="134" width="22" height="15"/><rect x="304" y="119" width="22" height="15"/><rect x="304" y="104" width="22" height="15"/><rect x="304" y="89" width="22" height="15"/><rect x="304" y="74" width="22" height="15"/><rect x="304" y="59" width="22" height="15"/><rect x="304" y="44" width="22" height="15"/><rect x="304" y="29" width="22" height="15"/><rect x="304" y="14" width="22" height="15"/><rect x="326" y="179" width="22" height="15"/><rect x="326" y="164" width="22" height="15"/><rect x="326" y="149" width="22" height="15"/><rect x="326" y="134" width="22" height="15"/><rect x="326" y="119" width="22" height="15"/><rect x="326" y="104" width="22" height="15"/><rect x="326" y="89" width="22" height="15"/><rect x="326" y="74" width="22" height="15"/><rect x="326" y="59" width="22" height="15"/><rect x="326" y="44" width="22" height="15"/><rect x="326" y="29" width="22" height="15"/><rect x="326" y="14" width="22" height="15"/><rect x="348" y="179" width="22" height="15"/><rect x="348" y="164" width="22" height="15"/><rect x="348" y="149" width="22" height="15"/><rect x="348" y="134" width="22" height="15"/><rect x="348" y="119" width="22" height="15"/><rect x="348" y="104" width="22" height="15"/><rect x="348" y="89" width="22" height="15"/><rect x="348" y="74" width="22" height="15"/><rect x="348" y="59" width="22" height="15"/><rect x="348" y="44" width="22" height="15"/><rect x="348" y="29" width="22" height="15"/><rect x="348" y="14" width="22" height="15"/><rect x="370" y="179" width="22" height="15"/><rect x="370" y="164" width="22" height="15"/><rect x="370" y="149" width="22" height="15"/><rect x="370" y="134" width="22" height="15"/><rect x="370" y="119" width="22" height="15"/><rect x="370" y="104" width="22" height="15"/><rect x="370" y="89" width="22" height="15"/><rect x="370" y="74" width="22" height="15"/><rect x="370" y="59" width="22" height="15"/><rect x="370" y="44" width="22" height="15"/><rect x="370" y="29" width="22" height="15"/><rect x="370" y="14" width="22" height="15"/></g>
 <g data-s="1" data-e="2"><rect x="349" y="60" width="20" height="13" fill="#f97316" fill-opacity="0.90"/></g>
@@ -78,39 +78,85 @@
           <div id="c9a1-metin" class="space-y-1" style="min-height:6rem"></div>
         </div>
       </div>
+      <div class="card bg-base-100 shadow-md" id="d9a-kutu">
+        <div class="card-body space-y-2" style="min-width:0">
+          <h3 class="font-bold">Deney 9a · Bir güncelleme kaç kareyi oynatır?</h3>
+          <p class="text-sm">Bu deney etkileşimlidir. İki düzlem aynı durum düzlemini gösterir. Yatay eksen açı hatasıdır. Dikey eksen hızdır. Düzlem 16 × 12 = 192 kareye bölünmüştür. Mavi nokta, güncellenen durumdur.</p>
+          <p class="text-sm"><strong>Ne yaparsın:</strong> Düzlemlerden birinde bir yere tıkla ya da mavi noktayı sürükle. Deney, o durumdaki tek bir güncellemenin hangi kareleri değiştirdiğini gösterir.</p>
+          <div style="display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.5rem">
+            <div><p class="text-xs font-bold">Tablo öğrenicisi</p><canvas id="d9a-tablo" width="320" height="230" style="width:100%;height:auto;cursor:crosshair;touch-action:none"></canvas></div>
+            <div><p class="text-xs font-bold">20 ağırlıklı fonksiyon</p><canvas id="d9a-fonk" width="320" height="230" style="width:100%;height:auto;cursor:crosshair;touch-action:none"></canvas></div>
+          </div>
+          <p class="text-xs opacity-70">Turuncu renk, karenin değerinin değiştiğini gösterir. Koyu turuncu büyük değişim demektir. Açık turuncu küçük değişim demektir. Çerçeveli karelerde değişim, güncellenen durumdaki değişimin en az onda biri kadardır.</p>
+          <p class="text-sm" id="d9a-durum"></p>
+          <div class="overflow-x-auto"><table class="table table-xs"><tbody id="d9a-sonuc"></tbody></table></div>
+          <div><button class="btn btn-sm" id="d9a-ornek">Dersteki örnek duruma dön</button></div>
+          <p class="text-sm"><strong>Neye bakarsın:</strong></p>
+          <ul class="list-disc pl-5 text-sm">
+            <li>Noktayı düzlemin ortasına taşı. Fonksiyonda kaç kare değişir?</li>
+            <li>Noktayı bir köşeye taşı. Değişen kare sayısı neden azalır? İpucu: köşenin dışında kare yoktur.</li>
+            <li>Noktayı hangi yere taşırsan taşı, tabloda değişen kare sayısı aynı kalır mı?</li>
+            <li>Turuncu leke açı hatası yönünde mi daha geniştir, hız yönünde mi? Leke, her ağırlığın etki alanının biçimini gösterir.</li>
+          </ul>
+          <p class="text-xs opacity-60">Hesap tarayıcıda yapılır. Denklemler <code>sim.py</code> ile aynıdır (<code>tumsek_ozellik</code>). Sade benzetim, deneysel. Kaynak <code>jarvis/cc/film/rl-kisa/sayfa/rl-etkilesim-9.js</code>.</p>
+        </div>
+      </div>
     </div>
     <div class="lg:col-span-2 card bg-base-100 shadow-md">
       <div class="card-body anlatim space-y-3">
         <h2 class="card-title">9a · Tablo neden yetmez, genelleme nedir (generalization)</h2>
-        <p><strong>Klibin gösterdiği:</strong> tabloda bir güncelleme yüzeyde yalnız tek noktayı çeker; az sayıda ağırlıkla çizilen bir yüzeyde aynı güncelleme noktanın çevresini de birlikte çeker, ve aynı deneyimle bu yüzey boşlukları komşulardan doldurur.</p>
+        <p><strong>Klibin gösterdiği:</strong> Klip iki öğreniciyi yan yana gösterir. Soldaki öğrenici değerleri bir tabloda saklar. Tabloda bir güncelleme, değer yüzeyinde yalnız tek noktayı değiştirir. Sağdaki öğrenici değerleri az sayıda ağırlıkla çizilen bir yüzeyde saklar. Bu yüzeyde aynı güncelleme, noktanın çevresini de birlikte değiştirir. İki öğrenici aynı deneyimi yaşar; sağdaki yüzey, kolun uğramadığı kareleri komşu karelerden doldurur.</p>
+
+        <h3 class="font-bold">Önce hatırlatma: bu sayfada kullanılan simgeler</h3>
+        <ul class="list-disc pl-5">
+          <li><strong>s:</strong> durum (state). Tek eklemde durum iki sayıdır: açı hatası (radyan) ve hız (rad/sn).</li>
+          <li><strong>V(s):</strong> durumun değeri (value). V(s), kolun s durumundan başlayıp politikaya uyduğunda toplayacağı indirimli ödülün beklenen toplamıdır.</li>
+          <li><strong>Kare:</strong> durum düzlemi 16 × 12 = 192 kareye bölünmüştür. Tablo her kare için bir değer tutar.</li>
+          <li><strong>Bölüm (episode):</strong> rastgele bir durumdan başlayan 30 adımlık bir koşudur.</li>
+          <li><strong>Doğru değer yüzeyi:</strong> kolun hareket denklemleri (model) bilinerek hesaplanan V yüzeyidir. Bu sayfada öğrenicilerin ne kadar doğru olduğu bu yüzeyle karşılaştırılarak ölçülür.</li>
+        </ul>
 
         <h3 class="font-bold">Sorun: kare sayısı</h3>
-        <p>Sayfa 7 ve 8'de tek eklemin durum düzlemini 16 × 12 = 192 kareye böldük. Bu yetti: 7b'de 1000. bölümde dokunulmamış kare kalmamıştı.</p>
-        <p>İki eklemli kolda durum dört sayıdır: iki açı hatası, iki hız. Her eklem için aynı çözünürlüğü kullanırsak kare sayısı 192 × 192 = <strong>36 864</strong> olur.</p>
-        <p>Q tablosunda her kareye eylem sayısı kadar hücre düşer. Her eklemin beş torku varsa 5 × 5 = 25 tork çifti; tablo 36 864 × 25 = <strong>921 600</strong> hücre. (8b devamda eksen başına 16 kareyle 1,6 milyon bulmuştuk; burada hız ekseni 12 kare.)</p>
+        <p>Tek eklemin durum düzlemi 16 × 12 = 192 kareye bölünmüştü. Bu sayı tek eklem için yeterliydi. Tablo öğrenicisi 1000 bölüm sonunda her kareyi en az bir kez güncellemişti.</p>
+        <p>İki eklemli kolda durum dört sayıdır. Bu dört sayı iki açı hatası ve iki hızdır. Her eklem için aynı çözünürlüğü kullanırsak, kare sayısı 192 × 192 = <strong>36 864</strong> olur.</p>
+        <p>Bu derste eylem, kola uygulanan torktur. Q tablosu her kare için her tork seçeneğine bir hücre ayırır. Her eklemin beş tork seçeneği varsa, iki eklem birlikte 5 × 5 = 25 tork çifti seçebilir. O zaman Q tablosu 36 864 × 25 = <strong>921 600</strong> hücre tutar.</p>
+        <p>Daha önce eksen başına 16 kare varsayılarak 1,6 milyon hücre bulunmuştu. Buradaki sayı daha küçüktür, çünkü burada hız ekseni 12 karedir.</p>
 
         <h3 class="font-bold">Bir güncelleme kaç kareyi oynatır?</h3>
-        <p>Tabloda bir güncelleme yalnız s'nin düştüğü karenin sayısını değiştirir. Komşu kare, çok benzer bir durum olsa da, hiçbir şey öğrenmez. Kolun hiç uğramadığı kare başlangıç değerinde (0) kalır.</p>
-        <p>Tek eklemde, 7b'deki deneyim akışıyla sayım (192 kareden hiç güncellenmemiş olanlar): 10 bölümde (300 adım) <strong>151</strong> · 100 bölümde (3000 adım) <strong>64</strong> · 300 bölümde <strong>16</strong> · 1000 bölümde 0.</p>
+        <p>Tabloda bir güncelleme yalnız s durumunun düştüğü karenin sayısını değiştirir. Komşu kare çok benzer bir durumu gösterir. Buna rağmen komşu kare bu güncellemeden hiçbir şey öğrenmez. Kolun hiç uğramadığı kare başlangıç değerinde kalır. Başlangıç değeri 0'dır.</p>
+        <p>Tek eklemde, tablo öğrenicisinin hiç güncellemediği kareler sayıldı. Sayım 192 kare üzerindendir:</p>
+        <ul class="list-disc pl-5">
+          <li>10 bölümden (300 adım) sonra <strong>151</strong> kare hiç güncellenmemiştir.</li>
+          <li>100 bölümden (3000 adım) sonra <strong>64</strong> kare hiç güncellenmemiştir.</li>
+          <li>300 bölümden sonra <strong>16</strong> kare hiç güncellenmemiştir.</li>
+          <li>1000 bölümden sonra hiç güncellenmemiş kare kalmaz (0).</li>
+        </ul>
         <p class="cizim-bag">Şimdi soldaki Çizim 9a-1'i adım adım incele, sonra buradan sürdür.</p>
-        <p>İki eklemde 3000 adım en çok 3000 kareye dokunabilir; bu 36 864 karenin yaklaşık yüzde 8'i. Geri kalan yüzde 92 hiçbir şey bilmez.</p>
+        <p>İki eklemde 3000 adım en çok 3000 kareye dokunabilir. 3000 kare, 36 864 karenin yaklaşık yüzde 8'idir. Kalan yüzde 92'lik kısımda tablo hiçbir bilgi taşımaz.</p>
 
         <div class="terim pl-3 space-y-2">
-          <p><strong>Genelleme (generalization):</strong> bir durumdan öğrenileni, görülmemiş ama benzer durumlara taşımak. Tabloda genelleme yoktur: kareler arasında hiçbir bağ yoktur.</p>
-          <p><strong>Fonksiyon yaklaşımı (function approximation):</strong> tabloyu az sayıda ayarlanabilir sayıyla çalışan bir fonksiyonla değiştirmek: V̂(s; w).</p>
-          <p><strong>V̂:</strong> şapka "yaklaşık" demektir; gerçek V değil, onun tahmini. <strong>w:</strong> ağırlıklar (parametreler), fonksiyonun ayarlanan sayıları. Noktalı virgülden sonraki w, "bu fonksiyonun biçimi w'ye bağlı" diye okunur.</p>
+          <p><strong>Genelleme (generalization):</strong> Genelleme, bir durumdan öğrenilen bilgiyi görülmemiş ama benzer durumlara taşımaktır. Tabloda genelleme yoktur. Tablonun kareleri arasında hiçbir bağ yoktur.</p>
+          <p><strong>Fonksiyon yaklaşımı (function approximation):</strong> Fonksiyon yaklaşımı, tabloyu bir fonksiyonla değiştirmektir. Bu fonksiyon az sayıda ayarlanabilir sayıyla çalışır. Fonksiyon V̂(s; w) diye yazılır.</p>
+          <p><strong>V̂ (V şapka):</strong> Şapka işareti "yaklaşık" anlamını taşır. V̂ gerçek V değildir. V̂, gerçek V'nin tahminidir.</p>
+          <p><strong>w (ağırlıklar, weights):</strong> w, fonksiyonun ayarlanan sayılarıdır. Bu sayılara parametre de denir. V̂(s; w) yazımında noktalı virgülden sonraki w, "fonksiyonun biçimi w'ye bağlıdır" diye okunur.</p>
         </div>
 
-        <h3 class="font-bold">Fonksiyonda neden çevresi de iner?</h3>
-        <p>Fonksiyonda bir karenin değeri ayrı bir sayı olarak saklanmaz; ağırlıklardan hesaplanır. Bir ağırlık birçok karenin değerine katılır. Bir güncelleme ağırlıkları oynatınca, o ağırlıklara bağlı bütün karelerin değeri birlikte değişir.</p>
-        <p>Klipteki tek güncelleme kolun kare (14, 8)'e ilk geldiği adımdır (bölüm 72; 7b devamdaki Çizim 7b-2'nin ilk noktası). Tabloda 1 kare değişti. 20 ağırlıklı fonksiyonda 192 karenin <strong>62</strong>'si, s'deki değişimin en az onda biri kadar değişti.</p>
-        <p>Klibin ikinci yarısında iki öğrenici aynı adımları yaşar. 6a yüzeyinden kare başına ortalama fark: 100 bölümde tablo 0,716, fonksiyon 0,257 · 300 bölümde tablo 0,632, fonksiyon 0,125.</p>
+        <h3 class="font-bold">Fonksiyonda neden çevredeki kareler de değişir?</h3>
+        <p>Fonksiyonda bir karenin değeri ayrı bir sayı olarak saklanmaz. Fonksiyon karenin değerini ağırlıklardan hesaplar. Bir ağırlık birçok karenin değerine katkı verir. Bir güncelleme bir ağırlığı değiştirince, o ağırlığa bağlı bütün karelerin değeri birlikte değişir.</p>
+        <p>Klipteki tek güncelleme, kolun kare (14, 8)'e ilk geldiği adımdır. Bu adım bölüm 72'dedir. Tablo öğrenicisi de kare (14, 8)'i ilk kez bu adımda güncellemişti.</p>
+        <p>Bu güncellemede tabloda 1 kare değişti. 20 ağırlıklı fonksiyonda 192 karenin <strong>62</strong>'si değişti. Bu 62 karenin her biri, s'deki değişimin en az onda biri kadar değişti.</p>
+        <p class="cizim-bag">Şimdi soldaki Deney 9a'yı dene. Noktayı taşı ve değişen kareleri say. Sonra buradan sürdür.</p>
+        <p>Klibin ikinci yarısında iki öğrenici aynı adımları yaşar. Doğruluk ölçüsü, doğru değer yüzeyinden kare başına ortalama farktır. Küçük fark daha doğru demektir.</p>
+        <ul class="list-disc pl-5">
+          <li>100 bölüm sonra tablonun farkı 0,716, fonksiyonun farkı 0,257'dir.</li>
+          <li>300 bölüm sonra tablonun farkı 0,632, fonksiyonun farkı 0,125'tir.</li>
+        </ul>
         <p class="text-xs opacity-60">Sayılar <code>sim.py</code> koşumundan (<code>td_degerlendir</code>, <code>lin_td</code>, tohum 7, 2026-12-02); sade benzetim, deneysel.</p>
 
         <h3 class="font-bold">Kolda karşılığı</h3>
-        <p>Fiziksel kolda "benzer durum benzer değerdedir" varsayımı genelde doğrudur: 0,30 rad hatayla 0,31 rad hata hemen hemen aynı geleceği taşır. Genelleme bu benzerliği kullanır; tablo onu boşa harcar.</p>
+        <p>Fiziksel kolda "benzer durumun değeri de benzerdir" varsayımı genelde doğrudur. Örneğin 0,30 rad hata ile 0,31 rad hata hemen hemen aynı geleceği taşır. Genelleme bu benzerliği kullanır. Tablo bu benzerliği kullanmaz; her kareyi ayrı ayrı öğrenmek zorundadır.</p>
 
-        <div class="alert alert-soft alert-info"><span><strong>Kontrol sorusu:</strong> 100 bölüm sonra tabloda hiç güncellenmemiş bir karenin değeri kaçtır, ve bu sayı neden yanlıştır? 20 ağırlıklı fonksiyonda aynı karenin değeri, kol o kareye hiç uğramadığı hâlde neden değişebiliyor? Panele yaz.</span></div>
+        <div class="alert alert-soft alert-info"><span><strong>Kontrol sorusu:</strong> 100 bölüm sonra tabloda hiç güncellenmemiş bir karenin değeri kaçtır? Bu sayı neden yanlıştır? Kol bir kareye hiç uğramamıştır. 20 ağırlıklı fonksiyonda bu karenin değeri neden yine de değişebilir? Panele yaz.</span></div>
       </div>
     </div>
   </section>
@@ -118,12 +164,12 @@
   <section class="parca grid-cols-1 lg:grid-cols-5 gap-4" data-ad="9b · doğrusal yaklaşım">
     <div class="lg:col-span-3 space-y-2">
       <video controls preload="metadata" src="rl-ders-3/09b.mp4"></video>
-      <p class="text-xs opacity-60">Klip 9b · 40 sn · kaynak <code>jarvis/cc/film/rl-kisa/bolum_09.py</code> (sınıf Bolum09b, üç boyutlu sahne) · 5 × 4 = 20 tümsek, σ<sub>e</sub> = 0,10 rad, σ<sub>w</sub> = 0,667 rad/sn; yarı gradyan TD(0), α = 0,1, γ = 0,9, 5000 bölüm × 30 adım; sarı noktalar ağırlıklar, turuncu ağ 6a yüzeyi</p>
+      <p class="text-xs opacity-60">Klip 9b · 40 sn · kaynak <code>jarvis/cc/film/rl-kisa/bolum_09.py</code> (sınıf Bolum09b, üç boyutlu sahne). Klipte 5 × 4 = 20 tümsek vardır. Tümsek genişlikleri σ<sub>e</sub> = 0,10 rad ve σ<sub>w</sub> = 0,667 rad/sn'dir. Öğrenme kuralı yarı gradyan TD(0)'dır. Öğrenme oranı α = 0,1, indirim katsayısı γ = 0,9. Eğitim 5000 bölüm sürer; her bölüm 30 adımdır. Sarı noktalar ağırlıkları gösterir. Turuncu ağ, modelden hesaplanan doğru değer yüzeyidir.</p>
 
       <div class="card bg-base-100 shadow-md" id="c9b1-kutu">
         <div class="card-body space-y-2" style="min-width:0">
           <h3 class="font-bold">Çizim 9b-1 · Tek ağırlık güncellemesi, adım adım</h3>
-          <p class="text-xs opacity-60">Sağdaki "Tek güncelleme, adım adım" bölümüne ait. Solda durum düzleminin parçası (yatay açı hatası, dikey hız) ve s'ye en yakın dört tümseğin merkezi; sağda o dört tümseğin ağırlıkları. Sayılar <code>sim.py</code> koşumundan (<code>lin_td</code>, bölüm 72, 2026-12-02); sade benzetim, deneysel.</p>
+          <p class="text-xs opacity-60">Sağdaki "Tek güncelleme, adım adım" bölümüne aittir. Sol panel durum düzleminin bir parçasını gösterir. Sol panelde yatay eksen açı hatası, dikey eksen hızdır. Sol panel ayrıca s durumuna en yakın dört tümseğin merkezini gösterir. Sağ tablo bu dört tümseğin ağırlıklarını gösterir. Sayılar <code>sim.py</code> koşumundan (<code>lin_td</code>, bölüm 72, 2026-12-02); sade benzetim, deneysel.</p>
           <svg viewBox="0 0 440 250" style="width:100%;height:auto;max-width:640px" role="img" aria-label="Doğrusal yaklaşımda tek güncelleme">
             <defs><marker id="c9b1-ok" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#16a34a"/></marker></defs>
             <rect x="12" y="14" width="190" height="196" fill="currentColor" fill-opacity=".04" stroke="currentColor" stroke-opacity=".3"/>
@@ -179,46 +225,103 @@
           <div id="c9b1-metin" class="space-y-1" style="min-height:6rem"></div>
         </div>
       </div>
+      <div class="card bg-base-100 shadow-md" id="d9b-kutu">
+        <div class="card-body space-y-2" style="min-width:0">
+          <h3 class="font-bold">Deney 9b · Ağırlıkları değiştir, güncellemeyi adım adım yap</h3>
+          <p class="text-sm">Bu deney etkileşimlidir. Düzlemin rengi, fonksiyonun her kare için hesapladığı değeri gösterir. Numaralı 20 daire, 20 tümseğin merkezidir. Kesikli elips, seçili tümseğin genişliğini gösterir. Mavi nokta koldur.</p>
+          <p class="text-sm"><strong>Ne yaparsın (elle):</strong> Bir daireye tıkla. Sonra kaydırıcıyla o tümseğin ağırlığını değiştir. Yüzeyin hangi bölgesi değişir?</p>
+          <p class="text-sm"><strong>Ne yaparsın (öğrenme):</strong> "Bir adım at" düğmesine bas. Kol dengeli politikayla bir adım atar. Kural 20 ağırlığı günceller. Deney, hesabın her satırını aşağıya yazar.</p>
+          <canvas id="d9b-tuval" width="560" height="300" style="width:100%;height:auto;max-width:640px;cursor:pointer;touch-action:none"></canvas>
+          <div id="d9b-renk"></div>
+          <p class="text-sm" id="d9b-secili"></p>
+          <label class="flex items-center gap-2 text-sm">Seçili tümseğin ağırlığı
+            <input type="range" class="range range-xs flex-1" id="d9b-agirlik" min="-2" max="0.5" step="0.01" value="0"></label>
+          <p class="text-xs font-bold">20 ağırlık (yatay eksen: tümsek numarası; aşağı inen çubuk eksi ağırlıktır)</p>
+          <canvas id="d9b-cubuk" width="560" height="150" style="width:100%;height:auto;max-width:640px"></canvas>
+          <div class="flex items-center gap-2 flex-wrap">
+            <button class="btn btn-sm btn-primary" id="d9b-bir">Bir adım at</button>
+            <button class="btn btn-sm" id="d9b-bolum">Bir bölüm (30 adım)</button>
+            <button class="btn btn-sm" id="d9b-uc">300 bölüm öğren</button>
+            <button class="btn btn-sm btn-ghost" id="d9b-sifir">Sıfırla</button>
+            <label class="label cursor-pointer gap-2"><input type="checkbox" class="toggle toggle-sm" id="d9b-dogru"><span class="text-sm">Doğru değer yüzeyini göster</span></label>
+          </div>
+          <p class="text-sm" id="d9b-sayac"></p>
+          <div class="text-sm space-y-1 overflow-x-auto" id="d9b-dokum"></div>
+          <p class="text-sm"><strong>Neye bakarsın:</strong></p>
+          <ul class="list-disc pl-5 text-sm">
+            <li>Dökümün 6. satırındaki tabloya bak. En büyük φ sayısına sahip tümseğin ağırlığı en çok değişir. Neden?</li>
+            <li>Kol düzlemin sağ yanındayken sol yandaki tümseklerin çubukları oynar mı?</li>
+            <li>"300 bölüm öğren" düğmesine bas. Sonra "Doğru değer yüzeyini göster" düğmesini aç ve kapat. İki yüzey nerede ayrılır?</li>
+            <li>Öğrenmeden sonra bir tümseğin ağırlığını elle 0 yap. Fark sayısı ne kadar büyür?</li>
+          </ul>
+          <p class="text-xs opacity-60">Hesap tarayıcıda yapılır. Denklemler <code>sim.py</code> ile aynıdır (<code>lin_td</code>, <code>tumsek_ozellik</code>). Rastgele sayılar tarayıcıya özgüdür; bu yüzden sayılar dersteki sayılarla birebir aynı çıkmaz. Sade benzetim, deneysel. Kaynak <code>jarvis/cc/film/rl-kisa/sayfa/rl-etkilesim-9.js</code>.</p>
+        </div>
+      </div>
     </div>
     <div class="lg:col-span-2 card bg-base-100 shadow-md">
       <div class="card-body anlatim space-y-3">
         <h2 class="card-title">9b · Doğrusal yaklaşım ve yarı gradyan zamansal fark (semi-gradient TD)</h2>
-        <p><strong>Klibin gösterdiği:</strong> durum düzlemine serilmiş 20 tümseğin her biri bir ağırlıkla çarpılıp toplanınca bir yüzey çıkar; öğrenme yalnız bu 20 ağırlığı oynatır ve yüzey 6a'nın yüzeyine oturur; tümsekler yanlış seçilince oturmaz.</p>
+        <p><strong>Klibin gösterdiği:</strong> Durum düzlemine 20 tümsek serilmiştir. Her tümsek bir ağırlıkla çarpılır. Çarpımların toplamı bir yüzey verir. Öğrenme yalnız bu 20 ağırlığı değiştirir. Öğrenme sonunda yüzey, modelden hesaplanan doğru değer yüzeyine oturur. Tümsekler yanlış seçilirse yüzey doğru değer yüzeyine oturmaz.</p>
+
+        <h3 class="font-bold">Bu parçada kullanılan simgeler</h3>
+        <ul class="list-disc pl-5">
+          <li><strong>s:</strong> durum. Tek eklemde s = (e, w) yazılır. e açı hatasıdır (rad). Tümsek formülündeki w ise hızdır (rad/sn).</li>
+          <li><strong>Dikkat:</strong> tümsek formülündeki w hızı gösterir. Formülün dışında w ağırlık listesini gösterir. Hız için w yalnız tümsek formülünde ve σ<sub>w</sub>, c<sub>w</sub> alt indislerinde geçer.</li>
+          <li><strong>s′ (s üssü):</strong> koldaki bir adımdan sonra varılan durum.</li>
+          <li><strong>R:</strong> ödül (reward). Ödül, varılan durumun açı hatasının mutlak değerinin eksisidir: R = −|hata|.</li>
+          <li><strong>γ (gama):</strong> indirim katsayısı. γ, gelecekteki değerin bugünkü değere ne kadar katılacağını belirler. Burada γ = 0,9.</li>
+          <li><strong>α (alfa):</strong> öğrenme oranı. α, hatanın ne kadarının ağırlıklara yazılacağını belirler. Burada α = 0,1.</li>
+          <li><strong>V̂(s; w) (V şapka):</strong> s durumunun değerinin w ağırlıklarıyla hesaplanan tahmini.</li>
+        </ul>
 
         <div class="terim pl-3 space-y-2">
-          <p><strong>Özellik (feature) φ<sub>k</sub>(s):</strong> durumdan hesaplanan bir sayı. Bütün özelliklerin listesi φ(s) = (φ<sub>1</sub>(s), …, φ<sub>20</sub>(s)).</p>
-          <p><strong>Tümsek (radyal taban fonksiyonu, radial basis function):</strong> φ<sub>k</sub>(s) = exp( −(e − c<sub>e</sub>)² / (2σ<sub>e</sub>²) − (w − c<sub>w</sub>)² / (2σ<sub>w</sub>²) ). s = (e, w): açı hatası ve hız. (c<sub>e</sub>, c<sub>w</sub>): tümseğin merkezi. σ: genişliği. s merkezdeyse φ<sub>k</sub> = 1; uzaklaştıkça 0'a iner.</p>
-          <p><strong>Doğrusal yaklaşım:</strong> V̂(s; w) = w · φ(s) = Σ<sub>k</sub> w<sub>k</sub> φ<sub>k</sub>(s). "Doğrusal" yüzeyin düz olduğu anlamına gelmez; V̂ ağırlıklara göre doğrusaldır: bir ağırlığı iki katına çıkarmak onun katkısını iki katına çıkarır.</p>
+          <p><strong>Özellik (feature) φ<sub>k</sub>(s) (fi k):</strong> Özellik, durumdan hesaplanan bir sayıdır. Bu sayfada 20 özellik vardır. Bütün özelliklerin listesi φ(s) = (φ<sub>1</sub>(s), …, φ<sub>20</sub>(s)) diye yazılır.</p>
+          <p><strong>Tümsek (radyal taban fonksiyonu, radial basis function):</strong> Tümsek, bir merkezin çevresinde yükselen bir özelliktir. Formülü şudur: φ<sub>k</sub>(s) = exp( −(e − c<sub>e</sub>)² / (2σ<sub>e</sub>²) − (w − c<sub>w</sub>)² / (2σ<sub>w</sub>²) ).</p>
+          <p>Formülde (c<sub>e</sub>, c<sub>w</sub>) tümseğin merkezidir. σ (sigma) tümseğin genişliğidir. s merkezdeyse φ<sub>k</sub> = 1 olur. s merkezden uzaklaştıkça φ<sub>k</sub> 0'a iner.</p>
+          <p><strong>Doğrusal yaklaşım:</strong> Doğrusal yaklaşım, değeri özelliklerin ağırlıklı toplamı olarak hesaplar: V̂(s; w) = w · φ(s) = Σ<sub>k</sub> w<sub>k</sub> φ<sub>k</sub>(s).</p>
+          <p>"Doğrusal" sözcüğü yüzeyin düz olduğunu söylemez. V̂ ağırlıklara göre doğrusaldır. Örneğin bir ağırlığı iki katına çıkarmak, o ağırlığın katkısını iki katına çıkarır.</p>
         </div>
 
-        <p><strong>Bu sayfadaki seçim.</strong> Merkezler: açı hatası ekseninde −0,4 · −0,2 · 0 · 0,2 · 0,4 rad; hız ekseninde −2 · −0,67 · 0,67 · 2 rad/sn. Genişlik komşu merkezler arası uzaklığın yarısı: σ<sub>e</sub> = 0,10 rad, σ<sub>w</sub> = 0,667 rad/sn. Tümseklere 0'dan 19'a numara verdik: k = 4 × (açı sırası) + (hız sırası), sıralar 0'dan sayılır. Örnekte geçen 18 numaralı tümseğin merkezi (0,4; 0,67).</p>
+        <h3 class="font-bold">Bu sayfadaki tümsekler</h3>
+        <p>Tümsek merkezleri bir ızgaraya dizilmiştir. Merkezler şu değerlerdedir:</p>
+        <ul class="list-disc pl-5">
+          <li>Açı hatası ekseninde beş merkez: −0,4, −0,2, 0, 0,2 ve 0,4 rad.</li>
+          <li>Hız ekseninde dört merkez: −2, −0,67, 0,67 ve 2 rad/sn.</li>
+        </ul>
+        <p>Tümseğin genişliği, komşu iki merkez arasındaki uzaklığın yarısıdır. Açı hatası yönünde genişlik σ<sub>e</sub> = 0,10 rad'dır. Hız yönünde genişlik σ<sub>w</sub> = 0,667 rad/sn'dir.</p>
+        <p>Tümseklere 0'dan 19'a kadar numara verdik. Numara k = 4 × (açı sırası) + (hız sırası) formülüyle bulunur. Sıralar 0'dan sayılır. Örnekte geçen 18 numaralı tümseğin merkezi (0,4; 0,67)'dir.</p>
 
         <div class="terim pl-3 space-y-2">
-          <p><strong>Kural:</strong> w ← w + α δ ∇<sub>w</sub>V̂(s; w) = w + α δ φ(s)</p>
-          <p><strong>δ:</strong> zamansal fark hatası, R + γ V̂(s′; w) − V̂(s; w). 7b'deki köşeli parantezin aynısı; tek fark sayıların tablodan değil fonksiyondan okunması.</p>
-          <p><strong>∇<sub>w</sub>V̂ (gradyan):</strong> her ağırlık biraz artınca V̂(s)'nin ne kadar arttığını gösteren liste. Doğrusal yaklaşımda w<sub>k</sub> bir birim artınca V̂ tam φ<sub>k</sub>(s) kadar artar; bu yüzden gradyan φ(s)'nin kendisidir.</p>
+          <p><strong>Güncelleme kuralı:</strong> w ← w + α δ ∇<sub>w</sub>V̂(s; w) = w + α δ φ(s)</p>
+          <p><strong>δ (delta):</strong> δ, zamansal fark hatasıdır (temporal difference error). Formülü δ = R + γ V̂(s′; w) − V̂(s; w)'dir. Tablo öğrenicisi de aynı farkı kullanır. Tek fark şudur: burada sayılar tablodan okunmaz, fonksiyondan hesaplanır.</p>
+          <p><strong>∇<sub>w</sub>V̂ (gradyan, gradient):</strong> Gradyan bir listedir. Listenin her elemanı, bir ağırlık biraz artınca V̂(s)'nin ne kadar arttığını gösterir.</p>
+          <p>Doğrusal yaklaşımda w<sub>k</sub> bir birim artınca V̂ tam φ<sub>k</sub>(s) kadar artar. Bu yüzden gradyan φ(s)'nin kendisidir.</p>
         </div>
 
-        <p><strong>Neden φ(s) ile çarpılıyor?</strong> Hata s'de görüldü. s'ye yakın tümseğin özelliği büyük; onun ağırlığı çok değişir. Uzak tümseğin özelliği 0'a yakın; ağırlığı hemen hemen hiç değişmez. Düzeltme, s'deki değere ne kadar katkı verdiyse o kadar paylaştırılır.</p>
-        <p><strong>Tablo da bir doğrusal yaklaşımdır.</strong> 192 özellik düşün: s'nin düştüğü kare için 1, öbür 191 kare için 0 (tek-sıcak kodlama, one-hot). O zaman V̂(s) = s'nin karesinin ağırlığı, ve kural yalnız o ağırlığı α δ kadar değiştirir: 7b kuralının ta kendisi. Tümsekler bu 0-1 kutularını yumuşatıp genişletir; genelleme buradan gelir.</p>
+        <p><strong>Neden φ(s) ile çarpılıyor?</strong> Hata s durumunda görüldü. s'ye yakın tümseğin özelliği büyüktür. Bu yüzden yakın tümseğin ağırlığı çok değişir. s'den uzak tümseğin özelliği 0'a yakındır. Bu yüzden uzak tümseğin ağırlığı hemen hemen hiç değişmez. Kural, düzeltmeyi her ağırlığın s'deki değere verdiği katkı oranında paylaştırır.</p>
+        <p><strong>Tablo da bir doğrusal yaklaşımdır.</strong> 192 özellik düşün. s'nin düştüğü kare için özellik 1'dir. Diğer 191 kare için özellik 0'dır. Bu kodlamaya tek-sıcak kodlama (one-hot) denir.</p>
+        <p>Tek-sıcak kodlamada V̂(s), s'nin karesinin ağırlığına eşittir. Kural da yalnız bu ağırlığı α δ kadar değiştirir. Bu sonuç, tablo öğrenicisinin zamansal fark kuralıyla aynıdır: V(s) ← V(s) + α δ. Tümsekler, tek-sıcak kodlamanın 0-1 kutularını yumuşatır ve genişletir. Genelleme bu yumuşatmadan gelir.</p>
 
         <h3 class="font-bold">Tek güncelleme, adım adım</h3>
-        <p>Kolun kare (14, 8)'e ilk geldiği adım (bölüm 72). 7b devamda tablonun bu karesi ilk kez bu adımda güncellenmişti.</p>
+        <p>Örnek adım, kolun kare (14, 8)'e ilk geldiği adımdır. Bu adım bölüm 72'dedir. Tablo öğrenicisi de kare (14, 8)'i ilk kez bu adımda güncellemişti.</p>
         <p class="cizim-bag">Şimdi soldaki Çizim 9b-1'i adım adım incele, sonra buradan sürdür.</p>
-        <p>1. Durum <strong>s = (0,337; 0,716)</strong>. Tabloda bu karenin sayısı hâlâ 0. Fonksiyon ise <strong>V̂(s) = −0,726</strong> diyor; bu kareyi hiç görmeden, komşulardan öğrendiğiyle.</p>
-        <p>2. En büyük dört özellik: 0,820 · 0,388 · 0,129 · 0,096 (kalan 16'sının toplamı 0,111). V̂(s)'nin −0,688'i bu dördünden gelir.</p>
-        <p>3. Politika −0,29 tork ister; kol <strong>s′ = (0,265; 0,507)</strong> durumuna varır, <strong>R = −0,265</strong>.</p>
-        <p>4. <strong>V̂(s′) = −0,778</strong>. Hedef: −0,265 + 0,9 × (−0,778) = <strong>−0,965</strong>.</p>
-        <p>5. δ = −0,965 − (−0,726) = <strong>−0,240</strong> (dört basamakla −0,2396; üç basamağa yuvarlanmış sayılarla −0,239 görünür).</p>
-        <p>6. Her ağırlık α δ φ<sub>k</sub> kadar değişir: 18 numara −0,537 → <strong>−0,556</strong>, 14 numara −0,507 → −0,516, öbürleri daha az.</p>
-        <p>7. Yeni <strong>V̂(s) = −0,746</strong>. Değişim α δ Σ φ<sub>k</sub>² = 0,1 × (−0,240) × 0,854 = −0,0205.</p>
-        <p>Aynı adımda tablo: eski 0, hedef −0,371, yeni −0,037. 6a'nın modelle bulduğu değer −0,835. Fonksiyon ilk ziyaretten önce bile doğruya tablodan çok daha yakındı.</p>
+        <p>1. Kol <strong>s = (0,337; 0,716)</strong> durumundadır. Tabloda bu karenin sayısı hâlâ 0'dır. Fonksiyon ise <strong>V̂(s) = −0,726</strong> verir. Fonksiyon bu kareyi hiç görmemiştir. Fonksiyon bu değeri komşu karelerden öğrenmiştir.</p>
+        <p>2. Fonksiyon s için 20 özelliği hesaplar. En büyük dört özellik 0,820, 0,388, 0,129 ve 0,096'dır. Kalan 16 özelliğin toplamı 0,111'dir. V̂(s) = −0,726 değerinin −0,688'lik kısmı bu dört özellikten gelir.</p>
+        <p>3. Kol dengeli politikaya uyar. Dengeli politika, torku 14 × açı hatası − 7 × hız formülüyle seçen sabit bir politikadır. Dengeli politika burada −0,29 tork ister. Kol <strong>s′ = (0,265; 0,507)</strong> durumuna varır. Kol <strong>R = −0,265</strong> ödülünü alır.</p>
+        <p>4. Fonksiyon s′ için <strong>V̂(s′) = −0,778</strong> verir. Hedef = ödül + γ × V̂(s′) = −0,265 + 0,9 × (−0,778) = <strong>−0,965</strong>.</p>
+        <p>5. Zamansal fark hatası δ = hedef − V̂(s) = −0,965 − (−0,726) = <strong>−0,240</strong>. Dört basamakla δ = −0,2396'dır. Üç basamağa yuvarlanmış sayılarla hesap −0,239 verir.</p>
+        <p>6. Her ağırlık α × δ × φ<sub>k</sub> kadar değişir. 18 numaralı ağırlık −0,537'den <strong>−0,556</strong>'ya iner. 14 numaralı ağırlık −0,507'den −0,516'ya iner. Diğer ağırlıklar daha az değişir.</p>
+        <p>7. Fonksiyon s için yeni değeri hesaplar: <strong>V̂(s) = −0,746</strong>. Değişim = α × δ × Σ φ<sub>k</sub>² = 0,1 × (−0,240) × 0,854 = −0,0205.</p>
+        <p>Tablo öğrenicisi aynı adımda kare (14, 8)'i şöyle günceller. Eski değer 0'dır. Hedef −0,371'dir. Yeni değer −0,037'dir. Modelden hesaplanan doğru değer −0,835'tir. Fonksiyon, kareyi ilk ziyaretten önce bile doğru değere tablodan çok daha yakındı.</p>
+        <p class="cizim-bag">Şimdi soldaki Deney 9b'de aynı hesabı kendin yap. "Bir adım at" düğmesine bas ve dökümü oku. Sonra buradan sürdür.</p>
         <p class="text-xs opacity-60">Sayılar <code>sim.py</code> koşumundan (<code>lin_td</code>, <code>td_degerlendir</code>, 2026-12-02); sade benzetim, deneysel.</p>
 
         <h3 class="font-bold">"Yarı gradyan" adı nereden geliyor?</h3>
-        <p>Hedef R + γ V̂(s′; w) de w'ye bağlıdır. Kaybı ½ δ² diye yazıp tam türev alsaydık, hedefin w'ye bağlı olduğunu da hesaba katardık: ∇(½ δ²) = δ (γ φ(s′) − φ(s)). Biz yalnız V̂(s) kısmının türevini aldık ve hedefi o an için sabit bir sayı gibi tuttuk. Gradyanın bir parçası kullanıldığı için adı yarı gradyandır. Hedef "doğru cevap" rolündedir; onu da oynatmak tahmini doğruya değil, doğruyu tahmine yaklaştırmaya kayar [?]. Sayfa 10'daki hedef ağ bu fikrin devamıdır.</p>
+        <p>Hedef R + γ V̂(s′; w) de w'ye bağlıdır. Kaybı ½ δ² diye yazıp tam türev alsaydık, hedefin w'ye bağlılığını da hesaba katardık. Tam türev ∇(½ δ²) = δ (γ φ(s′) − φ(s)) olurdu.</p>
+        <p>Biz yalnız V̂(s) teriminin türevini aldık. Hedefi o an için sabit bir sayı gibi tuttuk. Kural gradyanın yalnız bir parçasını kullanır. Bu yüzden yönteme yarı gradyan (semi-gradient) denir.</p>
+        <p>Hedef, "doğru cevap" rolündedir. Hedefi de değiştirirsek, kural tahmini doğruya yaklaştırmak yerine doğruyu tahmine yaklaştırmaya kayar [?]. Sinir ağıyla öğrenmede kullanılan hedef ağ (target network) bu fikrin devamıdır.</p>
 
-        <div class="alert alert-soft alert-info"><span><strong>Kontrol sorusu:</strong> bu güncellemede 18 numaralı tümseğin ağırlığı −0,0196, 17 numaralınınki yalnız −0,0023 değişti; hata ikisi için aynı δ idi. Fark neden? Tabloyu tek-sıcak özelliklerle yazınca w ← w + α δ φ(s) kuralı neden 7b'deki kurala dönüşür? Panele yaz.</span></div>
+        <div class="alert alert-soft alert-info"><span><strong>Kontrol sorusu:</strong> Bu güncellemede 18 numaralı tümseğin ağırlığı −0,0196 değişti. 17 numaralı tümseğin ağırlığı yalnız −0,0023 değişti. İki ağırlık için zamansal fark hatası δ aynıydı. Fark neden oluştu? Tabloyu tek-sıcak özelliklerle yazalım. w ← w + α δ φ(s) kuralı neden tablo kuralına, V(s) ← V(s) + α δ kuralına dönüşür? Panele yaz.</span></div>
       </div>
     </div>
   </section>
@@ -226,12 +329,12 @@
   <section class="parca grid-cols-1 lg:grid-cols-5 gap-4" data-ad="9b devam · tabloyla yarış ve sınır">
     <div class="lg:col-span-3 space-y-2">
       <video controls preload="metadata" src="rl-ders-3/09b.mp4"></video>
-      <p class="text-xs opacity-60">Klip 9b (aynı klip; bu parça yeni klip içermez, öğrenme hızını, ayrıntı sınırını ve klibin sonundaki kötü özelliği açar)</p>
+      <p class="text-xs opacity-60">Klip 9b. Bu parça yeni klip içermez. Bu parça öğrenme hızını, ayrıntı sınırını ve klibin sonundaki kötü özelliği açıklar.</p>
 
       <div class="card bg-base-100 shadow-md" id="c9b2-kutu">
         <div class="card-body space-y-2" style="min-width:0">
           <h3 class="font-bold">Çizim 9b-2 · Aynı deneyim, iki öğrenici</h3>
-          <p class="text-xs opacity-60">Sağdaki "Kim önce yaklaşır?" bölümüne ait. Dikey: 6a yüzeyinden kare başına ortalama mutlak fark (aşağı daha iyi). Yatay: bölüm (eşit aralıklı değil). Sayılar <code>sim.py</code> koşumundan (<code>td_degerlendir</code>, <code>lin_td</code>, tohum 7, 2026-12-02); sade benzetim, deneysel.</p>
+          <p class="text-xs opacity-60">Sağdaki "Kim önce yaklaşır?" bölümüne aittir. Dikey eksen, doğru değer yüzeyinden kare başına ortalama mutlak farktır. Aşağı yön daha doğru demektir. Doğru değer yüzeyi, kolun modelinden hesaplanan V yüzeyidir. Yatay eksen bölüm sayısıdır. Yatay eksenin aralıkları eşit değildir. Sayılar <code>sim.py</code> koşumundan (<code>td_degerlendir</code>, <code>lin_td</code>, tohum 7, 2026-12-02); sade benzetim, deneysel.</p>
           <svg viewBox="0 0 440 215" style="width:100%;height:auto;max-width:640px" role="img" aria-label="Tablo ve doğrusal yaklaşımın öğrenme eğrileri">
 <line x1="50" y1="180" x2="400" y2="180" stroke="currentColor" stroke-opacity=".35"/>
 <line x1="50" y1="25" x2="50" y2="180" stroke="currentColor" stroke-opacity=".35"/>
@@ -276,34 +379,91 @@
           <div id="c9b2-metin" class="space-y-1" style="min-height:5rem"></div>
         </div>
       </div>
+      <div class="card bg-base-100 shadow-md" id="d9c-kutu">
+        <div class="card-body space-y-2" style="min-width:0">
+          <h3 class="font-bold">Deney 9c · Tabloyla yarış: tümsekleri sen seç</h3>
+          <p class="text-sm">Bu deney etkileşimlidir. Tablo öğrenicisi ile fonksiyon aynı adımları yaşar. Deney her iki öğrenicinin farkını ölçer. Fark, öğrenilen yüzey ile doğru değer yüzeyi arasındaki kare başına ortalama mutlak farktır. Küçük fark daha doğru demektir.</p>
+          <p class="text-sm"><strong>Ne yaparsın:</strong> Hazır bir deneyin düğmesine bas. Ya da tümsek sayısını ve genişliği kaydırıcılarla seç, sonra "Yarışı başlat" düğmesine bas. Yarış 5000 bölüm sürer.</p>
+          <div class="flex gap-2 flex-wrap">
+            <button class="btn btn-xs btn-outline" id="d9c-o1">Dersteki düzen (5 × 4)</button>
+            <button class="btn btn-xs btn-outline" id="d9c-o2">Kötü özellik: yalnız açı hatası (5 × 1)</button>
+            <button class="btn btn-xs btn-outline" id="d9c-o3">Az tümsek (3 × 2)</button>
+            <button class="btn btn-xs btn-outline" id="d9c-o4">Çok tümsek (9 × 7)</button>
+          </div>
+          <label class="flex items-center gap-2 text-sm">Açı hatası ekseninde tümsek sayısı: <b id="d9c-ne-yazi"></b>
+            <input type="range" class="range range-xs flex-1" id="d9c-ne" min="1" max="9" step="1" value="5"></label>
+          <label class="flex items-center gap-2 text-sm">Hız ekseninde tümsek sayısı: <b id="d9c-nw-yazi"></b>
+            <input type="range" class="range range-xs flex-1" id="d9c-nw" min="1" max="7" step="1" value="4"></label>
+          <label class="flex items-center gap-2 text-sm">Genişlik (komşu merkez aralığının katı): <b id="d9c-kat-yazi"></b>
+            <input type="range" class="range range-xs flex-1" id="d9c-kat" min="0.25" max="1.5" step="0.25" value="0.5"></label>
+          <div class="flex items-center gap-2 flex-wrap">
+            <button class="btn btn-sm btn-primary" id="d9c-basla">Yarışı başlat</button>
+            <button class="btn btn-sm btn-ghost" id="d9c-sifir">Sıfırla</button>
+          </div>
+          <div style="display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.4rem">
+            <div><p class="text-xs font-bold">Doğru değer yüzeyi</p><canvas id="d9c-dogru" width="220" height="160" style="width:100%;height:auto"></canvas></div>
+            <div><p class="text-xs font-bold">Tablo öğrenicisi</p><canvas id="d9c-tablo" width="220" height="160" style="width:100%;height:auto"></canvas></div>
+            <div><p class="text-xs font-bold">Fonksiyon</p><canvas id="d9c-fonk" width="220" height="160" style="width:100%;height:auto"></canvas></div>
+          </div>
+          <div id="d9c-renk"></div>
+          <p class="text-xs opacity-70">Gri kare, tablo öğrenicisinin hiç güncellemediği karedir. Fonksiyon düzlemindeki beyaz noktalar tümsek merkezleridir. Tek tümsekli eksende tümsek o eksen boyunca sabittir.</p>
+          <p class="text-xs font-bold">Fark eğrisi (yatay eksen: bölüm sayısı, logaritmik; dikey eksen: fark)</p>
+          <canvas id="d9c-egri" width="560" height="200" style="width:100%;height:auto;max-width:640px"></canvas>
+          <div class="overflow-x-auto"><table class="table table-xs"><tbody id="d9c-sonuc"></tbody></table></div>
+          <p class="text-sm"><strong>Neye bakarsın:</strong></p>
+          <ul class="list-disc pl-5 text-sm">
+            <li>Dersteki düzende mavi eğri ile turuncu eğri hangi bölümde kesişir?</li>
+            <li>Kötü özellikte mavi eğri yeşil kesikli çizginin altına iner mi? Yeşil çizgi, o tümseklerle ulaşılabilen en küçük farktır.</li>
+            <li>Çok tümsekte yeşil çizgi aşağı iner. Buna karşılık fonksiyon başlangıçta daha mı yavaş öğrenir?</li>
+            <li>Genişliği 0,25 yap. Tümsekler birbirine değmez. Fonksiyon yüzeyinde ne görürsün?</li>
+            <li>Genişliği 1,5 yap. Her tümsek çok kareye yayılır. Yüzey ayrıntıyı çizebilir mi?</li>
+          </ul>
+          <p class="text-xs opacity-60">Hesap tarayıcıda yapılır. Denklemler <code>sim.py</code> ile aynıdır (<code>td_degerlendir</code>, <code>lin_td</code>, <code>ort_mutlak_fark</code>). Rastgele sayılar tarayıcıya özgüdür; bu yüzden sayılar dersteki sayılarla birebir aynı çıkmaz. Sade benzetim, deneysel. Kaynak <code>jarvis/cc/film/rl-kisa/sayfa/rl-etkilesim-9.js</code>.</p>
+        </div>
+      </div>
     </div>
     <div class="lg:col-span-2 card bg-base-100 shadow-md">
       <div class="card-body anlatim space-y-3">
         <h2 class="card-title">9b devam · Tabloyla yarış, ayrıntı sınırı, kötü özellik</h2>
-        <p><strong>Bu parçanın söylediği tek şey:</strong> az ağırlık hızlı genelleme getirir ama ayrıntıyı sınırlar; ve ne kadar hızlı ve ne kadar iyi öğrenileceğini özelliklerin seçimi belirler.</p>
+        <p><strong>Bu parçanın ana fikri:</strong> Az sayıda ağırlık hızlı genelleme sağlar. Buna karşılık az sayıda ağırlık, yüzeyin ayrıntısını sınırlar. Öğrenmenin hızını ve sonucun doğruluğunu özelliklerin seçimi belirler.</p>
+
+        <h3 class="font-bold">Bu parçada kullanılan terimler</h3>
+        <ul class="list-disc pl-5">
+          <li><strong>Tablo öğrenicisi:</strong> 192 karenin her biri için bir değer saklayan öğrenici. Tablo öğrenicisi 192 sayı tutar.</li>
+          <li><strong>20 ağırlıklı fonksiyon:</strong> değeri 20 tümseğin ağırlıklı toplamıyla hesaplayan öğrenici. Tümsek, bir merkezin çevresinde yükselen ve uzakta 0'a inen bir özelliktir.</li>
+          <li><strong>Fark:</strong> öğrenilen yüzey ile doğru değer yüzeyi arasındaki kare başına ortalama mutlak fark. Doğru değer yüzeyi, kolun modelinden hesaplanan V yüzeyidir. Küçük fark daha doğru demektir.</li>
+          <li><strong>α (alfa):</strong> öğrenme oranı. α, hatanın ne kadarının değerlere yazılacağını belirler. Burada α = 0,1 ve eğitim boyunca sabittir.</li>
+        </ul>
 
         <h3 class="font-bold">Kim önce yaklaşır?</h3>
-        <p>İki öğrenici aynı tohumla aynı adımları yaşadı; tek fark değeri nasıl sakladıkları.</p>
+        <p>İki öğrenici aynı tohumla aynı adımları yaşadı. İki öğrenici arasındaki tek fark, değeri saklama biçimleridir.</p>
         <p class="cizim-bag">Şimdi soldaki Çizim 9b-2'yi adım adım incele, sonra buradan sürdür.</p>
-        <p>20 ağırlık 300 bölümde (9000 adım) 0,125'e indi. Tablo o düzeyin altına 3000 ile 5000 bölüm arasında indi (3000'de 0,146, 5000'de 0,058).</p>
-        <p>Az veride fonksiyon çok önde, çünkü her güncelleme 60 kadar kareye bilgi taşıyor (9a). Tablonun her karesi kendi deneyimini beklemek zorunda.</p>
+        <p>20 ağırlıklı fonksiyonun farkı 300 bölümde (9000 adım) 0,125'e indi. Tablo öğrenicisinin farkı bu düzeyin altına 3000 ile 5000 bölüm arasında indi.</p>
+        <ul class="list-disc pl-5">
+          <li>3000 bölümde tablonun farkı 0,146'dır.</li>
+          <li>5000 bölümde tablonun farkı 0,058'dir.</li>
+        </ul>
+        <p>Az veride fonksiyon tablodan çok öndedir. Bunun nedeni şudur: fonksiyonda her güncelleme 60 kadar kareye bilgi taşır. Tek bir güncellemede 62 karenin değeri, güncellenen durumdaki değişimin en az onda biri kadar değişmişti. Tablonun her karesi ise kendi deneyimini beklemek zorundadır.</p>
 
         <h3 class="font-bold">Neden sonunda tablo öne geçiyor?</h3>
-        <p>5000 bölümde tablo 0,058, 20 ağırlık 0,076. 20 tümsekle çizilebilecek yüzeyler sınırlıdır. 6a yüzeyine en çok ne kadar yaklaşılabileceğini en küçük kareler uyumuyla ölçtük: ağırlıklar elle en iyi seçilse bile kare başına 0,029 fark kalıyor.</p>
-        <p>Tablonun böyle bir sınırı yok: her kare kendi sayısını tutabilir. Bedeli, her kareyi tek tek ziyaret etmek. Az ağırlıklı fonksiyon bu bedeli ödemez, ama ince ayrıntıyı (ör. hedefin çevresindeki keskin kıvrım) çizemez.</p>
-        <p>Geri kalan farkta iki kaynak daha var, ikisi de 7b'den tanıdık: motor gürültüsü değeri biraz düşürür, sabit α her yeni gürültülü adımda ağırlıkları biraz oynatır.</p>
+        <p>5000 bölümde tablonun farkı 0,058, 20 ağırlıklı fonksiyonun farkı 0,076'dır. 20 tümsekle çizilebilecek yüzeyler sınırlıdır.</p>
+        <p>Bu sınırı en küçük kareler uyumuyla (least squares fit) ölçtük. En küçük kareler uyumu, doğru değer yüzeyine en yakın yüzeyi veren ağırlıkları doğrudan hesaplar. Ağırlıklar bu yolla en iyi seçilse bile kare başına 0,029 fark kalır.</p>
+        <p>Tablonun böyle bir sınırı yoktur. Tabloda her kare kendi sayısını tutabilir. Tablonun bedeli, her kareyi tek tek ziyaret etme zorunluluğudur. Az ağırlıklı fonksiyon bu bedeli ödemez. Buna karşılık az ağırlıklı fonksiyon ince ayrıntıyı çizemez. Örneğin hedefin çevresindeki keskin kıvrımı çizemez.</p>
+        <p>Kalan farkın iki kaynağı daha vardır. Birinci kaynak motor gürültüsüdür; gürültü öğrenilen değeri biraz düşürür. İkinci kaynak sabit α'dır; sabit α her yeni gürültülü adımda ağırlıkları biraz değiştirir.</p>
 
         <h3 class="font-bold">Kötü özellik</h3>
-        <p>Klibin sonunda tümsekler yalnız açı hatasına bakıyor: 5 tümsek, hız ekseninde sabit. Bu yüzey hız yönünde düz olmak zorunda.</p>
-        <p>Oysa gerçek değer hıza bağlıdır: aynı hatada hedefe doğru hızla gelen kol ile hedeften uzaklaşan kolun geleceği farklıdır. Sonuç: 5000 bölümde fark <strong>0,289</strong>; en küçük kareler uyumu bile <strong>0,255</strong>. Daha çok veri bunu düzeltmez; eksik olan veri değil, özelliktir.</p>
+        <p>Klibin sonunda tümsekler yalnız açı hatasına bakar. Bu düzende 5 tümsek vardır. Bu 5 tümseğin değeri hız ekseni boyunca sabittir. Bu yüzden öğrenilen yüzey hız yönünde düz olmak zorundadır.</p>
+        <p>Gerçek değer ise hıza bağlıdır. Örneğin iki kolun açı hatası aynı olsun. Hedefe doğru hızla gelen kolun geleceği ile hedeften uzaklaşan kolun geleceği farklıdır.</p>
+        <p>Bu yüzden 5000 bölümde fark <strong>0,289</strong>'dur. En küçük kareler uyumu bile <strong>0,255</strong> fark verir. Daha çok veri bu farkı düzeltmez. Eksik olan şey veri değildir; eksik olan şey hıza bakan özelliktir.</p>
+        <p class="cizim-bag">Şimdi soldaki Deney 9c'de dört hazır deneyi sırayla çalıştır. Sonra buradan sürdür.</p>
         <p class="text-xs opacity-60">Sayılar <code>sim.py</code> koşumundan (<code>lin_td</code>, en küçük kareler numpy <code>lstsq</code>, 2026-12-02); sade benzetim, deneysel.</p>
 
         <h3 class="font-bold">Sınır: özellikleri kim seçecek?</h3>
-        <p>Bu sayfadaki her başarı, tümsekleri doğru yere ve doğru genişlikte koymamıza bağlıydı. Tek eklemde iki boyut var; gözle seçmek kolay.</p>
-        <p>İki eklemde durum dört boyutlu. Eksen başına 5 tümsek koyarsak 5<sup>4</sup> = 625 tümsek gerekir; tümsek sayısı da boyutla üstel büyür. Ayrıca hangi bölgede sık, hangisinde seyrek tümsek gerektiği önceden bilinmez.</p>
-        <p>Sayfa 10'un fikri: özellikleri elle seçmek yerine, özelliklerini de kendisi öğrenen bir fonksiyon kullanmak.</p>
+        <p>Bu sayfadaki her başarı, tümsekleri doğru yere ve doğru genişlikte koymamıza bağlıydı. Tek eklemde durum iki boyutludur. İki boyutta tümsekleri gözle seçmek kolaydır.</p>
+        <p>İki eklemde durum dört boyutludur. Eksen başına 5 tümsek koyarsak 5<sup>4</sup> = 625 tümsek gerekir. Tümsek sayısı da boyut sayısıyla üstel olarak büyür. Ayrıca hangi bölgede sık tümsek, hangi bölgede seyrek tümsek gerektiği önceden bilinmez.</p>
+        <p>Sonraki sayfanın fikri şudur: özellikleri elle seçmek yerine, özelliklerini de kendisi öğrenen bir fonksiyon kullanırız.</p>
 
-        <div class="alert alert-soft alert-info"><span><strong>Kontrol sorusu:</strong> 5000 bölüm sonunda tablo 0,058, 20 ağırlık 0,076. Daha çok veriyle tablo neden öne geçti? Yalnız açı hatasına bakan özellikler neden hiçbir veri miktarında 6a yüzeyine oturamaz? Panele yaz.</span></div>
+        <div class="alert alert-soft alert-info"><span><strong>Kontrol sorusu:</strong> 5000 bölüm sonunda tablonun farkı 0,058, 20 ağırlıklı fonksiyonun farkı 0,076'dır. Daha çok veriyle tablo neden öne geçti? Yalnız açı hatasına bakan özellikler neden hiçbir veri miktarında doğru değer yüzeyine oturamaz? Panele yaz.</span></div>
       </div>
     </div>
   </section>
@@ -311,12 +471,12 @@
   <section class="parca grid-cols-1 lg:grid-cols-5 gap-4" data-ad="10a · sinir ağı">
     <div class="lg:col-span-3 space-y-2">
       <video controls preload="metadata" src="rl-ders-3/10a.mp4"></video>
-      <p class="text-xs opacity-60">Klip 10a · 35 sn · kaynak <code>jarvis/cc/film/rl-kisa/bolum_10.py</code> (sınıf Bolum10a, üç boyutlu sahne), eğitim <code>veri_10_uret.py</code> → <code>veri_10.json</code> · ağ 2 → 32 → 32 → 5, ReLU, 1317 ağırlık; deneyim tekrarı + hedef ağ; ε = 0,1, γ = 0,9, 3000 bölüm × 30 adım, tohum 3; turuncu ağ 8b'nin Q tablosu (20 000 bölüm)</p>
+      <p class="text-xs opacity-60">Klip 10a · 35 sn · kaynak <code>jarvis/cc/film/rl-kisa/bolum_10.py</code> (sınıf Bolum10a, üç boyutlu sahne). Eğitim betiği <code>veri_10_uret.py</code>, çıktısı <code>veri_10.json</code> dosyasıdır. Ağın yapısı 2 → 32 → 32 → 5'tir. Ağ ReLU kullanır ve 1317 ağırlık taşır. Eğitim deneyim tekrarı ve hedef ağ kullanır. Keşif oranı ε (epsilon) = 0,1, indirim katsayısı γ = 0,9. Eğitim 3000 bölüm sürer; her bölüm 30 adımdır; tohum 3'tür. Turuncu ağ, Q-öğrenmeyle 20 000 bölüm eğitilmiş Q tablosunun yüzeyidir.</p>
 
       <div class="card bg-base-100 shadow-md" id="c10a1-kutu">
         <div class="card-body space-y-2" style="min-width:0">
           <h3 class="font-bold">Çizim 10a-1 · Ağ bir durumu nasıl beş sayıya çevirir?</h3>
-          <p class="text-xs opacity-60">Sağdaki "Ağın içi, adım adım" bölümüne ait. Daireler birim; her katmanın 32 biriminden 8'i çizildi. Durum: 7b'deki s. Ağ: ana koşunun 250. bölümdeki hâli. Sayılar <code>sim.py</code> koşumundan (<code>Ag.ileri</code>, 2026-12-02); sade benzetim, deneysel.</p>
+          <p class="text-xs opacity-60">Sağdaki "Ağın içi, adım adım" bölümüne aittir. Her daire bir birimdir. Her gizli katmanın 32 biriminden 8'i çizildi. Durum s = (0,326; 0,931)'dir. Ağ, ana koşunun 250. bölümdeki hâlidir. Sayılar <code>sim.py</code> koşumundan (<code>Ag.ileri</code>, 2026-12-02); sade benzetim, deneysel.</p>
           <svg viewBox="0 0 440 240" style="width:100%;height:auto;max-width:640px" role="img" aria-label="Sinir ağının ileri hesabı">
             <g font-size="10" fill="currentColor" opacity=".6" text-anchor="middle">
               <text x="40" y="18">giriş</text><text x="150" y="18">gizli katman 1</text><text x="250" y="18">gizli katman 2</text><text x="350" y="18">çıkış</text>
@@ -375,39 +535,63 @@
     <div class="lg:col-span-2 card bg-base-100 shadow-md">
       <div class="card-body anlatim space-y-3">
         <h2 class="card-title">10a · Sinir ağı: özelliklerini kendisi öğrenen fonksiyon (neural network)</h2>
-        <p><strong>Klibin gösterdiği:</strong> bir sinir ağı her durum için beş Q verir; bu Q'ların en büyüğü bir yüzeydir; eğitim boyunca yüzeyin tamamı birlikte biçim değiştirir ve 8b'deki Q tablosunun yüzeyine yaklaşır; yüzeyin rengi ağın politikasıdır.</p>
+        <p><strong>Klibin gösterdiği:</strong> Bir sinir ağı her durum için beş Q değeri verir. Her durumda bu beş değerin en büyüğü alınır. En büyük değerler birlikte bir yüzey oluşturur. Eğitim boyunca yüzeyin tamamı birlikte biçim değiştirir. Yüzey, Q-öğrenmeyle doldurulmuş Q tablosunun yüzeyine yaklaşır. Yüzeyin rengi, ağın her durumda seçtiği torku gösterir.</p>
+
+        <h3 class="font-bold">Bu parçada kullanılan simgeler</h3>
+        <ul class="list-disc pl-5">
+          <li><strong>s:</strong> durum. Tek eklemde s iki sayıdır: açı hatası (rad) ve hız (rad/sn).</li>
+          <li><strong>Tork:</strong> Bu derste eylem, kola uygulanan torktur. Kolun beş tork seçeneği vardır: −8, −4, 0, +4 ve +8.</li>
+          <li><strong>Q(s, a):</strong> eylem değeri (action value). Q(s, a), kolun s durumunda a torkunu uygulayıp sonra politikaya uyduğunda toplayacağı indirimli ödülün beklenen toplamıdır.</li>
+          <li><strong>Açgözlü politika (greedy policy):</strong> her durumda en büyük Q değerine sahip torku seçen politika.</li>
+          <li><strong>Q tablosu:</strong> 192 karenin her biri için beş Q değeri tutan tablo. Q tablosu 192 × 5 = 960 sayı tutar. Karşılaştırmada kullanılan Q tablosu, Q-öğrenmeyle 20 000 bölüm eğitilmiştir.</li>
+          <li><strong>Model politikası:</strong> kolun hareket denklemleri (model) bilinerek politika iyileştirmeyle bulunan politika. Ağın seçtiği tork bu politikanın torkuyla da karşılaştırılır.</li>
+        </ul>
 
         <h3 class="font-bold">Yapı taşları</h3>
         <div class="terim pl-3 space-y-2">
-          <p><strong>Birim (nöron, unit):</strong> birkaç sayı alır, tek sayı verir. Önce girişlerin ağırlıklı toplamını alır: z = w<sub>1</sub> x<sub>1</sub> + w<sub>2</sub> x<sub>2</sub> + … + b. Sonra z'yi bir etkinleştirme fonksiyonundan geçirir.</p>
-          <p><strong>Ağırlık (weight) w ve yanlılık (bias) b:</strong> birimin ayarlanan sayıları. Ağırlık bir girişin ne kadar sayılacağını, yanlılık birimin ne kadar kolay açılacağını belirler. 9a'daki "w" ile aynı rol: fonksiyonun biçimini bunlar belirler.</p>
-          <p><strong>Etkinleştirme (activation) fonksiyonu:</strong> z'ye uygulanan doğrusal olmayan fonksiyon. Burada ReLU: ReLU(z) = max(0, z). z eksi ise birim 0 verir (kapalı); artı ise z'nin kendisini verir.</p>
-          <p><strong>Katman (layer):</strong> aynı girişleri alan birimlerin grubu. Bir katmanın çıkışları bir sonraki katmanın girişleridir. Girişle çıkış arasındaki katmanlara gizli katman denir.</p>
+          <p><strong>Birim (nöron, unit):</strong> Birim birkaç sayı alır ve tek sayı verir. Birim önce girişlerin ağırlıklı toplamını hesaplar: z = w<sub>1</sub> x<sub>1</sub> + w<sub>2</sub> x<sub>2</sub> + … + b. Sonra birim z'yi bir etkinleştirme fonksiyonundan geçirir.</p>
+          <p><strong>Ağırlık (weight) w ve yanlılık (bias) b:</strong> Ağırlık ve yanlılık, birimin ayarlanan sayılarıdır. Ağırlık, bir girişin toplama ne kadar katılacağını belirler. Yanlılık, birimin ne kadar kolay açılacağını belirler.</p>
+          <p>Doğrusal yaklaşımdaki ağırlıklar da aynı rolü taşır. İki durumda da fonksiyonun biçimini ağırlıklar belirler.</p>
+          <p><strong>Etkinleştirme fonksiyonu (activation function):</strong> Etkinleştirme fonksiyonu, z'ye uygulanan doğrusal olmayan bir fonksiyondur. Bu ağda etkinleştirme fonksiyonu ReLU'dur: ReLU(z) = max(0, z). z eksi ise birim 0 verir; bu durumda birim kapalıdır. z artı ise birim z'nin kendisini verir.</p>
+          <p><strong>Katman (layer):</strong> Katman, aynı girişleri alan birimlerin grubudur. Bir katmanın çıkışları, sonraki katmanın girişleridir. Giriş ile çıkış arasındaki katmanlara gizli katman (hidden layer) denir.</p>
         </div>
 
         <h3 class="font-bold">Bu sayfadaki ağ</h3>
-        <p><strong>Giriş:</strong> iki sayı, durumun kendisi. Ölçek benzer olsun diye açı hatası 0,4'e, hız 2'ye bölünür (ızgaranın yarı genişlikleri).</p>
-        <p><strong>İki gizli katman:</strong> her biri 32 birim, ReLU.</p>
-        <p><strong>Çıkış:</strong> beş birim, etkinleştirmesiz. Her biri bir tork seçeneğinin Q'su: Q(s, −8), Q(s, −4), Q(s, 0), Q(s, +4), Q(s, +8).</p>
-        <p>Ayarlanan sayı sayısı 2 × 32 + 32 + 32 × 32 + 32 + 32 × 5 + 5 = <strong>1317</strong>. 8b'deki tablo 960 sayıydı: bu küçük problemde ağ tablodan küçük değil. Kazanç, ağın boyutunun ızgaraya bağlı olmamasıdır (aşağıda, tezle bağ).</p>
+        <p><strong>Giriş:</strong> Ağın girişi iki sayıdır. Bu iki sayı durumun kendisidir. İki girişin ölçeği benzer olsun diye açı hatası 0,4'e, hız 2'ye bölünür. 0,4 ve 2, ızgaranın iki eksendeki yarı genişlikleridir.</p>
+        <p><strong>İki gizli katman:</strong> Her gizli katmanda 32 birim vardır. Her birim ReLU kullanır.</p>
+        <p><strong>Çıkış:</strong> Çıkış katmanında beş birim vardır. Çıkış birimleri etkinleştirme fonksiyonu kullanmaz. Her çıkış birimi bir tork seçeneğinin Q değerini verir: Q(s, −8), Q(s, −4), Q(s, 0), Q(s, +4) ve Q(s, +8).</p>
+        <p>Ağın ayarlanan sayılarının toplamı 2 × 32 + 32 + 32 × 32 + 32 + 32 × 5 + 5 = <strong>1317</strong>'dir. Q tablosu 960 sayı tutar. Bu küçük problemde ağ tablodan küçük değildir. Ağın kazancı başka yerdedir: ağın boyutu ızgaraya bağlı değildir. Bu kazanç, tezle bağ bölümünde açıklanır.</p>
 
         <h3 class="font-bold">Ağın içi, adım adım</h3>
         <p class="cizim-bag">Şimdi soldaki Çizim 10a-1'i adım adım incele, sonra buradan sürdür.</p>
-        <p>Durum s = (0,326; 0,931) girer; ölçeklenmiş giriş (0,816; 0,465). Birinci katmanda 22 numaralı birimin toplamı yaklaşık 2,35, ReLU'dan aynen geçer. 3 numaralı birimin toplamı yaklaşık −3,54, ReLU onu 0'a indirir. Bu durum için birinci katmanın 32 biriminden 12'si açık.</p>
-        <p>Aynı hesap ikinci katmanda ve çıkışta tekrarlanır. Çıkış: −0,443 · −0,404 · −0,196 · −0,244 · −0,214. En büyüğü tork 0'ın Q'su.</p>
-        <p class="text-xs opacity-60">Sayılar <code>sim.py</code> koşumundan (<code>Ag</code>, <code>ag_q</code>, ana koşunun 250. bölüm kopyası, 2026-12-02); sade benzetim, deneysel. Eğitimin ortasındaki bir ağ; değerler henüz doğru değil.</p>
+        <p>Ağa s = (0,326; 0,931) durumu girer. Ölçeklenmiş giriş (0,816; 0,465)'tir. Birinci katmanda 22 numaralı birimin toplamı yaklaşık 2,35'tir. ReLU bu toplamı değiştirmeden geçirir. 3 numaralı birimin toplamı yaklaşık −3,54'tür. ReLU bu toplamı 0'a indirir. Bu durum için birinci katmanın 32 biriminden 12'si açıktır.</p>
+        <p>Ağ aynı hesabı ikinci katmanda ve çıkışta tekrarlar. Ağın beş çıkışı şunlardır:</p>
+        <ul class="list-disc pl-5">
+          <li>Q(s, −8) = −0,443</li>
+          <li>Q(s, −4) = −0,404</li>
+          <li>Q(s, 0) = −0,196</li>
+          <li>Q(s, +4) = −0,244</li>
+          <li>Q(s, +8) = −0,214</li>
+        </ul>
+        <p>En büyük değer tork 0'ın Q değeridir. Açgözlü politika bu durumda tork 0'ı seçer.</p>
+        <p class="text-xs opacity-60">Sayılar <code>sim.py</code> koşumundan (<code>Ag</code>, <code>ag_q</code>, ana koşunun 250. bölüm kopyası, 2026-12-02); sade benzetim, deneysel. Bu ağ eğitimin ortasındaki bir ağdır. Ağın değerleri henüz doğru değildir.</p>
 
         <h3 class="font-bold">Neden "özelliklerini kendisi öğrenen"?</h3>
-        <p>Çıkış katmanına bak: her Q, ikinci gizli katmanın 32 sayısının ağırlıklı toplamı. Bu, 9b'deki V̂ = w · φ(s) ile aynı biçim. İkinci gizli katmanın çıkışları ağın özellikleridir: φ(s).</p>
-        <p>9b'de φ(s) elle seçilmiş 20 tümsekti ve sabitti. Burada φ(s), önceki katmanların ağırlıklarıyla birlikte öğrenilir. Eğitim yalnız "özellikleri nasıl toplayayım" sorusunu değil, "hangi özellikleri kullanayım" sorusunu da cevaplar.</p>
-        <p>Geometrik okuyuş: ReLU'lu bir birim durum düzlemini bir doğruyla ikiye böler; bir yanda 0, öbür yanda eğik bir düzlem verir. Ağın yüzeyi bu kırık düzlemlerin üst üste konmasıyla oluşur. Klipte yüzeydeki hafif köşeler bundandır.</p>
+        <p>Çıkış katmanına bakalım. Her Q değeri, ikinci gizli katmanın 32 çıkışının ağırlıklı toplamıdır. Bu biçim, doğrusal yaklaşımın biçimiyle aynıdır: V̂ = w · φ(s). Doğrusal yaklaşımda V̂ (V şapka) tahmini değerdir, w ağırlık listesidir, φ(s) (fi s) özellik listesidir. Ağda ikinci gizli katmanın çıkışları ağın özellikleridir, yani φ(s)'dir.</p>
+        <p>Doğrusal yaklaşımda φ(s), elle seçilmiş 20 tümsekti. Tümsek, bir merkezin çevresinde yükselen ve uzakta 0'a inen bir özelliktir. Tümsekler eğitim boyunca sabit kalıyordu. Ağda ise φ(s), önceki katmanların ağırlıklarıyla birlikte öğrenilir. Eğitim iki soruyu birlikte cevaplar. Birinci soru "özellikleri nasıl toplayayım?" sorusudur. İkinci soru "hangi özellikleri kullanayım?" sorusudur.</p>
+        <p>Geometrik okuyuş şudur. ReLU kullanan bir birim, durum düzlemini bir doğruyla ikiye böler. Birim doğrunun bir yanında 0 verir. Birim doğrunun diğer yanında eğik bir düzlem verir. Ağın yüzeyi, bu kırık düzlemlerin üst üste konmasıyla oluşur. Klipteki yüzeyde görülen hafif köşeler bu kırık düzlemlerden gelir.</p>
 
         <h3 class="font-bold">Klipte ne oldu?</h3>
-        <p>Ağ 3000 bölüm (90 000 adım) eğitildi. Sonda ana koşunun açgözlü politikası, 192 kare merkezinin <strong>181</strong>'inde 6b'nin torkunu, <strong>170</strong>'inde 8b'deki Q tablosunun torkunu seçiyor. En büyük Q yüzeyi ile 8b tablosunun en büyük Q'su arasında kare başına ortalama fark <strong>0,078</strong>.</p>
-        <p>8b tablosu bu yere 20 000 bölümde (600 000 adım) varmıştı. Karşılaştırma tam adil değil: ağ her adımda 32 örnekle eğitilir (10b), tablo her adımda tek hücre günceller.</p>
+        <p>Ağ 3000 bölüm (90 000 adım) eğitildi. Eğitim sonunda ana koşunun açgözlü politikası 192 kare merkezinde şu sonucu verdi:</p>
+        <ul class="list-disc pl-5">
+          <li><strong>181</strong> kare merkezinde ağ, model politikasının torkunu seçer.</li>
+          <li><strong>170</strong> kare merkezinde ağ, Q tablosunun torkunu seçer.</li>
+        </ul>
+        <p>Ağın en büyük Q yüzeyi ile Q tablosunun en büyük Q değerleri karşılaştırıldı. Kare başına ortalama fark <strong>0,078</strong>'dir.</p>
+        <p>Q tablosu bu doğruluğa 20 000 bölümde (600 000 adım) varmıştı. Bu karşılaştırma tam adil değildir. Ağ her adımda 32 geçişle eğitilir. Geçiş (transition), bir adımın kaydıdır: (s, a, R, s′). Bu 32 geçiş bir bellekten çekilir. Bellek bir sonraki parçada açıklanır. Tablo ise her adımda tek hücreyi günceller.</p>
         <p class="text-xs opacity-60">Sayılar <code>veri_10_uret.py</code> koşumundan (<code>dqn_ogren</code>, tohum 3, 2026-12-02); sade benzetim, deneysel.</p>
 
-        <div class="alert alert-soft alert-info"><span><strong>Kontrol sorusu:</strong> ağın çıkış katmanını 9b'deki doğrusal yaklaşıma benzet: burada φ(s) nedir, w nedir? 9b'deki tümseklerden temel farkı ne, ve bu fark iki eklemli kolda neden önemli? Panele yaz.</span></div>
+        <div class="alert alert-soft alert-info"><span><strong>Kontrol sorusu:</strong> Ağın çıkış katmanını doğrusal yaklaşıma, V̂ = w · φ(s) biçimine benzet. Ağda φ(s) nedir, w nedir? Ağın özellikleri ile elle seçilen 20 tümsek arasındaki temel fark nedir? Bu fark iki eklemli kolda neden önemlidir? Panele yaz.</span></div>
       </div>
     </div>
   </section>
@@ -415,12 +599,12 @@
   <section class="parca grid-cols-1 lg:grid-cols-5 gap-4" data-ad="10a devam · kayıp ve ağırlık itme">
     <div class="lg:col-span-3 space-y-2">
       <video controls preload="metadata" src="rl-ders-3/10a.mp4"></video>
-      <p class="text-xs opacity-60">Klip 10a (aynı klip; bu parça yeni klip içermez, klipteki "ağırlıklar biraz itilir" cümlesini tek bir güncellemeyle açar)</p>
+      <p class="text-xs opacity-60">Klip 10a. Bu parça yeni klip içermez. Bu parça, klipteki "ağırlıklar biraz itilir" cümlesini tek bir güncellemeyle açıklar.</p>
 
       <div class="card bg-base-100 shadow-md" id="c10a2-kutu">
         <div class="card-body space-y-2" style="min-width:0">
           <h3 class="font-bold">Çizim 10a-2 · Tek ağ güncellemesi: hedef, kayıp, itme</h3>
-          <p class="text-xs opacity-60">Sağdaki "Tek güncelleme, adım adım" bölümüne ait. Üst satır: ağın s için beş Q'su. Alt satır: hedef ağın s′ için beş Q'su. Ağ: ana koşunun 250. bölüm kopyası; tek örnekle bir düz gradyan adımı, η = 0,01. Sayılar <code>sim.py</code> koşumundan (<code>Ag.gradyan</code>, <code>Ag.sgd</code>, 2026-12-02); sade benzetim, deneysel.</p>
+          <p class="text-xs opacity-60">Sağdaki "Tek güncelleme, adım adım" bölümüne aittir. Üst satır, ağın s durumu için verdiği beş Q değeridir. Alt satır, hedef ağın s′ durumu için verdiği beş Q değeridir. Ağ, ana koşunun 250. bölümdeki kopyasıdır. Güncelleme tek bir geçişle atılan bir düz gradyan adımıdır. Öğrenme oranı η (eta) = 0,01. Sayılar <code>sim.py</code> koşumundan (<code>Ag.gradyan</code>, <code>Ag.sgd</code>, 2026-12-02); sade benzetim, deneysel.</p>
           <svg viewBox="0 0 440 240" style="width:100%;height:auto;max-width:640px" role="img" aria-label="Sinir ağında tek Q güncellemesi">
             <g font-size="10" text-anchor="middle">
               <text x="122" y="20" fill="#dc2626">−8</text><text x="190" y="20" fill="#dc2626">−4</text><text x="258" y="20" fill="currentColor">0</text><text x="326" y="20" fill="#16a34a">+4</text><text x="394" y="20" fill="#16a34a">+8</text>
@@ -467,36 +651,56 @@
     <div class="lg:col-span-2 card bg-base-100 shadow-md">
       <div class="card-body anlatim space-y-3">
         <h2 class="card-title">10a devam · Kayıp ve ağırlıkların itilmesi (loss, gradient step)</h2>
-        <p><strong>Bu parçanın söylediği tek şey:</strong> hedef 8b'deki Q-öğrenme hedefinin aynısıdır; tek fark, sonucun bir tablo hücresine yazılması yerine ağın ağırlıklarının hedefe doğru itilmesidir.</p>
+        <p><strong>Bu parçanın ana fikri:</strong> Ağın hedefi, Q-öğrenmenin tablo hedefiyle aynıdır. Tek fark şudur: Q-öğrenme sonucu bir tablo hücresine yazar, ağ ise ağırlıklarını hedefe doğru iter.</p>
+
+        <h3 class="font-bold">Bu parçada kullanılan simgeler</h3>
+        <ul class="list-disc pl-5">
+          <li><strong>s:</strong> durum (açı hatası, hız). <strong>s′ (s üssü):</strong> bir adımdan sonra varılan durum.</li>
+          <li><strong>a:</strong> eylem. Bu derste eylem, kola uygulanan torktur. Tork seçenekleri −8, −4, 0, +4 ve +8'dir. <strong>a′:</strong> s′ durumundaki bir tork seçeneği.</li>
+          <li><strong>R:</strong> ödül. Ödül, varılan durumun açı hatasının mutlak değerinin eksisidir: R = −|hata|.</li>
+          <li><strong>γ (gama):</strong> indirim katsayısı. γ, gelecekteki değerin bugünkü değere ne kadar katılacağını belirler. Burada γ = 0,9.</li>
+          <li><strong>Q(s, a; w):</strong> ağın w ağırlıklarıyla s durumu ve a torku için verdiği eylem değeri.</li>
+          <li><strong>α (alfa):</strong> tablo öğrenmesinde öğrenme oranı. α, farkın ne kadarının tablo hücresine yazılacağını belirler.</li>
+          <li><strong>Geçiş (transition):</strong> bir adımın kaydı, (s, a, R, s′).</li>
+        </ul>
 
         <div class="terim pl-3 space-y-2">
-          <p><strong>Hedef:</strong> y = R + γ max<sub>a′</sub> Q⁻(s′, a′). 8b'deki hedefle aynı; Q⁻, hedef ağın verdiği Q'dur (10b). Şimdilik "ağın bir kopyası" diye oku.</p>
-          <p><strong>Kayıp (loss):</strong> L = ½ (y − Q(s, a; w))². Tahminin hedeften uzaklığının karesi. Tahmin hedefe eşitse 0; uzaklaştıkça hızla büyür.</p>
-          <p><strong>Gradyan adımı:</strong> w ← w − η ∇<sub>w</sub>L = w + η δ ∇<sub>w</sub>Q(s, a; w). δ = y − Q(s, a), 8b'deki farkın aynısı. η (eta): öğrenme oranı, 8b'deki α'nın karşılığı.</p>
-          <p><strong>∇<sub>w</sub>Q:</strong> her ağırlık biraz artınca Q(s, a)'nın ne kadar arttığı. 9b'de bu liste φ(s) idi; ağda katmanlar boyunca zincir kuralıyla, çıkıştan girişe doğru hesaplanır. Bu hesabın adı geri yayılım (backpropagation).</p>
+          <p><strong>Hedef (target):</strong> Hedefin formülü y = R + γ max<sub>a′</sub> Q⁻(s′, a′)'dir. Bu formül, Q-öğrenmenin tablo hedefiyle aynıdır.</p>
+          <p>Q⁻ (Q eksi), hedef ağın verdiği Q değeridir. Hedef ağ bir sonraki parçada açıklanır. Şimdilik Q⁻'yi "ağın bir kopyasının verdiği Q" diye oku.</p>
+          <p><strong>Kayıp (loss):</strong> Kaybın formülü L = ½ (y − Q(s, a; w))²'dir. Kayıp, tahminin hedeften uzaklığının karesinin yarısıdır. Tahmin hedefe eşitse kayıp 0'dır. Tahmin hedeften uzaklaştıkça kayıp hızla büyür.</p>
+          <p><strong>Gradyan adımı (gradient step):</strong> Gradyan adımının formülü w ← w − η ∇<sub>w</sub>L = w + η δ ∇<sub>w</sub>Q(s, a; w)'dir.</p>
+          <p>Bu formülde δ (delta) = y − Q(s, a)'dır. δ, Q-öğrenmenin tablo kuralındaki farkla aynıdır. η (eta) öğrenme oranıdır. η, tablo kuralındaki α'nın karşılığıdır.</p>
+          <p><strong>∇<sub>w</sub>Q (gradyan):</strong> Gradyan bir listedir. Listenin her elemanı, bir ağırlık biraz artınca Q(s, a)'nın ne kadar arttığını gösterir.</p>
+          <p>Doğrusal yaklaşımda gradyan listesi φ(s)'ye eşitti. φ(s) (fi s), durumdan hesaplanan özelliklerin listesidir. Ağda gradyan, katmanlar boyunca zincir kuralıyla hesaplanır. Hesap çıkıştan girişe doğru ilerler. Bu hesabın adı geri yayılımdır (backpropagation).</p>
         </div>
 
-        <p><strong>8b ile yan yana.</strong> Tabloda: Q(s, a) ← Q(s, a) + α δ. Ağda: w ← w + η δ ∇<sub>w</sub>Q(s, a). İkisinde de aynı δ; tabloda değişen tek hücre, ağda değişen bütün ağırlıklar.</p>
+        <p><strong>Tablo kuralı ile ağ kuralı yan yana.</strong> Tabloda kural Q(s, a) ← Q(s, a) + α δ'dir. Ağda kural w ← w + η δ ∇<sub>w</sub>Q(s, a)'dır. İki kural da aynı δ farkını kullanır. Tabloda yalnız tek hücre değişir. Ağda bütün ağırlıklar değişir.</p>
 
         <h3 class="font-bold">Tek güncelleme, adım adım</h3>
-        <p>Anlaşılsın diye en sade biçim: tek örnek, düz gradyan adımı, η = 0,01. Eğitimin kendisi biraz farklıydı (aşağıda).</p>
+        <p>Bu örnek, güncellemenin en sade biçimini kullanır. Örnekte tek bir geçiş, düz gradyan adımı ve η = 0,01 vardır. Eğitimde kullanılan düzen biraz farklıydı. Bu fark aşağıdaki "Eğitimdeki gerçek düzen" bölümünde açıklanır.</p>
         <p class="cizim-bag">Şimdi soldaki Çizim 10a-2'yi adım adım incele, sonra buradan sürdür.</p>
-        <p>1. s = (0,326; 0,931). Ağın beş Q'su: −0,443 · −0,404 · −0,196 · −0,244 · −0,214. Açgözlü seçim tork 0.</p>
-        <p>2. Kol <strong>s′ = (0,213; 0,958)</strong> durumuna varır, <strong>R = −0,213</strong>. Hedef ağın s′ satırının en büyüğü <strong>−0,156</strong>.</p>
-        <p>3. Hedef y = −0,213 + 0,9 × (−0,156) = <strong>−0,353</strong>.</p>
-        <p>4. δ = −0,353 − (−0,196) = <strong>−0,156</strong> (dört basamakla −0,1563; üç basamağa yuvarlanmış sayılarla −0,157 görünür). Kayıp ½ δ² = <strong>0,0122</strong>.</p>
-        <p>5. Ağırlıklar bir adım itilir. Q(s, 0): −0,196 → <strong>−0,339</strong>.</p>
+        <p>1. Kol s = (0,326; 0,931) durumundadır. Ağ beş Q değeri verir: Q(s, −8) = −0,443, Q(s, −4) = −0,404, Q(s, 0) = −0,196, Q(s, +4) = −0,244, Q(s, +8) = −0,214. Açgözlü politika en büyük değeri seçer. Seçilen tork 0'dır.</p>
+        <p>2. Kol <strong>s′ = (0,213; 0,958)</strong> durumuna varır. Kol <strong>R = −0,213</strong> ödülünü alır. Hedef ağ s′ için beş Q değeri verir. Bu beş değerin en büyüğü <strong>−0,156</strong>'dır.</p>
+        <p>3. Hedef y = ödül + γ × s′ satırının en büyüğü = −0,213 + 0,9 × (−0,156) = <strong>−0,353</strong>.</p>
+        <p>4. Fark δ = hedef − Q(s, 0) = −0,353 − (−0,196) = <strong>−0,156</strong>. Dört basamakla δ = −0,1563'tür. Üç basamağa yuvarlanmış sayılarla hesap −0,157 verir. Kayıp = ½ δ² = <strong>0,0122</strong>.</p>
+        <p>5. Ağ, ağırlıklarını bir gradyan adımıyla iter. Bu adımdan sonra Q(s, 0) değeri −0,196'dan <strong>−0,339</strong>'a iner.</p>
         <p class="text-xs opacity-60">Sayılar <code>sim.py</code> koşumundan (<code>Ag.gradyan</code>, <code>Ag.sgd</code>, gürültü tohumu 21, 2026-12-02); sade benzetim, deneysel.</p>
 
         <h3 class="font-bold">Bir itme, her yerde</h3>
-        <p>Yalnız Q(s, 0) itildi; ama s'deki öbür dört Q da indi (örneğin Q(s, −8): −0,443 → −0,468). Beş çıkış aynı gizli katmanları paylaşır.</p>
-        <p>Komşu durum (0,275; 0,833)'te Q(·, 0) −0,145'ten −0,277'ye, uzaktaki (−0,275; −0,833)'te bile −0,157'den −0,261'e indi. 192 kare merkezinin hepsinde değişim, s'deki değişimin en az onda biri.</p>
-        <p>9b'de aynı tür bir güncelleme 62 kareyi oynatmıştı; bu ağda 192'sini. Genelleme güçlü, ama denetimsiz: bir yeri düzeltmek uzaktaki doğru bir sayıyı bozabilir. 10b'deki iki çarenin sebebi budur.</p>
+        <p>Gradyan adımı yalnız Q(s, 0) değerini hedefe doğru itti. Buna rağmen s durumundaki diğer dört Q değeri de indi. Örneğin Q(s, −8) değeri −0,443'ten −0,468'e indi. Bunun nedeni şudur: beş çıkış birimi aynı gizli katmanları paylaşır.</p>
+        <p>Komşu durumlarda ve uzak durumlarda da tork 0'ın Q değeri değişti:</p>
+        <ul class="list-disc pl-5">
+          <li>Komşu durum (0,275; 0,833)'te Q(·, 0) değeri −0,145'ten −0,277'ye indi.</li>
+          <li>Uzak durum (−0,275; −0,833)'te bile Q(·, 0) değeri −0,157'den −0,261'e indi.</li>
+        </ul>
+        <p>192 kare merkezinin hepsinde değişim, s durumundaki değişimin en az onda biridir.</p>
+        <p>20 ağırlıklı doğrusal yaklaşımda tek bir güncelleme 62 karenin değerini değiştirmişti. Bu ağda tek bir güncelleme 192 karenin hepsini değiştirir. Ağın genellemesi güçlüdür. Buna karşılık bu genelleme denetimsizdir. Bir durumu düzeltmek, uzaktaki doğru bir sayıyı bozabilir. Sonraki parçadaki iki çare bu sorun için geliştirilmiştir.</p>
 
         <h3 class="font-bold">Eğitimdeki gerçek düzen</h3>
-        <p>Her adımda tek örnek yerine 32 örneklik bir yığın (mini-batch) kullanıldı; kayıp 32 örneğin ortalaması. Adım düz gradyanla değil Adam ile atıldı, öğrenme oranı 0,001. Adam, her ağırlığın adım boyunu o ağırlığın geçmiş gradyanlarına göre ayarlayan yaygın bir gradyan yöntemidir [?]. Fikir aynı: ağırlıkları kaybı azaltan yöne it.</p>
+        <p>Eğitimde her adımda tek bir geçiş yerine 32 geçişlik bir yığın (mini-batch) kullanıldı. Kayıp, 32 geçişin kayıplarının ortalamasıdır. Eğitim adımı düz gradyanla değil, Adam yöntemiyle atıldı. Adam'ın öğrenme oranı 0,001'di.</p>
+        <p>Adam yaygın bir gradyan yöntemidir. Adam, her ağırlığın adım boyunu o ağırlığın geçmiş gradyanlarına göre ayarlar [?]. Temel fikir aynıdır: ağırlıklar kaybı azaltan yöne itilir.</p>
 
-        <div class="alert alert-soft alert-info"><span><strong>Kontrol sorusu:</strong> 8b'deki tabloda bu adım yalnız Q(s, 0) hücresini değiştirirdi. Ağda Q(s, −8) de, uzak bir karenin Q'su da değişti. Neden? Bu ne zaman işe yarar, ne zaman zarar verir? Panele yaz.</span></div>
+        <div class="alert alert-soft alert-info"><span><strong>Kontrol sorusu:</strong> Q tablosunda bu adım yalnız Q(s, 0) hücresini değiştirirdi. Ağda ise Q(s, −8) değeri de, uzak bir karenin Q değeri de değişti. Bu değişim neden oldu? Bu değişim ne zaman işe yarar? Bu değişim ne zaman zarar verir? Panele yaz.</span></div>
       </div>
     </div>
   </section>
@@ -504,12 +708,12 @@
   <section class="parca grid-cols-1 lg:grid-cols-5 gap-4" data-ad="10b · kararsızlık ve iki çare">
     <div class="lg:col-span-3 space-y-2">
       <video controls preload="metadata" src="rl-ders-3/10b.mp4"></video>
-      <p class="text-xs opacity-60">Klip 10b · 44 sn · kaynak <code>jarvis/cc/film/rl-kisa/bolum_10.py</code> (sınıf Bolum10b), eğitim <code>veri_10_uret.py</code> · yığın 32, bellek 20 000 geçiş, hedef ağ her 500 adımda kopyalanır; kovalama: tek geçiş, düz gradyan, η = 0,01; eğriler: her düzen 5 tohum × 3000 bölüm</p>
+      <p class="text-xs opacity-60">Klip 10b · 44 sn · kaynak <code>jarvis/cc/film/rl-kisa/bolum_10.py</code> (sınıf Bolum10b). Eğitim betiği <code>veri_10_uret.py</code> dosyasıdır. Yığın 32 geçiştir. Bellek 20 000 geçiş tutar. Hedef ağ her 500 adımda kopyalanır. Kovalama örneği tek bir geçiş ve düz gradyan kullanır; öğrenme oranı η = 0,01. Öğrenme eğrilerinde her düzen 5 tohumla, tohum başına 3000 bölüm eğitildi.</p>
 
       <div class="card bg-base-100 shadow-md" id="c10b1-kutu">
         <div class="card-body space-y-2" style="min-width:0">
           <h3 class="font-bold">Çizim 10b-1 · Kaçan hedef, adım adım</h3>
-          <p class="text-xs opacity-60">Sağdaki "Hareketli hedef" bölümüne ait (klibin ortasındaki eğrilerin sayıları). 10a devamdaki geçiş; aynı örnekle art arda gradyan adımı. Sol sütun: hedef güncellenen ağın kendisinden. Sağ sütun: hedef dondurulmuş kopyadan. Sayılar <code>sim.py</code> koşumundan (<code>Ag.sgd</code>, 2026-12-02); sade benzetim, deneysel.</p>
+          <p class="text-xs opacity-60">Sağdaki "Hareketli hedef" bölümüne aittir. Çizim, klibin ortasındaki eğrilerin sayılarını gösterir. Geçiş, s = (0,326; 0,931) durumundan s′ = (0,213; 0,958) durumuna giden adımdır. Ağ aynı geçişle art arda gradyan adımı atar. Sol sütunda hedef, güncellenen ağın kendisinden okunur. Sağ sütunda hedef, dondurulmuş kopyadan okunur. Sayılar <code>sim.py</code> koşumundan (<code>Ag.sgd</code>, 2026-12-02); sade benzetim, deneysel.</p>
           <svg viewBox="0 0 440 210" style="width:100%;height:auto;max-width:640px" role="img" aria-label="Hareketli hedef ve dondurulmuş hedef">
             <g font-size="11" font-weight="700" text-anchor="middle">
               <text x="180" y="20" fill="#dc2626">hedef: aynı ağ</text><text x="345" y="20" fill="#0ea5e9">hedef: dondurulmuş kopya</text>
@@ -546,28 +750,43 @@
     <div class="lg:col-span-2 card bg-base-100 shadow-md">
       <div class="card-body anlatim space-y-3">
         <h2 class="card-title">10b · Neden kararsız, iki çare: deneyim tekrarı ve hedef ağ (experience replay, target network)</h2>
-        <p><strong>Klibin gösterdiği:</strong> art arda gelen adımlar durum düzleminin dar bir şeridinde toplanır, bellekten rastgele çekilen adımlar düzleme yayılır; hedef güncellenen ağın kendisinden okunursa ağ itildikçe hedef de kaçar, dondurulmuş kopyadan okunursa durur; iki çareyle eğitilen ağın öğrenme eğrileri daha yüksek ve birbirine daha yakın biter.</p>
+        <p><strong>Klibin gösterdiği:</strong> Klip üç şey gösterir. Birincisi: art arda gelen adımlar durum düzleminin dar bir şeridinde toplanır. Bellekten rastgele çekilen adımlar ise düzlemin her yerine yayılır. İkincisi: hedef güncellenen ağın kendisinden okunursa, ağ itildikçe hedef de kaçar. Hedef dondurulmuş bir kopyadan okunursa, hedef yerinde durur. Üçüncüsü: iki çareyle eğitilen ağların öğrenme eğrileri daha yüksek biter ve birbirine daha yakın biter.</p>
 
-        <p><strong>Önce neden.</strong> 10a devamda gördük: ağın bir yerine yapılan itme her yeri oynatır. Tabloda bu sorun yoktu. Ağda iki kaynaktan kararsızlık doğar.</p>
+        <h3 class="font-bold">Bu parçada kullanılan simgeler</h3>
+        <ul class="list-disc pl-5">
+          <li><strong>s:</strong> durum (açı hatası, hız). <strong>s′ (s üssü):</strong> bir adımdan sonra varılan durum.</li>
+          <li><strong>a:</strong> eylem. Bu derste eylem, kola uygulanan torktur. <strong>a′:</strong> s′ durumundaki bir tork seçeneği.</li>
+          <li><strong>R:</strong> ödül, R = −|hata|.</li>
+          <li><strong>γ (gama):</strong> indirim katsayısı, γ = 0,9.</li>
+          <li><strong>Q(s, a):</strong> eylem değeri. Q(s, a), s durumunda a torkunu uygulayıp sonra politikaya uyunca beklenen indirimli ödül toplamıdır. Bu parçada Q değerlerini sinir ağı verir.</li>
+          <li><strong>y:</strong> hedef. Hedefin formülü y = R + γ × (s′ durumundaki en büyük Q)'dur.</li>
+          <li><strong>η (eta):</strong> ağın öğrenme oranı. Kovalama örneğinde η = 0,01.</li>
+          <li><strong>Geçiş (transition):</strong> bir adımın kaydı, (s, a, R, s′).</li>
+        </ul>
 
-        <h3 class="font-bold">1. Ardışık adımlar birbirine bağımlı</h3>
-        <p>Kolun art arda attığı adımlar birbirine benzer: aynı bölgede, aynı yolun üstünde. Klipte son 32 adım bir iki yolun üzerinde dizilmiş.</p>
-        <p>Ağ yalnız bunlarla eğitilirse bir süre hep aynı bölgeye uyar. İtme her yeri oynattığı için, o sırada görmediği bölgelerde daha önce öğrendiğini bozar. Sonra kol başka bölgeye geçer, aynı şey ters yönde olur.</p>
+        <p><strong>Önce neden.</strong> Ağın bir durumuna yapılan itme, ağın bütün durumlardaki değerlerini değiştirir. Örneğin tek bir gradyan adımı 192 kare merkezinin hepsini değiştirmişti. Tabloda bu sorun yoktu. Ağda kararsızlık iki kaynaktan doğar.</p>
+
+        <h3 class="font-bold">1. Ardışık adımlar birbirine bağımlıdır</h3>
+        <p>Kolun art arda attığı adımlar birbirine benzer. Bu adımlar aynı bölgede ve aynı yolun üstündedir. Klipte son 32 adım bir iki yolun üzerinde dizilmiştir.</p>
+        <p>Ağ yalnız ardışık adımlarla eğitilirse, ağ bir süre hep aynı bölgeye uyar. İtme bütün durumları değiştirir. Bu yüzden ağ, o sırada görmediği bölgelerde daha önce öğrendiği değerleri bozar. Sonra kol başka bölgeye geçer. Aynı bozulma bu kez ters yönde olur.</p>
         <div class="terim pl-3 space-y-2">
-          <p><strong>Deneyim tekrarı (experience replay):</strong> her geçiş (s, a, R, s′) bir belleğe yazılır; burada son 20 000 geçiş tutulur. Her adımda ağ, bellekten rastgele seçilen 32 geçişle eğitilir. Yığın düzlemin her yerinden gelir; bir geçiş birçok kez kullanılır.</p>
+          <p><strong>Deneyim tekrarı (experience replay):</strong> Deneyim tekrarında her geçiş bir belleğe yazılır. Bu eğitimde bellek son 20 000 geçişi tutar. Her adımda ağ, bellekten rastgele seçilen 32 geçişle eğitilir.</p>
+          <p>Rastgele seçilen yığın düzlemin her yerinden gelir. Ayrıca bir geçiş birçok kez kullanılır.</p>
         </div>
 
         <h3 class="font-bold">2. Hareketli hedef</h3>
-        <p>Hedef y = R + γ max Q(s′, ·), Q'yu veren ağın kendisinden hesaplanırsa, ağ Q(s, a)'yı hedefe doğru ittiğinde Q(s′, ·) de kayar; çünkü s′ çoğu kez s'ye yakındır ve aynı ağırlıkları paylaşır. Hedef, kovalayanın her adımında yer değiştirir.</p>
+        <p>Hedef y'yi Q değerlerini veren ağın kendisinden hesapladığımızı düşünelim. Ağ, Q(s, a) değerini hedefe doğru iter. Bu itme Q(s′, ·) değerlerini de kaydırır. Bunun nedeni şudur: s′ çoğu kez s'ye yakındır ve iki durum aynı ağırlıkları paylaşır. Sonuçta hedef, Q değerinin her adımında yer değiştirir.</p>
         <p class="cizim-bag">Şimdi soldaki Çizim 10b-1'i adım adım incele, sonra buradan sürdür.</p>
-        <p>Tek bir geçişte bile hedef ilk adımda −0,353'ten −0,466'ya kaydı ve 5. adımda −0,495'te durdu: 0,142'lik bir kayma. Bu tek örnekte yine bir yere oturdu. Eğitimde ise binlerce geçiş aynı ağırlıkları birbirine bağlı biçimde çeker; kaymalar birikebilir.</p>
+        <p>Çizimdeki örnek tek bir geçiş kullanır. Bu tek geçişte bile hedef ilk adımda −0,353'ten −0,466'ya kaydı. Hedef 5. adımda −0,495'te durdu. Toplam kayma 0,142'dir.</p>
+        <p>Bu tek örnekte hedef yine bir değerde durdu. Eğitimde ise binlerce geçiş aynı ağırlıkları birbirine bağlı biçimde çeker. Bu yüzden eğitimde kaymalar birikebilir.</p>
         <div class="terim pl-3 space-y-2">
-          <p><strong>Hedef ağ (target network):</strong> ağın ağırlıklarının bir kopyası, w⁻. Hedefteki max Q bu kopyadan okunur: y = R + γ max<sub>a′</sub> Q(s′, a′; w⁻). Kopya burada her 500 adımda bir güncel ağdan yenilenir, arada donuk kalır.</p>
-          <p>9b'deki yarı gradyan fikrinin güçlü hâlidir: orada hedef yalnız türevlenmiyordu; burada bir süre hiç kımıldamaz.</p>
+          <p><strong>Hedef ağ (target network):</strong> Hedef ağ, ağın ağırlıklarının bir kopyasıdır. Kopyanın ağırlıkları w⁻ (w eksi) diye yazılır. Hedefteki en büyük Q bu kopyadan okunur: y = R + γ max<sub>a′</sub> Q(s′, a′; w⁻).</p>
+          <p>Bu eğitimde kopya her 500 adımda bir güncel ağdan yenilenir. Kopya iki yenileme arasında donuk kalır.</p>
+          <p>Hedef ağ, yarı gradyan fikrinin güçlü hâlidir. Yarı gradyan kuralı, hedefin ağırlıklara göre türevini almaz. Hedef ağda ise hedef 500 adım boyunca hiç değişmez.</p>
         </div>
         <p class="text-xs opacity-60">Sayılar <code>sim.py</code> koşumundan (<code>Ag.sgd</code>, 2026-12-02); sade benzetim, deneysel.</p>
 
-        <div class="alert alert-soft alert-info"><span><strong>Kontrol sorusu:</strong> kovalamada Q(s, 0)'ı itmek neden y'yi de kaydırdı? Ardışık 32 adımlık bir yığın, bellekten rastgele çekilen 32 adımlık yığından neden daha zararlıdır? Panele yaz.</span></div>
+        <div class="alert alert-soft alert-info"><span><strong>Kontrol sorusu:</strong> Kovalama örneğinde Q(s, 0) değerini itmek neden y hedefini de kaydırdı? Ardışık 32 adımlık bir yığın, bellekten rastgele çekilen 32 geçişlik bir yığından neden daha zararlıdır? Panele yaz.</span></div>
       </div>
     </div>
   </section>
@@ -575,12 +794,12 @@
   <section class="parca grid-cols-1 lg:grid-cols-5 gap-4" data-ad="10b devam · sonuç ve tez">
     <div class="lg:col-span-3 space-y-2">
       <video controls preload="metadata" src="rl-ders-3/10b.mp4"></video>
-      <p class="text-xs opacity-60">Klip 10b (aynı klip; bu parça yeni klip içermez, klibin sonundaki öğrenme eğrilerini dört düzenle açar)</p>
+      <p class="text-xs opacity-60">Klip 10b. Bu parça yeni klip içermez. Bu parça, klibin sonundaki öğrenme eğrilerini dört düzenle açıklar.</p>
 
       <div class="card bg-base-100 shadow-md" id="c10b2-kutu">
         <div class="card-body space-y-2" style="min-width:0">
           <h3 class="font-bold">Çizim 10b-2 · Dört düzen, beş tohum</h3>
-          <p class="text-xs opacity-60">Sağdaki "Dört düzen" bölümüne ait. Çubuk: 3000 bölüm sonunda 192 kare merkezinin kaçında 6b ile aynı tork (5 tohumun ortalaması). Dikey çizgi: 5 tohumun en küçüğü ile en büyüğü. Sayılar <code>veri_10_uret.py</code> koşumundan (<code>dqn_ogren</code>, tohum 1-5, 2026-12-02); sade benzetim, deneysel.</p>
+          <p class="text-xs opacity-60">Sağdaki "Dört düzen" bölümüne aittir. Çubuk, 3000 bölüm sonunda ağın 192 kare merkezinin kaçında model politikasıyla aynı torku seçtiğini gösterir. Model politikası, kolun modeli bilinerek politika iyileştirmeyle bulunan politikadır. Çubuk 5 tohumun ortalamasıdır. Dikey çizgi, 5 tohumun en küçüğü ile en büyüğü arasındaki aralıktır. Sayılar <code>veri_10_uret.py</code> koşumundan (<code>dqn_ogren</code>, tohum 1-5, 2026-12-02); sade benzetim, deneysel.</p>
           <svg viewBox="0 0 440 225" style="width:100%;height:auto;max-width:640px" role="img" aria-label="Dört eğitim düzeninin sonuçları">
 <line x1="50" y1="190" x2="420" y2="190" stroke="currentColor" stroke-opacity=".35"/>
 <line x1="50" y1="25" x2="50" y2="190" stroke="currentColor" stroke-opacity=".35"/>
@@ -609,29 +828,66 @@
     <div class="lg:col-span-2 card bg-base-100 shadow-md">
       <div class="card-body anlatim space-y-3">
         <h2 class="card-title">10b devam · Sonuç, sınır ve tezle bağ</h2>
-        <p><strong>Bu parçanın söylediği tek şey:</strong> bu küçük problemde iki çarenin farkı küçük ama ölçülebilir; işin çoğunu deneyim tekrarı yapıyor; ve tezdeki kolda tablo kurulamadığı için bu yöntem zorunlu.</p>
+        <p><strong>Bu parçanın ana fikri:</strong> Bu küçük problemde iki çarenin etkisi küçüktür, ama ölçülebilir. Etkinin çoğunu deneyim tekrarı sağlar. Tezdeki kolda tablo kurulamaz. Bu yüzden tezde sinir ağıyla öğrenme zorunludur.</p>
+
+        <h3 class="font-bold">Bu parçada kullanılan terimler</h3>
+        <ul class="list-disc pl-5">
+          <li><strong>Deneyim tekrarı (experience replay):</strong> geçişleri bir belleğe yazıp ağı bellekten rastgele seçilen 32 geçişle eğitmek. Geçiş, bir adımın kaydıdır: (s, a, R, s′).</li>
+          <li><strong>Hedef ağ (target network):</strong> ağın donuk bir kopyası. Hedefteki en büyük Q değeri bu kopyadan okunur. Kopya her 500 adımda yenilenir.</li>
+          <li><strong>Tohum (seed):</strong> rastgele sayı üretecinin başlangıç sayısı. Farklı tohum, farklı rastgele deneyim demektir.</li>
+          <li><strong>Model politikası:</strong> kolun hareket denklemleri (model) bilinerek politika iyileştirmeyle bulunan politika. Bu parçada ağın politikası öncelikle bu politikayla karşılaştırılır.</li>
+          <li><strong>Q tablosu politikası:</strong> Q-öğrenmeyle 20 000 bölüm eğitilmiş Q tablosunun her karede en büyük Q değerine sahip torku seçmesi.</li>
+          <li><strong>Dengeli politika:</strong> torku 14 × açı hatası − 7 × hız formülüyle seçen sabit politika.</li>
+        </ul>
 
         <h3 class="font-bold">Deney düzeni</h3>
-        <p>Dört düzen: çaresiz (son 32 ardışık adım, hedef aynı ağdan) · yalnız deneyim tekrarı · yalnız hedef ağ · ikisi birden. Her düzen 5 farklı tohumla 3000 bölüm. Başka her şey aynı.</p>
+        <p>Deneyde dört düzen karşılaştırıldı:</p>
+        <ul class="list-disc pl-5">
+          <li><strong>Çaresiz düzen:</strong> ağ son 32 ardışık adımla eğitilir. Hedef, güncellenen ağın kendisinden okunur.</li>
+          <li><strong>Yalnız deneyim tekrarı:</strong> ağ bellekten rastgele 32 geçişle eğitilir. Hedef, güncellenen ağın kendisinden okunur.</li>
+          <li><strong>Yalnız hedef ağ:</strong> ağ son 32 ardışık adımla eğitilir. Hedef, donuk kopyadan okunur.</li>
+          <li><strong>İki çare:</strong> ağ bellekten rastgele 32 geçişle eğitilir. Hedef, donuk kopyadan okunur.</li>
+        </ul>
+        <p>Her düzen 5 farklı tohumla eğitildi. Her tohumda eğitim 3000 bölüm sürdü. Diğer bütün ayarlar dört düzende aynıdır.</p>
 
         <h3 class="font-bold">Dört düzen</h3>
         <p class="cizim-bag">Şimdi soldaki Çizim 10b-2'yi adım adım incele, sonra buradan sürdür.</p>
-        <p>3000 bölüm sonunda 6b ile aynı tork (192 kareden, 5 tohum ortalaması, parantezde en küçük ile en büyük): çaresiz <strong>166,4</strong> (154-181) · yalnız tekrar <strong>180,0</strong> (178-181) · yalnız hedef ağ <strong>165,4</strong> (146-177) · ikisi <strong>177,2</strong> (167-182).</p>
-        <p>Başta tablo tersine: 250. bölümde çaresiz 146,2, ikisi 132,0. Çaresiz eğitim ilk yüzlerce bölümde daha hızlı yükseldi; donuk hedef ve eski deneyimlerle karışık yığın öğrenmeyi başta yavaşlatır.</p>
-        <p><strong>Dürüst okuma.</strong> Bu küçük problemde fark küçük. Sondaki üstünlüğün çoğunu deneyim tekrarı getiriyor; hedef ağ tek başına bu benzetimde sonucu iyileştirmedi. İki çare tohumlar arasındaki dağılımı da daralttı (167-182 aralığı, çaresizde 154-181). Beş tohum az bir örnektir; bu sayılar eğilim gösterir, kesin sıralama değil.</p>
+        <p>Ölçü şudur: 3000 bölüm sonunda ağ, 192 kare merkezinin kaçında model politikasıyla aynı torku seçer? Sayılar 5 tohumun ortalamasıdır. Parantez içindeki sayılar 5 tohumun en küçüğü ve en büyüğüdür.</p>
+        <ul class="list-disc pl-5">
+          <li>Çaresiz düzen: <strong>166,4</strong> kare (154-181).</li>
+          <li>Yalnız deneyim tekrarı: <strong>180,0</strong> kare (178-181).</li>
+          <li>Yalnız hedef ağ: <strong>165,4</strong> kare (146-177).</li>
+          <li>İki çare: <strong>177,2</strong> kare (167-182).</li>
+        </ul>
+        <p>Eğitimin başında sıralama terstir. 250. bölümde çaresiz düzen 146,2 kareye, iki çareli düzen 132,0 kareye ulaşmıştı. Çaresiz eğitim ilk yüzlerce bölümde daha hızlı yükseldi. Donuk hedef, öğrenmeyi başta yavaşlatır. Eski deneyimlerle karışık yığın da öğrenmeyi başta yavaşlatır.</p>
+        <p><strong>Dürüst okuma.</strong> Bu küçük problemde düzenler arasındaki fark küçüktür. Sondaki üstünlüğün çoğunu deneyim tekrarı getirir. Hedef ağ tek başına bu benzetimde sonucu iyileştirmedi.</p>
+        <p>İki çare, tohumlar arasındaki dağılımı da daralttı. İki çareli düzenin aralığı 167-182'dir. Çaresiz düzenin aralığı 154-181'dir. Beş tohum az bir örnektir. Bu sayılar bir eğilim gösterir; kesin bir sıralama göstermez.</p>
 
         <h3 class="font-bold">Öğrenilen politika</h3>
-        <p>İki çareli 5 koşunun ortalaması: 192 karenin 177,2'sinde 6b ile, 174,6'sında 8b'deki Q tablosunun politikasıyla aynı tork.</p>
-        <p>Her zamanki başlangıçtan (hata 0,30; hız 0), gürültüsüz 200 adım: iki çareli koşular <strong>−0,415</strong> (−0,421 ile −0,402 arası) · çaresiz −0,458 · 6b ve 8b −0,44 · dengeli −0,87. Ağın biraz daha iyi çıkmasının olası bir nedeni: tablo bir karenin içinde tek tork seçer, ağın girişi ise sürekli durumdur ve kare içinde de torkunu değiştirebilir.</p>
-        <p class="text-xs opacity-60">Sayılar <code>veri_10_uret.py</code> koşumundan (<code>dqn_ogren</code>, <code>ag_politika</code>, <code>tek_getiri</code>, 2026-12-02) ve Sayfa 8'den; sade benzetim, deneysel.</p>
+        <p>İki çareli 5 koşunun ortalaması şöyledir:</p>
+        <ul class="list-disc pl-5">
+          <li>192 karenin 177,2'sinde ağ, model politikasıyla aynı torku seçer.</li>
+          <li>192 karenin 174,6'sında ağ, Q tablosu politikasıyla aynı torku seçer.</li>
+        </ul>
+        <p>Politikalar bir de getiriyle karşılaştırıldı. Getiri, bir koşuda toplanan indirimli ödüllerin toplamıdır. Koşu her zamanki başlangıçtan başlar: açı hatası 0,30, hız 0. Koşu gürültüsüz 200 adım sürer. Getiri sıfıra ne kadar yakınsa politika o kadar iyidir.</p>
+        <ul class="list-disc pl-5">
+          <li>İki çareli koşuların getirisi <strong>−0,415</strong>'tir. Beş koşunun getirisi −0,421 ile −0,402 arasındadır.</li>
+          <li>Çaresiz düzenin getirisi −0,458'dir.</li>
+          <li>Model politikasının ve Q tablosu politikasının getirisi −0,44'tür.</li>
+          <li>Dengeli politikanın getirisi −0,87'dir.</li>
+        </ul>
+        <p>Ağın biraz daha iyi çıkmasının olası bir nedeni vardır. Tablo bir karenin içinde tek bir tork seçer. Ağın girişi ise sürekli durumdur. Bu yüzden ağ bir karenin içinde de torkunu değiştirebilir.</p>
+        <p class="text-xs opacity-60">Sayılar <code>veri_10_uret.py</code> koşumundan (<code>dqn_ogren</code>, <code>ag_politika</code>, <code>tek_getiri</code>, 2026-12-02) ve Q-öğrenme sayfasının koşumundan; sade benzetim, deneysel.</p>
 
         <h3 class="font-bold">Tezle bağ</h3>
-        <p>Tezdeki kol iki eklemli ve tork süreklidir. Durum dört sayı; aynı ızgarayla tablo 36 864 kare ve 25 tork çiftiyle 921 600 hücre ister, tork sürekli olunca hücre sayısı tanımsızlaşır. Tablo orada kurulamaz; fonksiyon, pratikte bir sinir ağı, zorunludur.</p>
-        <p>Ağın boyutu ızgaraya bağlı değildir. Aynı mimari dört girişli ve 25 çıkışlı yazılırsa 4 × 32 + 32 + 32 × 32 + 32 + 32 × 25 + 25 = <strong>2041</strong> ağırlık eder. Sürekli tork için "her eylem bir çıkış" fikri de yetmez; bunun için politikayı doğrudan öğrenen yöntemler gerekir [?].</p>
+        <p>Tezdeki kol iki eklemlidir. Tezdeki kolda tork süreklidir. Durum dört sayıdır.</p>
+        <p>Aynı ızgara kullanılırsa tablo 36 864 kare ister. Her eklemde beş tork seçeneği varsa, 25 tork çiftiyle tablo 921 600 hücre ister. Tork sürekli olunca tork seçeneklerinin sayısı sonsuzdur. Bu yüzden hücre sayısı tanımsız olur. Tablo tezdeki kolda kurulamaz. Tezde bir fonksiyon zorunludur. Pratikte bu fonksiyon bir sinir ağıdır.</p>
+        <p>Ağın boyutu ızgaraya bağlı değildir. Aynı yapıda bir ağı dört girişli ve 25 çıkışlı yazalım. Bu ağın ağırlık sayısı 4 × 32 + 32 + 32 × 32 + 32 + 32 × 25 + 25 = <strong>2041</strong>'dir.</p>
+        <p>Sürekli tork için "her tork seçeneği bir çıkış" fikri de yetmez. Sürekli tork için politikayı doğrudan öğrenen yöntemler gerekir [?].</p>
 
-        <div class="alert alert-soft alert-info"><span><strong>Kontrol sorusu:</strong> deneyim tekrarı bir geçişi birçok kez kullanır ve eski politikayla toplanmış geçişleri de içerir. Q-öğrenme bu eski geçişlerden neden yine de doğru şeyi öğrenebilir? (İpucu: 8b devamdaki politika dışı öğrenme.) Bu benzetimde çaresiz eğitim başta neden daha hızlıydı? Panele yaz.</span></div>
+        <div class="alert alert-soft alert-info"><span><strong>Kontrol sorusu:</strong> Deneyim tekrarı bir geçişi birçok kez kullanır. Bellek, eski politikayla toplanmış geçişleri de içerir. Q-öğrenme bu eski geçişlerden neden yine de doğru şeyi öğrenebilir? İpucu: Q-öğrenme politika dışı (off-policy) bir yöntemdir. Q-öğrenme, davranış politikası ne olursa olsun açgözlü politikanın değerini öğrenir. Bu benzetimde çaresiz eğitim başta neden daha hızlıydı? Panele yaz.</span></div>
 
-        <p><strong>Sıradaki sayfa:</strong> politika gradyanı. Değer öğrenip ondan politika çıkarmak yerine politikanın kendisini doğrudan ayarlamak.</p>
+        <p><strong>Sıradaki sayfa:</strong> Sıradaki sayfanın konusu politika gradyanıdır (policy gradient). Şimdiye kadar önce değer öğrendik, sonra politikayı değerden çıkardık. Politika gradyanı ise politikanın kendisini doğrudan ayarlar.</p>
       </div>
     </div>
   </section>
@@ -696,69 +952,70 @@
   }
 
   cizimKur('c9a1', [
-    { tur: 'Izgara', m: '<p>Tek eklemin bütün durum düzlemi: 16 × 12 = <b>192</b> kare. Turuncu çerçeve: kare (14, 8), 6a\'dan beri izlediğimiz kare.</p><p>Kol bölüm 72\'de bu kareye ilk kez geldi ve bir düzeltme aldı.</p>' },
-    { tur: 'Tablo', m: '<p>Tabloda bu düzeltme yalnız kare (14, 8)\'in sayısını değiştirdi: <b>1 kare</b>.</p><p>Hemen yanındaki kare (13, 8) çok benzer bir durum; ama tabloda onunla hiçbir bağı yok.</p>' },
-    { tur: '20 ağırlık', m: '<p>Aynı düzeltme 20 ağırlıklı fonksiyonda ağırlıkları değiştirdi. Renk koyuluğu: karenin değişimi, s\'deki değişime oranla.</p><p>Komşu kare (13, 8) s\'deki değişimin 0,79 katı, (12, 8) 0,66 katı değişti. <b>62 kare</b> en az onda bir oranında değişti.</p>' },
-    { tur: 'Tablo, 100 bölüm', m: '<p>3000 adım sonra tablo. Kırmızılık: 6a yüzeyinden fark (koyu kırmızı 1 ve üstü). Nokta: hiç güncellenmemiş kare.</p><p><b>64</b> kare hâlâ 0\'da; kare başına ortalama fark <b>0,716</b>.</p>' },
-    { tur: '20 ağırlık, 100 bölüm', m: '<p>Aynı 3000 adım, 20 ağırlıklı fonksiyon. Hiç ziyaret edilmemiş kareler de komşularından değer aldı.</p><p>Ortalama fark <b>0,257</b>: tablonun üçte birinden küçük.</p>' }
+    { tur: 'Izgara', m: '<p>Çizim, tek eklemin bütün durum düzlemini gösterir. Düzlem 16 × 12 = <b>192</b> kareye bölünmüştür. Turuncu çerçeve kare (14, 8)\'i gösterir. Ders boyunca örnek olarak hep bu kare izlenir.</p><p>Kol bölüm 72\'de bu kareye ilk kez geldi. Öğrenici bu adımda bir düzeltme yaptı.</p>' },
+    { tur: 'Tablo', m: '<p>Tabloda bu düzeltme yalnız kare (14, 8)\'in sayısını değiştirdi. Değişen kare sayısı <b>1</b>\'dir.</p><p>Hemen yandaki kare (13, 8) çok benzer bir durumu gösterir. Buna rağmen tabloda kare (13, 8) ile kare (14, 8) arasında hiçbir bağ yoktur.</p>' },
+    { tur: '20 ağırlık', m: '<p>20 ağırlıklı fonksiyonda aynı düzeltme ağırlıkları değiştirdi. Rengin koyuluğu, karenin değişiminin s\'deki değişime oranını gösterir. s, güncellenen durumdur.</p><p>Komşu kare (13, 8), s\'deki değişimin 0,79 katı kadar değişti. Kare (12, 8), s\'deki değişimin 0,66 katı kadar değişti. Toplam <b>62 kare</b>, s\'deki değişimin en az onda biri kadar değişti.</p>' },
+    { tur: 'Tablo, 100 bölüm', m: '<p>Bu adım, tabloyu 3000 adım sonra gösterir. Kırmızılık, doğru değer yüzeyinden farkı gösterir. Doğru değer yüzeyi, kolun modelinden hesaplanan değer yüzeyidir. Koyu kırmızı, 1 ve üstü fark demektir. Nokta, hiç güncellenmemiş kareyi gösterir.</p><p><b>64</b> kare hâlâ 0 değerindedir. Kare başına ortalama fark <b>0,716</b>\'dır.</p>' },
+    { tur: '20 ağırlık, 100 bölüm', m: '<p>Bu adım, 20 ağırlıklı fonksiyonu aynı 3000 adım sonra gösterir. Kolun hiç ziyaret etmediği kareler de komşu karelerden değer aldı.</p><p>Kare başına ortalama fark <b>0,257</b>\'dir. Bu fark, tablonun farkının üçte birinden küçüktür.</p>' }
   ]);
 
   cizimKur('c9b1', [
-    { tur: 'Başlangıç', m: '<p>Bölüm 72. Kol <b>s = (0,337; 0,716)</b> durumunda, kare (14, 8). Kol bu kareye ilk kez geliyor.</p><p>Fonksiyonun bu durum için söylediği: V̂(s) = w · φ(s) = <b>−0,726</b>. Tabloda aynı karede hâlâ 0 yazıyordu.</p>' },
-    { tur: 'φ(s)', m: '<p>s\'nin tümseklere uzaklığı özellikleri verir. En yakın merkez 18 numara (0,4; 0,67): <b>φ = 0,820</b>. Sonra 14 numara: 0,388.</p><p>V̂(s) = Σ w<sub>k</sub> φ<sub>k</sub>: bu dört terim −0,440 − 0,197 − 0,006 − 0,045 = −0,688; kalan 16 tümsekten −0,038.</p>' },
-    { tur: 'Adım', m: '<p>Dengeli politika 14 × 0,337 − 7 × 0,716 = <b>−0,29</b> tork ister. Motor gürültüyle uygular; kol <b>s′ = (0,265; 0,507)</b> durumuna varır.</p><p>Ödül <b>R = −|0,265| = −0,265</b>.</p>' },
-    { tur: 'Hedef', m: '<p>s′ için fonksiyon okunur: <b>V̂(s′) = −0,778</b>.</p><p>Hedef = R + γ V̂(s′) = −0,265 + 0,9 × (−0,778) = <b>−0,965</b>.</p>' },
-    { tur: 'δ', m: '<p>δ = hedef − tahmin = −0,965 − (−0,726) = <b>−0,240</b> (dört basamakla −0,2396).</p><p>Eksi: fonksiyon bu durum için biraz iyimserdi.</p>' },
-    { tur: 'Ağırlıklar', m: '<p>Her ağırlık Δw<sub>k</sub> = α δ φ<sub>k</sub>(s) kadar değişir:</p><p>18: 0,1 × (−0,240) × 0,820 = −0,0196 → <b>−0,556</b><br>14: × 0,388 = −0,0093 → −0,516<br>19: × 0,129 = −0,0031 → −0,052<br>17: × 0,096 = −0,0023 → −0,471</p>' },
-    { tur: 'Sonuç', m: '<p>Yeni <b>V̂(s) = −0,746</b>; değişim α δ Σ φ<sub>k</sub>² = 0,1 × (−0,240) × 0,854 = −0,0205.</p><p>Aynı adımda tablo 0\'dan −0,037\'ye indi. 6a\'nın değeri −0,835.</p>' }
+    { tur: 'Başlangıç', m: '<p>Bölüm 72\'deyiz. Kol <b>s = (0,337; 0,716)</b> durumundadır. s, durumdur: açı hatası 0,337 rad, hız 0,716 rad/sn. Bu durum kare (14, 8)\'e düşer. Kol bu kareye ilk kez gelir.</p><p>Fonksiyon bu durum için tahmini değeri hesaplar: V̂(s) = w · φ(s) = <b>−0,726</b>. V̂ (V şapka) tahmini değerdir, w ağırlık listesidir, φ(s) özellik listesidir. Tabloda aynı karede hâlâ 0 yazıyordu.</p>' },
+    { tur: 'φ(s)', m: '<p>s\'nin tümsek merkezlerine uzaklığı özellikleri verir. En yakın merkez 18 numaralı tümseğin merkezidir, (0,4; 0,67). Bu tümseğin özelliği <b>φ = 0,820</b>\'dir. İkinci en yakın merkez 14 numaralı tümseğindir; özelliği 0,388\'dir.</p><p>Tahmini değer V̂(s) = Σ w<sub>k</sub> φ<sub>k</sub> toplamıdır. En büyük dört terimin toplamı −0,440 − 0,197 − 0,006 − 0,045 = −0,688\'dir. Kalan 16 tümsek −0,038 katkı verir.</p>' },
+    { tur: 'Adım', m: '<p>Dengeli politika, torku 14 × açı hatası − 7 × hız formülüyle seçer. Burada tork = 14 × 0,337 − 7 × 0,716 = <b>−0,29</b>. Motor bu torku gürültüyle uygular. Kol <b>s′ = (0,265; 0,507)</b> durumuna varır. s′, adımdan sonraki durumdur.</p><p>Ödül, varılan durumun açı hatasının mutlak değerinin eksisidir: <b>R = −|0,265| = −0,265</b>.</p>' },
+    { tur: 'Hedef', m: '<p>Fonksiyon s′ için tahmini değeri hesaplar: <b>V̂(s′) = −0,778</b>.</p><p>Hedef = ödül + γ × V̂(s′) = −0,265 + 0,9 × (−0,778) = <b>−0,965</b>. γ (gama) indirim katsayısıdır; burada γ = 0,9.</p>' },
+    { tur: 'δ', m: '<p>Zamansal fark hatası δ (delta) = hedef − tahmin = −0,965 − (−0,726) = <b>−0,240</b>. Dört basamakla δ = −0,2396\'dır.</p><p>δ eksidir. Eksi δ, fonksiyonun bu durum için biraz iyimser olduğunu gösterir.</p>' },
+    { tur: 'Ağırlıklar', m: '<p>Her ağırlık Δw<sub>k</sub> = α × δ × φ<sub>k</sub>(s) kadar değişir. α (alfa) öğrenme oranıdır; burada α = 0,1.</p><p>18 numara: 0,1 × (−0,240) × 0,820 = −0,0196; yeni ağırlık <b>−0,556</b><br>14 numara: 0,1 × (−0,240) × 0,388 = −0,0093; yeni ağırlık −0,516<br>19 numara: 0,1 × (−0,240) × 0,129 = −0,0031; yeni ağırlık −0,052<br>17 numara: 0,1 × (−0,240) × 0,096 = −0,0023; yeni ağırlık −0,471</p>' },
+    { tur: 'Sonuç', m: '<p>Fonksiyon s için yeni değeri hesaplar: <b>V̂(s) = −0,746</b>. Değişim = α × δ × Σ φ<sub>k</sub>² = 0,1 × (−0,240) × 0,854 = −0,0205.</p><p>Tablo öğrenicisi aynı adımda kare (14, 8)\'i 0\'dan −0,037\'ye indirdi. Modelden hesaplanan doğru değer −0,835\'tir.</p>' }
   ]);
 
   cizimKur('c9b2', [
-    { tur: 'Bölüm 10, 30', m: '<p>İlk 300 ve 900 adım. Tablo: <b>0,774</b>, 0,760; çoğu kare hâlâ 0. 20 ağırlık: <b>0,631</b>, 0,487.</p>' },
-    { tur: 'Bölüm 100', m: '<p>3000 adım. Tablo 0,716; 20 ağırlık <b>0,257</b>.</p>' },
-    { tur: 'Bölüm 300', m: '<p>9000 adım. Tablo 0,632; 20 ağırlık <b>0,125</b>. Fonksiyon burada büyük ölçüde oturdu.</p>' },
-    { tur: 'Bölüm 1000', m: '<p>Tablo 0,423: artık her kare en az bir kez güncellendi, ama sayılar hâlâ yerine gidiyor. 20 ağırlık 0,086.</p>' },
-    { tur: 'Bölüm 3000, 5000', m: '<p>3000: tablo 0,146, 20 ağırlık 0,068. 5000: tablo <b>0,058</b>, 20 ağırlık <b>0,076</b>.</p><p>Eğriler kesişti: çok veride tablo öne geçti.</p>' },
-    { tur: 'Sınır', m: '<p>Turuncu kesikli çizgi: 20 tümsekle, ağırlıklar en iyi seçilse bile (en küçük kareler) varılabilecek en küçük fark, <b>0,029</b>.</p><p>Fonksiyon bu çizginin altına inemez; tablonun böyle bir çizgisi yok.</p>' }
+    { tur: 'Bölüm 10, 30', m: '<p>Bu adım ilk 300 ve ilk 900 adımı gösterir. Sayılar, doğru değer yüzeyinden kare başına ortalama farktır.</p><ul class="list-disc pl-5"><li>Tablonun farkı 10 bölümde <b>0,774</b>, 30 bölümde 0,760\'tır. Tablonun çoğu karesi hâlâ 0 değerindedir.</li><li>20 ağırlıklı fonksiyonun farkı 10 bölümde <b>0,631</b>, 30 bölümde 0,487\'dir.</li></ul>' },
+    { tur: 'Bölüm 100', m: '<p>100 bölüm 3000 adımdır. Tablonun farkı 0,716\'dır. 20 ağırlıklı fonksiyonun farkı <b>0,257</b>\'dir.</p>' },
+    { tur: 'Bölüm 300', m: '<p>300 bölüm 9000 adımdır. Tablonun farkı 0,632\'dir. 20 ağırlıklı fonksiyonun farkı <b>0,125</b>\'tir. Fonksiyonun yüzeyi bu noktada doğru değer yüzeyine büyük ölçüde oturdu.</p>' },
+    { tur: 'Bölüm 1000', m: '<p>Tablonun farkı 0,423\'tür. Bu noktada tablo her kareyi en az bir kez güncelledi. Buna rağmen tablonun sayıları hâlâ doğru değerlere doğru ilerliyor. 20 ağırlıklı fonksiyonun farkı 0,086\'dır.</p>' },
+    { tur: 'Bölüm 3000, 5000', m: '<ul class="list-disc pl-5"><li>3000 bölümde tablonun farkı 0,146, 20 ağırlıklı fonksiyonun farkı 0,068\'dir.</li><li>5000 bölümde tablonun farkı <b>0,058</b>, 20 ağırlıklı fonksiyonun farkı <b>0,076</b>\'dır.</li></ul><p>İki eğri kesişti. Çok veride tablo öne geçti.</p>' },
+    { tur: 'Sınır', m: '<p>Turuncu kesikli çizgi 20 tümseğin sınırını gösterir. Ağırlıklar en küçük kareler uyumuyla en iyi seçilse bile fark <b>0,029</b>\'un altına inmez.</p><p>20 ağırlıklı fonksiyon bu çizginin altına inemez. Tablonun böyle bir sınırı yoktur, çünkü tabloda her kare kendi sayısını tutar.</p>' }
   ]);
 
   cizimKur('c10a1', [
-    { tur: 'Yapı', m: '<p>Soldan sağa: <b>2 giriş</b> → 32 birimlik gizli katman → 32 birimlik gizli katman → <b>5 çıkış</b>. Her çizgi bir ağırlık; her birimin bir de yanlılığı var.</p><p>Toplam <b>1317</b> ayarlanan sayı.</p>' },
-    { tur: 'Giriş', m: '<p>Durum s = (0,326; 0,931), 7b\'deki s. Ölçeklenince giriş: 0,326 / 0,4 = <b>0,816</b> ve 0,931 / 2 = <b>0,465</b>.</p>' },
-    { tur: 'Açık birim', m: '<p>Birinci katmanın 22 numaralı birimi. Ağırlıkları 1,476 ve 1,441, yanlılığı 0,477:</p><p>z = 1,476 × 0,816 + 1,441 × 0,465 + 0,477 = 1,204 + 0,671 + 0,477 ≈ <b>2,35</b></p><p>z artı; ReLU onu aynen geçirir: çıkış 2,35.</p>' },
-    { tur: 'Kapalı birim', m: '<p>3 numaralı birim. Ağırlıkları −1,833 ve −2,145, yanlılığı −1,046:</p><p>z = −1,494 − 0,998 − 1,046 ≈ <b>−3,54</b></p><p>z eksi; ReLU(z) = max(0, z) = <b>0</b>. Bu birim bu durum için kapalı.</p>' },
-    { tur: 'Çıkış', m: '<p>Birinci katmanın 32 biriminden <b>12</b>\'si açık. Aynı hesap ikinci katmanda, sonra çıkışta tekrarlanır (çıkışta ReLU yok).</p><p>Beş Q: −0,443 · −0,404 · −0,196 · −0,244 · −0,214.</p>' },
-    { tur: 'Karar', m: '<p>En büyüğü <b>−0,196</b>, torku <b>0</b>. 8a\'daki "en uzun çubuğu oku" kararının aynısı; tek fark, çubuklar tablodan değil ağdan geliyor.</p><p>Bu, eğitimin 250. bölümündeki ağ; değerler henüz doğru değil.</p>' }
+    { tur: 'Yapı', m: '<p>Ağ soldan sağa dört katmandan oluşur: <b>2 giriş</b>, 32 birimlik birinci gizli katman, 32 birimlik ikinci gizli katman ve <b>5 çıkış</b>. Her çizgi bir ağırlığı gösterir. Her birimin bir de yanlılığı (bias) vardır.</p><p>Ağın ayarlanan sayılarının toplamı <b>1317</b>\'dir.</p>' },
+    { tur: 'Giriş', m: '<p>Durum s = (0,326; 0,931)\'dir. s\'nin ilk sayısı açı hatası (rad), ikinci sayısı hızdır (rad/sn). Ağ açı hatasını 0,4\'e, hızı 2\'ye böler.</p><ul class="list-disc pl-5"><li>Ölçeklenmiş açı hatası = 0,326 / 0,4 = <b>0,816</b>.</li><li>Ölçeklenmiş hız = 0,931 / 2 = <b>0,465</b>.</li></ul>' },
+    { tur: 'Açık birim', m: '<p>Bu adım, birinci katmanın 22 numaralı birimini gösterir. Birimin ağırlıkları 1,476 ve 1,441\'dir. Birimin yanlılığı 0,477\'dir.</p><p>z = 1,476 × 0,816 + 1,441 × 0,465 + 0,477 = 1,204 + 0,671 + 0,477 ≈ <b>2,35</b></p><p>z artıdır. ReLU, z\'yi değiştirmeden geçirir. Birimin çıkışı 2,35\'tir.</p>' },
+    { tur: 'Kapalı birim', m: '<p>Bu adım, birinci katmanın 3 numaralı birimini gösterir. Birimin ağırlıkları −1,833 ve −2,145\'tir. Birimin yanlılığı −1,046\'dır.</p><p>z = −1,833 × 0,816 − 2,145 × 0,465 − 1,046 = −1,494 − 0,998 − 1,046 ≈ <b>−3,54</b></p><p>z eksidir. ReLU(z) = max(0, z) = <b>0</b>. 3 numaralı birim bu durum için kapalıdır.</p>' },
+    { tur: 'Çıkış', m: '<p>Birinci katmanın 32 biriminden <b>12</b>\'si açıktır. Ağ aynı hesabı ikinci katmanda tekrarlar. Sonra ağ aynı hesabı çıkışta tekrarlar. Çıkış birimleri ReLU kullanmaz.</p><ul class="list-disc pl-5"><li>Q(s, −8) = −0,443</li><li>Q(s, −4) = −0,404</li><li>Q(s, 0) = −0,196</li><li>Q(s, +4) = −0,244</li><li>Q(s, +8) = −0,214</li></ul>' },
+    { tur: 'Karar', m: '<p>En büyük Q değeri <b>−0,196</b>\'dır. Bu değer tork <b>0</b>\'a aittir. Açgözlü politika, en büyük Q değerine sahip torku seçer. Q tablosu da aynı kuralla karar verir. Tek fark, Q değerlerinin tablodan değil ağdan gelmesidir.</p><p>Bu ağ, eğitimin 250. bölümündeki ağdır. Ağın değerleri henüz doğru değildir.</p>' }
   ]);
 
   cizimKur('c10a2', [
-    { tur: 'Başlangıç', m: '<p>Ağ s = (0,326; 0,931) için beş Q verir (üst satır). Ağ, ana koşunun 250. bölümdeki kopyası.</p>' },
-    { tur: 'Seçim', m: '<p>Açgözlü seçim satırın en büyüğü: <b>tork 0</b>, Q(s, 0) = −0,196.</p>' },
-    { tur: 'Adım', m: '<p>Motor 0 torkunu gürültüyle uygular. Kol <b>s′ = (0,213; 0,958)</b> durumuna varır; ödül <b>R = −0,213</b>.</p><p>Hedef ağ s′ için beş Q verir (alt satır); en büyüğü <b>−0,156</b>.</p>' },
-    { tur: 'Hedef', m: '<p>y = R + γ max Q⁻(s′, ·) = −0,213 + 0,9 × (−0,156) = <b>−0,353</b></p><p>8b\'deki hedefin aynısı.</p>' },
-    { tur: 'Kayıp', m: '<p>δ = y − Q(s, 0) = −0,353 − (−0,196) = <b>−0,156</b> (dört basamakla −0,1563).</p><p>Kayıp L = ½ δ² = <b>0,0122</b>. Tahmin hedeften yüksek; kaybı azaltmak için Q(s, 0) inmeli.</p>' },
-    { tur: 'İtme', m: '<p>w ← w − 0,01 × ∇L. Bütün 1317 ağırlık birer miktar değişti.</p><p>Q(s, 0): −0,196 → <b>−0,339</b>. Seçilmeyen dört Q da indi: −0,443 → −0,468, −0,404 → −0,432, −0,244 → −0,278, −0,214 → −0,242.</p>' },
-    { tur: 'Her yerde', m: '<p>Komşu durum (0,275; 0,833): Q(·, 0) −0,145 → <b>−0,277</b>.</p><p>Uzak durum (−0,275; −0,833): Q(·, 0) −0,157 → <b>−0,261</b>.</p><p>Tabloda (8b) bu adım yalnız tek hücreyi değiştirirdi.</p>' }
+    { tur: 'Başlangıç', m: '<p>Ağ, s = (0,326; 0,931) durumu için beş Q değeri verir. Üst satır bu beş değeri gösterir. Q(s, a), s durumunda a torkunu uygulamanın eylem değeridir. Ağ, ana koşunun 250. bölümdeki kopyasıdır.</p>' },
+    { tur: 'Seçim', m: '<p>Açgözlü politika satırın en büyük değerini seçer. Seçilen tork <b>0</b>\'dır. Bu torkun değeri Q(s, 0) = −0,196\'dır.</p>' },
+    { tur: 'Adım', m: '<p>Motor 0 torkunu gürültüyle uygular. Kol <b>s′ = (0,213; 0,958)</b> durumuna varır. s′, adımdan sonraki durumdur. Kol <b>R = −0,213</b> ödülünü alır. Ödül, açı hatasının mutlak değerinin eksisidir.</p><p>Hedef ağ s′ için beş Q değeri verir. Alt satır bu beş değeri gösterir. Bu beş değerin en büyüğü <b>−0,156</b>\'dır.</p>' },
+    { tur: 'Hedef', m: '<p>Hedef y = ödül + γ × s′ satırının en büyüğü = −0,213 + 0,9 × (−0,156) = <b>−0,353</b>. γ (gama) indirim katsayısıdır; burada γ = 0,9.</p><p>Bu formül, Q-öğrenmenin tablo hedefiyle aynıdır.</p>' },
+    { tur: 'Kayıp', m: '<p>Fark δ (delta) = y − Q(s, 0) = −0,353 − (−0,196) = <b>−0,156</b>. Dört basamakla δ = −0,1563\'tür.</p><p>Kayıp L = ½ δ² = <b>0,0122</b>. Tahmin hedeften yüksektir. Kaybı azaltmak için Q(s, 0) inmelidir.</p>' },
+    { tur: 'İtme', m: '<p>Ağ bir gradyan adımı atar: w ← w − 0,01 × ∇L. Burada 0,01 öğrenme oranı η\'dır (eta). Bütün 1317 ağırlık birer miktar değişti.</p><p>Q(s, 0) değeri −0,196\'dan <b>−0,339</b>\'a indi. Seçilmeyen dört Q değeri de indi:</p><ul class="list-disc pl-5"><li>Q(s, −8): −0,443\'ten −0,468\'e</li><li>Q(s, −4): −0,404\'ten −0,432\'ye</li><li>Q(s, +4): −0,244\'ten −0,278\'e</li><li>Q(s, +8): −0,214\'ten −0,242\'ye</li></ul>' },
+    { tur: 'Her yerde', m: '<p>Komşu durum (0,275; 0,833)\'te tork 0\'ın Q değeri −0,145\'ten <b>−0,277</b>\'ye indi.</p><p>Uzak durum (−0,275; −0,833)\'te tork 0\'ın Q değeri −0,157\'den <b>−0,261</b>\'e indi.</p><p>Q tablosunda bu adım yalnız tek hücreyi değiştirirdi.</p>' }
   ]);
 
   cizimKur('c10b1', [
-    { tur: 'Adım 0', m: '<p>İki sütunda aynı başlangıç: Q(s, 0) = −0,196, hedef y = −0,353. Fark −0,156.</p>' },
-    { tur: 'Adım 1', m: '<p>Bir gradyan adımı, η = 0,01. İki sütunda da Q −0,339\'a indi.</p><p>Sol: hedef de aynı ağdan okunuyor; s′\'nin Q\'ları da indiği için y <b>−0,466</b>\'ya kaydı. Sağ: donuk kopya değişmedi, y yine −0,353.</p>' },
-    { tur: 'Adım 2', m: '<p>Sol: Q −0,455, y −0,488; hedef yine kaçtı. Sağ: Q −0,351, hedefin hemen yanında.</p>' },
-    { tur: 'Adım 5', m: '<p>Sol: Q −0,494, y −0,495; ikisi birlikte bir yere oturdu. Sağ: Q = y = −0,353.</p>' },
-    { tur: 'Sonuç', m: '<p>Solda hedef <b>0,142</b> kaydı; Q, kovaladığı hedefi kendisi itti. Sağda hedef yerinde durdu.</p><p>Bu tek örnekte sol da sonunda oturdu. Eğitimde binlerce geçiş aynı ağırlıkları çeker; hedef ağ bu kaymaları 500 adımlık süre boyunca dondurur.</p>' }
+    { tur: 'Adım 0', m: '<p>İki sütun aynı değerlerle başlar. Q(s, 0) = −0,196\'dır. Hedef y = −0,353\'tür. Fark δ = y − Q(s, 0) = −0,156\'dır.</p>' },
+    { tur: 'Adım 1', m: '<p>Ağ bir gradyan adımı atar. Öğrenme oranı η (eta) = 0,01\'dir. İki sütunda da Q(s, 0) −0,339\'a indi.</p><p>Sol sütunda hedef de aynı ağdan okunur. Gradyan adımı s′ durumunun Q değerlerini de indirdi. Bu yüzden y <b>−0,466</b>\'ya kaydı.</p><p>Sağ sütunda hedef donuk kopyadan okunur. Donuk kopya değişmedi. Bu yüzden y yine −0,353\'tür.</p>' },
+    { tur: 'Adım 2', m: '<p>Sol sütunda Q(s, 0) = −0,455 ve y = −0,488\'dir. Hedef yine kaçtı.</p><p>Sağ sütunda Q(s, 0) = −0,351\'dir. Q, hedefin hemen yanındadır.</p>' },
+    { tur: 'Adım 5', m: '<p>Sol sütunda Q(s, 0) = −0,494 ve y = −0,495\'tir. Q ve hedef birlikte bir değerde durdu.</p><p>Sağ sütunda Q(s, 0) = y = −0,353\'tür.</p>' },
+    { tur: 'Sonuç', m: '<p>Sol sütunda hedef toplam <b>0,142</b> kaydı. Q, kovaladığı hedefi kendisi itti. Sağ sütunda hedef yerinde durdu.</p><p>Bu tek örnekte sol sütun da sonunda durdu. Eğitimde ise binlerce geçiş aynı ağırlıkları çeker. Hedef ağ, hedefi 500 adım boyunca dondurur. Böylece hedef ağ bu kaymaları önler.</p>' }
   ]);
 
   cizimKur('c10b2', [
-    { tur: 'Çaresiz', m: '<p>Son 32 ardışık adımla eğitim, hedef aynı ağdan: ortalama <b>166,4</b> kare; 5 tohum 154 ile 181 arası.</p>' },
-    { tur: 'Yalnız tekrar', m: '<p>Bellekten rastgele 32 geçiş, hedef aynı ağdan: <b>180,0</b>; 178 ile 181 arası. En yüksek ve en dar.</p>' },
-    { tur: 'Yalnız hedef ağ', m: '<p>Ardışık yığın, hedef donuk kopyadan: <b>165,4</b>; 146 ile 177 arası. Bu benzetimde hedef ağ tek başına yardım etmedi.</p>' },
-    { tur: 'İki çare', m: '<p>İkisi birden: <b>177,2</b>; 167 ile 182 arası. Çaresizden ortalamada 11 kare yukarıda, dağılım daha dar.</p>' },
-    { tur: 'Başta', m: '<p>Halkalar 250. bölümün ortalaması: çaresiz 146,2 · tekrar 131,2 · hedef ağ 148,6 · ikisi 132,0.</p><p>Başta sıralama tersine: deneyim tekrarlı düzenler daha yavaş başladı, sonra öne geçti.</p>' }
+    { tur: 'Çaresiz', m: '<p>Çaresiz düzende ağ son 32 ardışık adımla eğitilir. Hedef, güncellenen ağın kendisinden okunur. Ağ ortalama <b>166,4</b> karede model politikasıyla aynı torku seçer. 5 tohumun sonuçları 154 ile 181 arasındadır.</p>' },
+    { tur: 'Yalnız tekrar', m: '<p>Bu düzende ağ bellekten rastgele 32 geçişle eğitilir. Hedef, güncellenen ağın kendisinden okunur. Ortalama <b>180,0</b> karedir. 5 tohumun sonuçları 178 ile 181 arasındadır. Bu düzenin ortalaması en yüksektir. Bu düzenin aralığı en dardır.</p>' },
+    { tur: 'Yalnız hedef ağ', m: '<p>Bu düzende ağ ardışık bir yığınla eğitilir. Hedef, donuk kopyadan okunur. Ortalama <b>165,4</b> karedir. 5 tohumun sonuçları 146 ile 177 arasındadır. Bu benzetimde hedef ağ tek başına sonucu iyileştirmedi.</p>' },
+    { tur: 'İki çare', m: '<p>Bu düzende iki çare birlikte kullanılır. Ortalama <b>177,2</b> karedir. 5 tohumun sonuçları 167 ile 182 arasındadır. Bu düzen, çaresiz düzenden ortalamada 11 kare yukarıdadır. Bu düzenin dağılımı da çaresiz düzeninkinden daha dardır.</p>' },
+    { tur: 'Başta', m: '<p>Halkalar 250. bölümdeki ortalamayı gösterir:</p><ul class="list-disc pl-5"><li>Çaresiz düzen: 146,2 kare</li><li>Yalnız deneyim tekrarı: 131,2 kare</li><li>Yalnız hedef ağ: 148,6 kare</li><li>İki çare: 132,0 kare</li></ul><p>Eğitimin başında sıralama terstir. Deneyim tekrarlı düzenler daha yavaş başladı. Bu düzenler sonra öne geçti.</p>' }
   ]);
 
 })();
 </script>
+<script src="rl-etkilesim-9.js"></script>
 <script src="rl-ortak.js"></script>
 </body>
 </html>

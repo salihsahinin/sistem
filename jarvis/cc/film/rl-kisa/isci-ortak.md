@@ -69,3 +69,21 @@ Sayfayı üreten işçi, Sokratik tutor için `cc/film/rl-kisa/sokrates/notlar/s
 ## Git
 
 Commit, push, dal işlemi yapma. Yalnız bu dizine ve `.lavish/rl-ders*` yollarına yaz.
+
+## Yazım kuralı: ASD-STE100 uyarlaması (Salih 2026-12-08; anlatım, çizim açıklaması, kontrol sorusu ve defter özeti dahil)
+
+Gerekçe: Salih geriye dönük kısaltma içeren ifadeleri anlamıyor; devrik ve sıkışık cümle anlama verimini düşürüyor. Bağlam için metin gerekirse uzar.
+
+1. Bir cümle tek fikir taşır; en çok 20 sözcük. Paragraf tek konu, en çok 6 cümle.
+2. Etken çatı, düz sözdizimi: özne başta, yüklem sonda. Devrik ya da eksiltili cümle yok.
+3. "Bu", "o", "öbürü" tek başına özne ya da nesne olmaz; ad yinelenir.
+4. Parça ya da sayfa numarasıyla geri atıf yok. Gereken kavramın adı ve bir cümlelik tanımı yerinde yeniden yazılır.
+5. Her simge geçtiği her parçada ilk kullanımda yeniden tanımlanır: ad, okunuş, ne olduğu, varsa değeri.
+6. Bir kavram için tek sözcük. İngilizce terim ilk geçişte parantez içinde.
+7. Parantez içi yan bilgi ayrı cümle olur. " · " ile dizilmiş sayılar madde listesi olur; her sayının neyi ölçtüğü yazılır.
+8. Hesap satırında her sayının adı yazılır (hedef = ödül + γ × yeni satırın en büyüğü = ...).
+9. Defter özeti de bu kuralla yazılır: fikir başına bir paragraf, paragraf başında kalın fikir adı; sayfa ya da parça başlığına bölünmez.
+
+## Etkileşimli deney (Salih 2026-12-08)
+
+Sol sütunda adım adım çizimin altına, Salih'in kendi eliyle değiştirdiği canlı bir deney kartı konur ("Deney NNx"). Benzetim tarayıcıda koşar ve `sim.py` denklemlerini kullanır. Kart sırası: ne gösterir, "Ne yaparsın", görsel ve denetimler, "Neye bakarsın" listesi, kaynak satırı. Metin sırası gelince `cizim-bag` kutusuyla deneye gönderir. Kalıp: `sayfa/rl-etkilesim-8.js` ve `rl-ders-2.html` içindeki `d8a-kutu`, `d8b-kutu`, `d8c-kutu`.

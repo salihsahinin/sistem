@@ -2,10 +2,10 @@
   "meta": {
     "sema": "akis-graf v1 (Karar 122)",
     "uretici": "durum graf",
-    "tarih": "2026-12-08",
+    "tarih": "2026-12-09",
     "alan": null,
-    "dugum_sayisi": 257,
-    "kenar_sayisi": 432,
+    "dugum_sayisi": 264,
+    "kenar_sayisi": 441,
     "not": "türetilmiş görünüm; kaynak ortak/durum-olay.jsonl; gövde deterministik"
   },
   "dugumler": [
@@ -682,6 +682,51 @@
         225,
         226
       ]
+    },
+    {
+      "id": "seans:2026-12-08-jarvis",
+      "tur": "seans",
+      "alan": "jarvis",
+      "etiket": "2026-12-08-jarvis",
+      "ac_ts": "2026-12-08T15:33:04Z",
+      "kapat_ts": "2026-12-08T23:56:45Z",
+      "hedef": "Pekiştirmeli öğrenme dersine Sayfa 8 (Q-learning) 8b devam parçasından devam; konu anlatımı ASD-STE100 biçiminde yeniden yazılır (Salih beyanı 2026-12-08).",
+      "hedef_tutuldu": true,
+      "kayit": "jarvis/raporlar/seans/seans-teslim-2026-12-09-rl-ste-deney.json",
+      "ortuk": false,
+      "dokunulan": [
+        226,
+        227,
+        228,
+        229,
+        230
+      ]
+    },
+    {
+      "id": "seans:2026-12-08-jarvis-2",
+      "tur": "seans",
+      "alan": "jarvis",
+      "etiket": "2026-12-08-jarvis-2",
+      "ac_ts": "2026-12-08T15:43:34Z",
+      "kapat_ts": "2026-12-08T23:57:43Z",
+      "hedef": "Genel amaçlı CV (data + finans + AI eng.) .tex olarak yeniden yazılır; Projects bölümü depodaki ürünlerle güncellenir (Salih beyanı, seans 2026-12-08-jarvis-2).",
+      "hedef_tutuldu": true,
+      "kayit": "jarvis/raporlar/seans/seans-teslim-2026-12-09-cv-tez-ekip.json",
+      "ortuk": false,
+      "dokunulan": []
+    },
+    {
+      "id": "seans:2026-12-08-jarvis-3",
+      "tur": "seans",
+      "alan": "jarvis",
+      "etiket": "2026-12-08-jarvis-3",
+      "ac_ts": "2026-12-08T17:37:37Z",
+      "kapat_ts": null,
+      "hedef": "Arkadaş için computational optimization sınav çalışma sayfası: 7 konu, klipli, tek dosya HTML (Salih beyanı 2026-12-08; paralel oturum)",
+      "hedef_tutuldu": null,
+      "kayit": null,
+      "ortuk": false,
+      "dokunulan": []
     },
     {
       "id": "is:1",
@@ -4048,14 +4093,75 @@
       "id": "is:226",
       "tur": "is",
       "alan": "jarvis",
-      "durum": "acik",
+      "durum": "tamam",
       "etiket": "Salih pekiştirmeli öğrenme dersinde 8b devam parçasında; kalan: 8b devam, Sayfa 5-8 defter özeti, Sayfa 9-10",
       "sonraki_eylem": "Lavish ve tutor aktarıcısı açılır; Salih panelden sürdürür",
       "acilis_ts": "2026-12-08T12:53:48Z",
+      "al_ts": "2026-12-08T23:56:10Z",
+      "bitir_ts": "2026-12-08T23:56:10Z",
+      "oturumlar": [
+        "2026-12-02-jarvis",
+        "2026-12-08-jarvis"
+      ],
+      "sirada": false
+    },
+    {
+      "id": "is:227",
+      "tur": "is",
+      "alan": "jarvis",
+      "durum": "acik",
+      "etiket": "Pekiştirmeli öğrenme dersi: Sayfa 10 için etkileşimli deneyler (sinir ağıyla Q); Sayfa 8 deneyindeki küçük sayı farkının (−1,44 / −1,45) sebebi",
+      "sonraki_eylem": "Salih isteyince rl-etkilesim-9.js kalıbıyla rl-etkilesim-10.js yazılır",
+      "acilis_ts": "2026-12-08T23:56:06Z",
       "al_ts": null,
       "bitir_ts": null,
       "oturumlar": [
-        "2026-12-02-jarvis"
+        "2026-12-08-jarvis"
+      ],
+      "sirada": true
+    },
+    {
+      "id": "is:228",
+      "tur": "is",
+      "alan": "jarvis",
+      "durum": "acik",
+      "etiket": "Tez katkısı tartışması: makale taramasındaki aday katkılar (K1-K7) kitin eyleyici türüne göre elenir",
+      "sonraki_eylem": "Salih kitin eyleyici türünü söyler (tork ya da akım kontrolü mü, yalnız konum servosu mu); sonra adaylar elenir",
+      "acilis_ts": "2026-12-08T23:56:06Z",
+      "al_ts": null,
+      "bitir_ts": null,
+      "oturumlar": [
+        "2026-12-08-jarvis"
+      ],
+      "sirada": true
+    },
+    {
+      "id": "is:229",
+      "tur": "is",
+      "alan": "jarvis",
+      "durum": "acik",
+      "etiket": "İş başvuruları: 2026-12-09 08:00 planlı 48 e-postanın gönderimi doğrulanır; günlük başvuru turları kayıt dosyasıyla sürer",
+      "sonraki_eylem": "Gmail Gönderilmiş klasörüne ve geri dönen iletilere bakılır; veri/is-basvuru/basvurular.csv durum sütunu güncellenir",
+      "acilis_ts": "2026-12-08T23:56:06Z",
+      "al_ts": null,
+      "bitir_ts": null,
+      "oturumlar": [
+        "2026-12-08-jarvis"
+      ],
+      "sirada": true
+    },
+    {
+      "id": "is:230",
+      "tur": "is",
+      "alan": "jarvis",
+      "durum": "acik",
+      "etiket": "Salih pekiştirmeli öğrenme dersinde Sayfa 9a parçasında; kalan: 9a, 9b, 9b devam, Sayfa 10",
+      "sonraki_eylem": "Lavish ile rl-ders-3.html açılır ve panel dinlemesi başlatılır; Salih panelden sürdürür",
+      "acilis_ts": "2026-12-08T23:56:10Z",
+      "al_ts": null,
+      "bitir_ts": null,
+      "oturumlar": [
+        "2026-12-08-jarvis"
       ],
       "sirada": true
     },
@@ -5779,6 +5885,11 @@
     },
     {
       "k": "seans:2026-12-02-jarvis",
+      "h": "seans:2026-12-08-jarvis",
+      "tur": "sonra"
+    },
+    {
+      "k": "seans:2026-12-02-jarvis",
       "h": "is:224",
       "tur": "acti"
     },
@@ -5796,6 +5907,41 @@
       "k": "seans:2026-12-02-jarvis",
       "h": "is:223",
       "tur": "bitirdi"
+    },
+    {
+      "k": "seans:2026-12-08-jarvis",
+      "h": "seans:2026-12-08-jarvis-2",
+      "tur": "sonra"
+    },
+    {
+      "k": "seans:2026-12-08-jarvis",
+      "h": "is:227",
+      "tur": "acti"
+    },
+    {
+      "k": "seans:2026-12-08-jarvis",
+      "h": "is:228",
+      "tur": "acti"
+    },
+    {
+      "k": "seans:2026-12-08-jarvis",
+      "h": "is:229",
+      "tur": "acti"
+    },
+    {
+      "k": "seans:2026-12-08-jarvis",
+      "h": "is:230",
+      "tur": "acti"
+    },
+    {
+      "k": "seans:2026-12-08-jarvis",
+      "h": "is:226",
+      "tur": "bitirdi"
+    },
+    {
+      "k": "seans:2026-12-08-jarvis-2",
+      "h": "seans:2026-12-08-jarvis-3",
+      "tur": "sonra"
     },
     {
       "k": "is:1",
@@ -6260,6 +6406,11 @@
     {
       "k": "is:223",
       "h": "is:224",
+      "tur": "girdi"
+    },
+    {
+      "k": "is:226",
+      "h": "is:230",
       "tur": "girdi"
     }
   ]

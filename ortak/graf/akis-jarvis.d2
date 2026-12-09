@@ -1,4 +1,4 @@
-# akış grafı · üretici: durum graf · tarih 2026-12-08 · kaynak ortak/durum-olay.jsonl · render: d2 --layout=elk <bu dosya> <çıktı.svg>
+# akış grafı · üretici: durum graf · tarih 2026-12-09 · kaynak ortak/durum-olay.jsonl · render: d2 --layout=elk <bu dosya> <çıktı.svg>
 direction: right
 classes: {
   acik: {style.fill: "#fff3bf"; style.stroke: "#f08c00"}
@@ -48,6 +48,9 @@ jarvis: {
   seans_2026_11_30_jarvis: {label: "seans 2026-11-30-jarvis\n2026-11-30\nhedef: Pekiştirmeli öğrenme dersine Sayfa 5'ten (klip 5a) devam (Sa… ✓"; class: seans}
   seans_2026_12_01_jarvis: {label: "seans 2026-12-01-jarvis\n2026-12-02\nhedef: Hedef beyan edilmedi (seans hedefsiz açıldı). Fiilî iş: peki… ✓"; class: seans}
   seans_2026_12_02_jarvis: {label: "seans 2026-12-02-jarvis\n2026-12-08\nhedef: Pekiştirmeli öğrenme dersinde Sayfa 7'den (7a parçası) devam… ✓"; class: seans}
+  seans_2026_12_08_jarvis: {label: "seans 2026-12-08-jarvis\n2026-12-08\nhedef: Pekiştirmeli öğrenme dersine Sayfa 8 (Q-learning) 8b devam p… ✓"; class: seans}
+  seans_2026_12_08_jarvis_2: {label: "seans 2026-12-08-jarvis-2\n2026-12-08\nhedef: Genel amaçlı CV (data + finans + AI eng.) .tex olarak yenide… ✓"; class: seans}
+  seans_2026_12_08_jarvis_3: {label: "seans 2026-12-08-jarvis-3\nAÇIK\nhedef: Arkadaş için computational optimization sınav çalışma sayfas…"; class: seans_acik}
   is1: {label: "#1 hook geçişi Rust'a"; class: [tamam]}
   is3: {label: "#3 Rust taşıma parti 2 (OMP)"; class: [tamam]}
   is4: {label: "#4 md→Lean kalan kural dosyaları"; class: [tamam]}
@@ -271,7 +274,11 @@ jarvis: {
   is223: {label: "#223 Pekiştirmeli öğrenme dersi: Sayfa 9-12 (klip, me…"; class: [tamam]}
   is224: {label: "#224 Pekiştirmeli öğrenme dersi: Sayfa 11-12 (politik…\nSalih isteyince işçi ajanla üret; emre geri atıf yasağı …"; class: [acik; sirada]}
   is225: {label: "#225 Antigravity harness eşlemesi: gerçek Antigravity…\nSalih Antigravity'de jarvis klasöründe yeni konuşmada 's…"; class: [acik; sirada]}
-  is226: {label: "#226 Salih pekiştirmeli öğrenme dersinde 8b devam par…\nLavish ve tutor aktarıcısı açılır; Salih panelden sürdür…"; class: [acik; sirada]}
+  is226: {label: "#226 Salih pekiştirmeli öğrenme dersinde 8b devam par…"; class: [tamam]}
+  is227: {label: "#227 Pekiştirmeli öğrenme dersi: Sayfa 10 için etkile…\nSalih isteyince rl-etkilesim-9.js kalıbıyla rl-etkilesim…"; class: [acik; sirada]}
+  is228: {label: "#228 Tez katkısı tartışması: makale taramasındaki ada…\nSalih kitin eyleyici türünü söyler (tork ya da akım kont…"; class: [acik; sirada]}
+  is229: {label: "#229 İş başvuruları: 2026-12-09 08:00 planlı 48 e-pos…\nGmail Gönderilmiş klasörüne ve geri dönen iletilere bakı…"; class: [acik; sirada]}
+  is230: {label: "#230 Salih pekiştirmeli öğrenme dersinde Sayfa 9a par…\nLavish ile rl-ders-3.html açılır ve panel dinlemesi başl…"; class: [acik; sirada]}
   is1 -> is11: girdi
   is4 -> is14: girdi
   is3 -> is17: girdi
@@ -365,6 +372,7 @@ jarvis: {
   is214 -> is220: girdi
   is220 -> is223: girdi
   is223 -> is224: girdi
+  is226 -> is230: girdi
   seans_jarvis_kapanis_10_14 -> seans_2026_10_25_jarvis: sonra {style.stroke: "#7048e8"; style.bold: true}
   seans_jarvis_kapanis_10_14 -> is1: açtı {style.stroke: "#7048e8"; style.stroke-dash: 2}
   seans_jarvis_kapanis_10_14 -> is3: açtı {style.stroke: "#7048e8"; style.stroke-dash: 2}
@@ -635,8 +643,16 @@ jarvis: {
   seans_2026_12_01_jarvis -> is222: açtı {style.stroke: "#7048e8"; style.stroke-dash: 2}
   seans_2026_12_01_jarvis -> is223: açtı {style.stroke: "#7048e8"; style.stroke-dash: 2}
   seans_2026_12_01_jarvis -> is220: bitirdi {style.stroke: "#2f9e44"; style.stroke-dash: 2}
+  seans_2026_12_02_jarvis -> seans_2026_12_08_jarvis: sonra {style.stroke: "#7048e8"; style.bold: true}
   seans_2026_12_02_jarvis -> is224: açtı {style.stroke: "#7048e8"; style.stroke-dash: 2}
   seans_2026_12_02_jarvis -> is225: açtı {style.stroke: "#7048e8"; style.stroke-dash: 2}
   seans_2026_12_02_jarvis -> is226: açtı {style.stroke: "#7048e8"; style.stroke-dash: 2}
   seans_2026_12_02_jarvis -> is223: bitirdi {style.stroke: "#2f9e44"; style.stroke-dash: 2}
+  seans_2026_12_08_jarvis -> seans_2026_12_08_jarvis_2: sonra {style.stroke: "#7048e8"; style.bold: true}
+  seans_2026_12_08_jarvis -> is227: açtı {style.stroke: "#7048e8"; style.stroke-dash: 2}
+  seans_2026_12_08_jarvis -> is228: açtı {style.stroke: "#7048e8"; style.stroke-dash: 2}
+  seans_2026_12_08_jarvis -> is229: açtı {style.stroke: "#7048e8"; style.stroke-dash: 2}
+  seans_2026_12_08_jarvis -> is230: açtı {style.stroke: "#7048e8"; style.stroke-dash: 2}
+  seans_2026_12_08_jarvis -> is226: bitirdi {style.stroke: "#2f9e44"; style.stroke-dash: 2}
+  seans_2026_12_08_jarvis_2 -> seans_2026_12_08_jarvis_3: sonra {style.stroke: "#7048e8"; style.bold: true}
 }

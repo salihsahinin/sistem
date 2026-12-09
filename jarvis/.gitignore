@@ -39,3 +39,6 @@ veri/erisim-eval.jsonl
 veri/anakronizm-denetim.jsonl
 veri/katman-olcum.jsonl
 graf/pointer-sistemi-v0-*
+# İş başvuru kaydı: kişisel veri, depoya girmez (Salih 2026-12-09)
+veri/is-basvuru/
+raporlar/2026-12/teknokent-firma-listesi-2026-12-08.md
