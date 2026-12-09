@@ -191,6 +191,25 @@ Commit tarafı: Temmuz 393 commit, ürün commit'i yaklaşık 0 `[?]`. Ağustos 
 
 P1-P5 ve P7 kanon değişikliğidir; senin imzanı ister. P6 yeni iştir.
 
+## 6b. Düzeltme (Salih itirazı, aynı gün): çözüm kaldırmak değil, niyeti gerçekleştirmek
+
+Bölüm 6'daki paket mekanizmanın kullanılmamasını niyetin geçersizliği saydı. Bu yanlış. Niyet ile mekanizma ayrı tartılır. Temmuz tüzüğündeki niyetlerin çoğu o gün "inşası sonra" diye ertelendi (m.11: "kapsam dışı: otomasyon, canlı ajan"); bugünkü araçlarla yapılabilir.
+
+Bu depodaki kanıt: bir yetenek ajanın araç listesine girince kullanılıyor. Oda modu MCP aracı oldu, bir ayda 310 görev aldı. Arama betiği dosyada kaldı, 2 kez çağrıldı. Demek ki eksik olan yetenek değil, bağlantıdır.
+
+| Niyet (tüzük) | O gün neden olmadı | Bugün gerçekleştirme |
+|---|---|---|
+| Hafızadan adresle getirme (m.20, m.21) | Betik araç listesinde değil; doğruluk 0,49 | Arama MCP aracı olur (`hafiza_ara`); 100 soruluk mevcut eval hedef olur (0,49 → 0,80); korpus türetilmiş kopyalardan arındırılır |
+| Bilginin kendiliğinden damıtılması (m.34, m.30 LLM wiki) | Elle ritüel; unutuluyor | Zamanlanmış gece görevi: seans kayıtlarını okur, kalıcı olguyu `MEMORY.md` ve wiki'ye işler, sabah tek özet bırakır |
+| Jarvis kendi bakımını otomatik yapar (m.19, m.24, m.27) | Zamanlayıcı yoktu; gece tetiği hiç koşmadı | Zamanlanmış görev aracı bu oturumda var; başvuru e-postaları zaten böyle gidiyor. Kapanışı Stop hook'u yapar |
+| Kalıcı, uzmanlaşan ajanlar (m.30, m.44) | Dizin kuruldu, iş verilmedi | Ajan dizin değil oda kaydında rol olur; iş geldikçe çağrılır, hafızası rol dosyasında birikir |
+| Makinece denetlenen kural (Karar 113-114) | Derleyen yok | GitHub Actions: her push'ta `lake build` + `cargo test`. Lean o zaman gerçekten denetçi olur |
+| Tekrarlayan işten skill doğması (m.43) | Elle madencilik | Gece görevi dökümlerde tekrar eden komut kümelerini sayar, aday listesi sunar |
+| Ölçümün karara bağlanması (m.39, m.46) | Ölçüm koştu, bakan olmadı | Her ölçüme eşik + eylem; gece özeti yalnız eşiği aşanı yazar |
+| Yapan ≠ ölçen (m.40b) | Elle çağrı | Workflow hattında doğrulama aşaması varsayılan olur |
+
+Hâlâ kaldırılması önerilenler yalnız biçimdir, niyet değil: bayat kaynaktan metin basan hook satırları, okuyucusu olmayan türetilmiş CSV commit'leri, iş almamış ajan dizinleri (rol olarak yaşarlar).
+
 ## 7. Kaynaklar
 
 - Ölçüm betikleri ve ham özet: oturum geçici dizininde (`tara.py`, `analiz.py`, `analiz2.py`, `olay.jsonl`); kalıcı olması istenirse `jarvis/tools/` altına alınır.
