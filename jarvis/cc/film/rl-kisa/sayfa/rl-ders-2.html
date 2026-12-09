@@ -25,7 +25,7 @@
 
   <header class="flex flex-wrap items-center gap-3">
     <h1 class="text-xl font-semibold">Pekiştirmeli öğrenme: kısa film + anlatım</h1>
-    <span class="badge badge-primary">sayfa 5-6 / 12</span>
+    <span class="badge badge-primary">sayfa 5-6 / 12 · 6 parça</span>
     <span class="text-sm opacity-70">Örnek her yerde aynı: iki eklemli kol. Solda klip, sağda klibin anlatmadığı ayrıntı. Soru ve itiraz için sağdaki sohbet panelini ya da metni seçip not bırakmayı kullan.</span>
   </header>
 
@@ -110,30 +110,143 @@
     <div class="lg:col-span-3 space-y-2">
       <video controls preload="metadata" src="rl-ders-2/06a.mp4"></video>
       <p class="text-xs opacity-60">Klip 6a · 35 sn · kaynak <code>jarvis/cc/film/rl-kisa/bolum_06.py</code> (sınıf Bolum06a) · 16 × 12 ızgara, γ = 0,9, 40 süpürme</p>
+
+      <div class="card bg-base-100 shadow-md" id="sup-kutu">
+        <div class="card-body space-y-2" style="min-width:0">
+          <h3 class="font-bold">Tek karede süpürme, adım adım</h3>
+          <p class="text-xs opacity-60">Haritanın 3 × 2 karelik parçası, büyütülmüş. Yatay: açı hatası (rad). Dikey: hız (rad/sn). Turuncu çerçeve: güncellenen kare s. Yeşil nokta: varılan durum s′. Kare içindeki sayı: tablodaki V. Sayılar <code>sim.py</code> koşumundan (2026-11-30); sade benzetim, deneysel.</p>
+          <svg viewBox="0 0 440 235" style="width:100%;height:auto;max-width:640px" role="img" aria-label="Süpürme adımları">
+            <defs><marker id="sup-ok" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#16a34a"/></marker></defs>
+            <g font-family="inherit" font-size="11" fill="currentColor">
+              <text x="120" y="218" text-anchor="middle" opacity=".6">0,225</text>
+              <text x="240" y="218" text-anchor="middle" opacity=".6">0,275</text>
+              <text x="360" y="218" text-anchor="middle" opacity=".6">0,325</text>
+              <text x="240" y="232" text-anchor="middle" opacity=".6">açı hatası</text>
+              <text x="52" y="69" text-anchor="end" opacity=".6">0,83</text>
+              <text x="52" y="159" text-anchor="end" opacity=".6">0,50</text>
+              <text x="14" y="114" text-anchor="middle" opacity=".6" transform="rotate(-90 14 114)">hız</text>
+            </g>
+            <g stroke="currentColor" stroke-opacity=".35" fill="currentColor" fill-opacity=".04">
+              <rect x="60" y="20" width="120" height="90"/><rect x="180" y="20" width="120" height="90"/><rect x="300" y="20" width="120" height="90"/>
+              <rect x="60" y="110" width="120" height="90"/><rect x="180" y="110" width="120" height="90"/><rect x="300" y="110" width="120" height="90"/>
+            </g>
+            <g id="sup-komsu" stroke="#16a34a" stroke-width="2" fill="#16a34a" fill-opacity=".12" style="display:none">
+              <rect x="62" y="22" width="116" height="86"/><rect x="182" y="22" width="116" height="86"/>
+              <rect x="62" y="112" width="116" height="86"/><rect x="182" y="112" width="116" height="86"/>
+            </g>
+            <rect x="302" y="22" width="116" height="86" fill="none" stroke="#f97316" stroke-width="3"/>
+            <g font-size="17" font-weight="700" text-anchor="middle" fill="currentColor">
+              <text id="sup-v128" x="120" y="50">0</text><text id="sup-v138" x="240" y="50">0</text><text id="sup-vs" x="360" y="50" fill="#f97316">0</text>
+              <text id="sup-v127" x="120" y="185">0</text><text id="sup-v137" x="240" y="185">0</text><text x="360" y="185" opacity=".3">…</text>
+            </g>
+            <g id="sup-agir" font-size="10" text-anchor="middle" fill="#16a34a" style="display:none">
+              <text x="120" y="100">ağırlık 0,19</text><text x="240" y="100">ağırlık 0,09</text>
+              <text x="120" y="125">ağırlık 0,49</text><text x="240" y="125">ağırlık 0,23</text>
+            </g>
+            <circle cx="360" cy="65" r="4" fill="#f97316"/>
+            <text x="372" y="78" font-size="12" fill="#f97316">s</text>
+            <g id="sup-gecis" style="display:none">
+              <line x1="354" y1="67" x2="168" y2="143" stroke="#16a34a" stroke-width="2.5" marker-end="url(#sup-ok)"/>
+              <circle cx="159" cy="147" r="5" fill="#16a34a"/>
+              <text x="150" y="165" font-size="12" fill="#16a34a" text-anchor="end">s′</text>
+              <text id="sup-tork" x="270" y="92" font-size="11" fill="#16a34a" text-anchor="middle">tork −1,28</text>
+            </g>
+          </svg>
+          <div class="flex items-center gap-2 flex-wrap">
+            <button class="btn btn-sm" id="sup-geri">Geri</button>
+            <button class="btn btn-sm btn-primary" id="sup-ileri">İleri</button>
+            <span class="badge badge-outline" id="sup-sayac"></span>
+            <span class="badge badge-warning" id="sup-tur"></span>
+          </div>
+          <div id="sup-metin" class="space-y-1" style="min-height:9rem"></div>
+        </div>
+      </div>
     </div>
     <div class="lg:col-span-2 card bg-base-100 shadow-md">
       <div class="card-body anlatim space-y-3">
         <h2 class="card-title">6a · Politika değerlendirme (iterative policy evaluation)</h2>
-        <p><strong>Klibin söylediği tek şey:</strong> değer haritası, Bellman denklemini bütün karelere tekrar tekrar uygulayarak bulunabilir; hiçbir kareden sonuna kadar koşmak gerekmez.</p>
+        <p><strong>Klibin söylediği tek şey:</strong> değer haritası, Bellman denklemini bütün karelere tekrar tekrar uygulayarak bulunabilir. Hiçbir kareden sonuna kadar koşmak gerekmez.</p>
 
-        <div class="terim pl-3 space-y-1">
-          <p><strong>Güncelleme kuralı:</strong> V(s) ← R + γ V(s′), her kare için.</p>
-          <p><strong>Süpürme (sweep):</strong> kuralın bütün karelere birer kez uygulanması. Ok işareti "sağdaki sayıyı hesapla, soldakinin yerine yaz" demektir; eşitlik değil, atamadır.</p>
-          <p><strong>Dinamik programlama:</strong> büyük problemi (bütün gelecek) kendine benzeyen küçük parçalara (tek adım + kalan) bölüp parçaların cevabını tabloda saklayarak çözme yöntemi.</p>
+        <p><strong>Önce sorun.</strong> 5b'de bir karenin değerini bulmak için o kareden 200 adım koştuk ve ödülleri topladık. 192 kare var. Hepsi için ayrı ayrı 200 adım koşmak gerekir. Bu sayfa aynı haritayı koşu yapmadan bulur.</p>
+
+        <p><strong>Fikir.</strong> 5b'de şunu gördük: her karenin değeri, okunun vardığı yerin değerine bağlı. Yani kareler birbirine bağlı. O zaman şöyle yapabiliriz:</p>
+        <p>1. Bütün karelere bir başlangıç sayısı yaz. Biz 0 yazdık. Bu sayı yanlış; sorun değil.</p>
+        <p>2. Her kare için Bellman denkleminin sağ tarafını hesapla ve sonucu o kareye yaz.</p>
+        <p>3. 2. adımı tekrar et. Sayılar değişmeyince dur.</p>
+
+        <div class="terim pl-3 space-y-2">
+          <p><strong>Güncelleme kuralı:</strong> V(s) ← R + γ V(s′)</p>
+          <p><strong>Ok işareti (←)</strong> eşitlik değildir, atamadır. Anlamı: "sağdaki sayıyı hesapla, soldaki karenin eski sayısını sil, yerine bunu yaz".</p>
+          <p><strong>R:</strong> bu kareden politikanın torkuyla bir adım atınca alınan ödül. <strong>s′:</strong> o adımda varılan durum. <strong>V(s′):</strong> tabloda s′ için <em>şu an</em> yazan sayı.</p>
+          <p><strong>Süpürme (sweep):</strong> kuralın 192 karenin hepsine birer kez uygulanması. Bir süpürme = haritanın bir kez baştan sona yenilenmesi.</p>
         </div>
 
-        <p><strong>Klipte ne oldu?</strong> Başta bütün değerler 0; ödül hiç artı olmadığı için 0 en yüksek değerdir, harita baştan sona parlaktır. Birinci süpürmede her kare yalnız tek adımın ödülünü yazar (çerçeveli kare: −0,24; 5b'deki R). Her yeni süpürme bir adım daha uzağın ödülünü ekler; hedeften uzak kareler koyulaşır, hedefin çevresi parlak kalır. En büyük değişim 0,52'den başlayıp 40. süpürmede 0,0005'e iner.</p>
+        <p><strong>Tek karede nasıl işliyor?</strong> Klibin altındaki "Tek karede süpürme, adım adım" çizimi bunu sayılarla gösterir. Önce onu yürü, sonra buradan devam et.</p>
+
+        <p><strong>Klipte ne oldu?</strong></p>
+        <p>Başta bütün kareler 0. Ödül hiç artı olmadığı için 0, olabilecek en yüksek değerdir. Bu yüzden harita başta baştan sona parlaktır.</p>
+        <p>Birinci süpürmede komşular hâlâ 0 olduğu için her kare yalnız kendi tek adım ödülünü yazar. Çerçeveli karede bu −0,24'tür; 5b'deki R ile aynı sayı.</p>
+        <p>İkinci süpürmede her kare, komşusunun yazdığı tek adım ödülünü de görür. Böylece iki adımlık cezayı bilir. Üçüncüde üç adımlık.</p>
+        <p>Kural: <strong>her süpürme tablonun bildiği geleceği bir adım uzatır.</strong></p>
+        <p>Hedeften uzak kareler koyulaşır, çünkü oradan hedefe varana kadar çok adım ceza birikir. Hedefin çevresi parlak kalır.</p>
         <p class="text-xs opacity-60">Sayılar <code>sim.py</code> koşumundan (<code>iz_degerlendir</code>, 2026-11-30); sade benzetim, deneysel.</p>
 
-        <p><strong>Neden oturuyor?</strong> Her süpürmede haritadaki hata γ ile çarpılarak geri taşınır; γ 1'den küçük olduğu için hata her turda küçülür ve harita tek bir çözüme yaklaşır. Bu, ders kitaplarındaki daralma (contraction) sonucudur [?]. γ = 1 olsaydı bu güvence kalkardı.</p>
+        <p><strong>Neden bir yerde duruyor?</strong></p>
+        <p>Her süpürmenin eklediği yeni ceza bir γ daha ile çarpılmış gelir. 1. süpürmede eklenen 1 ile, 2. süpürmede eklenen 0,9 ile, 3. süpürmede eklenen 0,81 ile çarpılır. Bu, 5a'daki geometrik seridir.</p>
+        <p>γ 1'den küçük olduğu için eklenen pay her turda küçülür. Klipte bir süpürmedeki en büyük değişim 0,52 ile başlar, 40. süpürmede 0,0005'e iner.</p>
+        <p>Değişim sıfıra inince sağ taraf soldaki sayının aynısını verir. O an ok (←) eşitliğe (=) dönmüştür: tablo Bellman denklemini sağlıyor demektir.</p>
+        <p class="text-xs opacity-60">Ders kitaplarında bu sonucun adı daralma (contraction) [?]. γ = 1 olsaydı bu güvence kalkardı.</p>
 
-        <p><strong>Izgara bir yaklaşımdır.</strong> Gerçek durum süreklidir; bir adım çoğu zaman kare merkezine değil, karelerin arasına düşer. Klipteki hesap varılan noktanın değerini çevresindeki dört kare merkezinden ara değerle okur, ızgaradan taşan noktayı kenara kırpar. Bedeli ölçülebilir: oturmuş harita, koşuyla bulunan değerden ortalama 0,12, en çok 0,45 sapıyor (en büyük sapma kenarlarda). Çerçeveli kare −0,84'te oturdu; 5b'de koşuyla bulunan değer −0,74 idi. Kareleri küçültmek sapmayı azaltır, kare sayısını artırır.</p>
-
-        <p><strong>Varsayım: P biliniyor.</strong> Güncelleme "bu kareden bu torkla nereye varırım" sorusunun cevabını ister. Klipte bu cevabı benzetimin denklemi verdi; yani geçiş modeli P elimizdeydi ve kol hiç hareket ettirilmedi, yalnız hesap yapıldı. Dinamik programlama bir <em>planlama</em> yöntemidir: model üzerinde düşünür, deneyim toplamaz.</p>
-
-        <p><strong>Tezle bağ.</strong> Model tabanlı kontrol de aynı varsayımla başlar: kolun dinamik denklemi bilinir ve denetleyici o modelle ileriye bakarak hesaplanır. Fark ufukta ve tabloda: model tabanlı kestirimci kontrol her adımda kısa bir ufuk için yeniden en iyileme yapar, dinamik programlama bütün durumlar için değeri bir kez hesaplayıp saklar. İkisi de Bellman'ın aynı fikrine dayanır [?]. Pekiştirmeli öğrenmenin ayrıldığı yer, P bilinmediğinde aynı değerleri deneyimden kestirmesidir.</p>
+        <div class="terim pl-3 space-y-2">
+          <p><strong>Dinamik programlama (dynamic programming):</strong> bu yöntemin ailesinin adı. Büyük soruyu ("bütün gelecekte ne kadar ceza var") kendine benzeyen küçük parçalara böler ("bir adım + geri kalan"). Parçaların cevabını tabloda saklar. Aynı cevabı ikinci kez hesaplamaz.</p>
+        </div>
 
         <div class="alert alert-soft alert-info"><span><strong>Kontrol sorusu:</strong> birinci süpürmeden sonra çerçeveli karenin değeri −0,24 oldu. Bu sayı 5b'deki hangi sayıyla aynıdır ve güncelleme kuralına göre neden tam o sayı çıktı? Panele yaz.</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="parca grid-cols-1 lg:grid-cols-5 gap-4" data-ad="6a devam · ızgara ve model">
+    <div class="lg:col-span-3 space-y-2">
+      <video controls preload="metadata" src="rl-ders-2/06a.mp4"></video>
+      <p class="text-xs opacity-60">Klip 6a (aynı klip; bu parça yeni klip içermez, klibin iki varsayımını açar)</p>
+    </div>
+    <div class="lg:col-span-2 card bg-base-100 shadow-md">
+      <div class="card-body anlatim space-y-3">
+        <h2 class="card-title">6a devam · Izgara ve model: iki varsayım</h2>
+        <p><strong>Bu parçanın söylediği tek şey:</strong> 6a'daki hesap iki şeye yaslanıyor. Biri ızgara (bir yaklaşım), öbürü model (bir varsayım). İkisinin de bedeli var.</p>
+
+        <h3 class="font-bold">Varsayım 1: ızgara</h3>
+        <p>Kolun gerçek durumu süreklidir. Açı hatası 0,241 olabilir, 0,2412 olabilir; arada sonsuz değer var.</p>
+        <p>Tablo ise yalnız 192 kare merkezi için sayı tutar. Örnek: yatayda 0,225 ve 0,275 için sayı var, 0,241 için yok.</p>
+        <p>Bir adım çoğu zaman kare merkezine düşmez, karelerin arasına düşer. Çerçeveli karenin s′'si (hata 0,241; hız 0,593) dört kare merkezinin arasındaydı.</p>
+        <p><strong>Çözüm: ara değer.</strong> s′'nin değeri, çevresindeki dört kare merkezinin ağırlıklı ortalaması olarak okunur. Yakın merkez çok ağırlık alır, uzak merkez az. Çizimde gördüğün 0,49 · 0,23 · 0,19 · 0,09 ağırlıkları budur.</p>
+        <p><strong>Kenar.</strong> Adım ızgaranın dışına taşarsa nokta en yakın kenara çekilir. Dışarısı için sayı tutmuyoruz.</p>
+        <p><strong>Bedeli.</strong> Ara değer tam doğru değildir. Ölçtük:</p>
+        <p>Çerçeveli kare, süpürmeyle −0,84'te oturdu. Aynı karenin 5b'de koşuyla bulunan değeri −0,74 idi. Fark 0,10.</p>
+        <p>192 karenin tamamında ortalama fark 0,12, en büyük fark 0,45. En büyük fark kenarlarda, çünkü orada noktalar kenara çekiliyor.</p>
+        <p><strong>Alışveriş.</strong> Kareleri küçültürsen fark azalır, kare sayısı artar. Bu alışveriş 6b devam parçasında büyük bir soruna dönüşecek.</p>
+        <p class="text-xs opacity-60">Sayılar <code>sim.py</code> koşumundan (<code>iz_degerlendir</code>, <code>tek_getiri</code>, 2026-11-30); sade benzetim, deneysel.</p>
+
+        <h3 class="font-bold">Varsayım 2: model biliniyor</h3>
+        <p>Güncelleme her karede şunu sorar: "bu kareden bu torkla nereye varırım?" Yani s′ nedir.</p>
+        <p>Bu soruyu cevaplayan şeyin adı geçiş modeli, simgesi P (Sayfa 3b).</p>
+        <p>Klipte P elimizdeydi: benzetimin hareket denklemi. Çizimdeki yeşil oku o denklem çizdi.</p>
+        <p>Dikkat: bu hesap sırasında kol hiç hareket etmedi. Yalnız kâğıt üstünde "şuradan şu torkla şuraya varılır" diye hesap yapıldı.</p>
+        <div class="terim pl-3 space-y-2">
+          <p><strong>Planlama (planning):</strong> modele bakarak, deneme yapmadan hesaplama. Dinamik programlama bir planlama yöntemidir.</p>
+          <p><strong>Öğrenme (learning):</strong> model yokken, kolu gerçekten oynatıp yaşanan deneyimden kestirme. Pekiştirmeli öğrenmenin asıl konusu budur; Sayfa 7'de başlar.</p>
+        </div>
+
+        <h3 class="font-bold">Tezle bağ</h3>
+        <p>Tezdeki model tabanlı kontrol de Varsayım 2 ile başlar: kolun dinamik denklemi bilinir, denetleyici o denklemle ileriye bakar.</p>
+        <p>İki yöntemin farkı, ileriye ne kadar ve ne zaman baktıklarıdır:</p>
+        <p><strong>Model tabanlı kestirimci kontrol:</strong> her adımda, yalnız o anki durumdan, kısa bir ufuk (örneğin 10-20 adım) için en iyi tork dizisini yeniden hesaplar. Tablo tutmaz.</p>
+        <p><strong>Dinamik programlama:</strong> bütün durumlar için değeri önceden bir kez hesaplar ve tabloda saklar. Çalışırken yalnız tabloya bakar.</p>
+        <p>İkisi de aynı fikre dayanır: "bugünün en iyisi = bu adımın ödülü + yarının en iyisi" [?].</p>
+        <p>Pekiştirmeli öğrenme üçüncü yoldur: P bilinmediğinde aynı değerleri deneyimden kestirir.</p>
+
+        <div class="alert alert-soft alert-info"><span><strong>Kontrol sorusu:</strong> çerçeveli karenin değeri süpürmeyle −0,84, koşuyla −0,74 çıktı. İki sayının farklı olmasının sebebi bu parçadaki iki varsayımdan hangisidir? Tek cümleyle panele yaz.</span></div>
       </div>
     </div>
   </section>
@@ -146,27 +259,103 @@
     <div class="lg:col-span-2 card bg-base-100 shadow-md">
       <div class="card-body anlatim space-y-3">
         <h2 class="card-title">6b · Politika iyileştirme (policy improvement)</h2>
-        <p><strong>Klibin söylediği tek şey:</strong> değer haritası elindeyse daha iyi bir politika üretebilirsin: her karede, seni en yüksek "ödül + gama çarpı varılan değer" toplamına götüren torku seç.</p>
+        <p><strong>Klibin söylediği tek şey:</strong> değer haritası elindeyse daha iyi bir politika üretebilirsin. Her karede, seni en yüksek "ödül + gama çarpı varılan değer" toplamına götüren torku seç.</p>
 
-        <div class="terim pl-3 space-y-1">
-          <p><strong>Açgözlü seçim (greedy):</strong> π′(s) = argmax<sub>a</sub> [ R + γ V<sup>π</sup>(s′) ]. argmax: köşeli parantezi en büyük yapan a eylemi. π′: yeni politika.</p>
-          <p><strong>Politika iterasyonu (policy iteration):</strong> değerlendir (6a) → iyileştir (6b) → yeni politikayı değerlendir → … Politika değişmeyince dur.</p>
+        <p><strong>Nerede kaldık?</strong> 6a bir soruya cevap verdi: "bu politika ne kadar iyi?" Cevap değer haritasıydı. Ama politikayı değiştirmedi; dengeli politika aynen duruyor.</p>
+        <p><strong>Yeni soru:</strong> bu haritayı kullanarak daha iyi bir politika bulabilir miyiz?</p>
+
+        <p><strong>Fikir.</strong> Bir karede dur. Politikanın söylediği torku bir kenara bırak. Elindeki bütün torkları tek tek dene (kâğıt üstünde, modelle). Her biri için şunu hesapla:</p>
+        <p class="text-center"><strong>R + γ V(s′)</strong></p>
+        <p>Bu toplam şunu söyler: "bu torku şimdi bir kez uygularsam, sonrasında eski politikayla devam edersem, toplam ne kadar ceza yerim?"</p>
+        <p>En yüksek toplamı veren torku o karenin yeni kararı yap.</p>
+
+        <p><strong>Klipteki örnek kare.</strong> s = (hata 0,275; hız 0,17). Beş tork seçeneği var. Her satır bir deneme:</p>
+        <div class="overflow-x-auto">
+          <table class="table table-xs">
+            <thead><tr><th>tork</th><th>s′ (hata; hız)</th><th>R</th><th>V(s′)</th><th>R + 0,9 · V(s′)</th></tr></thead>
+            <tbody>
+              <tr><td>−8</td><td>0,317; −0,76</td><td>−0,32</td><td>−1,25</td><td>−1,45</td></tr>
+              <tr><td>−4</td><td>0,287; −0,31</td><td>−0,29</td><td>−0,98</td><td>−1,17</td></tr>
+              <tr><td>0</td><td>0,256; 0,15</td><td>−0,26</td><td>−0,80</td><td>−0,97</td></tr>
+              <tr><td>+4</td><td>0,226; 0,60</td><td>−0,23</td><td>−0,62</td><td>−0,78</td></tr>
+              <tr class="font-bold"><td>+8</td><td>0,195; 1,06</td><td>−0,20</td><td>−0,45</td><td>−0,60 (en yüksek)</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>Tabloyu oku: artı tork kolu hedefe doğru iter. Tork büyüdükçe varılan hata küçülür (0,317 → 0,195), R iyileşir, varılan yerin değeri de iyileşir. En yüksek toplam +8'de.</p>
+        <p>Eski politika bu karede +2,68 tork veriyordu; toplamı −0,84 idi. +8 ile −0,60. Yeni karar daha iyi.</p>
+        <p>V(s′) sütunu 6a'da oturmuş haritadan okundu (ara değerle). Yeni koşu yapılmadı.</p>
+
+        <div class="terim pl-3 space-y-2">
+          <p><strong>Açgözlü seçim (greedy):</strong> π′(s) = argmax<sub>a</sub> [ R + γ V<sup>π</sup>(s′) ]</p>
+          <p><strong>argmax<sub>a</sub>:</strong> "köşeli parantezin içini en büyük yapan a hangisi?" Sonucu bir sayı değil, bir eylemdir. Yukarıdaki tabloda max = −0,60, argmax = +8.</p>
+          <p><strong>π′ (pi üssü):</strong> yeni politika. <strong>V<sup>π</sup>:</strong> eski politikanın değer haritası (6a'da bulunan).</p>
+          <p><strong>Neden "açgözlü"?</strong> Yalnız bir adım ilerisine bakıp en iyi görüneni seçtiği için. Uzun vadeyi V(s′) zaten taşıyor.</p>
         </div>
 
-        <p><strong>Klipteki sayılar.</strong> Örnek karede (hata 0,275; hız 0,17) beş seçenek: tork −8 için −1,45; −4 için −1,17; 0 için −0,97; +4 için −0,78; +8 için −0,60. En yüksek olan +8 seçildi. Aynı seçim 192 karede yapıldı; 144 karede tork en uçta (±8) çıktı. Her zamanki başlangıçtan (hata 0,30 rad; hız 0) 200 adımlık getiri: eski politika −0,87, yeni politika −0,44. Yeni politika daha yüksek.</p>
+        <p><strong>Bütün haritada.</strong> Aynı seçim 192 karede yapıldı. Sonuç yeni bir politika haritası: her karede bir tork.</p>
+        <p>144 karede seçilen tork en uçta çıktı (+8 ya da −8).</p>
+        <p><strong>Gerçekten daha iyi mi?</strong> Her zamanki başlangıçtan (hata 0,30; hız 0) 200 adım koştuk:</p>
+        <p>Eski politika: getiri −0,87. Yeni politika: getiri <strong>−0,44</strong>. Ceza yarıya indi.</p>
         <p class="text-xs opacity-60">Sayılar <code>sim.py</code> koşumundan (<code>iz_acgozlu</code>, <code>tek_getiri</code>, 2026-11-30); sade benzetim, deneysel.</p>
 
-        <p><strong>Her yerde mi daha iyi?</strong> Hayır. 192 kare merkezinin 168'inde yeni politikanın getirisi daha yüksek, 24'ünde değil. Kuram, değer haritası tam doğruysa açgözlü politikanın hiçbir durumda eskisinden kötü olmayacağını söyler (politika iyileştirme teoremi [?]). Buradaki harita ızgara yaklaşımıdır (6a'daki sapma), tork seçenekleri de yalnız beş tanedir; güvence bu yüzden birebir taşınmıyor. Ayrıca yeni politika hedefe varınca tam durmuyor: beş seçenek arasında ince ayar olmadığı için +4, 0, −4 arasında gidip geliyor ve hata yaklaşık 0,03 rad içinde titriyor. Dengeli politika orada pürüzsüz duruyor.</p>
+        <div class="terim pl-3 space-y-2">
+          <p><strong>Politika iterasyonu (policy iteration):</strong> 6a ile 6b'yi sırayla tekrar etmek.</p>
+          <p>değerlendir (6a) → iyileştir (6b) → yeni politikayı değerlendir (6a) → yine iyileştir (6b) → …</p>
+          <p>Bir turda politika hiç değişmezse dur: daha iyisi bulunamıyor demektir.</p>
+        </div>
 
-        <p><strong>Yeni harita neye benziyor?</strong> Geniş yeşil ve kırmızı bloklar, arada ince bir geçiş şeridi: sınıra kadar tam güçle it, sınırı geçince tam güçle frenle. Ödül yalnız açı hatasını cezalandırdığı ve torkun bedeli olmadığı için en hızlı yaklaşan politika kazanıyor. Fiziksel kolda bu motoru ve dişliyi yorar; ödüle tork cezası eklemek haritayı yumuşatır. Ödül tasarımı sonucu belirler.</p>
-
-        <p><strong>Burada da P gerekli.</strong> "Bu tork beni hangi kareye götürür" sorusunu yine model cevapladı. Model yoksa V tek başına karar vermeye yetmez; bu yüzden ileride durum ile eylemi birlikte değerlendiren Q fonksiyonu gelecek.</p>
-
-        <p><strong>Izgara neden ölçeklenmez? (boyut laneti)</strong> Bu düzlem iki boyutlu ve 16 × 12 = 192 kare. İki eklemli kolun durumu dört sayıdır (iki açı, iki hız). Eksen başına 16 kare: 16<sup>4</sup> = 65 536 kare. Eksen başına 100 kare (yaklaşık 1,7° çözünürlük): 100<sup>4</sup> = 100 milyon kare; her süpürme hepsini dolaşır, her karede bütün tork çiftleri denenir. Altı eklemli bir kolda durum 12 boyutludur: eksen başına 20 kare bile 20<sup>12</sup>, yaklaşık 4 × 10<sup>15</sup> kare eder. Kare sayısı boyutla üstel büyür; buna boyut laneti (curse of dimensionality) denir.</p>
-
-        <p><strong>Çıkış yolu: fonksiyon yaklaşımı.</strong> Her kareye ayrı bir sayı saklamak yerine değeri, durumdan sayıya giden parametreli bir fonksiyonla (tezde: sinir ağı) temsil ederiz. Birkaç bin ağırlık bütün durum uzayını kaplar ve benzer durumlar birbirinden öğrenir. Tablo gider, yerine "V(s; ağırlıklar)" gelir; güncelleme kuralı aynı Bellman fikridir. İleriki sayfalardan birinin konusu budur.</p>
+        <p><strong>Burada da model gerekti.</strong> Tablodaki s′ sütununu model doldurdu: "bu tork beni nereye götürür". Model olmasaydı beş satırın hiçbiri yazılamazdı.</p>
 
         <div class="alert alert-soft alert-info"><span><strong>Kontrol sorusu:</strong> açgözlü seçimi yaparken değer haritasının yanında bir şeye daha ihtiyaç duyduk. O şey beş parçadan (S, A, P, R, γ) hangisidir ve elimizde olmasaydı seçimin hangi adımı yapılamazdı? Panele yaz.</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="parca grid-cols-1 lg:grid-cols-5 gap-4" data-ad="6b devam · sınırlar">
+    <div class="lg:col-span-3 space-y-2">
+      <video controls preload="metadata" src="rl-ders-2/06b.mp4"></video>
+      <p class="text-xs opacity-60">Klip 6b (aynı klip; bu parça yeni klip içermez, yöntemin üç sınırını açar)</p>
+    </div>
+    <div class="lg:col-span-2 card bg-base-100 shadow-md">
+      <div class="card-body anlatim space-y-3">
+        <h2 class="card-title">6b devam · Yöntemin sınırları</h2>
+        <p><strong>Bu parçanın söylediği tek şey:</strong> ızgara üstünde dinamik programlama küçük problemde çalışır. Üç yerde sınıra dayanır; her sınır ileriki bir sayfanın konusudur.</p>
+
+        <h3 class="font-bold">Sınır 1: yeni politika her yerde daha iyi değil</h3>
+        <p>192 kare merkezinin her birinden iki politikayla da koştuk. 168'inde yeni politika daha iyi. 24'ünde değil.</p>
+        <p><strong>Kuram ne der?</strong> Değer haritası tam doğruysa, açgözlü politika hiçbir durumda eskisinden kötü olmaz. Adı politika iyileştirme teoremi [?].</p>
+        <p><strong>Bizde neden tutmadı?</strong> İki sebep:</p>
+        <p>1. Haritamız tam doğru değil. Izgara yaklaşımı (6a devam: ortalama 0,12 sapma).</p>
+        <p>2. Yalnız beş tork var. Eski politika +2,68 gibi ara değerler verebiliyordu; yenisi veremiyor.</p>
+        <p><strong>Görünen sonuç.</strong> Yeni politika hedefe varınca tam duramıyor. İnce ayar torku olmadığı için +4, 0, −4 arasında gidip geliyor. Hata yaklaşık 0,03 rad içinde titriyor. Dengeli politika aynı yerde pürüzsüz duruyor.</p>
+
+        <h3 class="font-bold">Sınır 2: ödül ne derse o olur</h3>
+        <p><strong>Yeni harita neye benziyor?</strong> İki geniş blok: bir yanda hep +8, öbür yanda hep −8. Arada ince bir geçiş şeridi.</p>
+        <p>Anlamı: "sınıra kadar tam güçle it, sınırı geçince tam güçle frenle."</p>
+        <p><strong>Neden böyle çıktı?</strong> Ödülümüz yalnız açı hatasını cezalandırıyor: R = −|hata|. Torkun hiçbir bedeli yok. O zaman en hızlı yaklaşan kazanır; en hızlı yaklaşmak da hep tam güç demektir.</p>
+        <p><strong>Fiziksel kolda sorun.</strong> Sürekli tam güçle it-frenle motoru ve dişliyi yorar, kolu titretir.</p>
+        <p><strong>Çare.</strong> Ödüle tork cezası eklemek. Örnek: R = −|hata| − 0,01 × tork². O zaman büyük tork pahalı olur, harita yumuşar.</p>
+        <p>Ders: politika, ödülün istediğini yapar; senin kastettiğini değil. Ödül tasarımı sonucu belirler. Tezde ödülü sen yazacaksın.</p>
+
+        <h3 class="font-bold">Sınır 3: ızgara büyümez (boyut laneti)</h3>
+        <p>Buradaki düzlem iki boyutlu: hata ve hız. 16 × 12 = 192 kare. Kolay.</p>
+        <p><strong>İki eklemli kol</strong> (tezin kolu): durum dört sayıdır. İki açı, iki hız.</p>
+        <p>Eksen başına 16 kare alırsan: 16 × 16 × 16 × 16 = 16<sup>4</sup> = 65 536 kare.</p>
+        <p>Eksen başına 100 kare alırsan (yaklaşık 1,7° çözünürlük): 100<sup>4</sup> = 100 milyon kare. Her süpürme hepsini dolaşır. Her karede bütün tork çiftleri denenir.</p>
+        <p><strong>Altı eklemli kol:</strong> durum 12 sayıdır. Eksen başına yalnız 20 kare bile 20<sup>12</sup>, yaklaşık 4 × 10<sup>15</sup> kare eder.</p>
+        <div class="terim pl-3 space-y-2">
+          <p><strong>Boyut laneti (curse of dimensionality):</strong> kare sayısı, boyut sayısıyla üstel büyür. Her yeni boyut kare sayısını bir kez daha çarpar.</p>
+        </div>
+
+        <h3 class="font-bold">Çıkış yolu: fonksiyon yaklaşımı</h3>
+        <p>Tablo her kare için ayrı bir sayı saklar. Komşu kareler birbirinden habersizdir.</p>
+        <p>Onun yerine değeri bir fonksiyonla temsil ederiz: durum girer, sayı çıkar. Fonksiyonun ayar düğmeleri (parametreleri) vardır. Tezde bu fonksiyon bir sinir ağıdır; düğmeler ağırlıklardır.</p>
+        <p>Yazımı: V(s; ağırlıklar). "Ağırlıklar şu iken s durumunun değeri."</p>
+        <p><strong>Kazanç.</strong> Birkaç bin ağırlık bütün durum uzayını kaplar. Benzer durumlar aynı ağırlıkları paylaştığı için birbirinden öğrenir.</p>
+        <p>Güncelleme fikri değişmez: yine "R + γ V(s′)" hedeftir. Değişen, sayının tabloya yazılması yerine ağırlıkların o hedefe doğru biraz çevrilmesidir. İleriki bir sayfanın konusu.</p>
+
+        <div class="alert alert-soft alert-info"><span><strong>Kontrol sorusu:</strong> ödüle tork cezası eklersek (R = −|hata| − 0,01 × tork²) 6b'deki beş satırlık tabloda hangi sütun değişir ve +8'in seçilme ihtimali artar mı, azalır mı? Panele yaz.</span></div>
 
         <p><strong>Sıradaki sayfa:</strong> P bilinmiyorsa ne olur? Aynı değerleri modele bakmadan, yalnız kolun yaşadığı deneyimden kestirmenin yolu.</p>
       </div>
@@ -202,6 +391,51 @@
   document.getElementById('geri').addEventListener('click', function () { goster(simdi - 1); });
   document.getElementById('ileri').addEventListener('click', function () { goster(simdi + 1); });
   goster(0);
+})();
+</script>
+<script>
+(function () {
+  var g = function (id) { return document.getElementById(id); };
+  if (!g('sup-kutu')) return;
+  // v: [s, (12,7), (13,7), (12,8), (13,8)] tablo değerleri; ok: geçiş oku; km: komşu vurgusu
+  var adim = [
+    { tur: 'Başlangıç', v: ['0', '0', '0', '0', '0'], ok: 0, km: 0,
+      m: '<p><b>Tablo boş.</b> Bütün karelerde V = 0 yazıyor. Güncellenecek kare: <b>s = (hata 0,325; hız 0,83)</b>, turuncu çerçeve.</p><p>Kural: <b>V(s) ← R + γ · V(s′)</b>. Sağ tarafı hesaplamak için üç şey lazım: s′, R, V(s′). Sırayla bulacağız.</p>' },
+    { tur: 'Süpürme 1', v: ['0', '0', '0', '0', '0'], ok: 1, km: 0,
+      m: '<p><b>1. s′ nerede?</b> Politika bu karede <b>−1,28 tork</b> verir (hafif fren). Model bir adım ilerletir: <b>s′ = (hata 0,241; hız 0,593)</b>.</p><p>Okun yönü: sola (hata azaldı, kol hedefe yaklaştı) ve aşağı (hız düştü, fren). Kol gerçekten hareket etmedi; bu yalnız modelle yapılan hesap.</p>' },
+    { tur: 'Süpürme 1', v: ['0', '0', '0', '0', '0'], ok: 1, km: 0,
+      m: '<p><b>2. R kaç?</b> Ödül varılan durumun eksi mutlak hatası:</p><p><b>R = −|0,241| = −0,24</b></p><p>Bu sayı süpürmeden süpürmeye <b>değişmez</b>: ok hep aynı yere varır, ödül hep aynı.</p>' },
+    { tur: 'Süpürme 1', v: ['0', '0', '0', '0', '0'], ok: 1, km: 1,
+      m: '<p><b>3. V(s′) kaç?</b> s′ bir kare merkezine düşmedi; dört karenin arasında. Tabloda s′ için ayrı sayı yok, o yüzden dört komşunun <b>ağırlıklı ortalaması</b> alınır. Yakın olan kare daha çok ağırlık alır (ağırlıklar toplamı 1).</p><p>Şu an dört komşu da 0: <b>V(s′) = 0</b>.</p>' },
+    { tur: 'Süpürme 1 bitti', v: ['−0,24', '−0,17', '−0,22', '−0,15', '−0,20'], ok: 1, km: 0,
+      m: '<p><b>4. Yaz.</b> V(s) ← −0,24 + 0,9 × 0 = <b>−0,24</b></p><p>Aynı süpürmede öbür 191 kare de aynı işi yaptı: her biri kendi okunu, kendi ödülünü buldu ve yazdı. Komşuların yeni sayıları onların kendi tek adım ödülleri.</p><p>Tablo şu an yalnız <b>bir adım ilerisini</b> biliyor.</p>' },
+    { tur: 'Süpürme 2', v: ['−0,24', '−0,17', '−0,22', '−0,15', '−0,20'], ok: 1, km: 1,
+      m: '<p><b>Aynı kare, ikinci tur.</b> Ok aynı, R aynı (−0,24). Değişen tek şey: komşular artık dolu.</p><p>V(s′) = 0,49 × (−0,17) + 0,23 × (−0,22) + 0,19 × (−0,15) + 0,09 × (−0,20) = <b>−0,18</b></p>' },
+    { tur: 'Süpürme 2 bitti', v: ['−0,40', '−0,29', '−0,36', '−0,25', '−0,33'], ok: 1, km: 0,
+      m: '<p><b>Yaz.</b> V(s) ← −0,24 + 0,9 × (−0,18) = <b>−0,40</b></p><p>−0,24 kendi adımının cezası; 0,9 × (−0,18) komşulardan gelen, yani <b>ikinci adımın</b> cezası. Tablo artık iki adım ilerisini biliyor. Komşular da aynı anda kendi komşularından güncellendi.</p>' },
+    { tur: 'Süpürme 3', v: ['−0,40', '−0,29', '−0,36', '−0,25', '−0,33'], ok: 1, km: 1,
+      m: '<p><b>Üçüncü tur.</b> Yine aynı ok, aynı R.</p><p>V(s′) = 0,49 × (−0,29) + 0,23 × (−0,36) + 0,19 × (−0,25) + 0,09 × (−0,33) = <b>−0,30</b></p>' },
+    { tur: 'Süpürme 3 bitti', v: ['−0,51', '−0,37', '−0,46', '−0,32', '−0,42'], ok: 1, km: 0,
+      m: '<p><b>Yaz.</b> V(s) ← −0,24 + 0,9 × (−0,30) = <b>−0,51</b></p><p>Değişim küçülüyor: 0 → −0,24 (fark 0,24) → −0,40 (fark 0,16) → −0,51 (fark 0,11). Her tur bir adım daha uzağın cezası eklenir, ama o ceza bir γ daha yemiş olarak gelir.</p>' },
+    { tur: 'Süpürme 40', v: ['−0,84', '−0,64', '−0,77', '−0,57', '−0,70'], ok: 1, km: 1,
+      m: '<p><b>Oturdu.</b> Sıra: −0,24 · −0,40 · −0,51 · −0,59 · −0,64 · … · −0,74 (10. tur) · … · <b>−0,84</b> (40. tur).</p><p>Sağlama: V(s′) = −0,66 → −0,24 + 0,9 × (−0,66) = −0,84. Sağ taraf artık soldaki sayının aynısını veriyor; yazınca hiçbir şey değişmiyor. Bu, Bellman denkleminin (ok yerine eşitlik) sağlandığı andır.</p>' }
+  ];
+  var k = 0, kimlik = ['sup-vs', 'sup-v127', 'sup-v137', 'sup-v128', 'sup-v138'];
+  function ciz() {
+    var a = adim[k];
+    kimlik.forEach(function (id, i) { g(id).textContent = a.v[i]; });
+    g('sup-gecis').style.display = a.ok ? '' : 'none';
+    g('sup-komsu').style.display = a.km ? '' : 'none';
+    g('sup-agir').style.display = a.km ? '' : 'none';
+    g('sup-metin').innerHTML = a.m;
+    g('sup-sayac').textContent = (k + 1) + ' / ' + adim.length;
+    g('sup-tur').textContent = a.tur;
+    g('sup-geri').disabled = k === 0;
+    g('sup-ileri').disabled = k === adim.length - 1;
+  }
+  g('sup-geri').addEventListener('click', function () { if (k > 0) { k--; ciz(); } });
+  g('sup-ileri').addEventListener('click', function () { if (k < adim.length - 1) { k++; ciz(); } });
+  ciz();
 })();
 </script>
 </body>
