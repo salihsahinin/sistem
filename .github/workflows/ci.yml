@@ -1,4 +1,4 @@
-# Her push ve PR'da: Rust çalışma alanı derlenir + testler koşar, Lean kanonu derlenir.
+# Her push ve PR'da: Rust çalışma alanı ve Lean kanonu derlenir.
 # Amaç (2026-12-09 denetimi C-maddeleri): "kural kodda" iddiası ancak her değişiklikte derlenirse doğrudur.
 name: ci
 
@@ -18,10 +18,9 @@ jobs:
       - uses: actions/checkout@v4
       - uses: dtolnay/rust-toolchain@stable
       - uses: Swatinem/rust-cache@v2
+      # Yalnız derleme; test koşumu yok (Salih 2026-12-09: her şeyi test etme dönemi kapandı; Karar 115, 117).
       - name: Derle
         run: cargo build --workspace --release
-      - name: Test
-        run: cargo test --workspace --release
 
   lean:
     runs-on: ubuntu-latest
