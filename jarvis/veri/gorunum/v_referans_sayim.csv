@@ -1,11 +1,11 @@
 ref_turu,ref_deger,toplam,sicak,ilik,soguk,dosya_sayisi
-anahtar_terim,skill,9839,311,585,8943,722
+anahtar_terim,skill,9882,311,585,8986,726
 anahtar_terim,antitez,3956,29,167,3760,464
 anahtar_terim,sema,3944,135,332,3477,509
 anahtar_terim,hakem,3873,72,265,3536,498
 anahtar_terim,atlas,2924,34,255,2635,612
 anahtar_terim,kapsul,2361,67,193,2101,467
-anahtar_terim,celiski,2207,84,176,1947,519
+anahtar_terim,celiski,2209,84,176,1949,520
 etiket,D,2161,2,27,2132,143
 etiket,?,1876,16,40,1820,400
 v_no,V26,1784,18,151,1615,351
@@ -17,24 +17,24 @@ anahtar_terim,pipeline,1282,31,147,1104,303
 dosya_pointer,CLAUDE.md,1261,25,120,1116,362
 anahtar_terim,ana-sira,1199,42,138,1019,407
 anahtar_terim,tuzuk,1174,66,128,980,353
-anahtar_terim,workflow,1170,15,74,1081,300
+anahtar_terim,workflow,1174,15,74,1085,303
 anahtar_terim,pano,1145,38,91,1016,373
 anahtar_terim,damitma,961,52,107,802,298
 anahtar_terim,halusinasyon,862,42,43,777,176
 tuzuk_madde,m.40b,835,25,118,692,344
-anahtar_terim,staj,791,57,64,670,191
+anahtar_terim,staj,792,57,64,671,192
 tuzuk_madde,m.37,785,17,71,697,236
 anahtar_terim,cowork,750,37,84,629,197
 dosya_pointer,core/durum-kapsulu.md,657,4,11,642,133
 kart,K-010,654,6,75,573,215
 tuzuk_madde,m.41,639,9,33,597,266
 tuzuk_madde,m.8,590,41,86,463,317
+skill_adi,seans-acilis,559,10,15,534,147
 tuzuk_madde,m.16,553,31,87,435,261
-skill_adi,seans-acilis,550,10,15,525,144
-skill_adi,seans-kapanis,547,14,23,510,154
+skill_adi,seans-kapanis,552,14,23,515,156
 kart,K-009,545,10,39,496,173
 etiket,ARANAMADI,520,0,5,515,136
-tuzuk_madde,m.29,519,37,70,412,296
+tuzuk_madde,m.29,520,37,70,413,297
 etiket,X,518,1,4,513,109
 anahtar_terim,yan-oturum,513,10,43,460,287
 dosya_pointer,AGENTS.md,503,8,73,422,123
@@ -42,12 +42,12 @@ skill_adi,atlas-kosum,502,10,42,450,222
 dosya_pointer,kuyruk/senaryo-defteri.md,491,14,26,451,168
 tuzuk_madde,m.39,474,15,56,403,266
 anahtar_terim,gunaydin,462,48,63,351,144
-anahtar_terim,terminal,421,15,57,349,179
+anahtar_terim,terminal,422,15,57,350,180
 anahtar_terim,katman-2,405,12,61,332,191
 tarih,2026-09-18,405,4,19,382,51
+skill_adi,sokrates,394,45,11,338,41
 tuzuk_madde,m.43,374,21,50,303,117
 tarih,2026-08-26,373,0,33,340,31
-skill_adi,sokrates,369,45,11,313,38
 tuzuk_madde,m.31,365,21,29,315,174
 tarih,2026-09-09,331,6,20,305,88
 tarih,2026-08-29,301,5,22,274,98
@@ -60,7 +60,7 @@ tarih,2026-09-21,258,2,16,240,37
 tuzuk_madde,m.20,257,13,35,209,133
 tuzuk_madde,m.38,257,15,36,206,122
 skill_adi,gorev-emri-derleme,256,6,20,230,111
-anahtar_terim,seans basi,246,23,24,199,129
+anahtar_terim,seans basi,249,23,24,202,130
 tuzuk_madde,m.30,241,3,21,217,99
 dosya_pointer,tools/katman-hatti.py,232,0,7,225,79
 skill_adi,karar-modeli,229,10,17,202,115
@@ -89,9 +89,10 @@ dosya_pointer,KILAVUZ.md,159,1,16,142,71
 dosya_pointer,core/ajan-metodolojisi.md,153,4,13,136,65
 kart,K-015,152,3,17,132,65
 tuzuk_madde,m.35,152,5,13,134,83
+dosya_pointer,tools/hareket-tablo.py,151,0,0,151,87
+sha,d37de251d0e91747,151,0,0,151,13
 anahtar_terim,seans bitimi,150,7,11,132,84
 tarih,2026-10-29,150,9,1,140,25
-dosya_pointer,tools/hareket-tablo.py,149,0,0,149,85
 tuzuk_madde,m.34,147,6,18,123,67
 dosya_pointer,MEMORY.md,146,0,10,136,72
 tuzuk_madde,m.25,145,14,16,115,86
@@ -99,7 +100,6 @@ tarih,2026-11-11,143,1,15,127,17
 skill_adi,celiski-kapisi,141,5,8,128,67
 v_no,V25,137,2,11,124,54
 tarih,2026-10-14,135,1,7,127,10
-sha,d37de251d0e91747,132,0,0,132,10
 dosya_pointer,.claude/settings.json,131,0,4,127,63
 tuzuk_madde,m.13,130,1,9,120,55
 tarih,2026-09-15,129,6,16,107,39
@@ -121,7 +121,7 @@ skill_adi,karar-masasi,111,4,4,103,28
 tarih,2026-08-01,110,3,10,97,69
 tuzuk_madde,m.22,110,4,9,97,50
 tuzuk_madde,m.40,109,6,13,90,74
-dosya_pointer,veri/bronz/hareket-olay.jsonl,104,1,2,101,84
+dosya_pointer,veri/bronz/hareket-olay.jsonl,106,1,2,103,86
 dosya_pointer,README.md,103,1,10,92,49
 sha,563ea60e,101,0,0,101,7
 dosya_pointer,core/skill-uretim-semasi.md,99,7,13,79,47
@@ -143,7 +143,7 @@ kart,K-022,80,1,6,73,37
 tuzuk_madde,m.5,78,1,4,73,38
 tarih,2026-09-11,77,0,2,75,17
 tuzuk_madde,m.21,77,9,6,62,50
-dosya_pointer,tools/prompt-tablo.py,74,0,0,74,55
+dosya_pointer,tools/prompt-tablo.py,75,0,0,75,56
 kart,K-017,74,6,10,58,41
 v_no,V46,74,1,6,67,28
 v_no,V54,73,0,3,70,37
@@ -191,12 +191,12 @@ dosya_pointer,SCRIPTLER.md,53,1,7,45,27
 dosya_pointer,tools/paralel-kapi.py,53,0,1,52,31
 v_no,V64,53,0,7,46,25
 anahtar_terim,uyucam,52,5,13,34,23
+dosya_pointer,veri/bronz/prompt-olay.jsonl,52,0,1,51,52
 sha,53b92eed,52,0,0,52,4
 tuzuk_madde,m.7,52,8,7,37,31
 v_no,V20,52,3,1,48,47
 dosya_pointer,tools/anakronizm-denetim.py,51,0,7,44,16
 dosya_pointer,tools/pointer-graf.py,51,0,4,47,21
-dosya_pointer,veri/bronz/prompt-olay.jsonl,51,0,1,50,51
 sha,4c7939a1,51,0,0,51,3
 tarih,2026-07-12,51,7,13,31,28
 dosya_pointer,kosum-maliyeti.py,50,0,7,43,31
@@ -222,9 +222,9 @@ dosya_pointer,derece.py,46,1,2,43,37
 tarih,2026-07-10,46,8,10,28,23
 tarih,2026-07-19,46,7,11,28,22
 dosya_pointer,core/skill-tetikleme-semasi.md,45,3,4,38,26
+dosya_pointer,veri/sozlesme/prompt.json,45,0,0,45,45
 dosya_pointer,core/sablonlar/gorev-emri.md,44,1,3,40,35
 dosya_pointer,silver-saglik.py,44,0,2,42,25
-dosya_pointer,veri/sozlesme/prompt.json,44,0,0,44,44
 tuzuk_madde,m.18,44,3,4,37,29
 dosya_pointer,.claude/skills/halusinasyon-engelleyici/scripts/derece.py,43,3,0,40,18
 dosya_pointer,ambar-tablo.py,43,0,2,41,15
@@ -314,6 +314,7 @@ dosya_pointer,tools/erisim-kalibrasyon.py,31,0,2,29,11
 dosya_pointer,tools/paket-yonlendir.py,31,1,3,27,10
 sha,72eb3a58,31,0,0,31,4
 tarih,2026-08-25,31,0,3,28,6
+tarih,2026-11-30,31,0,0,31,4
 tuzuk_madde,m.23,31,6,4,21,24
 tuzuk_madde,m.27,31,0,4,27,16
 tuzuk_madde,m.3,31,0,2,29,15
@@ -351,6 +352,7 @@ dosya_pointer,stil.py,28,0,0,28,11
 dosya_pointer,tools/anahtar-cascade.py,28,5,1,22,10
 sha,6a0bab8a,28,0,0,28,4
 tarih,2026-08-20,28,1,3,24,18
+tarih,2026-11-29,28,0,0,28,6
 tuzuk_madde,m.30b,28,2,3,23,17
 v_no,V73,28,0,1,27,12
 dosya_pointer,.claude/hooks/pretool-core-tel.sh,27,0,1,26,21
@@ -362,6 +364,7 @@ dosya_pointer,gnhf-izle.py,27,0,0,27,12
 dosya_pointer,raporlar/2026-09-09-ib75-baglam-devri-ekip-lideri.md,27,0,0,27,9
 dosya_pointer,tools/tarama-plan.py,27,0,7,20,16
 sha,239c2df3,27,0,0,27,4
+tarih,2026-11-26,27,0,0,27,14
 tuzuk_madde,m.24,27,0,2,25,12
 v_no,V19,27,0,1,26,6
 v_no,V82,27,0,3,24,17
@@ -439,8 +442,9 @@ dosya_pointer,tools/kolon-olcum.py,21,0,3,18,14
 dosya_pointer,tools/obsidian-harita.py,21,0,3,18,12
 dosya_pointer,wiki/anakronizm-freni.md,21,2,4,15,16
 sha,2a11c9ee,21,0,0,21,5
+sha,31b8560c,21,0,0,21,3
+sha,d3e52f6a,21,0,0,21,2
 tarih,2026-09-16,21,0,2,19,14
-tarih,2026-11-26,21,0,0,21,13
 tuzuk_madde,md.0,21,0,1,20,10
 tuzuk_madde,md.22,21,7,3,11,17
 url,https://arxiv.org/html/2504.19413v1,21,0,0,21,6
@@ -587,6 +591,7 @@ dosya_pointer,kuyruk/gelen-2026-08-01-ai2ai-rapor-karari.md,14,0,1,13,12
 dosya_pointer,levha2.sh,14,0,0,14,1
 dosya_pointer,loop-dedektor.py,14,0,0,14,10
 dosya_pointer,ogrenme/guvenlik/ilerleme.md,14,0,0,14,2
+dosya_pointer,ortak/sablon/seans-teslim-girdi.json,14,2,1,11,13
 dosya_pointer,pretool-ajan-fren.sh,14,0,1,13,13
 dosya_pointer,private/tmp/claude-501/-Users-HasanSalihSahin-jarvis/0fa78c95-8e3c-4e7a-8f68-60b6d04f6a0c/scratchpad/soru-buyut.py,14,0,0,14,1
 dosya_pointer,raporlar/2026-08-02-masa-hazirlik-K2.md,14,0,0,14,10
@@ -621,7 +626,6 @@ dosya_pointer,iteration-N.jsonl,13,0,0,13,10
 dosya_pointer,kural-envanter.py,13,0,1,12,8
 dosya_pointer,kuyruk/m37-taslak-karar-modeli.md,13,1,0,12,11
 dosya_pointer,kuyruk/oneri-ingest-sema-v1.md,13,3,0,10,11
-dosya_pointer,ortak/sablon/seans-teslim-girdi.json,13,2,1,10,12
 dosya_pointer,raporlar/2026-08-03-masa-hazirlik-L8.md,13,0,0,13,7
 dosya_pointer,research-agent.md,13,0,2,11,12
 dosya_pointer,sub-agents.md,13,0,0,13,8
@@ -638,6 +642,7 @@ tarih,2025-08-19,13,0,0,13,3
 tarih,2026-04-22,13,0,0,13,2
 tarih,2026-06-12,13,1,0,12,9
 tarih,2026-11-03,13,0,0,13,7
+tarih,2026-12-02,13,0,0,13,5
 tuzuk_madde,m.36c,13,0,0,13,7
 tuzuk_madde,m.42e,13,1,4,8,9
 tuzuk_madde,md.40,13,0,2,11,9
@@ -742,6 +747,7 @@ dosya_pointer,kuyruk/sistem-monorepo-plani-2026-09-18.md,11,0,1,10,4
 dosya_pointer,kuyruk/taslak-f1/hook-dispatch.sh,11,0,1,10,4
 dosya_pointer,memory.md,11,0,0,11,3
 dosya_pointer,olcum-dortlu.py,11,0,1,10,10
+dosya_pointer,package.json,11,0,0,11,7
 dosya_pointer,pano-akis.py,11,0,0,11,8
 dosya_pointer,pointer-kayma.py,11,0,3,8,8
 dosya_pointer,raporlar/2026-07-26-antitez-hakemlik.md,11,0,0,11,11
@@ -785,6 +791,7 @@ dosya_pointer,01_uret.py,10,0,0,10,2
 dosya_pointer,05_agac_html.py,10,0,0,10,4
 dosya_pointer,DURUM.md,10,0,0,10,3
 dosya_pointer,ad-esitligi-denetim.py,10,0,1,9,8
+dosya_pointer,cc/film/rl-kisa/sokrates_yaz.py,10,0,0,10,2
 dosya_pointer,cc/pipeline-2026-08-21-arastirma-borclari.md,10,0,0,10,4
 dosya_pointer,cc/rapor-2026-07-30-10.md,10,0,1,9,8
 dosya_pointer,cc/rapor-2026-07-30-3.md,10,0,0,10,6
@@ -803,7 +810,6 @@ dosya_pointer,kuyruk/arsiv/senaryo-defteri-arsiv-2026-08-21.md,10,0,0,10,4
 dosya_pointer,log.md,10,0,4,6,4
 dosya_pointer,masa-uret.py,10,0,0,10,8
 dosya_pointer,ortak/SALIH-OZET.md,10,4,1,5,8
-dosya_pointer,package.json,10,0,0,10,6
 dosya_pointer,prompt-dosya.py,10,0,1,9,5
 dosya_pointer,raporlar/2026-08-29-ib43-kalibrasyon.md,10,0,0,10,1
 dosya_pointer,raporlar/2026-08-29-ib47-vektor-olcum-kolu.md,10,0,0,10,1
@@ -826,7 +832,6 @@ sha,5156f305,10,0,0,10,4
 sha,946791e,10,0,0,10,4
 tarih,2025-03-04,10,0,0,10,1
 tarih,2026-08-09,10,0,0,10,4
-tarih,2026-11-29,10,0,0,10,5
 tuzuk_madde,md.10,10,0,0,10,9
 tuzuk_madde,md.26,10,0,0,10,5
 tuzuk_madde,md.38,10,0,1,9,9
@@ -849,6 +854,7 @@ dosya_pointer,.claude/skills/lojik-ceviri/SKILL.md,9,0,0,9,4
 dosya_pointer,34_catboost_uc_katman_asof.py,9,0,0,9,2
 dosya_pointer,bayat-cekim.py,9,0,0,9,8
 dosya_pointer,cc/devir/devir-2026-09-09-opus-parti34.md,9,0,0,9,7
+dosya_pointer,cc/film/rl-kisa/isci-ortak.md,9,0,0,9,3
 dosya_pointer,cc/gorev-2026-08-15-9.md,9,0,3,6,3
 dosya_pointer,cc/gorev-2026-08-17-1.md,9,0,0,9,4
 dosya_pointer,cc/gorev-2026-08-18-3.md,9,0,3,6,5
@@ -881,6 +887,7 @@ dosya_pointer,raporlar/vardiya-teslim-2026-07-25-pc.md,9,0,0,9,1
 dosya_pointer,references/temeller.md,9,1,0,8,7
 dosya_pointer,run_loop.py,9,0,0,9,3
 dosya_pointer,senaryo-defteri.md,9,0,2,7,7
+dosya_pointer,sim.py,9,0,0,9,4
 dosya_pointer,sistem/AGENTS.md,9,0,0,9,3
 dosya_pointer,skill-esik.py,9,0,0,9,8
 dosya_pointer,sozluk.md,9,4,2,3,7
@@ -934,6 +941,8 @@ dosya_pointer,anahtar-cascade.py,8,0,0,8,4
 dosya_pointer,arsiv/README.md,8,0,3,5,7
 dosya_pointer,baglam-skill-aday.py,8,0,1,7,6
 dosya_pointer,bulgular-model-eksikleri.md,8,0,0,8,4
+dosya_pointer,cc/film/rl-kisa/sokrates-kural.md,8,0,0,8,2
+dosya_pointer,cc/film/rl-kisa/sokrates_bekle.py,8,0,0,8,2
 dosya_pointer,cc/gorev-2026-08-17-2.md,8,0,0,8,3
 dosya_pointer,cc/gorev-2026-08-17-4.md,8,0,0,8,4
 dosya_pointer,cc/gorev-2026-08-22-1.md,8,0,1,7,5
@@ -1088,7 +1097,6 @@ dosya_pointer,raporlar/2026-09/2026-09-18-perspektif-partisyonu.md,7,0,2,5,5
 dosya_pointer,raporlar/vardiya-teslim-2026-08-12-l8-mac.md,7,0,0,7,5
 dosya_pointer,sablonlar/ajan-iskelet/claude-ayar/settings.json,7,0,1,6,4
 dosya_pointer,silver-saglik-kalibrasyon.py,7,0,0,7,5
-dosya_pointer,sim.py,7,0,0,7,3
 dosya_pointer,slots.json,7,0,3,4,3
 dosya_pointer,tools/git-hooks/caps-say.py,7,0,0,7,5
 dosya_pointer,tools/testler/test_prompt_dosya.py,7,0,0,7,3
@@ -1106,6 +1114,7 @@ sha,11b49d44,7,0,0,7,3
 sha,2cfa2da,7,5,0,2,7
 sha,501b9a20,7,0,0,7,3
 sha,58c53788,7,0,0,7,3
+sha,871f051c,7,0,0,7,3
 sha,92fe23d93,7,0,0,7,2
 sha,a6eaa5f,7,0,1,6,3
 sha,c0298809,7,0,0,7,3
@@ -1372,6 +1381,7 @@ dosya_pointer,başlangıç/.claude/skills/staj-kapanis/SKILL.md,5,0,0,5,2
 dosya_pointer,başlangıç/CLAUDE.md,5,1,0,4,3
 dosya_pointer,başlangıç/gunluk/2026-08-12.md,5,0,0,5,4
 dosya_pointer,cc/devir-2026-09-02-opus-galeri-yaprak-doluluk.md,5,0,0,5,4
+dosya_pointer,cc/film/rl-kisa/sokrates/konusma.json,5,0,0,5,1
 dosya_pointer,cc/gelen/devir-2026-09-10-tur2.json,5,0,0,5,3
 dosya_pointer,cc/giden/tasarim-2026-09-16-tur3.md,5,0,0,5,3
 dosya_pointer,cc/gorev-2026-08-01-20.md,5,0,0,5,4
@@ -1514,11 +1524,12 @@ tarih,2026-06-26,5,0,0,5,3
 tarih,2026-06-29,5,0,0,5,5
 tarih,2026-07-02,5,0,3,2,3
 tarih,2026-09-12,5,0,0,5,3
-tarih,2026-11-30,5,0,0,5,2
 tuzuk_madde,m.113,5,0,0,5,1
 tuzuk_madde,md.36,5,0,0,5,4
 tuzuk_madde,md.39,5,0,0,5,4
 tuzuk_madde,md.86,5,0,0,5,2
+url,http://127.0.0.1:438,5,0,0,5,2
+url,http://127.0.0.1:876,5,0,0,5,2
 url,https://aclanthology.org/2024.findings-acl.212/,5,0,0,5,2
 url,https://aclanthology.org/2025.findings-emnlp.471.pdf,5,0,0,5,1
 url,https://alexgarcia.xyz/blog/2024/sqlite-vec-stable-release/index.html,5,0,0,5,1
@@ -1597,6 +1608,7 @@ v_no,V84,5,0,1,4,3
 v_no,V93,5,0,1,4,2
 v_no,V94,5,0,1,4,3
 wiki_link,feedback-anlatim-bicimi-dogrudan,5,0,0,5,5
+wiki_link,feedback-film-anlatim-katmanli-turetme,5,0,0,5,5
 wiki_link,feedback-gorsel-mekanizma-degil-metin-kutusu,5,0,0,5,5
 wiki_link,lavish,5,0,4,1,5
 dosya_pointer,.claude/agents/ekip-lideri.md,4,0,0,4,3
@@ -1826,6 +1838,7 @@ sha,9da948c,4,0,2,2,3
 sha,ab5f5b6,4,0,1,3,3
 sha,ab7f894,4,0,0,4,3
 sha,aecfcdc0,4,0,0,4,4
+sha,b8f7c8d0,4,0,0,4,1
 sha,b91a1f2b,4,0,0,4,4
 sha,d859990,4,0,0,4,2
 sha,e1308d0,4,0,1,3,3
@@ -1874,6 +1887,7 @@ tarih,2026-05-11,4,0,0,4,3
 tarih,2026-06-18,4,0,0,4,4
 tarih,2026-07-25,4,0,0,4,4
 tarih,2026-11-16,4,0,0,4,3
+tarih,2026-12-01,4,0,0,4,3
 tuzuk_madde,m.40a,4,2,0,2,4
 tuzuk_madde,m.46c,4,0,0,4,4
 tuzuk_madde,md.25,4,0,3,1,3
@@ -2027,7 +2041,7 @@ url,https://www.wikidata.org/wiki/Help:Property_constraints_portal,4,0,0,4,2
 url,https://xenaproject.wordpress.com/2026/07/20/human-mathematicians-are-being-outcounterexampled/,4,0,0,4,2
 v_no,V16,4,0,0,4,4
 v_no,V49,4,0,1,3,3
-wiki_link,feedback-film-anlatim-katmanli-turetme,4,0,0,4,4
+wiki_link,feedback-ders-tempo-tek-fikir,4,0,0,4,4
 wiki_link,feedback-urun-ayri-repo,4,0,0,4,4
 wiki_link,kokenler-karpathy-llm-wiki,4,0,4,0,4
 wiki_link,skill-katmanlari,4,0,0,4,3
@@ -2079,6 +2093,8 @@ dosya_pointer,bolum_15.py,3,0,0,3,1
 dosya_pointer,bolum_6.py,3,0,0,3,2
 dosya_pointer,bolum_99.py,3,0,0,3,2
 dosya_pointer,cc/film/finmat-v1/stil.py,3,0,0,3,2
+dosya_pointer,cc/film/rl-kisa/sokrates/cevap.md,3,0,0,3,1
+dosya_pointer,cc/film/rl-kisa/sokrates/harita.json,3,0,0,3,2
 dosya_pointer,cc/gelen/devir-2026-09-09-parti5-envanter.md,3,0,0,3,3
 dosya_pointer,cc/gelen/devir-2026-09-09-parti5.json,3,0,0,3,3
 dosya_pointer,cc/gelen/gorev-2026-09-10-tur2.md,3,0,0,3,3
@@ -2354,6 +2370,7 @@ sha,d676f3f,3,0,0,3,2
 sha,ebfcb9961cfa8c96,3,0,0,3,1
 sha,ee01976e,3,0,0,3,3
 sha,efb2c13,3,1,0,2,3
+sha,f111bda5,3,0,0,3,3
 sha,f5f4073,3,0,0,3,3
 tarih,2015-10-14,3,0,0,3,1
 tarih,2020-02-24,3,0,0,3,1
@@ -2413,7 +2430,6 @@ tuzuk_madde,m.19,3,0,0,3,3
 tuzuk_madde,m.32,3,0,0,3,3
 tuzuk_madde,m.46b,3,0,1,2,3
 tuzuk_madde,m.84,3,0,1,2,2
-url,http://127.0.0.1:876,3,0,0,3,1
 url,http://localhost:8933/agac-check.html,3,0,0,3,1
 url,http://www.cs.cmu.edu/~ggordon/likhachev-etal.anytime-dstar.pdf,3,0,0,3,1
 url,http://www.intlpress.com/site/pub/files/_fulltext/journals/cis/2005/0005/0004/CIS-2005-0005-0004-a001.pdf,3,0,0,3,1
@@ -2739,7 +2755,6 @@ wiki_link,T1,3,0,0,3,1
 wiki_link,T2,3,0,0,3,1
 wiki_link,feedback-claude-md-kisa-tut,3,0,0,3,3
 wiki_link,feedback-demo-ciktisini-her-iterasyonda-goster,3,0,0,3,3
-wiki_link,feedback-ders-tempo-tek-fikir,3,0,0,3,3
 wiki_link,feedback-gorsel-anlatim-atifli,3,0,0,3,3
 wiki_link,feedback-ogretim-iskeleti-ogren-sektor-basligi,3,0,0,3,3
 wiki_link,feedback-oturum-hedefini-salih-koyar,3,0,0,3,3
@@ -2882,7 +2897,6 @@ dosya_pointer,berry.sh,2,0,0,2,1
 dosya_pointer,bin/fm-watch.sh,2,0,0,2,2
 dosya_pointer,bolum4b.py,2,0,0,2,1
 dosya_pointer,bolum_0.py,2,0,0,2,1
-dosya_pointer,bolum_04.py,2,0,0,2,2
 dosya_pointer,bolum_07.py,2,0,0,2,1
 dosya_pointer,bolum_1.py,2,0,0,2,1
 dosya_pointer,bolum_11.py,2,0,0,2,1
@@ -2908,7 +2922,9 @@ dosya_pointer,cc/film/finmat-cikmis/yardim.py,2,0,0,2,1
 dosya_pointer,cc/film/finmat-v1/isci-ortak.md,2,0,0,2,1
 dosya_pointer,cc/film/finmat-v1/makbuz.json,2,0,0,2,1
 dosya_pointer,cc/film/finmat-v1/senaryo.md,2,0,0,2,1
-dosya_pointer,cc/film/rl-kisa/isci-ortak.md,2,0,0,2,1
+dosya_pointer,cc/film/rl-kisa/sokrates/notlar/sayfa-07-08.md,2,0,0,2,1
+dosya_pointer,cc/film/rl-kisa/sokrates/notlar/sayfa-NN-MM.md,2,0,0,2,2
+dosya_pointer,cc/film/rl-kisa/sokrates_sunucu.py,2,0,0,2,2
 dosya_pointer,cc/gelen/ders-J1.md,2,0,1,1,2
 dosya_pointer,cc/gelen/gorev-2026-09-18-tur4.md,2,0,0,2,2
 dosya_pointer,cc/gelen/gorev-2026-09-18-tur5.md,2,0,0,2,1
@@ -3082,6 +3098,7 @@ dosya_pointer,gunluk/2026-08-12.md,2,0,1,1,2
 dosya_pointer,gunluk/2026-08-13.md,2,0,0,2,2
 dosya_pointer,hakem-2026-09-17.md,2,0,0,2,1
 dosya_pointer,hareket-gunlugu-2026-09-09.md,2,0,0,2,2
+dosya_pointer,hooks.json,2,0,0,2,2
 dosya_pointer,hooks/hooks.json,2,0,0,2,2
 dosya_pointer,ib-39-atlas.json,2,0,0,2,2
 dosya_pointer,ib-a2-tatbikat.json,2,0,0,2,2
@@ -3252,6 +3269,7 @@ dosya_pointer,raporlar/seans-teslim-2026-09-09-galeri-trim-kumeleme-model.md,2,0
 dosya_pointer,raporlar/seans-teslim-2026-09-16-tur3-a1.md,2,0,0,2,1
 dosya_pointer,raporlar/seans/girdi/seans-teslim-girdi-2026-11-21-b.json,2,0,0,2,1
 dosya_pointer,raporlar/seans/girdi/seans-teslim-girdi-2026-11-26-finmat-cikmis.json,2,0,0,2,1
+dosya_pointer,raporlar/seans/girdi/seans-teslim-girdi-2026-12-02-rl-sayfa-7-8.json,2,0,0,2,1
 dosya_pointer,raporlar/seans/girdi/seans-teslim-girdi-YYYY-MM-DD.json,2,2,0,0,1
 dosya_pointer,raporlar/seans/seans-teslim-2026-08-17-seans8-atlas-uclusu.md,2,0,0,2,2
 dosya_pointer,raporlar/seans/seans-teslim-2026-08-30-icra-devam.md,2,0,1,1,2
@@ -3274,9 +3292,11 @@ dosya_pointer,raporlar/vardiya/vardiya-teslim-2026-08-01-anasira-gece.md,2,0,0,2
 dosya_pointer,references/defter-sablonu.md,2,1,0,1,2
 dosya_pointer,references/rapor-sablonu.md,2,1,0,1,2
 dosya_pointer,repos/herdrdev/herdr/contents/docs/next/CHANGELOG.md,2,0,0,2,1
+dosya_pointer,repos/janestreet/agent_skills/contents/socratic-tutor/SKILL.md,2,0,0,2,1
 dosya_pointer,response_validator.py,2,0,0,2,1
 dosya_pointer,results.json,2,0,0,2,1
 dosya_pointer,results/S01.md,2,0,1,1,2
+dosya_pointer,rules/harness.md,2,0,0,2,1
 dosya_pointer,sablonlar/skills/seans-acilis-alan.md,2,0,0,2,1
 dosya_pointer,scikit-multiflow/page_hinkley.py,2,0,0,2,1
 dosya_pointer,scratchpad/S4-A1-seritA.md,2,0,0,2,1
@@ -3397,7 +3417,6 @@ sha,2afc45a7,2,0,0,2,1
 sha,2e13dc4,2,0,0,2,2
 sha,3019e7f,2,0,0,2,2
 sha,315f787,2,0,0,2,1
-sha,31b8560c,2,0,0,2,2
 sha,37a0761,2,0,0,2,2
 sha,3905dfa71de2523b6b68ad64dd51f38930002e72,2,0,0,2,2
 sha,3acb735498a3,2,0,0,2,1
@@ -3430,7 +3449,6 @@ sha,7da3ac9,2,0,0,2,1
 sha,7fd039d,2,0,0,2,2
 sha,80ca7e31d03d7d6ca32ccf0dcba9467d,2,0,0,2,1
 sha,866dee8,2,0,0,2,2
-sha,871f051c,2,0,0,2,2
 sha,90bb53d,2,0,0,2,1
 sha,9265db61,2,0,0,2,2
 sha,938d0ba,2,0,0,2,2
@@ -3467,6 +3485,7 @@ sha,ba7628c,2,0,0,2,2
 sha,bc5b6307,2,0,0,2,1
 sha,bd14a7a,2,0,0,2,2
 sha,bf03c34,2,0,0,2,2
+sha,c41934f9506341c8,2,0,0,2,1
 sha,c48521a7,2,0,0,2,2
 sha,c4e4f71,2,0,0,2,2
 sha,c518bdfd,2,0,0,2,2
@@ -3475,6 +3494,7 @@ sha,c61eb05,2,0,0,2,2
 sha,c77dcac,2,0,0,2,2
 sha,c98914d,2,0,0,2,2
 sha,cb5edf6,2,0,0,2,1
+sha,cb78a953,2,0,0,2,2
 sha,cba858b,2,0,0,2,1
 sha,ccc3736,2,0,0,2,2
 sha,cdcdd80b878b1d48e5913db1af7d14b266be04e5,2,0,0,2,2
@@ -3574,7 +3594,7 @@ tuzuk_madde,m.30d,2,0,2,0,1
 tuzuk_madde,m.37b,2,0,0,2,2
 tuzuk_madde,md.2b,2,0,0,2,2
 tuzuk_madde,md.47,2,0,0,2,2
-url,http://127.0.0.1:438,2,0,0,2,1
+url,http://127.0.0.1:4387/session/c41934f9506341c8,2,0,0,2,1
 url,http://127.0.0.1:4387/session/ebfcb9961cfa8c96,2,0,0,2,1
 url,http://export.arxiv.org/api/query?id_list=2606.30689,2,0,0,2,1
 url,http://kwon.io/resource/papers/kwon_tvcg2016.pdf,2,0,0,2,2
@@ -4258,6 +4278,7 @@ wiki_link,…,2,0,0,2,2
 dosya_pointer,.../docs/install.ps1,1,0,0,1,1
 dosya_pointer,.../packages/plugin-api/README.md,1,0,0,1,1
 dosya_pointer,.../scratchpad/t.py,1,0,0,1,1
+dosya_pointer,.agents/hooks.json,1,0,0,1,1
 dosya_pointer,.agents/skills/reverse-engineer-anything/SKILL.md,1,0,0,1,1
 dosya_pointer,.claude/agent-memory/hakem/feedback-belirsiz-rubrik-birincil-okuma-duyarlilik.md,1,0,0,1,1
 dosya_pointer,.claude/agent-memory/hakem/feedback-fetch-ozetleyici-kurgu-bayragi.md,1,0,1,0,1
@@ -4302,6 +4323,7 @@ dosya_pointer,.claude/skills/e2e-testing/SKILL.md,1,0,0,1,1
 dosya_pointer,.claude/skills/karar-hatti/evals/evals.json,1,0,0,1,1
 dosya_pointer,.claude/skills/karar-modeli/references/defter-sablonu.md,1,0,0,1,1
 dosya_pointer,.claude/skills/skill-kapisi/references/tasarim-ilkeleri.md,1,0,1,0,1
+dosya_pointer,.claude/skills/socratic-tutor/SKILL.md,1,0,0,1,1
 dosya_pointer,.claude/skills/staj-acilis/SKILL.md,1,0,0,1,1
 dosya_pointer,.claude/stats-cache.json,1,0,0,1,1
 dosya_pointer,.github/copilot-instructions.md,1,0,0,1,1
@@ -4586,6 +4608,8 @@ dosya_pointer,bolum3b.py,1,0,0,1,1
 dosya_pointer,bolum4a.py,1,0,0,1,1
 dosya_pointer,bolum_00.py,1,0,0,1,1
 dosya_pointer,bolum_01.py,1,0,0,1,1
+dosya_pointer,bolum_04.py,1,0,0,1,1
+dosya_pointer,bolum_08.py,1,0,0,1,1
 dosya_pointer,bolum_2.py,1,0,0,1,1
 dosya_pointer,bolumler/s3-scenario-tree-risk-neutral-and-arbitrage.md,1,0,0,1,1
 dosya_pointer,bronz/baglam-olay.jsonl,1,0,0,1,1
@@ -4630,6 +4654,7 @@ dosya_pointer,cc/film/gva-v1/senaryo-X.md,1,0,0,1,1
 dosya_pointer,cc/film/rl-kisa/bolum_03.py,1,0,0,1,1
 dosya_pointer,cc/film/rl-kisa/bolum_04.py,1,0,0,1,1
 dosya_pointer,cc/film/rl-kisa/isle.sh,1,0,0,1,1
+dosya_pointer,cc/film/rl-kisa/lavish-yama.py,1,0,0,1,1
 dosya_pointer,cc/film/rl-kisa/sim.py,1,0,0,1,1
 dosya_pointer,cc/film/rl-kisa/stil.py,1,0,0,1,1
 dosya_pointer,cc/gelen/ders-Q1.md,1,0,1,0,1
@@ -4794,6 +4819,7 @@ dosya_pointer,cc/rapor/YYYY-MM/rapor-YYYY-MM-DD-N.md,1,1,0,0,1
 dosya_pointer,cd0d73bf-2200-4251-afa2-2a261ce7139a.jsonl,1,0,0,1,1
 dosya_pointer,cekim-olay.jsonl,1,1,0,0,1
 dosya_pointer,celiski-kapisi/SKILL.md,1,0,0,1,1
+dosya_pointer,cevap.md,1,0,0,1,1
 dosya_pointer,changelog.md,1,0,0,1,1
 dosya_pointer,changes.json,1,0,0,1,1
 dosya_pointer,channels.md,1,0,0,1,1
@@ -4928,6 +4954,7 @@ dosya_pointer,faz-uzayi-v1/stil.py,1,0,0,1,1
 dosya_pointer,feedback-bash-heredoc-tek-tirnak.md,1,0,0,1,1
 dosya_pointer,feedback-belirsiz-rubrik-birincil-okuma-duyarlilik.md,1,0,1,0,1
 dosya_pointer,feedback-demo-ciktisini-her-iterasyonda-goster.md,1,0,0,1,1
+dosya_pointer,feedback-ders-geri-atif-yok.md,1,0,0,1,1
 dosya_pointer,feedback-ders-metni-kompakt-olmasin.md,1,0,0,1,1
 dosya_pointer,feedback-film-anlatim-katmanli-turetme.md,1,0,0,1,1
 dosya_pointer,feedback-gorsel-kutu-ici-aciklama.md,1,0,0,1,1
@@ -4972,31 +4999,4 @@ dosya_pointer,gelen-2026-08-01-tavan-rejim-karari.md,1,0,0,1,1
 dosya_pointer,gelen-2026-08-30-a1-sayac-karar.md,1,0,0,1,1
 dosya_pointer,gelen-ai2ai-karari.md,1,0,0,1,1
 dosya_pointer,gelen-ai2ai-rapor-karari.md,1,0,0,1,1
-dosya_pointer,gelen.jsonl,1,0,0,1,1
-dosya_pointer,gelen/devir-2026-09-09-parti5-envanter.md,1,0,0,1,1
-dosya_pointer,gelen/devir-2026-09-09-parti5.json,1,0,0,1,1
-dosya_pointer,gelen/prompt-2026-09-09-ilk-oturum.md,1,0,0,1,1
-dosya_pointer,gen-ai-agent-spans.md,1,0,0,1,1
-dosya_pointer,genel.d2,1,0,1,0,1
-dosya_pointer,genel.svg,1,0,1,0,1
-dosya_pointer,geri-donus-v0.md,1,0,1,0,1
-dosya_pointer,getting-started.md,1,0,0,1,1
-dosya_pointer,girdi.json,1,0,0,1,1
-dosya_pointer,github.com/.../blob/main/SKILL.md,1,0,0,1,1
-dosya_pointer,github.com/MrLesk/Backlog.md,1,0,0,1,1
-dosya_pointer,global_rules.md,1,0,0,1,1
-dosya_pointer,gnhf.md,1,0,0,1,1
-dosya_pointer,goal.md,1,0,0,1,1
-dosya_pointer,godot-portals-plugin/README.md,1,0,0,1,1
-dosya_pointer,gorev-2026-07-26-1.md,1,0,0,1,1
-dosya_pointer,gorev-2026-07-29-4.md,1,0,0,1,1
-dosya_pointer,gorev-2026-07-30-11.md,1,0,0,1,1
-dosya_pointer,gorev-2026-07-30-13.md,1,0,0,1,1
-dosya_pointer,gorev-2026-07-30-15.md,1,0,0,1,1
-dosya_pointer,gorev-2026-07-30-17.md,1,0,0,1,1
-dosya_pointer,gorev-2026-08-01-12.md,1,0,0,1,1
-dosya_pointer,gorev-2026-08-01-5.md,1,0,0,1,1
-dosya_pointer,gorev-2026-08-17-2.md,1,0,0,1,1
-dosya_pointer,gorev-2026-08-17-4.md,1,0,0,1,1
-dosya_pointer,gorev-2026-08-18-1.md,1,0,0,1,1
-# UYARI: 8250 satırın ilk 5000'i yazıldı; tam küme veri/baglam.sqlite v_referans_sayim,,,,,,
+# UYARI: 8296 satırın ilk 5000'i yazıldı; tam küme veri/baglam.sqlite v_referans_sayim,,,,,,

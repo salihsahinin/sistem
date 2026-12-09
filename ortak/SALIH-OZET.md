@@ -1,34 +1,38 @@
-# Sistem özeti (Salih için) · AS-OF 2026-11-30 · üretici `durum ozet` (Karar 122; kaynak `ortak/durum-olay.jsonl` + seans kayıtları)
+# Sistem özeti (Salih için) · AS-OF 2026-12-08 · üretici `durum ozet` (Karar 122; kaynak `ortak/durum-olay.jsonl` + seans kayıtları)
 
 Bu dosya her seans kapanışında yeniden üretilir. Elle düzenlenmez. Görsel: `ortak/graf/akis-<alan>.svg`.
 
 ## jarvis
 
-**Konum:** seans `2026-11-30-jarvis` (kapandı 2026-11-30). Hedef: Pekiştirmeli öğrenme dersine Sayfa 5'ten (klip 5a) devam (Salih beyanı 2026-11-30).. Hedef tutuldu.
+**Konum:** seans `2026-12-02-jarvis` (kapandı 2026-12-08). Hedef: Pekiştirmeli öğrenme dersinde Sayfa 7'den (7a parçası) devam (Salih beyanı 2026-12-02).. Hedef tutuldu.
 
 **Son seansta ne değişti**
-- Salih Sayfa 5-6'yı çalıştı: 5a, 5b, 6a, 6b ve '6b devam' parçaları. Beş kontrol sorusu cevaplandı (2 doğru, 3 yarı doğru).
-- 6a parçasına adım adım süpürme çizimi eklendi: çerçeveli kare üzerinde on adım, sayılar sim.py koşumundan.
-- 6a ve 6b anlatımları yeniden yazıldı ve ikişer parçaya bölündü. Sayfa altı parça oldu.
-- Sayfa tek dosya HTML olarak dışa aktarıldı; sık sorulanlar ve kontrol sorusu cevapları eklendi. Dosya raporlar/2026-11/rl-ders-sayfa-5-6-pekistirmeli-ogrenme.html.
-- PR #29 birleştirildi (Karar 130 B11 ve D28). Birleştirme sonrası derleme, hook testleri ve sekiz kilit betiği geçti.
-- İş #208 kapandı: finansal matematik filmi 18 dakika kalır.
-- Altı iş açıldı: #215 öğrenilenlerin tek dosyada dökümü, #216 üç boyutlu pointer grafı, #217 core ve wiki kırık pointer listesi, #218 tarayıcı kör noktaları, #219 bilgi tabanı kapsam eki, #220 dersin kalan sayfaları.
-- Harness hafızasına bir kayıt girdi: ders metni sıkıştırılmaz.
+- Salih Sayfa 7'yi (7a, 7a devam, 7b, 7b devam) ve Sayfa 8'in 8a ile 8b parçalarını çalıştı. Kontrol soruları ve sorular Lavish panelinden yazıldı, cevaplar panelden verildi.
+- Çizim 7b-2 açıklamasına bir cümle eklendi: sayaç bütün tablonun değil, yalnız çerçeveli karenin güncellemelerini sayar. Dosya cc/film/rl-kisa/sayfa/rl-ders-2.html.
+- 8b ve 8b devam parçalarındaki 14 parça numaralı geri atıf açık ifadeyle değiştirildi (örnek: '6b ile aynı' yerine 'modelle bulunan en iyi politikayla aynı'). Dosya cc/film/rl-kisa/sayfa/rl-ders-2.html.
+- Sayfa 9 (doğrusal fonksiyon yaklaşımı) ve Sayfa 10 (sinir ağıyla Q) üretildi: dört klip, metin, adım adım çizimler, tutor notu. Dosyalar cc/film/rl-kisa/sayfa/rl-ders-3.html, bolum_09.py, bolum_10.py, veri_10_uret.py, veri_10.json, sokrates/notlar/sayfa-09-10.md.
+- sim.py dosyasına Sayfa 9-10 işlevleri eklendi (yalnız ekleme).
+- Antigravity harness eşlemesi kuruldu. Hook köprüsü kod/hook/src/bin/antigravity_kopru.rs Antigravity olaylarını mevcut hook dağıtıcısına çevirir. Kök .agents/hooks.json köprüyü beş olaya bağlar.
+- jarvis/.agents/ altına Antigravity karşılıkları yazıldı: skills.json (.claude/skills işaret eder), mcp_config.json, beş kural dosyası, dört ajan tanımı. Ajan tanımlarını köprünün 'uret' alt komutu .claude/agents dosyalarından üretir.
+- Sonda betiği bin/antigravity-sonda.py bu makinede Antigravity hook olaylarının ateşlediğini gösterdi (6 kayıt, ortak/antigravity-sonda.jsonl).
+- Köprü örnek yüklerle sınandı: zararsız komut geçti, kabukla kanon yazımı kesildi, alt ajanın ogrenme/ okuması kesildi, açılış brifi enjekte edildi.
+- kaynak-kodu/README.md tablosuna Antigravity eşlemesi satırı ve kaynak-kodu/agents kapısı eklendi.
+- Harness hafızasına ders kuralı yazıldı: parça numarasıyla geri atıf yok (feedback-ders-geri-atif-yok).
+- İş #223 kapandı (Sayfa 9-10 üretildi); kalan için iş #224 açıldı. İş #225 (Antigravity doğrulama ve eksikler) ve iş #226 (ders devamı) açıldı.
 
 **Hangi karar verildi**
-- Ders metni sıkıştırılmaz: Klip yanındaki anlatım kompakt yazılmaz. İçerik fazlaysa açıklama uzatılır; sığmazsa parça ikiye bölünür.
-- PR #29 birleştirme: ogrenme/ erişim hükmü Lean'de ve kilitlerde; hafıza indeksi sınıflandırma tablosu eklendi.
-- Finansal matematik filmi süresi: Film 18 dakika kalır; iş kapandı.
-- Tüketilen içerik bilgi tabanı girdisidir: Yapay zekâyla konuşarak ve onun hazırladığı HTML'leri inceleyerek öğrenilen içerik de bilgi tabanına girer.
+- Derste parça numarasıyla geri atıf yok: Metin, kontrol sorusu ve cevaplar '8a'daki satır' gibi atıf kullanmaz. Atıf yapılan şey yerinde adıyla ve tanımıyla yeniden yazılır.
+- Antigravity eşlemesinde en güçlü model Fable'a eşit sayılır: Eşleme yalnız Antigravity ile çalışacak biçimde kurulur. Kanondaki 'en güçlü model' ifadesi o harness'te seçili en güçlü modele okunur. Bu bir deneme varsayımıdır; kanon metni değişmedi.
 
 **Senin kararını bekleyen**
-- Sayfa 7-12 başlık listesi onayı.
-- core/ içindeki kırık pointer düzeltmeleri liste çıkınca imza bekleyecek.
+- PR #30 ve PR #31 açık; bu seansın commit'leri PR #31 dalının üstünde.
+- Sayfa 11-12 üretimi (iş #224).
+- Antigravity denemesi sonrası kanon kararı (model yetkisi, harness bağımsızlığı).
+- İş #221 (klip kusurları) ve iş #222 (tutor notları) bekliyor.
 
-**Sapma:** Sayfa 5-6 çalışıldı. '6a devam · ızgara ve model' parçası atlandı. Seansın son bölümü depo sorularına ve dört bekleyen karara gitti.
+**Sapma:** Seans 2026-12-02'de açıldı ve 2026-12-08'de kapandı. Araya iki iş girdi: Sayfa 9-10 üretimi (Salih isteği) ve Antigravity harness eşlemesi (Salih isteği 2026-12-06). Salih Sayfa 7'yi ve 8a, 8b parçalarını çalıştı; 8b devam parçasına geldi.
 
-Kayıt: `jarvis/raporlar/seans/seans-teslim-2026-11-30-rl-sayfa-5-6.json`
+Kayıt: `jarvis/raporlar/seans/seans-teslim-2026-12-08-rl-8b-antigravity.json`
 
 **Sırada (girdileri tamam)**
 - #20 Python araçlarının Rust'a taşınması (Karar 117 EK-3, 5b): 59 araç, 7 parti. Sonraki adım: parti 1 omp'de (worktree omp-rust-p1); sonra parti 2-7 sırayla.
@@ -62,7 +66,11 @@ Kayıt: `jarvis/raporlar/seans/seans-teslim-2026-11-30-rl-sayfa-5-6.json`
 - #216 Depo için üç boyutlu gezilebilir pointer grafı (world model): dosyalar düğüm, pointer'lar kenar, Salih uzayda hareket eder (Obsidian graf görünümünün üç boyutlu, oyun gibi karşılığı). Sonraki adım: Salih başla deyince: ölçek kararı (dosya düzeyi ~3 bin düğüm / ~6 bin+ kenar; ölçüm 2026-11-30 silver referans tablosu, yalnız jarvis/), hazır karşılık taraması (3d-force-graph vb.), veri silver'dan üretilir, elle tasarım yok.
 - #217 core/ ve wiki/ içindeki kırık dosya pointer'larının listesi (88 atıf; ölçüm 2026-11-30 silver referans tablosu). Sonraki adım: Listeyi çıkar (kaynak dosya, satır, kırık yol, önerilen doğru yol); wiki/ Katman-2 düzeltilir, core/ listesi Salih imzasına sunulur.
 - #218 Silver tarayıcının pointer kör noktaları: dış proje yolu, yer tutucu ve depo kökü/diğer ajan dizinleri ayırt edilmiyor; kırık sayısı (2102 tekil) şişik; tarama yalnız jarvis/. Sonraki adım: referans çıkarımında hedef_var hesabını depo köküne göre de dene; yer tutucu ve dış repo yolunu ayrı ref_turu yap; taramayı bütün depoya genişletme kararı (iş #216 girdisi).
-- #220 Pekiştirmeli öğrenme dersi: Sayfa 7-12 (klip ve metin yok); atlanan parça '6a devam · ızgara ve model'. Sonraki adım: Salih 'rl devam' deyince: Sayfa 7-12 başlık listesini onaya sun (öneri: modelsiz kestirim, Q-öğrenme, keşif-sömürü, fonksiyon yaklaşımı, politika gradyanı, sürekli torklu kol), sonra Sayfa 7-8 kliplerini işçi ajanla üret; metin sıkıştırılmaz, parça başına tek fikir (hafıza: feedback-ders-metni-kompakt-olmasin).
+- #221 Sayfa 7-8 kliplerinde bilinen kusurlar: 7a etiketi histogram tepesine değiyor, 8a eksen etiketleri ızgara çizgileriyle çakışıyor, 7b çekme adımı görselde çok küçük, 8b süre sınırında (44,9 sn). Sonraki adım: Salih isterse bolum_07.py ve bolum_08.py düzeltilir, klipler yeniden işlenir.
+- #222 Sokratik tutor paneli: Sayfa 1-6 için tutor notu yok; tutor oturumunun socratic-tutor skill'ini yüklediği doğrulanmadı. Sonraki adım: Salih isterse cc/film/rl-kisa/sokrates/notlar/ altına sayfa-01-06 notu yazılır; skill yüklemesi tutor oturumunda Salih'in ilk sorgusunda gözlenir.
+- #224 Pekiştirmeli öğrenme dersi: Sayfa 11-12 (politika gradyanı, aktör-eleştirmen) ve Sayfa 9-12 defter özeti; Sayfa 9-10 metnindeki parça numaralı geri atıfların temizlenmesi. Sonraki adım: Salih isteyince işçi ajanla üret; emre geri atıf yasağı yazılır.
+- #225 Antigravity harness eşlemesi: gerçek Antigravity oturumunda doğrulama (hook köprüsü, skill, kural, ajan tanımları) ve eksikler (oda modu, graf paneli, Stop büyük harf freni, PostToolUse bağlam ekleme, hareket kütüğü, diğer ajanlar). Sonraki adım: Salih Antigravity'de jarvis klasöründe yeni konuşmada 'seans başı' dener; çıkan eksik düzeltilir.
+- #226 Salih pekiştirmeli öğrenme dersinde 8b devam parçasında; kalan: 8b devam, Sayfa 5-8 defter özeti, Sayfa 9-10. Sonraki adım: Lavish ve tutor aktarıcısı açılır; Salih panelden sürdürür.
 
 **Bekler (girdisi açık)**
 - #35 Karar 118 M1: atlas-kosum doğrudan kodlu akışa geçer (pilot şartı kalktı): emir şeması JSON/Lean + Workflow + Rust V26/done + JSON teslim bekler: #21.

@@ -2,10 +2,10 @@
   "meta": {
     "sema": "akis-graf v1 (Karar 122)",
     "uretici": "durum graf",
-    "tarih": "2026-11-30",
+    "tarih": "2026-12-08",
     "alan": null,
-    "dugum_sayisi": 249,
-    "kenar_sayisi": 420,
+    "dugum_sayisi": 257,
+    "kenar_sayisi": 432,
     "not": "türetilmiş görünüm; kaynak ortak/durum-olay.jsonl; gövde deterministik"
   },
   "dugumler": [
@@ -645,6 +645,42 @@
         218,
         219,
         220
+      ]
+    },
+    {
+      "id": "seans:2026-12-01-jarvis",
+      "tur": "seans",
+      "alan": "jarvis",
+      "etiket": "2026-12-01-jarvis",
+      "ac_ts": "2026-12-01T13:51:53Z",
+      "kapat_ts": "2026-12-02T12:37:22Z",
+      "hedef": "Hedef beyan edilmedi (seans hedefsiz açıldı). Fiilî iş: pekiştirmeli öğrenme dersine kaldığı yerden devam (Salih beyanı 2026-12-01).",
+      "hedef_tutuldu": true,
+      "kayit": "jarvis/raporlar/seans/seans-teslim-2026-12-02-rl-sayfa-7-8.json",
+      "ortuk": false,
+      "dokunulan": [
+        220,
+        221,
+        222,
+        223
+      ]
+    },
+    {
+      "id": "seans:2026-12-02-jarvis",
+      "tur": "seans",
+      "alan": "jarvis",
+      "etiket": "2026-12-02-jarvis",
+      "ac_ts": "2026-12-02T12:41:53Z",
+      "kapat_ts": "2026-12-08T12:54:17Z",
+      "hedef": "Pekiştirmeli öğrenme dersinde Sayfa 7'den (7a parçası) devam (Salih beyanı 2026-12-02).",
+      "hedef_tutuldu": true,
+      "kayit": "jarvis/raporlar/seans/seans-teslim-2026-12-08-rl-8b-antigravity.json",
+      "ortuk": false,
+      "dokunulan": [
+        223,
+        224,
+        225,
+        226
       ]
     },
     {
@@ -3920,14 +3956,106 @@
       "id": "is:220",
       "tur": "is",
       "alan": "jarvis",
-      "durum": "acik",
+      "durum": "tamam",
       "etiket": "Pekiştirmeli öğrenme dersi: Sayfa 7-12 (klip ve metin yok); atlanan parça '6a devam · ızgara ve model'",
       "sonraki_eylem": "Salih 'rl devam' deyince: Sayfa 7-12 başlık listesini onaya sun (öneri: modelsiz kestirim, Q-öğrenme, keşif-sömürü, fonksiyon yaklaşımı, politika gradyanı, sürekli torklu kol), sonra Sayfa 7-8 kliplerini işçi ajanla üret; metin sıkıştırılmaz, parça başına tek fikir (hafıza: feedback-ders-metni-kompakt-olmasin)",
       "acilis_ts": "2026-11-30T13:56:00Z",
+      "al_ts": "2026-12-02T12:36:46Z",
+      "bitir_ts": "2026-12-02T12:36:46Z",
+      "oturumlar": [
+        "2026-11-30-jarvis",
+        "2026-12-01-jarvis"
+      ],
+      "sirada": false
+    },
+    {
+      "id": "is:221",
+      "tur": "is",
+      "alan": "jarvis",
+      "durum": "acik",
+      "etiket": "Sayfa 7-8 kliplerinde bilinen kusurlar: 7a etiketi histogram tepesine değiyor, 8a eksen etiketleri ızgara çizgileriyle çakışıyor, 7b çekme adımı görselde çok küçük, 8b süre sınırında (44,9 sn)",
+      "sonraki_eylem": "Salih isterse bolum_07.py ve bolum_08.py düzeltilir, klipler yeniden işlenir",
+      "acilis_ts": "2026-12-02T12:36:41Z",
       "al_ts": null,
       "bitir_ts": null,
       "oturumlar": [
-        "2026-11-30-jarvis"
+        "2026-12-01-jarvis"
+      ],
+      "sirada": true
+    },
+    {
+      "id": "is:222",
+      "tur": "is",
+      "alan": "jarvis",
+      "durum": "acik",
+      "etiket": "Sokratik tutor paneli: Sayfa 1-6 için tutor notu yok; tutor oturumunun socratic-tutor skill'ini yüklediği doğrulanmadı",
+      "sonraki_eylem": "Salih isterse cc/film/rl-kisa/sokrates/notlar/ altına sayfa-01-06 notu yazılır; skill yüklemesi tutor oturumunda Salih'in ilk sorgusunda gözlenir",
+      "acilis_ts": "2026-12-02T12:36:41Z",
+      "al_ts": null,
+      "bitir_ts": null,
+      "oturumlar": [
+        "2026-12-01-jarvis"
+      ],
+      "sirada": true
+    },
+    {
+      "id": "is:223",
+      "tur": "is",
+      "alan": "jarvis",
+      "durum": "tamam",
+      "etiket": "Pekiştirmeli öğrenme dersi: Sayfa 9-12 (klip, metin, adım adım çizim, tutor notu, Sayfa 9-12 defter özeti)",
+      "sonraki_eylem": "Salih başlık listesini onaylayınca (öneri: 9 fonksiyon yaklaşımı ve derin Q ağı, 10 politika gradyanı, 11 aktör-eleştirmen, 12 sürekli torklu yöntemler ve tez bağı) işçi ajanla üret; kılavuz cc/film/rl-kisa/isci-ortak.md v2",
+      "acilis_ts": "2026-12-02T12:36:46Z",
+      "al_ts": "2026-12-08T12:53:48Z",
+      "bitir_ts": "2026-12-08T12:53:48Z",
+      "oturumlar": [
+        "2026-12-01-jarvis",
+        "2026-12-02-jarvis"
+      ],
+      "sirada": false
+    },
+    {
+      "id": "is:224",
+      "tur": "is",
+      "alan": "jarvis",
+      "durum": "acik",
+      "etiket": "Pekiştirmeli öğrenme dersi: Sayfa 11-12 (politika gradyanı, aktör-eleştirmen) ve Sayfa 9-12 defter özeti; Sayfa 9-10 metnindeki parça numaralı geri atıfların temizlenmesi",
+      "sonraki_eylem": "Salih isteyince işçi ajanla üret; emre geri atıf yasağı yazılır",
+      "acilis_ts": "2026-12-08T12:53:48Z",
+      "al_ts": null,
+      "bitir_ts": null,
+      "oturumlar": [
+        "2026-12-02-jarvis"
+      ],
+      "sirada": true
+    },
+    {
+      "id": "is:225",
+      "tur": "is",
+      "alan": "jarvis",
+      "durum": "acik",
+      "etiket": "Antigravity harness eşlemesi: gerçek Antigravity oturumunda doğrulama (hook köprüsü, skill, kural, ajan tanımları) ve eksikler (oda modu, graf paneli, Stop büyük harf freni, PostToolUse bağlam ekleme, hareket kütüğü, diğer ajanlar)",
+      "sonraki_eylem": "Salih Antigravity'de jarvis klasöründe yeni konuşmada 'seans başı' dener; çıkan eksik düzeltilir",
+      "acilis_ts": "2026-12-08T12:53:48Z",
+      "al_ts": null,
+      "bitir_ts": null,
+      "oturumlar": [
+        "2026-12-02-jarvis"
+      ],
+      "sirada": true
+    },
+    {
+      "id": "is:226",
+      "tur": "is",
+      "alan": "jarvis",
+      "durum": "acik",
+      "etiket": "Salih pekiştirmeli öğrenme dersinde 8b devam parçasında; kalan: 8b devam, Sayfa 5-8 defter özeti, Sayfa 9-10",
+      "sonraki_eylem": "Lavish ve tutor aktarıcısı açılır; Salih panelden sürdürür",
+      "acilis_ts": "2026-12-08T12:53:48Z",
+      "al_ts": null,
+      "bitir_ts": null,
+      "oturumlar": [
+        "2026-12-02-jarvis"
       ],
       "sirada": true
     },
@@ -5581,6 +5709,11 @@
     },
     {
       "k": "seans:2026-11-30-jarvis",
+      "h": "seans:2026-12-01-jarvis",
+      "tur": "sonra"
+    },
+    {
+      "k": "seans:2026-11-30-jarvis",
       "h": "is:215",
       "tur": "acti"
     },
@@ -5617,6 +5750,51 @@
     {
       "k": "seans:2026-11-30-jarvis",
       "h": "is:214",
+      "tur": "bitirdi"
+    },
+    {
+      "k": "seans:2026-12-01-jarvis",
+      "h": "seans:2026-12-02-jarvis",
+      "tur": "sonra"
+    },
+    {
+      "k": "seans:2026-12-01-jarvis",
+      "h": "is:221",
+      "tur": "acti"
+    },
+    {
+      "k": "seans:2026-12-01-jarvis",
+      "h": "is:222",
+      "tur": "acti"
+    },
+    {
+      "k": "seans:2026-12-01-jarvis",
+      "h": "is:223",
+      "tur": "acti"
+    },
+    {
+      "k": "seans:2026-12-01-jarvis",
+      "h": "is:220",
+      "tur": "bitirdi"
+    },
+    {
+      "k": "seans:2026-12-02-jarvis",
+      "h": "is:224",
+      "tur": "acti"
+    },
+    {
+      "k": "seans:2026-12-02-jarvis",
+      "h": "is:225",
+      "tur": "acti"
+    },
+    {
+      "k": "seans:2026-12-02-jarvis",
+      "h": "is:226",
+      "tur": "acti"
+    },
+    {
+      "k": "seans:2026-12-02-jarvis",
+      "h": "is:223",
       "tur": "bitirdi"
     },
     {
@@ -6072,6 +6250,16 @@
     {
       "k": "is:214",
       "h": "is:220",
+      "tur": "girdi"
+    },
+    {
+      "k": "is:220",
+      "h": "is:223",
+      "tur": "girdi"
+    },
+    {
+      "k": "is:223",
+      "h": "is:224",
       "tur": "girdi"
     }
   ]

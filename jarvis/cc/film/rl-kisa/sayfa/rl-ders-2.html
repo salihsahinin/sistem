@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>rl-ders-2: pekiştirmeli öğrenme, kısa film + anlatım (sayfa 5-6)</title>
+<title>rl-ders-2: pekiştirmeli öğrenme, kısa film + anlatım (sayfa 5-8)</title>
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/daisyui@5.5.19/daisyui.css">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/daisyui@5.5.19/themes.css">
 <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4.2.4/dist/index.global.js"></script>
@@ -18,6 +18,7 @@
   .anlatim .zaman { font-variant-numeric: tabular-nums; }
   video { width: 100%; border-radius: 0.75rem; background: #101418; display: block; }
   .terim { border-left: 3px solid var(--color-primary); }
+  .cizim-bag { border-left: 3px solid var(--color-warning); background: color-mix(in oklab, var(--color-warning) 10%, transparent); padding: 0.4rem 0.7rem; border-radius: 0.4rem; font-weight: 600; }
 </style>
 </head>
 <body class="min-h-screen text-base-content">
@@ -25,14 +26,13 @@
 
   <header class="flex flex-wrap items-center gap-3">
     <h1 class="text-xl font-semibold">Pekiştirmeli öğrenme: kısa film + anlatım</h1>
-    <span class="badge badge-primary">sayfa 5-6 / 12 · 6 parça</span>
+    <span class="badge badge-primary">sayfa 5-8 / 12 · 14 parça</span>
     <span class="text-sm opacity-70">Örnek her yerde aynı: iki eklemli kol. Solda klip, sağda klibin anlatmadığı ayrıntı. Soru ve itiraz için sağdaki sohbet panelini ya da metni seçip not bırakmayı kullan.</span>
   </header>
 
   <ul class="steps steps-horizontal w-full text-xs sm:text-sm" id="akis">
-    <li class="step step-primary">Klibi izle (önce, okumadan)</li>
-    <li class="step step-primary">Sağdaki anlatımı oku</li>
-    <li class="step step-primary">Klibi bir kez daha izle</li>
+    <li class="step step-primary">Klibi izle</li>
+    <li class="step step-primary">Anlatımı oku; sırası gelince soldaki çizime bak</li>
     <li class="step step-primary">Kontrol sorusunu panelden cevapla</li>
     <li class="step">"devam" yaz</li>
   </ul>
@@ -362,6 +362,704 @@
     </div>
   </section>
 
+  <section class="parca grid-cols-1 lg:grid-cols-5 gap-4" data-ad="7a · Monte Carlo kestirimi">
+    <div class="lg:col-span-3 space-y-2">
+      <video controls preload="metadata" src="rl-ders-2/07a.mp4"></video>
+      <p class="text-xs opacity-60">Klip 7a · 36 sn · kaynak <code>jarvis/cc/film/rl-kisa/bolum_07.py</code> (sınıf Bolum07a) · tek eklem, γ = 0,9, motor gürültüsü σ = 1,5, 500 koşu, koşu başına 200 adım (solda her koşunun ilk 40 adımı)</p>
+
+      <div class="card bg-base-100 shadow-md" id="c7a1-kutu">
+        <div class="card-body space-y-2" style="min-width:0">
+          <h3 class="font-bold">Çizim 7a-1 · Bir koşu, adım adım</h3>
+          <p class="text-xs opacity-60">Sağdaki "Bir koşu, adım adım" bölümüne ait. Durum düzleminin büyütülmüş parçası. Yatay: açı hatası (rad). Dikey: hız (rad/sn). Sayılar <code>sim.py</code> koşumundan (<code>mc_kosu</code>, 2026-12-02); sade benzetim, deneysel.</p>
+          <svg viewBox="0 0 440 230" style="width:100%;height:auto;max-width:640px" role="img" aria-label="Bir koşunun ilk adımları">
+            <defs>
+              <marker id="c7a1-ok" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#16a34a"/></marker>
+              <marker id="c7a1-okg" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#9ca3af"/></marker>
+            </defs>
+            <g stroke="currentColor" stroke-opacity=".35"><line x1="40" y1="200" x2="420" y2="200"/><line x1="40" y1="200" x2="40" y2="20"/></g>
+            <g font-size="10" fill="currentColor" opacity=".6">
+              <text x="116" y="213" text-anchor="middle">0,15</text><text x="268" y="213" text-anchor="middle">0,25</text><text x="420" y="213" text-anchor="end">0,35</text>
+              <text x="34" y="169" text-anchor="end">0,5</text><text x="34" y="67" text-anchor="end">0,8</text>
+              <text x="230" y="227" text-anchor="middle">açı hatası</text>
+            </g>
+            <circle cx="382" cy="53" r="5" fill="#f97316"/>
+            <text x="388" y="40" font-size="11" fill="#f97316" text-anchor="middle">s = (0,325; 0,83)</text>
+            <g data-s="1">
+              <line x1="378" y1="56" x2="260" y2="131" stroke="#9ca3af" stroke-width="1.5" stroke-dasharray="4 3" marker-end="url(#c7a1-okg)"/>
+              <circle cx="254" cy="134" r="4" fill="#9ca3af"/>
+              <text x="262" y="152" font-size="10" fill="#9ca3af">gürültüsüz olsaydı: (0,241; 0,59)</text>
+            </g>
+            <g data-s="2">
+              <line x1="377" y1="54" x2="238" y2="60" stroke="#16a34a" stroke-width="2.5" marker-end="url(#c7a1-ok)"/>
+              <circle cx="231" cy="61" r="5" fill="#0ea5e9"/>
+              <text x="226" y="48" font-size="11" fill="#0ea5e9" text-anchor="middle">s′ = (0,226; 0,81)</text>
+              <text x="305" y="76" font-size="10" fill="#16a34a" text-anchor="middle">tork −1,28 + gürültü</text>
+            </g>
+            <text data-s="3" x="231" y="88" font-size="11" fill="#eab308" text-anchor="middle">R = −0,226</text>
+            <g data-s="4">
+              <line x1="226" y1="64" x2="104" y2="102" stroke="#16a34a" stroke-width="2.5" marker-end="url(#c7a1-ok)"/>
+              <circle cx="98" cy="105" r="5" fill="#0ea5e9"/>
+              <text x="60" y="124" font-size="10" fill="currentColor">(0,138; 0,68) · R = −0,138</text>
+            </g>
+            <g data-s="5">
+              <path d="M95,108 C80,130 70,150 72,175" fill="none" stroke="#0ea5e9" stroke-width="1.5" stroke-dasharray="2 3"/>
+              <text x="80" y="188" font-size="10" fill="currentColor" opacity=".7">… 198 adım daha</text>
+              <text x="300" y="185" font-size="15" font-weight="700" fill="#f97316" text-anchor="middle">G₁ = −0,79</text>
+            </g>
+          </svg>
+          <div class="flex items-center gap-2 flex-wrap">
+            <button class="btn btn-sm" id="c7a1-geri">Geri</button>
+            <button class="btn btn-sm btn-primary" id="c7a1-ileri">İleri</button>
+            <span class="badge badge-outline" id="c7a1-sayac"></span>
+            <span class="badge badge-warning" id="c7a1-tur"></span>
+          </div>
+          <div id="c7a1-metin" class="space-y-1" style="min-height:6rem"></div>
+        </div>
+      </div>
+
+      <div class="card bg-base-100 shadow-md" id="c7a2-kutu">
+        <div class="card-body space-y-2" style="min-width:0">
+          <h3 class="font-bold">Çizim 7a-2 · Ortalama, adım adım</h3>
+          <p class="text-xs opacity-60">Sağdaki "Ortalama, adım adım" bölümüne ait. Yatay eksen: getiri. Gri nokta: bir koşunun getirisi. Sarı üçgen: o ana kadarki ortalama. Sayılar <code>sim.py</code> koşumundan (<code>mc_kosu</code>, <code>iz_degerlendir</code>, 2026-12-02); sade benzetim, deneysel.</p>
+          <svg viewBox="0 0 440 200" style="width:100%;height:auto;max-width:640px" role="img" aria-label="Ortalamanın adım adım yenilenmesi">
+            <defs><marker id="c7a2-ok" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#eab308"/></marker></defs>
+            <line x1="30" y1="150" x2="410" y2="150" stroke="currentColor" stroke-opacity=".35"/>
+            <g font-size="10" fill="currentColor" opacity=".6" text-anchor="middle">
+              <text x="106" y="166">−0,90</text><text x="182" y="166">−0,85</text><text x="258" y="166">−0,80</text><text x="334" y="166">−0,75</text><text x="410" y="166">−0,70</text>
+              <text x="220" y="190">getiri G</text>
+            </g>
+            <g data-s="5">
+              <line x1="205" y1="55" x2="205" y2="150" stroke="#f97316" stroke-width="2" stroke-dasharray="5 3"/>
+              <text x="205" y="48" font-size="10" fill="#f97316" text-anchor="middle">Sayfa 6, modelle: −0,84</text>
+            </g>
+            <g fill="#9ca3af">
+              <circle cx="270" cy="140" r="4.5"/>
+              <circle data-s="1" cx="361" cy="140" r="4.5"/>
+              <circle data-s="2" cx="360" cy="128" r="4.5"/>
+            </g>
+            <g font-size="10" fill="#9ca3af" text-anchor="middle">
+              <text data-e="3" x="270" y="132">G₁</text><text data-s="1" data-e="3" x="372" y="146">G₂</text><text data-s="2" data-e="3" x="372" y="128">G₃</text>
+            </g>
+            <g data-s="3" fill="#9ca3af" opacity=".6">
+              <circle cx="150" cy="140" r="3"/><circle cx="190" cy="134" r="3"/><circle cx="215" cy="140" r="3"/><circle cx="240" cy="134" r="3"/><circle cx="120" cy="134" r="3"/><circle cx="300" cy="134" r="3"/><circle cx="175" cy="128" r="3"/>
+            </g>
+            <g fill="#eab308">
+              <g data-e="1"><path d="M263,98 L277,98 L270,110 z"/><text x="270" y="90" font-size="11" text-anchor="middle">n = 1: −0,792</text></g>
+              <g data-s="1" data-e="2"><line x1="272" y1="104" x2="306" y2="104" stroke="#eab308" stroke-width="1.5" marker-end="url(#c7a2-ok)"/><path d="M309,98 L323,98 L316,110 z"/><text x="316" y="90" font-size="11" text-anchor="middle">n = 2: −0,762</text></g>
+              <g data-s="2" data-e="3"><path d="M322,98 L336,98 L329,110 z"/><text x="329" y="90" font-size="11" text-anchor="middle">n = 3: −0,753</text></g>
+              <g data-s="3" data-e="4"><path d="M198,98 L212,98 L205,110 z"/><text x="205" y="90" font-size="11" text-anchor="middle">n = 10: −0,835</text></g>
+              <g data-s="4" data-e="5"><path d="M186,98 L200,98 L193,110 z"/><text x="193" y="90" font-size="11" text-anchor="middle">n = 100: −0,843</text></g>
+              <g data-s="5"><path d="M186,98 L200,98 L193,110 z"/><text x="150" y="90" font-size="11" text-anchor="middle">n = 500: −0,843</text></g>
+            </g>
+          </svg>
+          <div class="flex items-center gap-2 flex-wrap">
+            <button class="btn btn-sm" id="c7a2-geri">Geri</button>
+            <button class="btn btn-sm btn-primary" id="c7a2-ileri">İleri</button>
+            <span class="badge badge-outline" id="c7a2-sayac"></span>
+            <span class="badge badge-warning" id="c7a2-tur"></span>
+          </div>
+          <div id="c7a2-metin" class="space-y-1" style="min-height:6rem"></div>
+        </div>
+      </div>
+    </div>
+    <div class="lg:col-span-2 card bg-base-100 shadow-md">
+      <div class="card-body anlatim space-y-3">
+        <h2 class="card-title">7a · Monte Carlo kestirimi (Monte Carlo prediction)</h2>
+        <p><strong>Klibin gösterdiği:</strong> aynı durumdan çıkan gürültülü koşular bir yelpaze gibi açılır, getirileri bir tepe gibi yığılır; durumun değeri o yığının ortasıdır.</p>
+
+        <p><strong>Nerede kaldık?</strong> Sayfa 6'da her hesap şu soruya dayanıyordu: "bu kareden bu torkla nereye varırım?" Cevabı model (P) veriyordu. Şimdi P yok. Kolun hareket denklemini bilmiyoruz.</p>
+        <p><strong>Elimizde ne var?</strong> Kolun kendisi. Torku verip ne olduğunu ölçebiliriz: kol yeni bir duruma varır, ödül gelir. Bu ölçümlerin adı deneyimdir.</p>
+
+        <div class="terim pl-3 space-y-2">
+          <p><strong>Monte Carlo kestirimi:</strong> V(s) ≈ (G<sub>1</sub> + G<sub>2</sub> + … + G<sub>n</sub>) / n</p>
+          <p><strong>s:</strong> değerini aradığımız durum (5b ve 6a'daki çerçeveli kare). <strong>G<sub>k</sub>:</strong> s'den başlayan k'inci koşunun iskontolu getirisi (Sayfa 2). <strong>n:</strong> koşu sayısı. <strong>≈:</strong> "yaklaşık eşittir"; n büyüdükçe yaklaşım iyileşir.</p>
+          <p><strong>Neden "Monte Carlo"?</strong> Rastgele örnek çekip ortalamasını alan her yönteme bu ad verilir [?].</p>
+        </div>
+
+        <p><strong>Neden gürültü ekledik?</strong> Gürültüsüz benzetimde aynı kareden her koşu aynı yolu izler, aynı getiriyi verir. Ortalamanın anlamı kalmaz. Gerçek motor öyle değildir. Bu yüzden her adımda istenen torka rastgele bir sapma eklendi: ortalaması 0, standart sapması 1,5 olan normal dağılımlı bir sayı. Politika bu sapmayı görmez. Klipteki yelpaze bu sapmanın izidir.</p>
+
+        <h3 class="font-bold">Bir koşu, adım adım</h3>
+        <p>Klipte turuncu çizilen koşu, koşu 1'dir. Yığındaki turuncu kare onun getirisidir. Bu getiri nereden geliyor?</p>
+        <p class="cizim-bag">Şimdi soldaki Çizim 7a-1'i adım adım incele, sonra buradan sürdür.</p>
+        <p>Çizimdeki zincirin özeti. Her satır: durum → tork → yeni durum → ödül.</p>
+        <p>1. Durum s = (hata 0,325; hız 0,83). Dengeli politika <strong>−1,28</strong> tork ister (14 × 0,325 − 7 × 0,83).</p>
+        <p>2. Motor bu torku gürültüyle uygular. Kol <strong>s′ = (hata 0,226; hız 0,81)</strong> durumuna varır. Gürültü olmasaydı 5b'deki yere, (0,241; 0,59) durumuna varacaktı.</p>
+        <p>3. Ödül R = −|0,226| = <strong>−0,226</strong>.</p>
+        <p>4. Yeni durumda politika −2,52 tork ister. Kol (0,138; 0,68) durumuna varır. Ödül −0,138.</p>
+        <p>5. Bu böyle 200 adım sürer. Getiri: G<sub>1</sub> = −0,226 + 0,9 × (−0,138) + 0,81 × (−0,082) + … = <strong>−0,79</strong>.</p>
+        <p>Koşu 2 ve koşu 3 aynı kareden başladı, gürültü yüzünden başka yollar izledi: G<sub>2</sub> = −0,73, G<sub>3</sub> = −0,73. Klipteki her mavi yol böyle bir koşu, yığındaki her gri kare onun getirisidir.</p>
+
+        <h3 class="font-bold">Ortalama, adım adım</h3>
+        <p>Ortalamayı her koşudan sonra yenilemek için bütün getirileri saklamak gerekmez. Kural: yeni ortalama = eski ortalama + (1/n) × (yeni getiri − eski ortalama).</p>
+        <p class="cizim-bag">Şimdi soldaki Çizim 7a-2'yi adım adım incele, sonra buradan sürdür.</p>
+        <p>n = 1: ortalama = −0,792.</p>
+        <p>n = 2: −0,792 + ½ × (−0,732 − (−0,792)) = −0,792 + 0,030 = <strong>−0,762</strong>.</p>
+        <p>Sonrası: n = 3'te −0,75 · n = 10'da −0,83 · n = 100'de −0,84 · n = 500'de <strong>−0,84</strong>.</p>
+        <p>Bu kuralın biçimine dikkat: "eski + oran × (yeni bilgi − eski)". 7b'deki zamansal fark kuralı aynı biçimdedir.</p>
+        <p class="text-xs opacity-60">Sayılar <code>sim.py</code> koşumundan (<code>mc_kosu</code>, <code>tek_adim_gurultu</code>, 2026-12-02); sade benzetim, deneysel.</p>
+
+        <div class="alert alert-soft alert-info"><span><strong>Kontrol sorusu:</strong> koşu 2'nin getirisi −0,73. Bu sayı neden tek başına karenin değeri sayılamaz? Gürültüyü kapatsaydık kaç koşu yeterdi, neden? Panele yaz.</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="parca grid-cols-1 lg:grid-cols-5 gap-4" data-ad="7a devam · ne kadar doğru">
+    <div class="lg:col-span-3 space-y-2">
+      <video controls preload="metadata" src="rl-ders-2/07a.mp4"></video>
+      <p class="text-xs opacity-60">Klip 7a (aynı klip; bu parça yeni klip içermez, kestirimin doğruluğunu ve bedelini açar)</p>
+
+      <div class="card bg-base-100 shadow-md" id="c7a3-kutu">
+        <div class="card-body space-y-2" style="min-width:0">
+          <h3 class="font-bold">Çizim 7a-3 · Belirsizlik bandı koşu sayısıyla nasıl daralır?</h3>
+          <p class="text-xs opacity-60">Sağdaki "Hata nasıl küçülüyor?" bölümüne ait. Her sarı çizgi: n koşunun ortalamasının tipik olarak düşebileceği aralık, ortalama ± 0,14 / √n. Orta nokta −0,84. Sayılar <code>sim.py</code> koşumundan (500 getirinin standart sapması 0,141, 2026-12-02); sade benzetim, deneysel.</p>
+          <svg viewBox="0 0 440 215" style="width:100%;height:auto;max-width:640px" role="img" aria-label="Belirsizlik bandının daralması">
+            <line x1="220" y1="18" x2="220" y2="195" stroke="currentColor" stroke-opacity=".3" stroke-dasharray="3 3"/>
+            <text x="220" y="210" font-size="10" fill="currentColor" opacity=".6" text-anchor="middle">−0,84</text>
+            <text x="41" y="210" font-size="10" fill="currentColor" opacity=".6" text-anchor="middle">−0,98</text>
+            <text x="399" y="210" font-size="10" fill="currentColor" opacity=".6" text-anchor="middle">−0,70</text>
+            <g stroke="#eab308" stroke-width="3" fill="#eab308" font-size="11">
+              <g><line x1="41" y1="40" x2="399" y2="40"/><line x1="41" y1="34" x2="41" y2="46"/><line x1="399" y1="34" x2="399" y2="46"/><text x="41" y="28" stroke="none">n = 1 · ± 0,14</text></g>
+              <g data-s="1"><line x1="131" y1="75" x2="309" y2="75"/><line x1="131" y1="69" x2="131" y2="81"/><line x1="309" y1="69" x2="309" y2="81"/><text x="131" y="63" stroke="none">n = 4 · ± 0,07</text></g>
+              <g data-s="2"><line x1="175" y1="110" x2="265" y2="110"/><line x1="175" y1="104" x2="175" y2="116"/><line x1="265" y1="104" x2="265" y2="116"/><text x="175" y="98" stroke="none">n = 16 · ± 0,035</text></g>
+              <g data-s="3"><line x1="202" y1="145" x2="238" y2="145"/><line x1="202" y1="139" x2="202" y2="151"/><line x1="238" y1="139" x2="238" y2="151"/><text x="244" y="149" stroke="none">n = 100 · ± 0,014</text></g>
+              <g data-s="4"><line x1="212" y1="180" x2="228" y2="180"/><line x1="212" y1="174" x2="212" y2="186"/><line x1="228" y1="174" x2="228" y2="186"/><text x="234" y="184" stroke="none">n = 500 · ± 0,006</text></g>
+            </g>
+            <g data-s="5" fill="none" stroke="#f97316" stroke-width="2">
+              <rect x="34" y="30" width="372" height="20" rx="4"/><rect x="124" y="65" width="192" height="20" rx="4"/>
+            </g>
+          </svg>
+          <div class="flex items-center gap-2 flex-wrap">
+            <button class="btn btn-sm" id="c7a3-geri">Geri</button>
+            <button class="btn btn-sm btn-primary" id="c7a3-ileri">İleri</button>
+            <span class="badge badge-outline" id="c7a3-sayac"></span>
+            <span class="badge badge-warning" id="c7a3-tur"></span>
+          </div>
+          <div id="c7a3-metin" class="space-y-1" style="min-height:5rem"></div>
+        </div>
+      </div>
+    </div>
+    <div class="lg:col-span-2 card bg-base-100 shadow-md">
+      <div class="card-body anlatim space-y-3">
+        <h2 class="card-title">7a devam · Kestirim ne kadar doğru, bedeli ne?</h2>
+        <p><strong>Bu parçanın söylediği tek şey:</strong> Monte Carlo ortalaması koşu sayısıyla iyileşir, ama yavaş; ve her kestirim koşunun sonunu bekler.</p>
+
+        <h3 class="font-bold">Hata nasıl küçülüyor?</h3>
+        <p>500 getirinin standart sapması 0,14. Yani tek bir koşu, gerçek değerden tipik olarak 0,14 kadar uzağa düşer. Klipteki yığının genişliği budur.</p>
+        <p>n koşunun ortalamasında bu sapma √n'e bölünür: 0,14 / √n.</p>
+        <p>n = 10 için 0,045. n = 500 için 0,006.</p>
+        <p class="cizim-bag">Şimdi soldaki Çizim 7a-3'ü adım adım incele, sonra buradan sürdür.</p>
+        <p>Hatayı yarıya indirmek için koşu sayısını dört katına çıkarmak gerekir. Klipte sarı ortalama çizgisinin ilk koşularda hızlı oynayıp sonra zor kımıldaması bundandır: her yeni koşu, ortalamanın içinde 1/n kadar ağırlık taşır.</p>
+
+        <h3 class="font-bold">Dürüst not: −0,84 neden iki kez çıktı?</h3>
+        <p>Üç sayı var, üçü de aynı kare için:</p>
+        <p>Gürültüsüz koşu (5b): <strong>−0,74</strong>.</p>
+        <p>6a süpürmesi (gürültüsüz model, ızgara): <strong>−0,84</strong>.</p>
+        <p>Gürültülü kol, 20 000 koşunun ortalaması: <strong>−0,85</strong>.</p>
+        <p>Gürültü değeri düşürür: kol hedefin çevresinde daha çok titrer, daha çok ceza toplar. Izgara da 6a'da değeri düşürmüştü (6a devam: fark 0,10). İki ayrı sebep bu karede kabaca aynı miktarda etki etti. Klipteki yakınlık (sarı çizgi ile turuncu kesikli çizgi) bu yüzden kısmen tesadüftür.</p>
+        <p>Asıl söylenen şu: Monte Carlo, <strong>kolun gerçekte yaşadığı</strong> sistemin değerini kestirir. Gürültü varsa gürültülü sistemin değerini. Model tabanlı hesap ise modelin varsaydığı sistemin değerini verir.</p>
+
+        <h3 class="font-bold">Bedeli: koşunun sonu</h3>
+        <p>Bir getiri ancak koşu bittiğinde hesaplanabilir. Klipte her koşu 200 adım sürdü. 500 koşu = 100 000 adım; bunlar yalnız bir karenin değeri için.</p>
+        <p>Fiziksel kolda bu süre demektir: adım 0,12 sn ise 100 000 adım yaklaşık 3,3 saat.</p>
+        <p>Bir de şu sorun var: koşu hiç bitmeyen bir görevse (kol sürekli çalışıyorsa) getiri hiç tamamlanmaz. Biz 200 adımda kestik; γ<sup>200</sup> çok küçük olduğu için kesmenin etkisi görünmez.</p>
+        <p class="text-xs opacity-60">Sayılar <code>sim.py</code> koşumundan (<code>mc_getiri</code>, <code>tek_getiri</code>, <code>iz_degerlendir</code>, 2026-12-02); sade benzetim, deneysel. Adım süresi 0,12 sn <code>sim.adim_suresi</code>.</p>
+
+        <div class="terim pl-3 space-y-2">
+          <p><strong>Yansız kestirim (unbiased estimate):</strong> ortalaması doğru değere eşit olan kestirim. Monte Carlo yansızdır: her G<sub>k</sub> gerçek bir getiridir, içinde tahmin yoktur. Bedeli yüksek sapmadır (varyans). 7b'deki yöntem bu alışverişi tersine çevirir.</p>
+        </div>
+
+        <div class="alert alert-soft alert-info"><span><strong>Kontrol sorusu:</strong> koşu sayısını 500'den 2000'e çıkarsak ortalamanın tipik hatası yaklaşık kaç olur? Hata neden 4 kat değil de yalnız 2 kat küçülür? Panele yaz.</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="parca grid-cols-1 lg:grid-cols-5 gap-4" data-ad="7b · zamansal fark">
+    <div class="lg:col-span-3 space-y-2">
+      <video controls preload="metadata" src="rl-ders-2/07b.mp4"></video>
+      <p class="text-xs opacity-60">Klip 7b · 43 sn · kaynak <code>jarvis/cc/film/rl-kisa/bolum_07.py</code> (sınıf Bolum07b, üç boyutlu sahne) · α = 0,1, γ = 0,9, 5000 bölüm × 30 adım, rastgele başlangıçlar; yükseklik V, turuncu ağ 6a yüzeyi</p>
+
+      <div class="card bg-base-100 shadow-md" id="c7b1-kutu">
+        <div class="card-body space-y-2" style="min-width:0">
+          <h3 class="font-bold">Çizim 7b-1 · Tek güncelleme, adım adım</h3>
+          <p class="text-xs opacity-60">Sağdaki "Tek güncelleme, adım adım" bölümüne ait (klipteki yakın çekimin sayıları). Solda durum düzleminin parçası; sağda dikey değer ekseni (yukarı daha az ceza). Sayılar <code>sim.py</code> koşumundan (<code>td_degerlendir</code>, bölüm 921, 2026-12-02); sade benzetim, deneysel.</p>
+          <svg viewBox="0 0 440 230" style="width:100%;height:auto;max-width:640px" role="img" aria-label="Zamansal fark güncellemesi">
+            <defs>
+              <marker id="c7b1-ok" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#16a34a"/></marker>
+              <marker id="c7b1-oks" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#eab308"/></marker>
+              <marker id="c7b1-okt" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#f97316"/></marker>
+            </defs>
+            <rect x="12" y="20" width="168" height="170" fill="currentColor" fill-opacity=".04" stroke="currentColor" stroke-opacity=".3"/>
+            <text x="96" y="205" font-size="10" fill="currentColor" opacity=".6" text-anchor="middle">durum düzlemi (parça)</text>
+            <circle cx="150" cy="50" r="5" fill="#f97316"/>
+            <text x="150" y="38" font-size="11" fill="#f97316" text-anchor="middle">s, kare (14, 8)</text>
+            <g data-s="1">
+              <line x1="146" y1="55" x2="100" y2="124" stroke="#16a34a" stroke-width="2.5" marker-end="url(#c7b1-ok)"/>
+              <circle cx="96" cy="130" r="5" fill="#0ea5e9"/>
+              <text x="96" y="150" font-size="11" fill="#0ea5e9" text-anchor="middle">s′, kare (13, 7)</text>
+              <text x="132" y="96" font-size="10" fill="#16a34a">tork −1,95</text>
+              <text x="132" y="108" font-size="10" fill="#16a34a">+ gürültü</text>
+            </g>
+            <text data-s="3" x="96" y="170" font-size="11" fill="#eab308" text-anchor="middle">R = −|0,251| = −0,251</text>
+            <line x1="225" y1="25" x2="225" y2="215" stroke="currentColor" stroke-opacity=".35"/>
+            <g font-size="10" fill="currentColor" opacity=".6" text-anchor="end">
+              <text x="219" y="33">−0,6</text><text x="219" y="87">−0,7</text><text x="219" y="142">−0,8</text><text x="219" y="196">−0,9</text>
+            </g>
+            <g data-e="6"><circle cx="240" cy="65" r="5" fill="#f97316"/><text x="250" y="69" font-size="11" fill="#f97316">V(s) = −0,665</text></g>
+            <g data-s="6"><circle cx="240" cy="65" r="4" fill="none" stroke="#f97316" stroke-opacity=".5"/><text x="250" y="66" font-size="10" fill="#f97316" opacity=".5">eski −0,665</text></g>
+            <g data-s="2"><circle cx="240" cy="105" r="5" fill="#0ea5e9"/><text x="250" y="109" font-size="11" fill="#0ea5e9">V(s′) = −0,738</text></g>
+            <g data-s="4">
+              <circle cx="410" cy="65" r="5" fill="none" stroke="#0ea5e9" stroke-width="2"/>
+              <text x="432" y="51" font-size="10" fill="#0ea5e9" text-anchor="end">0,9 × V(s′) = −0,664</text>
+              <line x1="410" y1="72" x2="410" y2="193" stroke="#eab308" stroke-width="2" marker-end="url(#c7b1-oks)"/>
+              <text x="416" y="135" font-size="11" fill="#eab308">+ R</text>
+              <circle cx="410" cy="201" r="5" fill="#eab308"/>
+              <text x="398" y="220" font-size="11" fill="#eab308" text-anchor="end">hedef = −0,915</text>
+            </g>
+            <g data-s="5">
+              <line x1="360" y1="65" x2="360" y2="201" stroke="#dc2626" stroke-width="2"/>
+              <line x1="354" y1="65" x2="366" y2="65" stroke="#dc2626" stroke-width="2"/><line x1="354" y1="201" x2="366" y2="201" stroke="#dc2626" stroke-width="2"/>
+              <text x="352" y="160" font-size="11" fill="#dc2626" text-anchor="end">fark −0,250</text>
+            </g>
+            <g data-s="6">
+              <line x1="236" y1="67" x2="236" y2="75" stroke="#f97316" stroke-width="1.5" marker-end="url(#c7b1-okt)"/>
+              <circle cx="240" cy="79" r="5" fill="#f97316"/><text x="250" y="86" font-size="11" font-weight="700" fill="#f97316">yeni V(s) = −0,690</text>
+            </g>
+          </svg>
+          <div class="flex items-center gap-2 flex-wrap">
+            <button class="btn btn-sm" id="c7b1-geri">Geri</button>
+            <button class="btn btn-sm btn-primary" id="c7b1-ileri">İleri</button>
+            <span class="badge badge-outline" id="c7b1-sayac"></span>
+            <span class="badge badge-warning" id="c7b1-tur"></span>
+          </div>
+          <div id="c7b1-metin" class="space-y-1" style="min-height:6rem"></div>
+        </div>
+      </div>
+    </div>
+    <div class="lg:col-span-2 card bg-base-100 shadow-md">
+      <div class="card-body anlatim space-y-3">
+        <h2 class="card-title">7b · Zamansal fark öğrenmesi (temporal difference, TD(0))</h2>
+        <p><strong>Klibin gösterdiği:</strong> değer tablosu bir yüzeydir; kol her adımda bastığı noktayı, bir adım sonra gördüğü hedefe doğru biraz çeker, ve binlerce küçük çekişten sonra yüzey Sayfa 6'nın yüzeyine oturur.</p>
+
+        <div class="terim pl-3 space-y-2">
+          <p><strong>Kural:</strong> V(s) ← V(s) + α [ R + γ V(s′) − V(s) ]</p>
+          <p><strong>V(s):</strong> tabloda s'nin düştüğü kare için yazan sayı (eski tahmin; klipte turuncu nokta). <strong>R:</strong> bu adımda gerçekten alınan ödül. <strong>s′:</strong> kolun gerçekten vardığı durum (klipte mavi nokta). <strong>V(s′):</strong> tabloda s′'nin karesi için yazan sayı. <strong>γ:</strong> iskonto, 0,9.</p>
+          <p><strong>α (alfa), öğrenme oranı:</strong> farkın ne kadarının alınacağı. 0 ile 1 arası bir sayı. Klipte 0,1: farkın onda biri.</p>
+          <p><strong>Köşeli parantez, zamansal fark hatası (TD error):</strong> R + γ V(s′) − V(s). "Bir adım sonra elimdeki bilgi" eksi "önceki tahminim". Artıysa tahmin kötümserdi, değer artar. Eksiyse iyimserdi, değer düşer.</p>
+        </div>
+
+        <p><strong>Yüzey neden işe yarıyor?</strong> 6a'daki ısı haritası ile bu yüzey aynı tablodur. Renk yerine yükseklik kullanınca bir güncellemenin ne yaptığı görünür olur: tablonun bir sayısını değiştirmek, yüzeyde bir noktayı yukarı ya da aşağı çekmektir.</p>
+
+        <h3 class="font-bold">Tek güncelleme, adım adım</h3>
+        <p>Klipteki yakın çekim, öğrenmenin 921. bölümünün ilk adımıdır. Tablo o ana kadar yarı dolmuştu.</p>
+        <p class="cizim-bag">Şimdi soldaki Çizim 7b-1'i adım adım incele, sonra buradan sürdür.</p>
+        <p>1. Durum s = (hata 0,326; hız 0,93). Düştüğü kare (14, 8), yani 6a'daki çerçeveli kare. Tabloda orada <strong>V(s) = −0,665</strong> yazıyor.</p>
+        <p>2. Dengeli politika <strong>−1,95</strong> tork ister. Motor gürültüyle uygular.</p>
+        <p>3. Kol <strong>s′ = (hata 0,251; hız 0,39)</strong> durumuna varır. Kare (13, 7). Tabloda orada <strong>V(s′) = −0,738</strong>.</p>
+        <p>4. Ödül <strong>R = −|0,251| = −0,251</strong>.</p>
+        <p>5. Hedef: −0,251 + 0,9 × (−0,738) = <strong>−0,915</strong>. Fark: −0,915 − (−0,665) = <strong>−0,250</strong>. Eksi: bir adım sonra görülen, tahminden kötü.</p>
+        <p>6. Yaz: V(s) ← −0,665 + 0,1 × (−0,250) = <strong>−0,690</strong>.</p>
+        <p>2. ve 3. satırdaki sayıları model hesaplamadı. Kol hareket etti, ölçtük. 6a'daki süpürmeyle tek fark budur; formül aynı iskelettedir.</p>
+        <p><strong>Çekiş neden bu kadar küçük?</strong> Klipte turuncu nokta, sarı hedefe doğru yalnız çok az kayar: aradaki 0,250'nin onda biri, 0,025. Bunun sebebi tek bir adımın gürültülü olmasıdır. Bu adımda kol şanssız bir gürültüyle daha kötü bir yere varmış olabilir. α küçük olunca tek bir şanssız adım tabloyu fazla oynatamaz; çok sayıda adımın ortalaması kalır.</p>
+        <p class="text-xs opacity-60">Sayılar <code>sim.py</code> koşumundan (<code>td_degerlendir</code>, 2026-12-02); sade benzetim, deneysel.</p>
+
+        <h3 class="font-bold">Monte Carlo ile farkı: hedef</h3>
+        <p>İki yöntem de "eski + oran × (hedef − eski)" biçiminde günceller. Ayrıldıkları yer hedeftir:</p>
+        <p><strong>Monte Carlo hedefi:</strong> G, koşunun gerçek getirisi. Koşu bitmeden bilinmez.</p>
+        <p><strong>Zamansal fark hedefi:</strong> R + γ V(s′). Bir adım sonra bilinir. Ama içindeki V(s′) bir tahmindir; tablonun kendi sayısıdır. Klipte sarı noktanın yüksekliği, mavi noktanın yüksekliğinden (yüzeyin kendisinden) hesaplanır.</p>
+        <div class="terim pl-3 space-y-2">
+          <p><strong>Bootstrapping:</strong> bir tahmini, başka bir tahmine dayanarak güncellemek. Ad, "kendi çizme bağıyla kendini yukarı çekmek" deyiminden gelir [?]. 6a'daki süpürme de bootstrapping yapıyordu: her kare komşusunun sayısını kullanıyordu.</p>
+        </div>
+
+        <div class="alert alert-soft alert-info"><span><strong>Kontrol sorusu:</strong> bu güncellemede α = 1 olsaydı yeni V(s) kaç olurdu? Gürültülü bir kolda α'yı 1 seçmek neden kötü bir fikirdir? Panele yaz.</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="parca grid-cols-1 lg:grid-cols-5 gap-4" data-ad="7b devam · tablo dolarken">
+    <div class="lg:col-span-3 space-y-2">
+      <video controls preload="metadata" src="rl-ders-2/07b.mp4"></video>
+      <p class="text-xs opacity-60">Klip 7b (aynı klip; bu parça yeni klip içermez, klibin son kısmını, yüzeyin yerine oturmasını açar)</p>
+
+      <div class="card bg-base-100 shadow-md" id="c7b2-kutu">
+        <div class="card-body space-y-2" style="min-width:0">
+          <h3 class="font-bold">Çizim 7b-2 · Çerçeveli kare nasıl oturdu?</h3>
+          <p class="text-xs opacity-60">Sağdaki "Çerçeveli kare nasıl oturdu?" bölümüne ait. Yatay eksen: kare (14, 8) için tablodaki değer. Güncelleme sayısı yalnız bu karenin aldığı güncellemelerdir, bütün tablonun değil: 100 bölümde tabloya toplam 3000 güncelleme yazıldı, kol bu kareye yalnız 1 kez bastı. Turuncu nokta: o bölümdeki değer. Sayılar <code>sim.py</code> koşumundan (<code>td_degerlendir</code>, <code>iz_degerlendir</code>, 2026-12-02); sade benzetim, deneysel.</p>
+          <svg viewBox="0 0 440 170" style="width:100%;height:auto;max-width:640px" role="img" aria-label="Bir karenin değerinin öğrenme boyunca seyri">
+            <line x1="30" y1="110" x2="410" y2="110" stroke="currentColor" stroke-opacity=".35"/>
+            <g font-size="10" fill="currentColor" opacity=".6" text-anchor="middle">
+              <text x="410" y="126">0</text><text x="283" y="126">−0,3</text><text x="157" y="126">−0,6</text><text x="30" y="126">−0,9</text>
+              <text x="220" y="146">tablodaki V, kare (14, 8)</text>
+            </g>
+            <g data-s="5">
+              <line x1="57" y1="40" x2="57" y2="110" stroke="#f97316" stroke-width="2" stroke-dasharray="5 3"/>
+              <text x="62" y="36" font-size="10" fill="#f97316">6a süpürmesi ve 7a Monte Carlo: −0,84</text>
+            </g>
+            <g fill="#9ca3af">
+              <circle data-s="1" cx="393" cy="110" r="3.5"/><circle data-s="2" cx="216" cy="110" r="3.5"/><circle data-s="3" cx="89" cy="110" r="3.5"/><circle data-s="4" cx="68" cy="110" r="3.5"/>
+            </g>
+            <g fill="#f97316" font-size="11">
+              <g data-e="1"><circle cx="393" cy="110" r="6"/><text x="400" y="88" text-anchor="end">bölüm 100 · 1 güncelleme · −0,04</text></g>
+              <g data-s="1" data-e="2"><circle cx="216" cy="110" r="6"/><text x="216" y="88" text-anchor="middle">bölüm 500 · 14 güncelleme · −0,46</text></g>
+              <g data-s="2" data-e="3"><circle cx="89" cy="110" r="6"/><text x="60" y="88">bölüm 1000 · 33 güncelleme · −0,76</text></g>
+              <g data-s="3" data-e="4"><circle cx="68" cy="110" r="6"/><text x="60" y="88">bölüm 2000 · 55 güncelleme · −0,81</text></g>
+              <g data-s="4"><circle cx="55" cy="110" r="6"/><text data-e="5" x="60" y="88">bölüm 5000 · 133 güncelleme · −0,84</text></g>
+            </g>
+          </svg>
+          <div class="flex items-center gap-2 flex-wrap">
+            <button class="btn btn-sm" id="c7b2-geri">Geri</button>
+            <button class="btn btn-sm btn-primary" id="c7b2-ileri">İleri</button>
+            <span class="badge badge-outline" id="c7b2-sayac"></span>
+            <span class="badge badge-warning" id="c7b2-tur"></span>
+          </div>
+          <div id="c7b2-metin" class="space-y-1" style="min-height:5rem"></div>
+        </div>
+      </div>
+    </div>
+    <div class="lg:col-span-2 card bg-base-100 shadow-md">
+      <div class="card-body anlatim space-y-3">
+        <h2 class="card-title">7b devam · Tablo deneyimle nasıl doluyor?</h2>
+        <p><strong>Bu parçanın söylediği tek şey:</strong> başta yanlış olan tahminler, gerçek ödüller adım adım geriye taşındıkça doğru değere yaklaşır.</p>
+
+        <h3 class="font-bold">Öğrenme düzeni</h3>
+        <p>Bir bölüm: ızgaranın kapladığı bölgeden rastgele bir durumda başla, dengeli politikayla 30 adım koştur, her adımda bir güncelleme yap. Klipteki 30 mavi nokta böyle bir bölümün bastığı yerlerdir.</p>
+        <p>Tablo başta her yerde 0. Klipte bu, en üstte duran düz yüzeydir. Ödüller hep eksi olduğu için güncellemeler yüzeyi hep aşağı çeker. Rastgele başlangıç, her karenin ara sıra ziyaret edilmesini sağlar.</p>
+        <p>Izgara 6a'daki ızgaradır (16 × 12). Bir fark: burada s′'nin değeri dört komşunun ağırlıklı ortalaması değil, s′'nin düştüğü tek karenin sayısıdır. Kare başına tek sayı; ara değer yok. Klipteki yüzey kare merkezlerinden çizildiği için düzgün görünür; tablo içinde her kare tek sayıdır.</p>
+
+        <h3 class="font-bold">Çerçeveli kare nasıl oturdu?</h3>
+        <p>5000 bölümde bu kare 133 kez güncellendi.</p>
+        <p class="cizim-bag">Şimdi soldaki Çizim 7b-2'yi adım adım incele, sonra buradan sürdür.</p>
+        <p>100. bölüm: −0,04 (1 güncelleme) · 500: −0,46 (14) · 1000: −0,76 (33) · 2000: −0,81 (55) · 5000: <strong>−0,84</strong> (133).</p>
+        <p>6a süpürmesi aynı kare için −0,84 bulmuştu. 7a'daki Monte Carlo da −0,84.</p>
+        <p><strong>Neden başta yanlış, sonra doğru?</strong> İlk güncellemede V(s′) = 0 idi; hedef yalnız R'yi doğru taşıyordu. Ama R her seferinde gerçek bir ödüldür. Her güncelleme gerçek bilgiyi bir adım geri taşır. 6a'da süpürme sayısının yaptığını burada güncelleme sayısı yapar.</p>
+        <p><strong>Neden ilk adımlar büyük, sonrakiler küçük?</strong> Çizimde nokta 500. bölüme kadar hızlı, sonra yavaş ilerliyor. Çekiş farkla orantılıdır: tahmin hedeften uzakken fark büyük, çekiş büyük; yaklaştıkça fark küçülür, çekiş de küçülür.</p>
+
+        <h3 class="font-bold">Bütün harita</h3>
+        <p>İki haritanın (öğrenilen ve 6a'daki) kare başına ortalama mutlak farkı:</p>
+        <p>0. bölüm: 0,78 · 500: 0,57 · 1000: 0,42 · 2000: 0,24 · 5000: <strong>0,06</strong>.</p>
+        <p>Klibin sonundaki turuncu ağ 6a yüzeyidir. Öğrenilen yüzey ağın hemen altında ve üstünde kalır: aradaki ortalama 0,06'lık fark gözle zor seçilir.</p>
+        <p>Sondaki küçük farkın iki kaynağı var: gürültü (değeri biraz düşürür, 7a devam) ve sabit α (her yeni gürültülü adım sayıyı biraz oynatır).</p>
+        <p class="text-xs opacity-60">Sayılar <code>sim.py</code> koşumundan (<code>td_degerlendir</code>, <code>iz_degerlendir</code>, 2026-12-02); sade benzetim, deneysel.</p>
+
+        <h3 class="font-bold">Maliyet karşılaştırması</h3>
+        <p><strong>Monte Carlo (7a):</strong> 100 000 adım, tek karenin değeri.</p>
+        <p><strong>Zamansal fark (7b):</strong> 5000 × 30 = 150 000 adım, 192 karenin hepsi.</p>
+        <p>Fark nereden? Monte Carlo'da bir koşu yalnız başladığı kareyi güncelledi. Zamansal farkta bir bölümün her adımı, geçtiği karenin sayısını düzeltir. Bir bölüm 30 kareye bilgi bırakır.</p>
+
+        <h3 class="font-bold">Tezle bağ</h3>
+        <p>Fiziksel kol koşuyu bitirmeden öğrenmeye devam edebilir: her kontrol adımında bir güncelleme. Sürekli çalışan bir görevde Monte Carlo'nun beklediği "son" hiç gelmez; zamansal fark bu yüzden gerçek zamanlı öğrenmeye uygundur [?].</p>
+
+        <div class="alert alert-soft alert-info"><span><strong>Kontrol sorusu:</strong> öğrenmenin başında V(s′) hep 0 ve dolayısıyla yanlıştır. Zamansal fark hedefi yanlış bir sayıya dayandığı hâlde tablo neden yine de doğru değerlere varıyor? Hangi iki şey bunu sağlıyor? Panele yaz.</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="parca grid-cols-1 lg:grid-cols-5 gap-4" data-ad="8a · eylem değeri Q">
+    <div class="lg:col-span-3 space-y-2">
+      <video controls preload="metadata" src="rl-ders-2/08a.mp4"></video>
+      <p class="text-xs opacity-60">Klip 8a · 44 sn · kaynak <code>jarvis/cc/film/rl-kisa/bolum_08.py</code> (sınıf Bolum08a, üç boyutlu sahne) · 6b'deki kare (13, 6), beş tork seçeneği, γ = 0,9; çubuk boyu Q, taban −2; çubuklar modelle hesaplandı</p>
+
+      <div class="card bg-base-100 shadow-md" id="c8a1-kutu">
+        <div class="card-body space-y-2" style="min-width:0">
+          <h3 class="font-bold">Çizim 8a-1 · Q satırının bir hücresi, adım adım</h3>
+          <p class="text-xs opacity-60">Sağdaki "Tek hücre, adım adım" bölümüne ait. Üstte durum düzleminin parçası; altta kare (13, 6)'nın Q satırı, her tork için bir hücre. Sayılar <code>sim.py</code> koşumundan (<code>tek_adim</code>, <code>iz_ara</code>, <code>iz_degerlendir</code>, 2026-12-02); sade benzetim, deneysel.</p>
+          <svg viewBox="0 0 440 220" style="width:100%;height:auto;max-width:640px" role="img" aria-label="Q hücresinin doldurulması">
+            <defs><marker id="c8a1-ok" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#16a34a"/></marker></defs>
+            <rect x="20" y="10" width="230" height="112" fill="currentColor" fill-opacity=".04" stroke="currentColor" stroke-opacity=".3"/>
+            <circle cx="195" cy="95" r="5" fill="#f97316"/>
+            <text x="195" y="114" font-size="11" fill="#f97316" text-anchor="middle">s = (0,275; 0,17)</text>
+            <g data-s="1">
+              <line x1="191" y1="91" x2="116" y2="42" stroke="#16a34a" stroke-width="2.5" marker-end="url(#c8a1-ok)"/>
+              <circle cx="110" cy="38" r="5" fill="#0ea5e9"/>
+              <text x="104" y="26" font-size="11" fill="#0ea5e9" text-anchor="middle">s′ = (0,195; 1,06)</text>
+              <text x="160" y="58" font-size="10" fill="#16a34a">tork +8</text>
+            </g>
+            <text data-s="2" x="262" y="40" font-size="11" fill="#eab308">R = −0,20</text>
+            <text data-s="3" x="262" y="60" font-size="11" fill="#0ea5e9">V(s′) = −0,45</text>
+            <text data-s="3" x="262" y="74" font-size="10" fill="currentColor" opacity=".6">(6a haritasından)</text>
+            <text data-s="4" x="262" y="100" font-size="11" fill="#f97316">Q = −0,20 + 0,9 × (−0,45)</text>
+            <g font-size="11" text-anchor="middle">
+              <text x="104" y="143" fill="#dc2626">−8</text><text x="176" y="143" fill="#dc2626">−4</text><text x="248" y="143" fill="currentColor">0</text><text x="320" y="143" fill="#16a34a">+4</text><text x="392" y="143" fill="#16a34a">+8</text>
+            </g>
+            <text x="62" y="175" font-size="11" fill="currentColor" text-anchor="end">Q(s, a)</text>
+            <g stroke="currentColor" stroke-opacity=".4" fill="currentColor" fill-opacity=".04">
+              <rect x="70" y="150" width="68" height="40"/><rect x="142" y="150" width="68" height="40"/><rect x="214" y="150" width="68" height="40"/><rect x="286" y="150" width="68" height="40"/><rect x="358" y="150" width="68" height="40"/>
+            </g>
+            <g font-size="14" font-weight="700" text-anchor="middle" fill="currentColor">
+              <text data-s="5" x="104" y="176">−1,45</text><text data-s="5" x="176" y="176">−1,17</text><text data-s="5" x="248" y="176">−0,97</text><text data-s="5" x="320" y="176">−0,78</text>
+              <text data-s="4" x="392" y="176" fill="#f97316">−0,60</text>
+            </g>
+            <g data-s="6">
+              <rect x="356" y="148" width="72" height="44" fill="none" stroke="#f97316" stroke-width="3"/>
+              <text x="392" y="210" font-size="11" fill="#f97316" text-anchor="middle">en büyük → a* = +8</text>
+            </g>
+          </svg>
+          <div class="flex items-center gap-2 flex-wrap">
+            <button class="btn btn-sm" id="c8a1-geri">Geri</button>
+            <button class="btn btn-sm btn-primary" id="c8a1-ileri">İleri</button>
+            <span class="badge badge-outline" id="c8a1-sayac"></span>
+            <span class="badge badge-warning" id="c8a1-tur"></span>
+          </div>
+          <div id="c8a1-metin" class="space-y-1" style="min-height:6rem"></div>
+        </div>
+      </div>
+    </div>
+    <div class="lg:col-span-2 card bg-base-100 shadow-md">
+      <div class="card-body anlatim space-y-3">
+        <h2 class="card-title">8a · Eylem değeri Q(s, a) (action-value function)</h2>
+        <p><strong>Klibin gösterdiği:</strong> bir durumdan çıkan beş torkun her birine boyu Q olan bir çubuk verilince, model düşse de karar verilebilir: oklar gider, çubuklar durumun kendisinde kalır, en uzun çubuk seçilir.</p>
+
+        <p><strong>Sorun.</strong> Sayfa 7 bir politikanın değerini modelsiz kestirmeyi gösterdi. Ama kestirdiğimiz şey V idi. 6b'de V ile daha iyi politika seçmek için her torku denedik ve şunu sorduk: "bu tork beni nereye götürür?" O sorunun cevabı s′ idi; s′'yi model veriyordu. Klipteki beş ok bu sorunun beş cevabıdır.</p>
+        <p>Model yoksa s′ bilinmez. s′ bilinmezse V(s′) okunamaz. V elimizde olsa bile hangi torkun daha iyi olduğunu söyleyemeyiz.</p>
+
+        <div class="terim pl-3 space-y-2">
+          <p><strong>Eylem değeri:</strong> Q<sup>π</sup>(s, a) = s durumunda a eylemini bir kez uygula, sonra π politikasıyla devam et; beklenen getiri.</p>
+          <p><strong>s:</strong> durum. <strong>a:</strong> eylem, burada beş torktan biri (−8, −4, 0, +4, +8). <strong>π:</strong> sonraki adımlarda izlenen politika (burada dengeli).</p>
+          <p>Bu belirlenimci ve ızgaralı örnekte bir adım açılınca: Q<sup>π</sup>(s, a) = R + γ V<sup>π</sup>(s′), s′ a torkuyla varılan durum.</p>
+          <p><strong>V ile bağı:</strong> V<sup>π</sup>(s) = Q<sup>π</sup>(s, π(s)). V, Q satırında politikanın seçtiği hücredir.</p>
+        </div>
+
+        <p><strong>Çubuk boyu neden "taban −2"?</strong> Bütün Q değerleri eksi (ödül hep eksi). Klipte çubuklar −2 düzeyinden başlatıldı: boy = Q − (−2). Böylece daha az ceza daha uzun çubuk demek olur. Çubukların sırası tabandan bağımsızdır; yalnız boyların oranı tabana bağlıdır.</p>
+
+        <h3 class="font-bold">Tek hücre, adım adım</h3>
+        <p>Kare (13, 6): durum s = (hata 0,275; hız 0,17). Eylem a = +8.</p>
+        <p class="cizim-bag">Şimdi soldaki Çizim 8a-1'i adım adım incele, sonra buradan sürdür.</p>
+        <p>1. Durum s'de tork +8 uygulanır.</p>
+        <p>2. Kol <strong>s′ = (hata 0,195; hız 1,06)</strong> durumuna varır.</p>
+        <p>3. Ödül <strong>R = −0,20</strong>.</p>
+        <p>4. s′'den sonra dengeli politikayla devam edilir; bunun değeri 6a haritasından <strong>V(s′) = −0,45</strong>.</p>
+        <p>5. Hücreye yazılan: Q(s, +8) = −0,20 + 0,9 × (−0,45) = <strong>−0,60</strong>.</p>
+        <p>Beş hücrenin hepsi aynı yolla dolar. Satır: −1,45 · −1,17 · −0,97 · −0,78 · −0,60. Bu, 6b tablosunun son sütunudur.</p>
+        <p class="text-xs opacity-60">Sayılar <code>sim.py</code> koşumundan (<code>tek_adim</code>, <code>iz_ara</code>, <code>iz_degerlendir</code>, 2026-12-02); sade benzetim, deneysel.</p>
+
+        <h3 class="font-bold">Karar artık bir okuma</h3>
+        <p>En iyi eylem: a* = argmax<sub>a</sub> Q(s, a). Satırın en büyük sayısı −0,60; o hücrenin torku +8. Bunun için kolun nereye varacağını bilmek gerekmedi.</p>
+        <p><strong>Bedeli.</strong> V tablosu kare başına bir sayı tutuyordu: 192 sayı. Q tablosu kare başına beş: 192 × 5 = 960 sayı. Klibin sonunda komşu karelerde de beşer çubuk çıkması bunu gösterir.</p>
+        <p><strong>Dikkat:</strong> klipte çubukları modelle hesapladık; amaç Q'nun ne olduğunu 6b'nin tanıdık sayılarıyla göstermekti. Modelsiz doldurmak 8b'nin konusu.</p>
+
+        <div class="alert alert-soft alert-info"><span><strong>Kontrol sorusu:</strong> 6b'deki beş satırlık tablonun sütunları tork, s′, R, V(s′), R + 0,9 · V(s′) idi. Q satırı elindeyse en iyi torku seçmek için bu sütunlardan hangilerine artık gerek yok ve neden? Panele yaz.</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="parca grid-cols-1 lg:grid-cols-5 gap-4" data-ad="8b · Q-öğrenme">
+    <div class="lg:col-span-3 space-y-2">
+      <video controls preload="metadata" src="rl-ders-2/08b.mp4"></video>
+      <p class="text-xs opacity-60">Klip 8b · 45 sn · kaynak <code>jarvis/cc/film/rl-kisa/bolum_08.py</code> (sınıf Bolum08b) · α = 0,1, ε = 0,1, γ = 0,9, 20 000 bölüm × 30 adım; son bölümde tablo −5'ten başlatıldı (ε = 0 ile ε = 0,1)</p>
+
+      <div class="card bg-base-100 shadow-md" id="c8b1-kutu">
+        <div class="card-body space-y-2" style="min-width:0">
+          <h3 class="font-bold">Çizim 8b-1 · Tek Q güncellemesi, adım adım</h3>
+          <p class="text-xs opacity-60">Sağdaki "Tek güncelleme, adım adım" bölümüne ait (klibin ilk kısmındaki çubukların sayıları). Üst satır: kolun durduğu karenin beş Q'su. Alt satır: kolun vardığı karenin beş Q'su. Sayılar <code>sim.py</code> koşumundan (<code>q_ogren</code>, bölüm 3430, 2026-12-02); sade benzetim, deneysel.</p>
+          <svg viewBox="0 0 440 220" style="width:100%;height:auto;max-width:640px" role="img" aria-label="Q-öğrenme güncellemesi">
+            <g font-size="10" text-anchor="middle">
+              <text x="122" y="33" fill="#dc2626">−8</text><text x="190" y="33" fill="#dc2626">−4</text><text x="258" y="33" fill="currentColor">0</text><text x="326" y="33" fill="#16a34a">+4</text><text x="394" y="33" fill="#16a34a">+8</text>
+            </g>
+            <text x="82" y="58" font-size="11" fill="#f97316" text-anchor="end">s</text>
+            <text x="82" y="72" font-size="10" fill="currentColor" opacity=".6" text-anchor="end">kare (13, 6)</text>
+            <g stroke="currentColor" stroke-opacity=".4" fill="currentColor" fill-opacity=".04">
+              <rect x="90" y="40" width="64" height="40"/><rect x="158" y="40" width="64" height="40"/><rect x="226" y="40" width="64" height="40"/><rect x="294" y="40" width="64" height="40"/><rect x="362" y="40" width="64" height="40"/>
+            </g>
+            <g font-size="13" font-weight="700" text-anchor="middle" fill="currentColor">
+              <text x="122" y="65">−0,595</text><text x="190" y="65">−0,441</text><text x="258" y="65">−0,440</text><text x="326" y="65">−0,424</text>
+              <text data-e="6" x="394" y="65">−0,406</text><text data-s="6" x="394" y="65" fill="#f97316">−0,418</text>
+            </g>
+            <rect data-s="1" x="360" y="38" width="68" height="44" fill="none" stroke="#16a34a" stroke-width="3"/>
+            <text data-s="1" x="90" y="100" font-size="11" fill="#16a34a">zar: sömürü → satırın en büyüğü, tork +8</text>
+            <g data-s="2">
+              <text x="90" y="116" font-size="11" fill="#0ea5e9">kol s′'ye vardı · R = −0,247</text>
+              <g font-size="10" text-anchor="middle">
+                <text x="122" y="133" fill="#dc2626">−8</text><text x="190" y="133" fill="#dc2626">−4</text><text x="258" y="133" fill="currentColor">0</text><text x="326" y="133" fill="#16a34a">+4</text><text x="394" y="133" fill="#16a34a">+8</text>
+              </g>
+              <text x="82" y="158" font-size="11" fill="#0ea5e9" text-anchor="end">s′</text>
+              <text x="82" y="172" font-size="10" fill="currentColor" opacity=".6" text-anchor="end">kare (12, 7)</text>
+              <g stroke="currentColor" stroke-opacity=".4" fill="currentColor" fill-opacity=".04">
+                <rect x="90" y="140" width="64" height="40"/><rect x="158" y="140" width="64" height="40"/><rect x="226" y="140" width="64" height="40"/><rect x="294" y="140" width="64" height="40"/><rect x="362" y="140" width="64" height="40"/>
+              </g>
+              <g font-size="13" font-weight="700" text-anchor="middle" fill="currentColor">
+                <text x="122" y="165">−0,320</text><text x="190" y="165">−0,318</text><text x="258" y="165">−0,329</text><text x="326" y="165">−0,317</text><text x="394" y="165">−0,312</text>
+              </g>
+            </g>
+            <g data-s="3">
+              <rect x="360" y="138" width="68" height="44" fill="none" stroke="#0ea5e9" stroke-width="3"/>
+              <text x="394" y="195" font-size="10" fill="#0ea5e9" text-anchor="middle">en büyük</text>
+            </g>
+            <text data-s="4" x="90" y="212" font-size="11" fill="#eab308">hedef = −0,247 + 0,9 × (−0,312) = −0,527</text>
+            <text data-s="5" x="300" y="116" font-size="11" fill="#dc2626">fark = −0,1215</text>
+          </svg>
+          <div class="flex items-center gap-2 flex-wrap">
+            <button class="btn btn-sm" id="c8b1-geri">Geri</button>
+            <button class="btn btn-sm btn-primary" id="c8b1-ileri">İleri</button>
+            <span class="badge badge-outline" id="c8b1-sayac"></span>
+            <span class="badge badge-warning" id="c8b1-tur"></span>
+          </div>
+          <div id="c8b1-metin" class="space-y-1" style="min-height:6rem"></div>
+        </div>
+      </div>
+    </div>
+    <div class="lg:col-span-2 card bg-base-100 shadow-md">
+      <div class="card-body anlatim space-y-3">
+        <h2 class="card-title">8b · Q-öğrenme ve ε-açgözlü keşif (Q-learning, epsilon-greedy)</h2>
+        <p><strong>Klibin gösterdiği:</strong> her adımda yalnız denenen torkun çubuğu hedefe doğru çekilir; adımlar biriktikçe tablonun bütün hücreleri yanar, politika bölgeler hâlinde oturur ve model kullanılarak bulunmuş en iyi politikanın haritasına yaklaşır.</p>
+
+        <div class="terim pl-3 space-y-2">
+          <p><strong>Kural:</strong> Q(s, a) ← Q(s, a) + α [ R + γ max<sub>a′</sub> Q(s′, a′) − Q(s, a) ]</p>
+          <p><strong>Q(s, a):</strong> s'nin karesinde, a torkunun hücresindeki sayı. <strong>R, s′, γ, α:</strong> 7b'deki anlamlarıyla.</p>
+          <p><strong>max<sub>a′</sub> Q(s′, a′):</strong> s′'nin karesindeki satırın en büyük sayısı (klipte mavi çerçeveli çubuk). a′, s′'de seçilebilecek torkları dolaşan değişkendir. Anlamı: "s′'den sonra en iyi torkla devam edersem".</p>
+          <p>7b ile tek fark bu terimdir: orada V(s′), burada s′ satırının en büyüğü.</p>
+        </div>
+
+        <div class="terim pl-3 space-y-2">
+          <p><strong>ε-açgözlü (epsilon-greedy) seçim:</strong> her adımda bir zar at. ε olasılıkla beş torktan birini rastgele seç (<strong>keşif</strong>, exploration). Kalan 1 − ε olasılıkla satırın en büyüğünü seç (<strong>sömürü</strong>, exploitation). Klipte ε = 0,1.</p>
+        </div>
+
+        <h3 class="font-bold">Tek güncelleme, adım adım</h3>
+        <p>Klibin başındaki iki çubuk grubu, 3430. bölümden bir adımdır; kare (13, 6)'da.</p>
+        <p class="cizim-bag">Şimdi soldaki Çizim 8b-1'i adım adım incele, sonra buradan sürdür.</p>
+        <p>1. Durum s = (hata 0,289; hız 0,07). Kare (13, 6).</p>
+        <p>2. Zar sömürü dedi. Satırın en büyüğü <strong>+8</strong> hücresinde: <strong>Q(s, +8) = −0,406</strong>.</p>
+        <p>3. Motor +8'i gürültüyle uygular. Kol <strong>s′ = (hata 0,247; hız 0,57)</strong> durumuna varır. Kare (12, 7).</p>
+        <p>4. Ödül <strong>R = −0,247</strong>. s′ satırının en büyüğü <strong>−0,312</strong>.</p>
+        <p>5. Hedef: −0,247 + 0,9 × (−0,312) = <strong>−0,527</strong>. Fark: −0,527 − (−0,406) = <strong>−0,122</strong> (dört basamakla −0,1215; üç basamağa yuvarlanmış sayılarla −0,121 görünür).</p>
+        <p>6. Yaz: Q(s, +8) ← −0,406 + 0,1 × (−0,122) = <strong>−0,418</strong>. Satırın öbür dört hücresi değişmez; o adımda denenmediler.</p>
+        <p><strong>Neden yalnız bir hücre?</strong> Kol o adımda yalnız bir tork uyguladı ve yalnız onun sonucunu gördü. Öbür dört torkun bu durumda ne yapacağı hakkında hiçbir yeni bilgi yok. Model olsaydı beşini de hesaplayabilirdik (8a); modelsizken her hücre ancak denendiğinde öğrenir.</p>
+
+        <h3 class="font-bold">Sonuç</h3>
+        <p>Klibin ortasındaki parlak haritada her kare, o karede kaç farklı torkun en az bir kez denendiğini gösterir. 960 hücrenin denenen sayısı: 10. bölümde 189 · 50'de 533 · 200'de 960.</p>
+        <p>20 000 bölüm sonra öğrenilen tablonun açgözlü politikası, 192 karenin <strong>175</strong>'inde modelle bulunan en iyi politikanın seçtiği torku seçiyor. Öğrenme sırasında: 0. bölümde 14 · 500'de 107 · 2000'de 152 · 5000'de 175.</p>
+        <p>Her zamanki başlangıçtan (hata 0,30; hız 0), gürültüsüz 200 adım: dengeli <strong>−0,87</strong> · modelle bulunan en iyi politika <strong>−0,44</strong> · Q-öğrenme, modelsiz <strong>−0,44</strong>.</p>
+        <p>Gürültülü kolda, 1000 koşunun ortalaması: dengeli −0,97 · modelle bulunan en iyi politika −0,49 · Q-öğrenme −0,50.</p>
+        <p class="text-xs opacity-60">Sayılar <code>sim.py</code> koşumundan (<code>q_ogren</code>, <code>q_politika</code>, <code>iz_acgozlu</code>, <code>tek_getiri</code>, <code>mc_getiri</code>, 2026-12-02); sade benzetim, deneysel.</p>
+
+        <div class="alert alert-soft alert-info"><span><strong>Kontrol sorusu:</strong> 20 000 bölüm sonra kare (13, 6)'nın öğrenilen satırı −1,01 · −0,64 · −0,56 · −0,46 · −0,41. Aynı karenin modelle hesaplanan satırı (ilk torktan sonra dengeli politikayla devam edildiği varsayılarak) −1,45 · −1,17 · −0,97 · −0,78 · −0,60 idi. Öğrenilen sayılar neden daha yüksek (daha az eksi)? Kuraldaki hangi simge buna yol açıyor? Panele yaz.</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="parca grid-cols-1 lg:grid-cols-5 gap-4" data-ad="8b devam · keşif ve sınır">
+    <div class="lg:col-span-3 space-y-2">
+      <video controls preload="metadata" src="rl-ders-2/08b.mp4"></video>
+      <p class="text-xs opacity-60">Klip 8b (aynı klip; bu parça yeni klip içermez, öğrenilen değerin anlamını, keşfi ve tablonun sınırını açar)</p>
+
+      <div class="card bg-base-100 shadow-md" id="c8b2-kutu">
+        <div class="card-body space-y-2" style="min-width:0">
+          <h3 class="font-bold">Çizim 8b-2 · Keşifsiz kol neden takılır?</h3>
+          <p class="text-xs opacity-60">Sağdaki "Keşif neden gerekli?" bölümüne ait (klibin son kısmının tek karedeki karşılığı). Tablo her hücrede −5'ten başlar, ε = 0. Satır: kare (13, 6)'nın beş Q'su. Sayılar <code>sim.py</code> koşumundan (<code>q_ogren</code>, <code>bas_q</code> = −5, 2026-12-02); sade benzetim, deneysel.</p>
+          <svg viewBox="0 0 440 200" style="width:100%;height:auto;max-width:640px" role="img" aria-label="Kötümser başlangıçta keşifsiz öğrenme">
+            <g font-size="10" text-anchor="middle">
+              <text x="122" y="33" fill="#dc2626">−8</text><text x="190" y="33" fill="#dc2626">−4</text><text x="258" y="33" fill="currentColor">0</text><text x="326" y="33" fill="#16a34a">+4</text><text x="394" y="33" fill="#16a34a">+8</text>
+            </g>
+            <text x="82" y="65" font-size="10" fill="currentColor" opacity=".6" text-anchor="end">kare (13, 6)</text>
+            <g stroke="currentColor" stroke-opacity=".4" fill="currentColor" fill-opacity=".04">
+              <rect x="90" y="40" width="64" height="40"/><rect x="158" y="40" width="64" height="40"/><rect x="226" y="40" width="64" height="40"/><rect x="294" y="40" width="64" height="40"/><rect x="362" y="40" width="64" height="40"/>
+            </g>
+            <g data-s="2" fill="#6b7280" fill-opacity=".35">
+              <rect x="90" y="40" width="64" height="40"/><rect x="158" y="40" width="64" height="40"/><rect x="294" y="40" width="64" height="40"/><rect x="362" y="40" width="64" height="40"/>
+            </g>
+            <g font-size="13" font-weight="700" text-anchor="middle" fill="currentColor">
+              <text x="122" y="65">−5</text><text x="190" y="65">−5</text><text x="326" y="65">−5</text><text x="394" y="65">−5</text>
+              <text data-e="1" x="258" y="65">−5</text>
+              <text data-s="1" data-e="3" x="258" y="65" fill="#16a34a">−4,970</text>
+              <text data-s="3" x="258" y="65" fill="#16a34a">−2,011</text>
+            </g>
+            <rect data-s="1" x="224" y="38" width="68" height="44" fill="none" stroke="#16a34a" stroke-width="3"/>
+            <g data-s="3">
+              <rect x="364" y="42" width="60" height="36" fill="none" stroke="#f97316" stroke-width="2" stroke-dasharray="4 3"/>
+              <text x="394" y="96" font-size="10" fill="#f97316" text-anchor="middle">modelle en iyi: +8</text>
+            </g>
+            <text data-s="1" data-e="3" x="90" y="118" font-size="11" fill="#16a34a">tork 0 denendi: hedef = −0,227 + 0,9 × (−4,970) = −4,699</text>
+            <text data-s="2" data-e="3" x="90" y="138" font-size="11" fill="currentColor">−4,970 &gt; −5: en büyük artık hep 0'ın hücresi</text>
+            <text data-s="3" x="90" y="118" font-size="11" fill="currentColor">20 000 bölüm sonra: bu karede yalnız 0 denenmiş</text>
+            <text data-s="4" x="90" y="158" font-size="11" fill="#dc2626">bütün tablo: 192 karenin 137'sinde tek tork · getiri −3,03</text>
+            <text data-s="5" x="90" y="180" font-size="11" fill="#f97316">ε = 0,1: 960 hücrenin 958'i denendi · getiri −0,64</text>
+          </svg>
+          <div class="flex items-center gap-2 flex-wrap">
+            <button class="btn btn-sm" id="c8b2-geri">Geri</button>
+            <button class="btn btn-sm btn-primary" id="c8b2-ileri">İleri</button>
+            <span class="badge badge-outline" id="c8b2-sayac"></span>
+            <span class="badge badge-warning" id="c8b2-tur"></span>
+          </div>
+          <div id="c8b2-metin" class="space-y-1" style="min-height:6rem"></div>
+        </div>
+      </div>
+    </div>
+    <div class="lg:col-span-2 card bg-base-100 shadow-md">
+      <div class="card-body anlatim space-y-3">
+        <h2 class="card-title">8b devam · Ne öğrenildi, keşif neden gerekli, tablo nerede biter?</h2>
+        <p><strong>Bu parçanın söylediği tek şey:</strong> Q-öğrenme dengeli politikanın değil, en iyi politikanın değerini öğrenir; bunu yaparken davranışı (ε-açgözlü) ile öğrendiği şey (açgözlü) ayrıdır.</p>
+
+        <h3 class="font-bold">Hangi politikanın değeri?</h3>
+        <p>Modelle hesapladığımız Q<sup>π</sup>, "a'yı uygula, sonra dengeli politikayla devam et" demekti. Q-öğrenmenin hedefindeki max ise "sonra her adımda en iyi torkla devam et" der.</p>
+        <p>Bu yüzden öğrenilen tablo, en iyi politikanın eylem değerine yaklaşır. Simgesi Q* (q yıldız).</p>
+        <p>Modelle çalışırken iki ayrı tur vardı: önce politikayı değerlendir (değer haritasını çıkar), sonra iyileştir (her karede en iyi torku seç). Burada bunlar ayrı turlar değil. max her güncellemede küçük bir iyileştirme yapar. Bu ikisinin tek kurala karışmış hâlidir [?].</p>
+
+        <h3 class="font-bold">Davranış ile hedef ayrı</h3>
+        <p>Kol öğrenirken ε-açgözlü davranır: adımların yaklaşık onda biri rastgele. İlk 400 adımda 43 keşif adımı oldu.</p>
+        <p>Ama hedefteki max, keşfi hesaba katmaz; "bundan sonra hep en iyisini seçeceğim" diye hesaplar.</p>
+        <div class="terim pl-3 space-y-2">
+          <p><strong>Politika dışı öğrenme (off-policy):</strong> bir politikayla davranıp başka bir politikanın değerini öğrenmek. Q-öğrenme politika dışıdır: ε-açgözlü davranır, açgözlü politikanın değerini öğrenir.</p>
+        </div>
+
+        <h3 class="font-bold">Keşif neden gerekli?</h3>
+        <p><strong>Önce bir sürpriz.</strong> Tablo 0'dan başlarken keşifsiz (ε = 0) de denedik: 192 karenin 177'sinde modelle bulunan en iyi politikayla aynı tork, getiri yine −0,44. Keşifsiz de çalıştı.</p>
+        <p><strong>Neden?</strong> Bütün ödüller eksi ve tablo 0'dan başlıyor. Denenen bir torkun sayısı eksiye düşer; denenmeyenler 0'da kalır ve en büyük görünür. Açgözlü seçim bu yüzden kendiliğinden her torku dener. Buna iyimser başlangıç (optimistic initialization) denir [?].</p>
+        <p><strong>Başlangıç değişince ne olur?</strong> Klibin son kısmında tablo her hücrede −5'ten başlatıldı; bu, gerçek değerlerin hepsinden daha kötü bir sayıdır (kötümser başlangıç). Solda ε = 0, sağda ε = 0,1.</p>
+        <p class="cizim-bag">Şimdi soldaki Çizim 8b-2'yi adım adım incele, sonra buradan sürdür.</p>
+        <p>Mekanizma tek karede şöyle: hücreler eşitken açgözlü seçim küçük torku tutar, yani 0'ı dener. Denenen hücrenin sayısı −5'ten biraz yukarı çıkar (−4,970). Artık satırın en büyüğü odur; açgözlü seçim bir daha başka torka bakmaz. Öbür dört hücre −5'te donar.</p>
+        <p>Bütün tabloda: keşifsiz kol 20 000 bölümde 960 hücrenin yalnız 366'sını denedi; 192 karenin 137'sinde tek bir tork denendi. Politikası 192 karenin 46'sında modelle bulunan en iyi politikayla aynı, getirisi <strong>−3,03</strong> (dengeli politika bile −0,87).</p>
+        <p>ε = 0,1 ile aynı başlangıç: 960 hücrenin 958'i denendi, getiri <strong>−0,64</strong>. Keşif her torka hep küçük bir deneme şansı bıraktığı için takılma çözülür.</p>
+        <p><strong>Genel ders.</strong> Ödüller artı olabilir ya da tablo başka bir sayıdan başlayabilir. O zaman ilk denenen, şanslı bir gürültüyle iyi görünen tork sonsuza dek seçilebilir. İyimser başlangıç bu benzetimde keşfin işini gördü; ε ise başlangıca bağlı olmayan bir güvencedir.</p>
+        <p class="text-xs opacity-60">Sayılar <code>sim.py</code> koşumundan (<code>q_ogren</code>, ε = 0 ve ε = 0,1, başlangıç 0 ve −5, 2026-12-02); sade benzetim, deneysel.</p>
+
+        <h3 class="font-bold">Fark kalan 17 kare ve tablonun sınırı</h3>
+        <p>175/192: kalan 17 karenin 13'ünde satırın en büyük iki sayısı arasındaki fark 0,05'ten küçük; gürültülü öğrenmede bu kadar yakın iki sayının sırası kolayca değişir. Kalan 4 karenin 3'ü ızgaranın köşesinde, kolun nadiren gittiği yerde.</p>
+        <p>Getirilerin aynı çıkması da bundandır: başlangıçtan 200 adımlık yol 8 kareden geçiyor ve bu 17 karenin hiçbirine uğramıyor. İki politika o 8 karede aynı torku seçiyor, yol birebir aynı.</p>
+        <p>Bu sayfadaki tablo 192 × 5 = 960 sayı tuttu ve 600 000 adımda doldu. Tablonun boyut hesabı: iki eklemli kolun dört boyutlu durumu ve 5 × 5 = 25 tork çifti için eksen başına 16 karede 65 536 × 25 ≈ 1,6 milyon hücre. Her hücre birçok kez ziyaret edilmeli. Tablo büyümez.</p>
+
+        <h3 class="font-bold">Tezle bağ</h3>
+        <p>Tezdeki pekiştirmeli öğrenme kısmı burada gördüğün döngünün aynısını kullanır: dene, ölç, hedefe doğru düzelt. Değişecek olan tablonun kendisidir.</p>
+
+        <div class="alert alert-soft alert-info"><span><strong>Kontrol sorusu:</strong> tablo −5'ten başlayınca ε = 0,1 ile bile 20 000 bölüm sonunda politika 192 karenin yalnız 99'unda modelle bulunan en iyi politikayla aynı; tablo 0'dan başlayınca 175. Kötümser başlangıç öğrenmeyi neden bu kadar yavaşlatıyor? Kuraldaki hangi terim yanlış başlangıç değerini uzun süre taşıyor? Panele yaz.</span></div>
+
+        <p><strong>Sıradaki sayfa:</strong> tablo yerine sinir ağıyla Q. Durum girer, her tork için bir Q sayısı çıkar; komşu durumlar aynı ağırlıkları paylaştığı için birbirinden öğrenir (fonksiyon yaklaşımı).</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="parca grid-cols-1 gap-4" data-ad="defter özeti · sayfa 5-8">
+    <div class="card bg-base-100 shadow-md">
+      <div class="card-body anlatim space-y-3 select-text" style="max-width:52rem">
+        <h2 class="card-title">Özet · sayfa 5-8: değeri hesaplamak, sonra deneyimden öğrenmek</h2>
+        <p class="text-xs opacity-60">Bu özeti olduğu gibi deftere yaz. Dört sayfanın tek, bütün özeti; yeni bilgi içermez.</p>
+
+        <p>Getiri kendine benzer: G<sub>t</sub> = R<sub>t+1</sub> + γ G<sub>t+1</sub>. Uzun toplamın yerini "bir adım at, gerisini bilen birine sor" alır. İki tarafın beklenen değeri alınınca Bellman denklemi çıkar:</p>
+        <p>V<sup>π</sup>(s) = R + γ V<sup>π</sup>(s′)</p>
+        <p>Okunuşu: bir durumun değeri, o adımın ödülü artı γ çarpı varılan durumun değeridir. Genel hâlde sağ taraf, politikanın seçimi π(a | s) ve geçiş olasılığı P(s′ | s, a) üzerinden ortalanır.</p>
+
+        <p>Her durum için böyle bir denklem vardır; değer haritası bu denklem takımının çözümüdür. Dinamik programlama onu koşu yapmadan bulur: tabloya bir başlangıç sayısı yaz, V(s) ← R + γ V(s′) atamasını bütün karelere uygula, sayılar değişmeyince dur. Her süpürme bilinen geleceği bir adım uzatır; eklenen pay her turda bir γ daha küçüldüğü için yöntem durur.</p>
+
+        <p>Değer elimizdeyse daha iyi bir politika seçebiliriz:</p>
+        <p>π′(s) = argmax<sub>a</sub> [ R + γ V<sup>π</sup>(s′) ]</p>
+        <p>Okunuşu: her durumda, ödül artı γ çarpı varılan değeri en büyük yapan eylemi seç. Bu açgözlü seçimle değerlendirmeyi sırayla tekrarlamak politika iterasyonudur.</p>
+
+        <p>Bunun bedeli iki tanedir. "Bu eylem beni nereye götürür?" sorusunu her adımda model P cevapladı; ve ızgara, boyut sayısıyla üstel büyür. Model yoksa değer deneyimden kestirilir. Monte Carlo aynı durumdan koşular yapıp getirilerin ortalamasını alır: yansızdır, ama hatası 1 / √n ile yavaş küçülür ve her kestirim koşunun sonunu bekler.</p>
+
+        <p>Zamansal fark sonu beklemez:</p>
+        <p>V(s) ← V(s) + α [ R + γ V(s′) − V(s) ]</p>
+        <p>Okunuşu: eski tahmini, bir adım sonra görülen hedefe doğru farkın α kadarıyla çek; köşeli parantez zamansal fark hatasıdır. Hedef tablonun kendi tahminine dayanır (bootstrapping); yine de her adımda gerçek ödül R girdiği ve γ &lt; 1 olduğu için tablo doğru değere varır.</p>
+
+        <p>V ile karar vermek hâlâ s′'yi, yani modeli ister. Çare değeri durum ile eylemin çiftine vermektir: Q(s, a), s'de a'yı bir kez yapıp sonra politikayla sürdürmenin beklenen getirisidir. Karar artık bir okumadır, a* = argmax<sub>a</sub> Q(s, a); bedeli kare başına eylem sayısı kadar sayıdır.</p>
+
+        <p>Q tablosu da deneyimden öğrenilir:</p>
+        <p>Q(s, a) ← Q(s, a) + α [ R + γ max<sub>a′</sub> Q(s′, a′) − Q(s, a) ]</p>
+        <p>Okunuşu: denenen hücreyi, ödül artı s′'deki en iyi eylemin değerine doğru çek. max yüzünden en iyi politikanın değeri Q* öğrenilir; kol ise ε-açgözlü davranır, bu yüzden Q-öğrenme politika dışıdır.</p>
+
+        <p>Keşif, ε olasılıkla rastgele bir eylem denemektir; o olmadan ilk denenen eyleme takılıp öbürlerini hiç öğrenmemek mümkündür. Tablo büyük durum uzayında büyümez; sıradaki adım tabloyu bir fonksiyonla değiştirmektir.</p>
+
+        <p>Zincir: getiri G → Bellman denklemi → süpürme (model ile) → açgözlü iyileştirme → Monte Carlo (model yok) → zamansal fark → Q(s, a) → Q-öğrenme ve ε keşif.</p>
+      </div>
+    </div>
+  </section>
+
 </div>
 <script>
 (function () {
@@ -438,5 +1136,109 @@
   ciz();
 })();
 </script>
+<script>
+(function () {
+  // Adım adım çizimler (sayfa 7-8). Her çizimin öğeleri data-s (bu adımdan itibaren görünür) ve
+  // data-e (bu adımdan itibaren gizli) ile işaretli; adımlar 0'dan sayılır.
+  function cizimKur(onek, adimlar) {
+    var kutu = document.getElementById(onek + '-kutu');
+    if (!kutu) return;
+    var g = function (ad) { return document.getElementById(onek + '-' + ad); };
+    var ogeler = kutu.querySelectorAll('[data-s], [data-e]');
+    var k = 0;
+    function ciz() {
+      Array.prototype.forEach.call(ogeler, function (o) {
+        var s = o.hasAttribute('data-s') ? +o.getAttribute('data-s') : 0;
+        var e = o.hasAttribute('data-e') ? +o.getAttribute('data-e') : Infinity;
+        o.style.display = (k >= s && k < e) ? '' : 'none';
+      });
+      g('metin').innerHTML = adimlar[k].m;
+      g('sayac').textContent = (k + 1) + ' / ' + adimlar.length;
+      g('tur').textContent = adimlar[k].tur;
+      g('geri').disabled = k === 0;
+      g('ileri').disabled = k === adimlar.length - 1;
+    }
+    g('geri').addEventListener('click', function () { if (k > 0) { k--; ciz(); } });
+    g('ileri').addEventListener('click', function () { if (k < adimlar.length - 1) { k++; ciz(); } });
+    ciz();
+  }
+
+  cizimKur('c7a1', [
+    { tur: 'Başlangıç', m: '<p><b>Durum s = (hata 0,325; hız 0,83)</b>, turuncu nokta. 5b ve 6a\'daki çerçeveli kare.</p><p>Dengeli politika burada <b>−1,28</b> tork ister: 14 × 0,325 − 7 × 0,83 = −1,28 (hafif fren).</p>' },
+    { tur: 'Gürültüsüz olsaydı', m: '<p>Model olsaydı ve motor gürültüsüz olsaydı kol <b>(0,241; 0,59)</b> durumuna varırdı (gri kesikli ok). 5b\'deki s′ budur.</p><p>Ama şimdi model yok ve motor gürültülü.</p>' },
+    { tur: 'Adım 1', m: '<p>Motor −1,28\'e rastgele bir sapma ekleyerek uygular. Kol <b>s′ = (0,226; 0,81)</b> durumuna varır (yeşil ok).</p><p>Gri noktadan farklı bir yer: sapma bu adımda freni zayıflatmış, hız az düşmüş.</p>' },
+    { tur: 'Ödül 1', m: '<p>Ödül, varılan durumun eksi mutlak hatası:</p><p><b>R = −|0,226| = −0,226</b></p><p>Bu sayı ölçüldü; hesaplanmadı.</p>' },
+    { tur: 'Adım 2', m: '<p>Yeni durumda politika <b>−2,52</b> tork ister. Kol <b>(0,138; 0,68)</b> durumuna varır. Ödül <b>−0,138</b>.</p><p>Üçüncü adımın ödülü −0,082.</p>' },
+    { tur: 'Getiri', m: '<p>Koşu 200 adım sürer. Ödüller iskontoyla toplanır:</p><p>G₁ = −0,226 + 0,9 × (−0,138) + 0,81 × (−0,082) + … = <b>−0,79</b></p><p>Bu tek sayı, klipteki yığına düşen turuncu karedir.</p>' }
+  ]);
+
+  cizimKur('c7a2', [
+    { tur: 'n = 1', m: '<p>İlk koşunun getirisi <b>G₁ = −0,792</b>. Tek koşu var; ortalama da −0,792.</p>' },
+    { tur: 'n = 2', m: '<p>İkinci koşu: <b>G₂ = −0,732</b>.</p><p>Yeni ortalama = −0,792 + ½ × (−0,732 − (−0,792)) = −0,792 + 0,030 = <b>−0,762</b>.</p><p>Üçgen, aradaki yolun yarısı kadar kaydı.</p>' },
+    { tur: 'n = 3', m: '<p>Üçüncü koşu: <b>G₃ = −0,733</b>.</p><p>Yeni ortalama = −0,762 + ⅓ × (−0,733 − (−0,762)) = <b>−0,753</b>.</p><p>Bu kez yolun yalnız üçte biri kadar kaydı. n büyüdükçe her yeni koşunun payı (1/n) küçülür.</p>' },
+    { tur: 'n = 10', m: '<p>On koşudan sonra ortalama <b>−0,835</b>. İlk üç koşu tesadüfen iyi koşulardı; sonrakiler ortalamayı aşağı çekti.</p>' },
+    { tur: 'n = 100', m: '<p>Yüz koşuda <b>−0,843</b>. Artık bir koşu ortalamayı yalnız yüzde bir ağırlıkla oynatır.</p>' },
+    { tur: 'n = 500', m: '<p>Beş yüz koşuda <b>−0,843</b>. Turuncu kesikli çizgi: Sayfa 6\'da modelle bulunan −0,84.</p><p>İki sayının yakın çıkmasının nedeni 7a devam\'da.</p>' }
+  ]);
+
+  cizimKur('c7a3', [
+    { tur: 'n = 1', m: '<p>Tek koşu, gerçek değerden tipik olarak <b>0,14</b> uzağa düşer (500 getirinin standart sapması). Bant −0,98 ile −0,70 arası.</p>' },
+    { tur: 'n = 4', m: '<p>Dört koşunun ortalaması: 0,14 / √4 = 0,14 / 2 = <b>0,07</b>. Bant yarıya indi.</p>' },
+    { tur: 'n = 16', m: '<p>On altı koşu: 0,14 / √16 = 0,14 / 4 = <b>0,035</b>. Yine yarıya indi; koşu sayısı yine dört katına çıktı.</p>' },
+    { tur: 'n = 100', m: '<p>Yüz koşu: 0,14 / 10 = <b>0,014</b>.</p>' },
+    { tur: 'n = 500', m: '<p>Beş yüz koşu: 0,14 / √500 ≈ 0,14 / 22,4 = <b>0,006</b>.</p>' },
+    { tur: 'Kural', m: '<p>Turuncu çerçeveli iki satır: koşu sayısı 1\'den 4\'e çıktı, bant yalnız yarıya indi.</p><p><b>Hata ∝ 1 / √n:</b> hatayı yarıya indirmek için dört kat koşu gerekir.</p>' }
+  ]);
+
+  cizimKur('c7b1', [
+    { tur: 'Başlangıç', m: '<p>Bölüm 921\'in ilk adımı. Kol <b>s = (0,326; 0,93)</b> durumunda; düştüğü kare (14, 8).</p><p>Tabloda bu kare için <b>V(s) = −0,665</b> yazıyor (sağdaki eksende turuncu nokta). Bu, tablonun o ana kadarki tahmini.</p>' },
+    { tur: 'Tork', m: '<p>Dengeli politika <b>−1,95</b> tork ister; motor gürültüyle uygular. Kol <b>s′ = (0,251; 0,39)</b> durumuna varır; kare (13, 7).</p><p>Bu oku model çizmedi: kol gerçekten hareket etti, vardığı yeri ölçtük.</p>' },
+    { tur: 'V(s′)', m: '<p>Tabloda s′\'nin karesi için <b>V(s′) = −0,738</b> yazıyor (mavi nokta).</p>' },
+    { tur: 'Ödül', m: '<p><b>R = −|0,251| = −0,251</b>. Bu da ölçüldü.</p>' },
+    { tur: 'Hedef', m: '<p>Hedef iki parçadan kurulur (sağdaki sütun):</p><p>0,9 × V(s′) = 0,9 × (−0,738) = −0,664</p><p>+ R: −0,664 + (−0,251) = <b>−0,915</b> (sarı nokta)</p><p>"Bir adım sonra elimdeki bilgi" budur.</p>' },
+    { tur: 'Fark', m: '<p>Fark = hedef − eski tahmin = −0,915 − (−0,665) = <b>−0,250</b> (kırmızı ayraç).</p><p>Eksi: bir adım sonra görülen, tahminden kötü. Tahmin iyimserdi.</p>' },
+    { tur: 'Yaz', m: '<p>V(s) ← −0,665 + 0,1 × (−0,250) = <b>−0,690</b></p><p>Turuncu nokta, kırmızı ayracın yalnız onda biri kadar aşağı kaydı. Klipteki yüzeyde bu, o noktanın bir tutam aşağı çekilmesidir.</p>' }
+  ]);
+
+  cizimKur('c7b2', [
+    { tur: 'Bölüm 100', m: '<p>Kare ilk kez 72. bölümde güncellendi. 100. bölümde değeri <b>−0,04</b>: tablo 0\'dan başladı, tek güncelleme yalnız bir ödülün onda birini taşıdı.</p>' },
+    { tur: 'Bölüm 500', m: '<p>14 güncelleme sonra <b>−0,46</b>. Hızlı iniş: tahmin hedeften uzakken fark büyük, her çekiş büyük.</p>' },
+    { tur: 'Bölüm 1000', m: '<p>33 güncelleme: <b>−0,76</b>. Komşu kareler de doldukça hedefteki V(s′) gerçeğe yaklaştı; gerçek ödüller birkaç adım geriden geldi.</p>' },
+    { tur: 'Bölüm 2000', m: '<p>55 güncelleme: <b>−0,81</b>. Fark küçüldü, çekişler de küçüldü; nokta yavaşladı.</p>' },
+    { tur: 'Bölüm 5000', m: '<p>133 güncelleme: <b>−0,84</b>.</p>' },
+    { tur: 'Karşılaştır', m: '<p>Turuncu kesikli çizgi: 6a süpürmesinin (modelle) ve 7a Monte Carlo\'nun (500 koşu) bulduğu −0,84.</p><p>Üç yöntem aynı yere vardı: model ile, koşunun sonunu bekleyerek, ve adım adım.</p>' }
+  ]);
+
+  cizimKur('c8a1', [
+    { tur: 'Başlangıç', m: '<p>Kare (13, 6): <b>s = (0,275; 0,17)</b>. Altta Q satırı: beş tork, beş boş hücre.</p><p>Doldurulacak hücre: Q(s, +8).</p>' },
+    { tur: 'Tork +8', m: '<p>s\'de tork +8 uygulanır. Kol <b>s′ = (0,195; 1,06)</b> durumuna varır: hata azaldı (kol hedefe yaklaştı), hız arttı (tam güçle itildi).</p><p>Bu oku burada model çizdi; amaç tanıdık sayılarla göstermek.</p>' },
+    { tur: 'Ödül', m: '<p><b>R = −|0,195| = −0,20</b></p>' },
+    { tur: 'Sonrası', m: '<p>s′\'den sonra dengeli politikayla devam edilir. Bunun değeri 6a haritasından (ara değerle) okunur: <b>V(s′) = −0,45</b>.</p>' },
+    { tur: 'Hücreye yaz', m: '<p>Q(s, +8) = R + γ V(s′) = −0,20 + 0,9 × (−0,45) = <b>−0,60</b></p><p>"+8\'i bir kez uygula, sonra politikayla devam et" kararının beklenen getirisi.</p>' },
+    { tur: 'Satır dolu', m: '<p>Öbür dört hücre aynı yolla dolar: <b>−1,45 · −1,17 · −0,97 · −0,78</b>.</p><p>Eksi tork kolu hedeften uzaklaştırır; hücreleri daha kötü.</p>' },
+    { tur: 'Karar', m: '<p>Satırın en büyüğü <b>−0,60</b>, torku <b>+8</b>: a* = argmax<sub>a</sub> Q(s, a) = +8.</p><p>Bu okuma için yalnız alt satır kullanıldı.</p>' }
+  ]);
+
+  cizimKur('c8b1', [
+    { tur: 'Başlangıç', m: '<p>Bölüm 3430. Kol <b>s = (0,289; 0,07)</b> durumunda; kare (13, 6). Üst satır, tablonun o andaki beş Q sayısı.</p>' },
+    { tur: 'Zar', m: '<p>Zar 0,1 olasılıkla keşif, 0,9 olasılıkla sömürü der. Bu kez <b>sömürü</b>: satırın en büyüğü seçilir.</p><p>En büyük −0,406, torku <b>+8</b>.</p>' },
+    { tur: 'Adım', m: '<p>Motor +8\'i gürültüyle uygular. Kol <b>s′ = (0,247; 0,57)</b> durumuna varır; kare (12, 7). Alt satır o karenin beş Q\'su.</p><p>Ödül <b>R = −0,247</b>.</p>' },
+    { tur: 'max', m: '<p>Hedef için s′ satırının en büyüğü okunur: <b>−0,312</b> (mavi çerçeve).</p><p>Anlamı: "s′\'den sonra en iyi torkla devam edeceğim". Kol o torku henüz uygulamadı; yalnız tablodan okundu.</p>' },
+    { tur: 'Hedef', m: '<p>Hedef = R + γ × max = −0,247 + 0,9 × (−0,312) = <b>−0,527</b></p>' },
+    { tur: 'Fark', m: '<p>Fark = hedef − eski = −0,527 − (−0,406) = <b>−0,1215</b> (dört basamakla; üç basamağa yuvarlanmış sayılarla −0,121 görünür).</p><p>Eksi: +8 bu adımda beklenenden kötü sonuç verdi.</p>' },
+    { tur: 'Yaz', m: '<p>Q(s, +8) ← −0,406 + 0,1 × (−0,1215) = <b>−0,418</b></p><p>Yalnız +8 hücresi değişti. Öbür dört hücre bu adımda denenmedi; onlar hakkında yeni bilgi yok.</p>' }
+  ]);
+
+  cizimKur('c8b2', [
+    { tur: 'Başlangıç', m: '<p>Tablo her hücrede <b>−5</b>. ε = 0: kol her adımda satırın en büyüğünü seçer.</p><p>Beş hücre eşit; eşitlikte küçük tork tutulur: <b>0</b>.</p>' },
+    { tur: 'İlk deneme', m: '<p>Bölüm 9: kol bu karede 0 torkunu dener. Ödül <b>R = −0,227</b>, varılan karenin en büyüğü <b>−4,970</b>.</p><p>Hedef = −0,227 + 0,9 × (−4,970) = −4,699. Q(s, 0) ← −5 + 0,1 × (−4,699 − (−5)) = <b>−4,970</b>.</p>' },
+    { tur: 'Takılma', m: '<p>−4,970, −5\'ten büyük. Artık satırın en büyüğü 0\'ın hücresi. Kol bu kareye her gelişinde yine 0\'ı seçer.</p><p>Öbür dört hücre (gri) hiç denenmez; −5\'te donar.</p>' },
+    { tur: '20 000 bölüm', m: '<p>Sonuçta satır: <b>−5 · −5 · −2,011 · −5 · −5</b>. 0\'ın sayısı düzeldi, ama öbürleri hiç öğrenilmedi.</p><p>6b bu karede +8 seçiyordu (turuncu kesikli çerçeve). Keşifsiz kol +8\'in değerini hiç görmedi.</p>' },
+    { tur: 'Bütün tablo', m: '<p>192 karenin <b>137</b>\'sinde yalnız bir tork denendi; 960 hücrenin 366\'sı. Politika 46 karede modelle bulunan en iyi politikayla aynı.</p><p>Getiri <b>−3,03</b>; dengeli politika bile −0,87.</p>' },
+    { tur: 'ε = 0,1', m: '<p>Aynı −5 başlangıcı, ε = 0,1: arada bir rastgele tork denenir; −5\'te donan hücre kalmaz.</p><p>960 hücrenin <b>958</b>\'i denendi; getiri <b>−0,64</b>.</p>' }
+  ]);
+})();
+</script>
+<script src="rl-ortak.js"></script>
 </body>
 </html>

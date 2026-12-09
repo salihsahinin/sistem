@@ -30,9 +30,8 @@
   </header>
 
   <ul class="steps steps-horizontal w-full text-xs sm:text-sm" id="akis">
-    <li class="step step-primary">Klibi izle (önce, okumadan)</li>
-    <li class="step step-primary">Sağdaki anlatımı oku</li>
-    <li class="step step-primary">Klibi bir kez daha izle</li>
+    <li class="step step-primary">Klibi izle</li>
+    <li class="step step-primary">Anlatımı oku; sırası gelince soldaki çizime bak</li>
     <li class="step step-primary">Kontrol sorusunu panelden cevapla</li>
     <li class="step">"devam" yaz</li>
   </ul>
@@ -316,6 +315,31 @@
     </div>
   </section>
 
+  <section class="parca grid-cols-1 gap-4" data-ad="defter özeti · sayfa 1-4">
+    <div class="card bg-base-100 shadow-md">
+      <div class="card-body anlatim space-y-3 select-text" style="max-width:52rem">
+        <h2 class="card-title">Özet · sayfa 1-4: problemi kurmak</h2>
+        <p class="text-xs opacity-60">Bu özeti olduğu gibi deftere yaz. Dört sayfanın tek, bütün özeti; yeni bilgi içermez.</p>
+
+        <p>Pekiştirmeli öğrenmede bir ajan, bir ortamla adım adım etkileşir. Her adımda ajan durumu (S) görür, bir eylem (A) seçer; ortam ilerler ve bir ödül (R) ile yeni durumu verir. Kolda durum açılar, hızlar ve hedeftir; eylem motorlara verilen torklardır; ödül R = −uzaklık olarak bizim tanımladığımız tek sayıdır.</p>
+
+        <p>Ajan tek bir ödülü değil, ardından gelen bütün ödülleri büyütmek ister. Bu toplamın adı getiridir:</p>
+        <p>G<sub>t</sub> = R<sub>t+1</sub> + γ R<sub>t+2</sub> + γ² R<sub>t+3</sub> + ...</p>
+        <p>Burada γ, 0 ile 1 arasında bir iskonto katsayısıdır: k adım ötedeki ödülün ağırlığı γ<sup>k</sup> olur. γ küçüldükçe ajan yakın geleceğe bakar; etkin ufuk yaklaşık 1 / (1 − γ) adımdır. γ &lt; 1 olunca toplam sonlu kalır.</p>
+
+        <p>Getiriyi hesaplayabilmek için geleceğin yalnız şimdiki duruma bağlı olması gerekir. Buna Markov özelliği denir: geçmişi eklemek tahmini iyileştirmiyorsa durum Markov'dur. Kolda yalnız açılar yetmez; hızlar da duruma eklenince özellik sağlanır. Yani Markov olmak dünyanın değil, durumu nasıl seçtiğimizin özelliğidir.</p>
+
+        <p>Bu parçaların hepsi birlikte Markov karar sürecini oluşturur: (S, A, P, R, γ). P(s′ | s, a), s durumunda a eylemi yapılınca s′ durumuna geçme olasılığıdır. P'yi kolun fiziği belirler; R ve γ bizim seçimimizdir.</p>
+
+        <p>Ajanın davranışı politikadır: π, durumu eyleme çeviren kuraldır. Belirlenimci yazımı a = π(s), olasılıksal yazımı π(a | s). Bir politikanın ne kadar iyi olduğunu değer fonksiyonu ölçer:</p>
+        <p>V<sup>π</sup>(s) = E<sub>π</sub>[ G<sub>t</sub> | S<sub>t</sub> = s ]</p>
+        <p>Okunuşu: s durumundan başlayıp π politikasını izlersem beklediğim getiri. Politika ne yapılacağını söyler, değer bunun ne kadar iyi olduğunu söyler. Değer politikaya bağlıdır; her durumda en yüksek değeri veren politikaya π* denir ve aranan odur.</p>
+
+        <p>Zincir: durum s → politika π → eylem a → ortam P → yeni durum s′ ve ödül R → getiri G → değer V.</p>
+      </div>
+    </div>
+  </section>
+
 </div>
 <script>
 (function () {
@@ -347,5 +371,6 @@
   goster(0);
 })();
 </script>
+<script src="rl-ortak.js"></script>
 </body>
 </html>

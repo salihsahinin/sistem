@@ -1,0 +1,76 @@
+{
+  "hedef": "Pekiştirmeli öğrenme dersinde Sayfa 7'den (7a parçası) devam (Salih beyanı 2026-12-02).",
+  "hedef_tutuldu": true,
+  "sapma": "Seans 2026-12-02'de açıldı ve 2026-12-08'de kapandı. Araya iki iş girdi: Sayfa 9-10 üretimi (Salih isteği) ve Antigravity harness eşlemesi (Salih isteği 2026-12-06). Salih Sayfa 7'yi ve 8a, 8b parçalarını çalıştı; 8b devam parçasına geldi.",
+  "ne_degisti": [
+    "Salih Sayfa 7'yi (7a, 7a devam, 7b, 7b devam) ve Sayfa 8'in 8a ile 8b parçalarını çalıştı. Kontrol soruları ve sorular Lavish panelinden yazıldı, cevaplar panelden verildi.",
+    "Çizim 7b-2 açıklamasına bir cümle eklendi: sayaç bütün tablonun değil, yalnız çerçeveli karenin güncellemelerini sayar. Dosya cc/film/rl-kisa/sayfa/rl-ders-2.html.",
+    "8b ve 8b devam parçalarındaki 14 parça numaralı geri atıf açık ifadeyle değiştirildi (örnek: '6b ile aynı' yerine 'modelle bulunan en iyi politikayla aynı'). Dosya cc/film/rl-kisa/sayfa/rl-ders-2.html.",
+    "Sayfa 9 (doğrusal fonksiyon yaklaşımı) ve Sayfa 10 (sinir ağıyla Q) üretildi: dört klip, metin, adım adım çizimler, tutor notu. Dosyalar cc/film/rl-kisa/sayfa/rl-ders-3.html, bolum_09.py, bolum_10.py, veri_10_uret.py, veri_10.json, sokrates/notlar/sayfa-09-10.md.",
+    "sim.py dosyasına Sayfa 9-10 işlevleri eklendi (yalnız ekleme).",
+    "Antigravity harness eşlemesi kuruldu. Hook köprüsü kod/hook/src/bin/antigravity_kopru.rs Antigravity olaylarını mevcut hook dağıtıcısına çevirir. Kök .agents/hooks.json köprüyü beş olaya bağlar.",
+    "jarvis/.agents/ altına Antigravity karşılıkları yazıldı: skills.json (.claude/skills işaret eder), mcp_config.json, beş kural dosyası, dört ajan tanımı. Ajan tanımlarını köprünün 'uret' alt komutu .claude/agents dosyalarından üretir.",
+    "Sonda betiği bin/antigravity-sonda.py bu makinede Antigravity hook olaylarının ateşlediğini gösterdi (6 kayıt, ortak/antigravity-sonda.jsonl).",
+    "Köprü örnek yüklerle sınandı: zararsız komut geçti, kabukla kanon yazımı kesildi, alt ajanın ogrenme/ okuması kesildi, açılış brifi enjekte edildi.",
+    "kaynak-kodu/README.md tablosuna Antigravity eşlemesi satırı ve kaynak-kodu/agents kapısı eklendi.",
+    "Harness hafızasına ders kuralı yazıldı: parça numarasıyla geri atıf yok (feedback-ders-geri-atif-yok).",
+    "İş #223 kapandı (Sayfa 9-10 üretildi); kalan için iş #224 açıldı. İş #225 (Antigravity doğrulama ve eksikler) ve iş #226 (ders devamı) açıldı."
+  ],
+  "kararlar": [
+    {
+      "ad": "Derste parça numarasıyla geri atıf yok",
+      "ozet": "Metin, kontrol sorusu ve cevaplar '8a'daki satır' gibi atıf kullanmaz. Atıf yapılan şey yerinde adıyla ve tanımıyla yeniden yazılır.",
+      "kaynak": "Salih beyanı 2026-12-07 (Lavish paneli)",
+      "gerekce": "Salih geriye dönüp bakmak zorunda kalmak istemiyor.",
+      "geri_acma": "Salih biçimi değiştirirse."
+    },
+    {
+      "ad": "Antigravity eşlemesinde en güçlü model Fable'a eşit sayılır",
+      "ozet": "Eşleme yalnız Antigravity ile çalışacak biçimde kurulur. Kanondaki 'en güçlü model' ifadesi o harness'te seçili en güçlü modele okunur. Bu bir deneme varsayımıdır; kanon metni değişmedi.",
+      "kaynak": "Salih beyanı 2026-12-06",
+      "gerekce": "Salih sistem klasörünü bir süre harness bağımsız denemek istiyor.",
+      "geri_acma": "Salih denemeden sonra kanon kararını kendisi verir."
+    }
+  ],
+  "adaylar": [
+    "Oda araçları Antigravity'ye MCP sunucusu olarak taşınabilir.",
+    "Lavish dinleyicisi tarayıcı sekmesi kapanınca 'bağlı değil' diyerek kapanıyor; her PC açılışında sayfalar ve aktarıcı elle yeniden açılıyor."
+  ],
+  "sonraki_ilk_is": [
+    "#226: Salih dersi 8b devam parçasından sürdürür; sonra Sayfa 5-8 defter özeti ve Sayfa 9-10.",
+    "#225: Salih Antigravity'de jarvis klasöründe yeni konuşmada 'seans başı' dener; çıkan eksik düzeltilir.",
+    "#224: Salih isteyince Sayfa 11-12 üretilir; Sayfa 9-10 metnindeki geri atıflar ondan önce temizlenir."
+  ],
+  "yeniden_acma": [
+    "Köprü, skills.json, kural içermeleri ve üretilen ajan tanımları gerçek Antigravity oturumunda doğrulanmadı; yalnız örnek yüklerle sınandı.",
+    "Sayfa 9-10 Jarvis tarafından tarayıcıda görsel olarak doğrulanmadı (Lavish 'Checking layout' ekranında takıldı); doğrulama işçi raporuna dayanır.",
+    "Sayfa 9-10 metni ve Sayfa 5-8 defter özeti geri atıf kuralına göre taranmadı.",
+    "Sayfa 9-10 işçisi sayfa/ altında yedi ara dosya bıraktı; silinmedi, commit'e girdi.",
+    "Antigravity eşlemesinde hakem ajanı run_command aldığı için salt-okur değil.",
+    "Önceki seans 2026-11-26-jarvis-2 kütükte açık görünüyor; dokunulmadı."
+  ],
+  "salih_karar": [
+    "PR #30 ve PR #31 açık; bu seansın commit'leri PR #31 dalının üstünde.",
+    "Sayfa 11-12 üretimi (iş #224).",
+    "Antigravity denemesi sonrası kanon kararı (model yetkisi, harness bağımsızlığı).",
+    "İş #221 (klip kusurları) ve iş #222 (tutor notları) bekliyor."
+  ],
+  "baglar": {"karar": [], "pr": ["#30", "#31"], "durum": [223, 224, 225, 226]},
+  "sayaclar": {"model": "Fable 5.2", "kutu": 0, "soru_dogru": 0, "soru_yanlis": 0, "pratik_salih_beyani": "KALAN"},
+  "hasat": {
+    "ozutler": [
+      "Antigravity hook yükü camelCase JSON'dur ve çalışma dizinini küçük sürücü harfiyle verir; yol normalleştirilmeden hiçbir hook eşleşmez.",
+      "Parça numaralı geri atıf işçi ajanın ürettiği metinde yaygın; kural işçi emrine yazılmadıkça yeniden üretilir.",
+      "Python'da metin kipinde okuyup newline='' ile yazmak CRLF dosyayı LF'ye çevirir; ders sayfası düzenlemesinde ikili kip ya da Edit aracı kullanılır."
+    ],
+    "alt_ajan_kosumlari": [
+      "Sayfa 9-10 üretimi: 353 530 token, 99 araç çağrısı (görev bildirimi)."
+    ],
+    "kontrol_listesi": {
+      "kalici_aday_ingest": "İki karar bu kayıtta; ders kuralı harness hafızasında. Deftere giren karar yok.",
+      "acik_pipeline": "Yok.",
+      "tahmin_gercek": "Alt ajan koşumu bu kayıtta; tahmin yazılmadı.",
+      "paralel_oturum": "Sokratik tutor oturumu ayrı; yalnız cc/film/rl-kisa/sokrates/ altına yazar. Dinleyicisi kapalı."
+    }
+  }
+}
