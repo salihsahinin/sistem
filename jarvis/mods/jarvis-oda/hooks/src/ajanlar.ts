@@ -17,6 +17,8 @@ export type PromptKaynak =
   | { tur: 'sabit'; metin: string }
   | { tur: 'mod'; yol: string }
   | { tur: 'cekirdek'; yol: string }
+  /** Alan ajanı: sistem metni ajanın kendi kanonudur (depo köküne göre yol, ör. tart/AGENTS.md); kopya tutulmaz. */
+  | { tur: 'depo'; yol: string }
 
 export type AjanKaydi = {
   ad: string
@@ -87,6 +89,61 @@ export const AJAN_KAYDI: readonly AjanKaydi[] = [
     renk: 'purple',
     maksTur: 40,
   },
+  // Alan ajanları (2026-12-09): doğdukları günden beri 0-5 oturum açıldı; odada rol olunca oda_gorev_ver ajan alanıyla çağrılır.
+  {
+    ad: 'tart',
+    tur: 'rol',
+    aciklama: 'Alan ajanı Tart (evals: eval seti, deterministik kontrol, LLM-as-judge kalibrasyonu, trajektori, CI regresyon). Odadan görev alan icracı; sistem metni kendi kanonu tart/AGENTS.md. Kullan; görev bu alanın yöntemini gerektirdiğinde. Kullanma; alan dışı genel iş (işçi yeter), ölçüm (hakem).',
+    prompt: { tur: 'depo', yol: 'tart/AGENTS.md' },
+    model: 'sonnet',
+    renk: 'cyan',
+    maksTur: 60,
+  },
+  {
+    ad: 'span',
+    tur: 'rol',
+    aciklama: 'Alan ajanı Span (bağlam mühendisliği: bağlam bütçesi, getirme, hafıza, sıkıştırma). Odadan görev alan icracı; sistem metni kendi kanonu span/AGENTS.md. Kullan; görev bu alanın yöntemini gerektirdiğinde. Kullanma; alan dışı genel iş (işçi yeter), ölçüm (hakem).',
+    prompt: { tur: 'depo', yol: 'span/AGENTS.md' },
+    model: 'sonnet',
+    renk: 'blue',
+    maksTur: 60,
+  },
+  {
+    ad: 'calc',
+    tur: 'rol',
+    aciklama: 'Alan ajanı Calc (hesaplama: sayısal yöntem, sembolik hesap, doğrulanabilir hesap adımı). Odadan görev alan icracı; sistem metni kendi kanonu calc/AGENTS.md. Kullan; görev bu alanın yöntemini gerektirdiğinde. Kullanma; alan dışı genel iş (işçi yeter), ölçüm (hakem).',
+    prompt: { tur: 'depo', yol: 'calc/AGENTS.md' },
+    model: 'sonnet',
+    renk: 'green',
+    maksTur: 60,
+  },
+  {
+    ad: 'deci',
+    tur: 'rol',
+    aciklama: 'Alan ajanı Deci (karar modelleri: seçenek karşılaştırma, fayda ve risk hesabı, karar ağacı). Odadan görev alan icracı; sistem metni kendi kanonu deci/AGENTS.md. Kullan; görev bu alanın yöntemini gerektirdiğinde. Kullanma; alan dışı genel iş (işçi yeter), ölçüm (hakem).',
+    prompt: { tur: 'depo', yol: 'deci/AGENTS.md' },
+    model: 'sonnet',
+    renk: 'yellow',
+    maksTur: 60,
+  },
+  {
+    ad: 'vega',
+    tur: 'rol',
+    aciklama: 'Alan ajanı Vega (quant: finansal matematik, stokastik model, fiyatlama). Odadan görev alan icracı; sistem metni kendi kanonu vega/AGENTS.md. Kullan; görev bu alanın yöntemini gerektirdiğinde. Kullanma; alan dışı genel iş (işçi yeter), ölçüm (hakem).',
+    prompt: { tur: 'depo', yol: 'vega/AGENTS.md' },
+    model: 'sonnet',
+    renk: 'pink',
+    maksTur: 60,
+  },
+  {
+    ad: 'sage',
+    tur: 'rol',
+    aciklama: 'Alan ajanı Sage (felsefe (Stoa): kavram çözümleme, argüman yapısı, kaynak metin okuma). Odadan görev alan icracı; sistem metni kendi kanonu sage/AGENTS.md. Kullan; görev bu alanın yöntemini gerektirdiğinde. Kullanma; alan dışı genel iş (işçi yeter), ölçüm (hakem).',
+    prompt: { tur: 'depo', yol: 'sage/AGENTS.md' },
+    model: 'sonnet',
+    renk: 'purple',
+    maksTur: 60,
+  },
 ]
 
 const AD_KALIBI = /^[a-z0-9_-]{1,64}$/
@@ -102,7 +159,7 @@ export function kayitDogrula(kayit: readonly AjanKaydi[]): string[] {
     gorulen.add(ad)
     if (!['isci', 'rol', 'karakter'].includes(k.tur)) hatalar.push(`${ad}: tur isci | rol | karakter olmalı`)
     if (!String(k.aciklama ?? '').trim()) hatalar.push(`${ad}: aciklama zorunlu`)
-    if (!k.prompt || !['emir', 'sabit', 'mod', 'cekirdek'].includes(k.prompt.tur)) hatalar.push(`${ad}: prompt kaynağı zorunlu`)
+    if (!k.prompt || !['emir', 'sabit', 'mod', 'cekirdek', 'depo'].includes(k.prompt.tur)) hatalar.push(`${ad}: prompt kaynağı zorunlu`)
     if (k.tur === 'isci' && k.prompt?.tur !== 'emir') hatalar.push(`${ad}: işçinin promptu görev emridir (kaynak emir)`)
     if (k.tur !== 'isci' && k.prompt?.tur === 'emir') hatalar.push(`${ad}: rol ve karakter sistem metni ister (emir kaynağı olamaz)`)
     if (k.tur === 'karakter' && k.prompt?.tur !== 'cekirdek') hatalar.push(`${ad}: karakterin kaynağı core/ çekirdeğidir`)
@@ -210,6 +267,7 @@ export async function promptOku($: EngineInterface, k: AjanKaydi, depo: string |
   if (p.tur === 'sabit') return p.metin
   if (p.tur === 'mod') return await $.fs.read(`${$.plugin.root.replace(/\\/g, '/')}/${p.yol}`)
   if (!depo) return undefined
+  if (p.tur === 'depo') return await $.fs.read(`${depo}/${p.yol}`)
   return cekirdekAyikla(await $.fs.read(`${depo}/jarvis/${p.yol}`))
 }
 

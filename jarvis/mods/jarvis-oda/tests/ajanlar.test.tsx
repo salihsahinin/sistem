@@ -13,7 +13,7 @@ const TS = '2026-11-11T10:00:00Z'
 
 test('kayıt: gerçek kayıt geçerli; eksik açıklama, eksik kaynak, renkli işçi, ad tekrarı ve emir kaynaklı rol reddedilir', () => {
   expect(kayitDogrula(AJAN_KAYDI)).toEqual([])
-  expect(AJAN_KAYDI.map(k => k.ad)).toEqual(['isci-haiku', 'isci-sonnet', 'isci-opus', 'hakem', 'hakem-kidemli', 'atlas', 'sokrates'])
+  expect(AJAN_KAYDI.map(k => k.ad)).toEqual(['isci-haiku', 'isci-sonnet', 'isci-opus', 'hakem', 'hakem-kidemli', 'atlas', 'sokrates', 'tart', 'span', 'calc', 'deci', 'vega', 'sage'])
   const bozuk = [
     { ad: 'a', tur: 'rol', aciklama: '', prompt: { tur: 'mod', yol: 'x.md' } },
     { ad: 'b', tur: 'rol', aciklama: 'b' },
@@ -30,7 +30,7 @@ test('kayıt: gerçek kayıt geçerli; eksik açıklama, eksik kaynak, renkli i�
 })
 
 test('kayıt: bilinmeyen ad ve işçi adı ajan alanında reddedilir; oda_gorev_ver kayda göre doğrular', async ($, on) => {
-  expect(ajanAdiHatasi('yok-ajan')).toMatch(/oda ajan kaydında yok \(kayıtlı: hakem, hakem-kidemli, atlas, sokrates\)/)
+  expect(ajanAdiHatasi('yok-ajan')).toMatch(/oda ajan kaydında yok \(kayıtlı: hakem, hakem-kidemli, atlas, sokrates, tart, span, calc, deci, vega, sage\)/)
   expect(ajanAdiHatasi('isci-opus')).toMatch(/tek görevlik işçidir/)
   expect(ajanAdiHatasi('hakem')).toBeUndefined()
   mock.store(on)
